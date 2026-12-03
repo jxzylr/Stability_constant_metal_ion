@@ -1,0 +1,9 @@
+failed crest.log: /runner/work/crest/crest/src/algos/search_conformers.f90:135
+#10  0x7d1cc4 in confscript2i_
+	at /home/runner/work/crest/crest/src/legacy_wrappers.f90:148
+#11  0x40e48b in crest
+	at /home/runner/work/crest/crest/src/crest_main.f90:240
+#12  0x408f7e in main
+	at /home/runner/work/crest/crest/src/crest_main.f90:26
+ done.
+CREGEN> E lowest :     0.00000

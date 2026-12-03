@@ -1,0 +1,18 @@
+{
+  "id": "288_L1",
+  "charge": 2,
+  "ligand_end": 5,
+  "donors": [
+    [
+      2,
+      3,
+      4
+    ]
+  ],
+  "smiles": [
+    "O=[N+]([O-])[O-]"
+  ],
+  "protons": [
+    0
+  ]
+}

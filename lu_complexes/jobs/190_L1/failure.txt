@@ -1,0 +1,12 @@
+failed xtb.log: ,  6.027 sec
+ * ratio c/w:     0.998 speedup
+ SCF:
+ * wall-time:     0 d,  0 h,  0 min,  0.043 sec
+ *  cpu-time:     0 d,  0 h,  0 min,  0.041 sec
+ * ratio c/w:     0.952 speedup
+ ANC optimizer:
+ * wall-time:     0 d,  0 h,  0 min,  5.975 sec
+ *  cpu-time:     0 d,  0 h,  0 min,  5.974 sec
+ * ratio c/w:     1.000 speedup
+
+normal termination of xtb

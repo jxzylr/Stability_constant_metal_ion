@@ -1,0 +1,19 @@
+{
+  "id": "8407_L1",
+  "charge": 1,
+  "ligand_end": 20,
+  "donors": [
+    [
+      9,
+      10,
+      12,
+      13
+    ]
+  ],
+  "smiles": [
+    "O=C([O-])C1=C(C(=O)[O-])C2C=CC1C2"
+  ],
+  "protons": [
+    0
+  ]
+}

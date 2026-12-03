@@ -1,0 +1,531 @@
+ligand_database_id,ligand_name,constant_label,experiment_no,logk,job,status
+268,Carbonate,K1,4,6.03,268_L1,seed_ready
+268,Carbonate,K(Lu+HCO3=LuHCO3),4,1.44,268_L1_H1,seed_ready
+268,Carbonate,K1,5,6.02,268_L1,seed_ready
+268,Carbonate,B2,5,10.85,268_L2,seed_ready
+2491,Ferricyanide,K1,9,3.69,2491_L1,Fe(III) ferricyanide needs open-shell model
+50,Chloride,K1,10,-0.14,50_L1,seed_ready
+50,Chloride,K1,16,-0.48,50_L1,seed_ready
+50,Chloride,K1,17,1.45,50_L1,seed_ready
+201,Fluoride,K1,19,4.25,201_L1,seed_ready
+201,Fluoride,K1,20,3.69,201_L1,seed_ready
+201,Fluoride,B2,20,6.48,201_L2,seed_ready
+201,Fluoride,K1,21,3.33,201_L1,seed_ready
+201,Fluoride,B2,21,6.65,201_L2,seed_ready
+201,Fluoride,K1,26,3.08,201_L1,seed_ready
+201,Fluoride,B2,26,5.49,201_L2,seed_ready
+201,Fluoride,K1,27,3.47,201_L1,seed_ready
+201,Fluoride,K1,28,3.61,201_L1,seed_ready
+288,Nitrate,K1,33,1.38,288_L1,seed_ready
+198,Pyrophosphate,K(Lu+H2L),54,4.36,198_L1_H2,seed_ready
+198,Pyrophosphate,B2,55,23.51,198_L2,seed_ready
+15,Sulfate,K1,64,1.29,15_L1,seed_ready
+15,Sulfate,B3,64,3.36,15_L3,seed_ready
+1142,Glyoxylic acid,K1,66,2.68,1142_L1,seed_ready
+1142,Glyoxylic acid,B2,66,4.83,1142_L2,seed_ready
+1142,Glyoxylic acid,K3,66,1.7,1142_L3,seed_ready
+24,Oxalic acid,K1,69,5.28,24_L1,seed_ready
+24,Oxalic acid,B2,69,9.53,24_L2,seed_ready
+24,Oxalic acid,B3,69,12.74,24_L3,seed_ready
+24,Oxalic acid,B4,69,14.68,24_L4,seed_ready
+24,Oxalic acid,K1,70,5.11,24_L1,seed_ready
+24,Oxalic acid,B2,70,9.2,24_L2,seed_ready
+24,Oxalic acid,B3,70,12.79,24_L3,seed_ready
+36,Acetic acid,K1,71,2.05,36_L1,seed_ready
+36,Acetic acid,B2,71,3.69,36_L2,seed_ready
+596,Thioglycolic,K(Lu+HL),72,2.01,596_L1_H1,seed_ready
+596,Thioglycolic,K(LuHL+HL),72,1.30,596_L2_H1-1,seed_ready
+33,Glycolic acid,K(Lu+HL=LuL+H),74,-0.17,33_L1,seed_ready
+33,Glycolic acid,K(Lu+2HL=LuL2+2H),74,-1.33,33_L2,seed_ready
+33,Glycolic acid,K1,75,3.146,33_L1,seed_ready
+33,Glycolic acid,B2,75,5.48,33_L2,seed_ready
+33,Glycolic acid,B3,75,7.28,33_L3,seed_ready
+5706,"Ethene-1,1-diphosphonic acid",K(Lu+H2L),80,4.93,5706_L1_H2,seed_ready
+79,Malonic acid,K1,83,3.917,79_L1,seed_ready
+79,Malonic acid,B2,83,6.407,79_L2,seed_ready
+79,Malonic acid,B(LuHL),83,6.38,79_L1_H1,seed_ready
+79,Malonic acid,K1,84,4.84,79_L1,seed_ready
+79,Malonic acid,B2,84,8.00,79_L2,seed_ready
+79,Malonic acid,K1,85,3.88,79_L1,seed_ready
+79,Malonic acid,B2,85,6.42,79_L2,seed_ready
+79,Malonic acid,B3,85,7.88,79_L3,seed_ready
+79,Malonic acid,B(LuHL),85,6.25,79_L1_H1,seed_ready
+79,Malonic acid,B(LuHL2),85,9.51,79_L2_H0-1,seed_ready
+79,Malonic acid,K(Lu+HL),86,2.2,79_L1_H1,seed_ready
+79,Malonic acid,K(LuHL+HL),86,1.1,79_L2_H1-1,seed_ready
+79,Malonic acid,K1,87,4.45,79_L1,seed_ready
+79,Malonic acid,B2,87,7.13,79_L2,seed_ready
+4233,Dihydroxypropanedioic acid,K1,89,3.65,4233_L1,seed_ready
+35,Propionic acid,K1,93,2.00,35_L1,seed_ready
+35,Propionic acid,B2,93,3.53,35_L2,seed_ready
+82,L-Lactic acid,K(Lu+HL=LuL+H),97,0.48,82_L1,seed_ready
+82,L-Lactic acid,K(Lu+2HL=LuL2+2H),97,-0.60,82_L2,seed_ready
+82,L-Lactic acid,K1,99,3.40,82_L1,seed_ready
+82,L-Lactic acid,B2,99,5.82,82_L2,seed_ready
+82,L-Lactic acid,B3,99,7.9,82_L3,seed_ready
+82,L-Lactic acid,K1,100,3.05,82_L1,seed_ready
+82,L-Lactic acid,B2,100,5.56,82_L2,seed_ready
+82,L-Lactic acid,K3,100,1.41,82_L3,seed_ready
+82,L-Lactic acid,K4,100,0.86,82_L4,seed_ready
+82,L-Lactic acid,K1,101,3.273,82_L1,seed_ready
+82,L-Lactic acid,B2,101,5.88,82_L2,seed_ready
+82,L-Lactic acid,B3,101,7.78,82_L3,seed_ready
+29,Methoxyacetic,K1,102,2.09,29_L1,seed_ready
+29,Methoxyacetic,B2,102,3.37,29_L2,seed_ready
+86,Alanine,K1,103,4.8,86_L1,seed_ready
+439,Squaric acid,K1,110,2.68,439_L1,seed_ready
+439,Squaric acid,B2,110,4.03,439_L2,seed_ready
+439,Squaric acid,K1,111,2.676,439_L1,seed_ready
+439,Squaric acid,B2,111,4.04,439_L2,seed_ready
+111,Maleic acid,K1,114,3.59,111_L1,seed_ready
+111,Maleic acid,K1,115,3.60,111_L1,seed_ready
+111,Maleic acid,B2,115,5.68,111_L2,seed_ready
+289,Fumaric acid,K1,116,2.47,289_L1,seed_ready
+289,Fumaric acid,B(LuHL),116,5.98,289_L1_H1,seed_ready
+289,Fumaric acid,K(Lu+HL),116,1.90,289_L1_H1,seed_ready
+289,Fumaric acid,K1,117,2.81,289_L1,seed_ready
+6992,Methylacrylic,K1,119,2.32,6992_L1,seed_ready
+112,Succinic acid,K1,120,3.31,112_L1,seed_ready
+112,Succinic acid,K(Lu+HL),121,1.76,112_L1_H1,seed_ready
+112,Succinic acid,K(LuHL+HL),121,1.3,112_L2_H1-1,seed_ready
+816,Me-Malonic Acid,K1,122,4.39,816_L1,seed_ready
+816,Me-Malonic Acid,B2,122,7.00,816_L2,seed_ready
+393,Malic acid,B(LuHL),123,7.37,393_L1_H1,seed_ready
+393,Malic acid,K1,124,4.98,393_L1,seed_ready
+393,Malic acid,B2,124,8.23,393_L2,seed_ready
+393,Malic acid,K1,125,5.08,393_L1,seed_ready
+393,Malic acid,B2,125,8.67,393_L2,seed_ready
+243,Diglycolic acid,K1,126,5.79,243_L1,seed_ready
+243,Diglycolic acid,B2,126,10.75,243_L2,seed_ready
+243,Diglycolic acid,B3,126,13.42,243_L3,seed_ready
+243,Diglycolic acid,K1,128,5.64,243_L1,seed_ready
+243,Diglycolic acid,B2,128,10.55,243_L2,seed_ready
+243,Diglycolic acid,B3,128,13.16,243_L3,seed_ready
+92,L-Tartaric acid,K1,131,3.76,92_L1,seed_ready
+21,Aspartic acid,B(LuHL),132,12.71,21_L1_H1,seed_ready
+21,Aspartic acid,K1,133,6.07,21_L1,seed_ready
+21,Aspartic acid,B2,133,10.90,21_L2,seed_ready
+21,Aspartic acid,K1,134,6.25,21_L1,seed_ready
+21,Aspartic acid,B2,134,11.58,21_L2,seed_ready
+118,IDA,K1,137,7.06,118_L1,seed_ready
+118,IDA,B2,137,12.87,118_L2,seed_ready
+118,IDA,B3,137,16.15,118_L3,seed_ready
+118,IDA,B(LuHL),137,10.60,118_L1_H1,seed_ready
+118,IDA,B(LuH2L),137,12.71,118_L1_H2,seed_ready
+118,IDA,K1,139,7.61,118_L1,seed_ready
+118,IDA,B2,139,13.73,118_L2,seed_ready
+17,Asparagine,B(LuH-1L),141,-3.71,,review metal stoichiometry or proton distribution
+17,Asparagine,K1,142,4.39,17_L1,seed_ready
+17,Asparagine,B2,142,7.47,17_L2,seed_ready
+1025,HDA,K1,143,6.44,1025_L1,seed_ready
+1025,HDA,B2,143,11.14,1025_L2,seed_ready
+1025,HDA,B3,143,8.83,1025_L3,seed_ready
+573,Isobutyric acid,K1,145,1.81,573_L1,seed_ready
+573,Isobutyric acid,B2,145,2.32,573_L2,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,K1,146,3.18,81_L1,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,B2,146,6.05,81_L2,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,K3,146,2.03,81_L3,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,K4,146,1.92,81_L4,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,K1,147,3.665,81_L1,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,B2,147,6.47,81_L2,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,B3,147,8.82,81_L3,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,K1,148,3.21,81_L1,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,B2,148,5.85,81_L2,seed_ready
+81,2-Hydroxy-2-methylpropanoic acid,B3,148,8.21,81_L3,seed_ready
+2326,"2,3-Dihydroxy-2-methylpropanoic acid",K1,149,3.30,2326_L1,seed_ready
+2326,"2,3-Dihydroxy-2-methylpropanoic acid",B2,149,5.90,2326_L2,seed_ready
+2326,"2,3-Dihydroxy-2-methylpropanoic acid",K3,149,1.85,2326_L3,seed_ready
+2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",K1,150,3.16,2365_L1,seed_ready
+2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",B2,150,5.74,2365_L2,seed_ready
+2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",K3,150,2.08,2365_L3,seed_ready
+2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",K1,151,2.94,2365_L1,seed_ready
+2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",B2,151,5.19,2365_L2,seed_ready
+2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",B3,151,6.90,2365_L3,seed_ready
+1643,Croconic acid,K1,158,2.91,1643_L1,seed_ready
+1643,Croconic acid,B2,158,4.45,1643_L2,seed_ready
+1879,Pyrazine-2-carboxylic acid,K1,160,2.98,1879_L1,seed_ready
+1879,Pyrazine-2-carboxylic acid,B2,160,5.13,1879_L2,seed_ready
+1879,Pyrazine-2-carboxylic acid,B3,160,7.07,1879_L3,seed_ready
+398,Itaconic acid,K1,163,2.80,398_L1,seed_ready
+398,Itaconic acid,K(Lu+HL),163,1.65,398_L1_H1,seed_ready
+164,Acetylacetone,K1,166,6.04,164_L1,seed_ready
+164,Acetylacetone,B2,166,10.73,164_L2,seed_ready
+164,Acetylacetone,K3,166,3.59,164_L3,seed_ready
+164,Acetylacetone,B2,167,10.58,164_L2,seed_ready
+164,Acetylacetone,B3,167,13.81,164_L3,seed_ready
+164,Acetylacetone,B4,167,15.60,164_L4,seed_ready
+2234,Methylsuccinic acid,K1,173,3.07,2234_L1,seed_ready
+2234,Methylsuccinic acid,B2,173,5.13,2234_L2,seed_ready
+420,Glutaric acid,K1,174,3.16,420_L1,seed_ready
+3022,"2,3,4-Trihydroxypentanedioic acid, Trihydroxyglutaric acid",K1,175,4.04,3022_L1,seed_ready
+44,Proline,B2,176,6.15,44_L2,seed_ready
+416,Hydroxyproline,B2,177,5.63,416_L2,seed_ready
+190,MIDA,K1,178,7.34,190_L1,seed_ready
+190,MIDA,B2,178,13.43,190_L2,seed_ready
+190,MIDA,B3,178,15.41,190_L3,seed_ready
+3612,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",K1,180,3.45,3612_L1,seed_ready
+3612,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",B2,180,6.30,3612_L2,seed_ready
+3612,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",K3,180,2.05,3612_L3,seed_ready
+474,2-Hydroxypentanoic acid,K1,181,2.76,474_L1,seed_ready
+4297,"2,2-Bis(hydroxymethyl)propanoic acid",K1,182,2.34,4297_L1,seed_ready
+4297,"2,2-Bis(hydroxymethyl)propanoic acid",B2,182,3.97,4297_L2,seed_ready
+2327,"2,3-Dihydroxy-2-methylbutanoic acid",K1,183,3.25,2327_L1,seed_ready
+2327,"2,3-Dihydroxy-2-methylbutanoic acid",B2,183,5.83,2327_L2,seed_ready
+2327,"2,3-Dihydroxy-2-methylbutanoic acid",K3,183,1.78,2327_L3,seed_ready
+43,Valine,K1,185,4.30,43_L1,seed_ready
+391,Picolinic acid,K1,187,5.36,391_L1,seed_ready
+391,Picolinic acid,K1,188,4.09,391_L1,seed_ready
+391,Picolinic acid,B2,188,7.47,391_L2,seed_ready
+391,Picolinic acid,B3,188,10.00,391_L3,seed_ready
+391,Picolinic acid,K1,189,4.41,391_L1,seed_ready
+391,Picolinic acid,B2,189,8.27,391_L2,seed_ready
+391,Picolinic acid,K3,189,2.98,391_L3,seed_ready
+391,Picolinic acid,K4,189,2.23,391_L4,seed_ready
+391,Picolinic acid,K1,191,4.45,391_L1,seed_ready
+391,Picolinic acid,B2,191,8.20,391_L2,seed_ready
+391,Picolinic acid,B3,191,11.4,391_L3,seed_ready
+419,Nicotinic acid,K1,192,2.19,419_L1,seed_ready
+890,4-Nitrocatechol,K1,195,9.2,890_L1,seed_ready
+890,4-Nitrocatechol,B(Lu2L3),195,19.0,,review metal stoichiometry or proton distribution
+2711,"2,4-Dihydroxy-1-nitrobenzene",K1,196,6.45,2711_L1,seed_ready
+1084,6-Bromo-5-hydroxy-2-(hydroxymethyl)-4H-pyran-4-one,K1,197,5.64,1084_L1,seed_ready
+1085,6-Iodo-5-hydroxy-2-hydroxymethyl-4H-pyran-4-one,K1,198,5.71,1085_L1,seed_ready
+534,Catechol,K1,199,11.31,534_L1,seed_ready
+1800,Kojic acid,K1,200,6.334,1800_L1,seed_ready
+104,Tiron,K1,202,14.0,104_L1,seed_ready
+104,Tiron,K1,203,13.29,104_L1,seed_ready
+104,Tiron,B2,203,22.86,104_L2,seed_ready
+104,Tiron,B(LuHL2),203,30.29,104_L2_H0-1,seed_ready
+95,Citric acid,K1,210,7.62,95_L1,seed_ready
+95,Citric acid,B2,210,13.00,95_L2,seed_ready
+95,Citric acid,K(Lu+HL),210,5.66,95_L1_H1,seed_ready
+95,Citric acid,K(LuHL+HL),210,9.10,95_L2_H1-1,seed_ready
+191,NTA,K1,211,12.25,191_L1,seed_ready
+191,NTA,K1,212,12.45,191_L1,seed_ready
+191,NTA,K2,213,8.60,191_L2,seed_ready
+191,NTA,K1,214,12.12,191_L1,seed_ready
+191,NTA,K1,219,12.49,191_L1,seed_ready
+191,NTA,B2,219,21.91,191_L2,seed_ready
+191,NTA,B(Lu2L3),220,38.81,,review metal stoichiometry or proton distribution
+3649,1-Hydroxycyclopentanecarboxylic acid,K1,222,3.221,3649_L1,seed_ready
+3649,1-Hydroxycyclopentanecarboxylic acid,B2,222,5.94,3649_L2,seed_ready
+3649,1-Hydroxycyclopentanecarboxylic acid,K3,222,2.15,3649_L3,seed_ready
+3649,1-Hydroxycyclopentanecarboxylic acid,K4,222,1.54,3649_L4,seed_ready
+401,Adipic acid,K1,223,3.09,401_L1,seed_ready
+242,"1,2-Bis(carboxymethoxy)ethane",K1,224,4.84,242_L1,seed_ready
+1191,Saccharic acid,K1,225,4.68,1191_L1,seed_ready
+192,HIMDA,K1,226,8.62,192_L1,seed_ready
+192,HIMDA,B2,226,16.45,192_L2,seed_ready
+192,HIMDA,K1,227,9.1,192_L1,seed_ready
+192,HIMDA,B2,227,17.05,192_L2,seed_ready
+192,HIMDA,K1,228,9.40,192_L1,seed_ready
+192,HIMDA,B2,228,16.38,192_L2,seed_ready
+192,HIMDA,K1,229,9.50,192_L1,seed_ready
+192,HIMDA,B2,229,17.52,192_L2,seed_ready
+119,EDDA,K1,231,9.09,119_L1,seed_ready
+119,EDDA,B2,231,17.57,119_L2,seed_ready
+1246,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",K1,232,3.58,1246_L1,seed_ready
+1246,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",B2,232,6.05,1246_L2,seed_ready
+1246,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",K3,232,1.30,1246_L3,seed_ready
+904,Gluconic acid,K1,234,2.72,904_L1,seed_ready
+904,Gluconic acid,B2,234,4.78,904_L2,seed_ready
+1846,6-Aminohexanoic acid,K1,235,5.13,1846_L1,seed_ready
+1846,6-Aminohexanoic acid,B2,235,9.60,1846_L2,seed_ready
+2124,Bicine,K1,236,5.46,2124_L1,seed_ready
+2124,Bicine,B2,236,9.76,2124_L2,seed_ready
+2124,Bicine,K1,238,7.5,2124_L1,seed_ready
+2124,Bicine,B2,238,13.50,2124_L2,seed_ready
+6613,"1,3,5-Triamino-1,3,5-trideoxy-cis-inositol,5-Amino-5-deoxy-streptamine",B(LuH-6L2),239,-11.3,,review metal stoichiometry or proton distribution
+490,3-Nitrobenzoic acid,K1,245,1.64,490_L1,seed_ready
+489,4-Nitrobenzoic acid,K1,246,1.67,489_L1,seed_ready
+5711,3-Fluorobenzoic acid,K1,247,1.80,5711_L1,seed_ready
+5710,4-Fluorobenzoic acid,K1,248,1.89,5710_L1,seed_ready
+3129,Tropolone,K1,250,7.69,3129_L1,seed_ready
+3129,Tropolone,B2,250,14.33,3129_L2,seed_ready
+3129,Tropolone,K3,250,5.44,3129_L3,seed_ready
+3129,Tropolone,K4,250,3.96,3129_L4,seed_ready
+462,Benzoic Acid,K1,251,1.92,462_L1,seed_ready
+462,Benzoic Acid,B2,251,3.77,462_L2,seed_ready
+14,Salicylic acid,K(Lu+HL),255,1.65,14_L1_H1,seed_ready
+14,Salicylic acid,K(LuHL+HL),255,2.10,14_L2_H1-1,seed_ready
+1370,3-Hydroxybenzoic acid,K(Lu+HL),258,1.94,1370_L1_H1,seed_ready
+1371,4-Hydroxybenzoic acid,K1,260,1.61,1371_L1,seed_ready
+1371,4-Hydroxybenzoic acid,K(Lu+HL),261,2.10,1371_L1_H1,seed_ready
+399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",K1,263,7.33,399_L1,seed_ready
+399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",B2,263,13.30,399_L2,seed_ready
+399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",K1,264,8.43,399_L1,seed_ready
+399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",B2,264,15.46,399_L2,seed_ready
+399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",K(Lu+HL),264,2.47,399_L1_H1,seed_ready
+2659,"3,5-Disulfosalicylic acid",K1,265,8.86,2659_L1,seed_ready
+2659,"3,5-Disulfosalicylic acid",B2,265,14.85,2659_L2,seed_ready
+1589,Anthranilic,K1,266,2.22,1589_L1,seed_ready
+1589,Anthranilic,B2,266,4.53,1589_L2,seed_ready
+1589,Anthranilic,K1,267,4.67,1589_L1,seed_ready
+1376,4-Aminobenzoic acid,K1,269,1.96,1376_L1,seed_ready
+1376,4-Aminobenzoic acid,K1,270,2.17,1376_L1,seed_ready
+7899,3-Amino-5-sulfosalicylic acid,K1,271,9.11,7899_L1,seed_ready
+2686,Methyl kojic,K1,272,6.76,2686_L1,seed_ready
+2687,"3-Hydroxy-2,6-bis(hydroxymethyl)-4H-pyran-4-one",K1,273,6.41,2687_L1,seed_ready
+71,"Cyclopentane-1,1-dicarboxylic acid",K1,274,4.22,71_L1,seed_ready
+71,"Cyclopentane-1,1-dicarboxylic acid",B2,274,6.65,71_L2,seed_ready
+3163,"Piperidine-2,6-dicarboxylic acid",K1,275,6.71,3163_L1,seed_ready
+3163,"Piperidine-2,6-dicarboxylic acid",B2,275,12.55,3163_L2,seed_ready
+2926,"2-Aminobutanoic-N-propane-1,3-dioic acid",K1,276,9.44,2926_L1,seed_ready
+482,Diethylpropanedioic acid (Diethylmalonic acid),K1,277,4.69,482_L1,seed_ready
+482,Diethylpropanedioic acid (Diethylmalonic acid),B2,277,7.40,482_L2,seed_ready
+2578,Quinic acid,K1,278,3.22,2578_L1,seed_ready
+6266,"3-Hydroxy-3,4-dimethyl-pentanoic acid",K1,279,3.03,6266_L1,seed_ready
+6266,"3-Hydroxy-3,4-dimethyl-pentanoic acid",B2,279,4.86,6266_L2,seed_ready
+453,Murexide,K(Lu+H2L),280,3.45,453_L1_H2,unresolved ligand connectivity
+1619,Isophthalic aci,K1,288,2.58,1619_L1,seed_ready
+1361,Phenylacetic,K1,291,1.82,1361_L1,seed_ready
+1361,Phenylacetic,K1,292,1.82,1361_L1,seed_ready
+2337,o-Anisic acid,K1,294,1.88,2337_L1,seed_ready
+80,Mandelic Acid,K1,295,3.25,80_L1,seed_ready
+80,Mandelic Acid,B2,295,5.83,80_L2,seed_ready
+2804,m-Anisic acid,K1,297,2.03,2804_L1,seed_ready
+1373,p-Anisic acid,K1,298,2.01,1373_L1,seed_ready
+138,"7-Oxa-bicyclo[2.2.1]-heptan-2,3-dicarboxylic acid",K1,302,5.90,138_L1,seed_ready
+138,"7-Oxa-bicyclo[2.2.1]-heptan-2,3-dicarboxylic acid",B2,302,9.96,138_L2,seed_ready
+2608,Amino-di(butanedioic acid),K1,303,12.25,2608_L1,seed_ready
+2608,Amino-di(butanedioic acid),B2,303,18.97,2608_L2,seed_ready
+2608,Amino-di(butanedioic acid),B(LuHL),303,16.37,2608_L1_H1,seed_ready
+4536,(alpha-Hydroxy-alpha-methylbenzyl)phosphonic acid,K(Lu+HL),304,3.37,4536_L1_H1,seed_ready
+4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,306,12.45,4537_L1,seed_ready
+4537,"1,2-Diaminoethane-N,N'-dimalonic acid",B2,306,18.91,4537_L2,seed_ready
+4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,307,11.39,4537_L1,seed_ready
+2224,"Cyclohexane-1,4-dicarboxylic acid",K1,308,4.35,2224_L1,seed_ready
+2436,EDDADPO,K(Lu+HL),310,17.7,2436_L1_H1,seed_ready
+2436,EDDADPO,K(Lu+H4L),310,9.2,2436_L1_H4,seed_ready
+2827,Bis-tris,K1,312,2.34,2827_L1,seed_ready
+2827,Bis-tris,B(Lu2L),312,2.00,,review metal stoichiometry or proton distribution
+3850,"2,2'-(Ethylenedi-imino)bis(propylphosphonic acid)",K1,315,13.37,3850_L1,seed_ready
+3850,"2,2'-(Ethylenedi-imino)bis(propylphosphonic acid)",K(Lu+HL),315,7.67,3850_L1_H1,seed_ready
+3889,7-Bromo-8-hydroxyquinoline-5-sulfonic acid,K1,318,5.82,3889_L1,seed_ready
+3889,7-Bromo-8-hydroxyquinoline-5-sulfonic acid,B2,318,10.32,3889_L2,seed_ready
+1621,Hemimellitic ac,K1,320,4.80,1621_L1,seed_ready
+1621,Hemimellitic ac,K(Lu+HL),320,2.93,1621_L1_H1,seed_ready
+1538,Quinoline,K1,321,4.02,1538_L1,seed_ready
+707,TAR,K1,327,8.78,707_L1,seed_ready
+707,TAR,K(Lu+HL),327,4.77,707_L1_H1,seed_ready
+3855,3-Carboxy-4-methyltropolone,K1,328,8.85,3855_L1,seed_ready
+3855,3-Carboxy-4-methyltropolone,K1,329,8.64,3855_L1,seed_ready
+3855,3-Carboxy-4-methyltropolone,B2,329,15.70,3855_L2,seed_ready
+3855,3-Carboxy-4-methyltropolone,K3,329,4.60,3855_L3,seed_ready
+8407,"Bicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylic acid",K1,330,4.29,8407_L1,seed_ready
+8407,"Bicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylic acid",B2,330,7.62,8407_L2,seed_ready
+1600,2-Phenyl-2-methoxyethanoic acid,K1,331,2.31,1600_L1,seed_ready
+1600,2-Phenyl-2-methoxyethanoic acid,B2,331,3.97,1600_L2,seed_ready
+1601,Tropic acid,K1,332,2.09,1601_L1,seed_ready
+1601,Tropic acid,B2,332,3.97,1601_L2,seed_ready
+7232,"Bicyclo[2.2.1]hept-5-en-2-endo,3-cis-dicarboxylic acid",K1,333,4.16,7232_L1,unresolved ligand connectivity
+7232,"Bicyclo[2.2.1]hept-5-en-2-endo,3-cis-dicarboxylic acid",B2,333,6.65,7232_L2,unresolved ligand connectivity
+5687,"endo-cis-Bicyclo-[2,2,1]-5-hepten-2,3-dicarboxylic acid",K1,334,4.28,5687_L1,unresolved ligand connectivity
+5687,"endo-cis-Bicyclo-[2,2,1]-5-hepten-2,3-dicarboxylic acid",K(Lu+HL),334,1.20,5687_L1_H1,unresolved ligand connectivity
+8406,"1-Methyl-(exo,exo)-7-oxabicyclo[2.2.1]hept-5-ene-2,3-dicarboxylic acid",K1,335,4.88,8406_L1,unresolved ligand connectivity
+8406,"1-Methyl-(exo,exo)-7-oxabicyclo[2.2.1]hept-5-ene-2,3-dicarboxylic acid",B2,335,7.72,8406_L2,unresolved ligand connectivity
+7233,"1-Methyl-7-oxa-bicyclo[2.2.1]hept-5-en-2-exo,3-cis-dicarboxylic acid",K1,336,4.88,7233_L1,unresolved ligand connectivity
+7233,"1-Methyl-7-oxa-bicyclo[2.2.1]hept-5-en-2-exo,3-cis-dicarboxylic acid",B2,336,7.72,7233_L2,unresolved ligand connectivity
+2,Phenylalanine,K1,337,3.99,2_L1,seed_ready
+2,Phenylalanine,K1,338,4.45,2_L1,seed_ready
+2,Phenylalanine,B2,338,7.95,2_L2,seed_ready
+4,Tyrosine,K(Lu+HL),339,4.55,4_L1_H1,seed_ready
+4,Tyrosine,K(LuHL+HL),339,4.5,4_L2_H1-1,seed_ready
+5467,"N,N-Dimethyl-2,3-dihydroxy-5-sulfonatobenzamide",K1,340,13.3,5467_L1,parent formula mismatch
+5467,"N,N-Dimethyl-2,3-dihydroxy-5-sulfonatobenzamide",B(Lu2L3),340,27.6,,review metal stoichiometry or proton distribution
+2924,"2,3-Diaminopropanoic-N,N'-di-1,3-propanedioic acid",K1,341,12.76,2924_L1,seed_ready
+3881,"2,6-Dicarboxypiperidyl-N-ethanoic acid",K1,342,11.74,3881_L1,seed_ready
+3881,"2,6-Dicarboxypiperidyl-N-ethanoic acid",B2,342,20.66,3881_L2,seed_ready
+5717,MEDTA,K1,343,14.18,5717_L1,seed_ready
+485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),K1,344,4.78,485_L1,seed_ready
+485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),B2,344,7.53,485_L2,seed_ready
+519,Pyromellitic Ac,K1,347,4.60,519_L1,seed_ready
+519,Pyromellitic Ac,K(Lu+HL),347,3.64,519_L1_H1,seed_ready
+2668,"1-Nitroso-2-naphthol, alpha-Nitroso-beta-naphthol",K1,348,4.48,2668_L1,seed_ready
+2676,1-Nitroso-2-hydroxynaphalene-7-sulfonic acid,K1,349,4.33,2676_L1,seed_ready
+4766,1-Nitroso-2-hydroxynaphthalene-6-sulfonic acid,K1,350,4.58,4766_L1,seed_ready
+1814,2-Nitroso-1-hydroxynaphthalene-8-sulfonic acid,K1,351,5.06,1814_L1,seed_ready
+877,DHNSA,K1,356,10.44,877_L1,seed_ready
+877,DHNSA,B2,356,19.28,877_L2,seed_ready
+877,DHNSA,B3,356,24.1,877_L3,seed_ready
+877,DHNSA,B(LuHL2),356,26.05,877_L2_H0-1,seed_ready
+2394,"1,2-Phenylenedioxodiethanoic acid",K1,359,4.04,2394_L1,seed_ready
+967,2-Pyridylmethyliminodiethanoic acid,K1,360,9.72,967_L1,seed_ready
+967,2-Pyridylmethyliminodiethanoic acid,B2,360,17.47,967_L2,seed_ready
+2181,ADP,K1,362,11.92,2181_L1,seed_ready
+1100,EDDS,K1,364,13.66,1100_L1,seed_ready
+1100,EDDS,K(Lu+HL),364,7.17,1100_L1_H1,seed_ready
+1100,EDDS,K2,365,4.80,1100_L2,seed_ready
+1100,EDDS,K1,366,14.15,1100_L1,seed_ready
+1100,EDDS,B2,366,20.12,1100_L2,seed_ready
+1100,EDDS,K1,367,14.32,1100_L1,seed_ready
+120,EDTA,K1,369,19.99,120_L1,seed_ready
+120,EDTA,K1,370,18.19,120_L1,seed_ready
+120,EDTA,K1,376,19.14,120_L1,seed_ready
+120,EDTA,K1,378,19.83,120_L1,seed_ready
+120,EDTA,K1,379,19.06,120_L1,seed_ready
+403,ATP,K1,381,6.33,403_L1,seed_ready
+403,ATP,B2,381,10.47,403_L2,seed_ready
+403,ATP,K(Lu+HL),381,3.88,403_L1_H1,seed_ready
+392,HEDTA,K1,383,15.32,392_L1,seed_ready
+392,HEDTA,K2,384,3.56,392_L2,seed_ready
+392,HEDTA,K(LuL+HL),384,1.82,392_L2_H0-1,seed_ready
+392,HEDTA,K(LuL+H2L),384,1.32,392_L2_H0-2,seed_ready
+392,HEDTA,K(LuL+H3L),384,1.39,392_L2_H0-3,seed_ready
+392,HEDTA,K(LuL+H4L),384,1.59,392_L2_H0-4,protonation site unresolved
+392,HEDTA,K2,386,3.11,392_L2,seed_ready
+392,HEDTA,K(LuL+HL),386,2.03,392_L2_H0-1,seed_ready
+392,HEDTA,K(LuL+H2L),386,2.03,392_L2_H0-2,seed_ready
+392,HEDTA,K(LuL+H3L),386,1.94,392_L2_H0-3,seed_ready
+392,HEDTA,K1,389,15.87,392_L1,seed_ready
+392,HEDTA,K1,390,15.79,392_L1,seed_ready
+4753,"N,N'-Diethylethylenedinitrilo-N,N'-diethanoic acid",K1,391,7.1,4753_L1,seed_ready
+7643,"1,4,7,10-Tetraazacyclododecane-1,7-bis(methanephosphonic acid)",K1,395,19.3,7643_L1,seed_ready
+7643,"1,4,7,10-Tetraazacyclododecane-1,7-bis(methanephosphonic acid)",B(LuHL2),395,38.7,7643_L2_H0-1,seed_ready
+1996,1-Hydroxy-4-sulfo-2-naphthoic acid,K1,398,8.81,1996_L1,seed_ready
+1996,1-Hydroxy-4-sulfo-2-naphthoic acid,B2,398,15.68,1996_L2,seed_ready
+1996,1-Hydroxy-4-sulfo-2-naphthoic acid,K(Lu+HL),398,1.82,1996_L1_H1,seed_ready
+1995,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",K1,399,8.80,1995_L1,seed_ready
+1995,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",B2,399,14.5,1995_L2,seed_ready
+1995,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",K(Lu+HL),399,1.99,1995_L1_H1,seed_ready
+636,PAR,K1,401,10.70,636_L1,deprotonation site unresolved
+636,PAR,K(Lu+HL),401,4.39,636_L1_H1,seed_ready
+636,PAR,K(Lu+HL),402,3.81,636_L1_H1,seed_ready
+3,Tryptophan,K1,403,5.1,3_L1,seed_ready
+3,Tryptophan,K1,404,5.2,3_L1,seed_ready
+3,Tryptophan,B2,404,9.90,3_L2,seed_ready
+1603,HBIDA,K1,407,14.87,1603_L1,seed_ready
+1603,HBIDA,B2,407,27.76,1603_L2,seed_ready
+1603,HBIDA,K(Lu+HL),407,6.71,1603_L1_H1,seed_ready
+1603,HBIDA,K1,408,14.62,1603_L1,seed_ready
+1603,HBIDA,B2,408,25.88,1603_L2,seed_ready
+1880,N-(6-Methyl-2-pyridylmethyl)iminodiethanoic acid,K1,409,7.60,1880_L1,seed_ready
+1880,N-(6-Methyl-2-pyridylmethyl)iminodiethanoic acid,B2,409,12.99,1880_L2,seed_ready
+2696,3-Hydroxy-6-(hydroxymethyl)-2-(4-morpholinylmethyl)-4H-pyran-4-one,B(LuHL),410,11.87,2696_L1_H1,seed_ready
+1655,PDTA,K1,411,15.98,1655_L1,seed_ready
+1655,PDTA,K1,412,16.60,1655_L1,seed_ready
+1655,PDTA,K1,413,20.64,1655_L1,seed_ready
+1655,PDTA,K1,414,20.56,1655_L1,seed_ready
+2573,"1,3-Diaminopropane-N,N'-di(1,4-butanedioic acid)",K1,415,11.17,2573_L1,seed_ready
+923,"1,3-Diaminopropane-N,N,N',N'-tetraethanoic acid",K1,416,15.54,923_L1,seed_ready
+431,HDPTA,K1,417,15.87,431_L1,seed_ready
+2562,"2-Hydroxy-1,3-diaminopropane-N,N'-di(1,4-butanedioic) acid",K1,418,12.15,2562_L1,seed_ready
+2854,"2,2-Dibutylpropanedioic acid",K1,419,4.78,2854_L1,seed_ready
+2854,"2,2-Dibutylpropanedioic acid",B2,419,7.76,2854_L2,seed_ready
+1055,2-Chloro-4-dimethylamino-benzylidenepyruvic acid,K1,425,2.248,1055_L1,seed_ready
+1054,4-Dimethylamino-benzylidenepyruvic acid,K1,427,2.367,1054_L1,seed_ready
+2695,3-Hydroxy-6-(hydroxymethyl)-2-(1-piperidinylmethyl)-4H-pyran-4-one,B(LuHL),428,14.46,2695_L1_H1,seed_ready
+1595,2-Nitroso-5-(N-propyl-3-sulfopropylamino)phenol,K1,429,6.03,1595_L1,seed_ready
+1595,2-Nitroso-5-(N-propyl-3-sulfopropylamino)phenol,B2,429,11.01,1595_L2,seed_ready
+2587,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",K1,431,14.25,2587_L1,seed_ready
+2587,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",K1,432,15.71,2587_L1,seed_ready
+4935,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,433,20.97,4935_L1,seed_ready
+1101,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",K1,434,10.00,1101_L1,seed_ready
+1101,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",B2,434,16.52,1101_L2,seed_ready
+1101,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",K1,435,9.50,1101_L1,seed_ready
+3389,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-propanoic acid",K1,436,19.41,3389_L1,seed_ready
+3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",K1,437,14.48,3388_L1,seed_ready
+922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,439,11.44,922_L1,seed_ready
+1742,BDTA,K1,441,21.33,1742_L1,seed_ready
+3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,442,18.10,3992_L1,seed_ready
+3394,TEDTA,K1,444,14.10,3394_L1,seed_ready
+2112,EEDTA,K1,445,17.75,2112_L1,seed_ready
+8901,"1,3,5-Trideoxy-1,3,5-tris(ethylamino)-cis-inositol",B(Lu3H-6L3),450,-16.9,,review metal stoichiometry or proton distribution
+143,"1,4,7,10,13,16-Hexaazacyclooctadecane",K1,452,9.15,143_L1,seed_ready
+143,"1,4,7,10,13,16-Hexaazacyclooctadecane",K1,453,11.8,143_L1,seed_ready
+7929,"trans-1,3-Cyclopentanediaminotetraethanoic acid",K1,460,14.57,7929_L1,seed_ready
+921,(Pentamethylenedinitrilo)tetraethanoic acid,K1,461,11.36,921_L1,seed_ready
+921,(Pentamethylenedinitrilo)tetraethanoic acid,K(Lu+HL),461,7.33,921_L1_H1,seed_ready
+5004,"1,2-Diaminopentane-N,N,N',N'-tetraethanoic acid",K1,462,20.99,5004_L1,seed_ready
+7164,"2,4-Diaminopentane-N,N,N',N'-tetraethanoic acid",K1,463,14.01,7164_L1,seed_ready
+5003,"3-Methyl-1,2-diaminobutane-N,N,N',N'-tetraethanoic acid",K1,464,20.79,5003_L1,seed_ready
+5602,DETAP,K1,465,15.14,5602_L1,seed_ready
+5602,DETAP,K(Lu+HL),465,9.40,5602_L1_H1,seed_ready
+1901,"1,2-Diaminobenzene-N,N,N',N'-tetraethanoic acid",K1,472,16.26,1901_L1,seed_ready
+2846,"cis-1,2-CDTA",K1,475,4.81,2846_L1,seed_ready
+2847,"cis-1,3-CDTA",K1,476,8.42,2847_L1,seed_ready
+2848,"cis-1,4-CDTA",K1,477,9.77,2848_L1,seed_ready
+200,CDTA,K1,478,21.52,200_L1,seed_ready
+200,CDTA,K1,479,21.52,200_L1,seed_ready
+200,CDTA,K1,480,19.90,200_L1,seed_ready
+200,CDTA,K1,481,21.51,200_L1,seed_ready
+2843,"trans-1,4-CDTA",K1,482,9.90,2843_L1,seed_ready
+2843,"trans-1,4-CDTA",K1,483,9.90,2843_L1,seed_ready
+238,DTPA,K1,487,20.77,238_L1,seed_ready
+238,DTPA,K1,490,22.44,238_L1,seed_ready
+5075,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-butyric acid",K1,493,18.90,5075_L1,seed_ready
+7165,"1,2-Diaminohexane-N,N,N',N'-tetraethanoic acid",K1,494,20.81,7165_L1,seed_ready
+920,HMDTA,K(Lu+HL),496,7.46,920_L1_H1,seed_ready
+5076,"4-Methyl-1,2-diaminopentane-N,N,N',N'-tetraethanoic acid",K1,497,20.92,5076_L1,seed_ready
+2936,EDTP,K(Lu+HL),499,4.58,2936_L1_H1,seed_ready
+2936,EDTP,K(Lu+H2L),499,3.54,2936_L1_H2,seed_ready
+2936,EDTP,K(Lu+H3L),499,2.62,2936_L1_H3,seed_ready
+2936,EDTP,B(LuHL),499,14.01,2936_L1_H1,seed_ready
+5077,BPETA,K1,500,12.14,5077_L1,seed_ready
+5077,BPETA,K(Lu+HL),500,8.13,5077_L1_H1,seed_ready
+349,EGTA,K2,501,1.71,349_L2,seed_ready
+349,EGTA,K1,502,17.81,349_L1,seed_ready
+5601,DEATA,K1,503,17.68,5601_L1,seed_ready
+5078,"((N-(2-Hydroxyethyl)-2,2'-iminodiethylene)dinitrilo)tetraethanoic acid",K1,504,13.35,5078_L1,seed_ready
+7644,"1,4,7,10-Tetraazacyclododecane-1,7-bis(methanephosphonic acid monoethyl ester)",K1,512,9.88,7644_L1,deprotonation site unresolved
+2944,BEDTA,K1,517,13.93,2944_L1,seed_ready
+5127,"Diethylenetriamine-N,N,N"",N""-tetraethanoic acid-N'-propanoic acid",K1,519,16.28,5127_L1,seed_ready
+6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",K1,521,19.34,6100_L1,seed_ready
+6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",K(Lu+HL),521,13.09,6100_L1_H1,seed_ready
+7685,"Diethylenetriamine-N,N,N',N"",N""-pentaethanoic acid N'-methylamide",K1,522,20.2,7685_L1,seed_ready
+5085,"Diethylenetriamine-N,N,N',N"",N""-pentaethanoic acid N-methylamide",K1,523,19.1,5085_L1,seed_ready
+2609,Thorin I,K(Lu+H2L=LuH2L),528,6.17,2609_L1_H2,seed_ready
+1919,"1-Phenyl-ethylenediamine-N,N,N',N'-tetraethanoic acid (DL)",K1,534,19.83,1919_L1,seed_ready
+6621,"1,4,7-Tris(carboxymethyl)-1,4,7,10,13-pentaazacyclopentadecan-9,14-dione",K1,538,11.1,6621_L1,seed_ready
+6915,"4,10,13-Tris(carboxymethyl)-1,4,7,10,13-pentaazacyclopentadeca-8,15-dione",K1,539,14.3,6915_L1,seed_ready
+5167,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-(3-methyl)butanoic acid",K1,540,15.77,5167_L1,seed_ready
+5168,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-pentanoic acid",K1,541,18.92,5168_L1,seed_ready
+5138,"1,2-Diaminooctane-N,N,N',N'-tetraethanoic acid",K1,542,20.75,5138_L1,seed_ready
+1017,DOTA,K1,543,23.5,1017_L1,seed_ready
+1017,DOTA,K1,544,29.2,1017_L1,seed_ready
+6505,"Diethylenetriaminepentaethanoic acid N,N'-bismethylamide",K1,545,17.06,6505_L1,seed_ready
+8581,"1,5,8,12-Tetraaza-3,10-dihydroxy-3,10-dioxide-3,10-diphosphacyclotetradecane-1,5,8, 12-tetraOAc",K1,547,11.71,8581_L1,seed_ready
+8581,"1,5,8,12-Tetraaza-3,10-dihydroxy-3,10-dioxide-3,10-diphosphacyclotetradecane-1,5,8, 12-tetraOAc",K(Lu+HL),547,10.82,8581_L1_H1,seed_ready
+8581,"1,5,8,12-Tetraaza-3,10-dihydroxy-3,10-dioxide-3,10-diphosphacyclotetradecane-1,5,8, 12-tetraOAc",K(Lu+H2L),547,7.52,8581_L1_H2,seed_ready
+1594,2-(5-Bromo-2-pyridylazo)-5-(N-propyl-3-sulfopropylamino)phenol,K1,554,8.77,1594_L1,parent formula mismatch
+1594,2-(5-Bromo-2-pyridylazo)-5-(N-propyl-3-sulfopropylamino)phenol,K(Lu+HL),554,2.79,1594_L1_H1,parent formula mismatch
+5528,(Bis(3-(bis(carboxymethyl)amino)propyl)methylammonio)ethanoate,K1,555,9.83,5528_L1,seed_ready
+5528,(Bis(3-(bis(carboxymethyl)amino)propyl)methylammonio)ethanoate,K(Lu+HL),555,6.43,5528_L1_H1,seed_ready
+1528,Tris(2-pyridylmethyl)amine,K1,558,2.07,1528_L1,seed_ready
+3501,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",K1,559,19.2,3501_L1,seed_ready
+3501,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",K(Lu+HL),559,14.1,3501_L1_H1,seed_ready
+3501,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",K(Lu+H2L),559,9.3,3501_L1_H2,seed_ready
+429,EHPG,K1,560,21.68,429_L1,seed_ready
+5600,BEATA,K1,561,14.74,5600_L1,seed_ready
+6628,"3,6,14,17,23,24-Hexaazatricyclo[17.3.1.1]tetracosa-1(23),8,10,12(24),19,21-hexaene",K1,562,7.8,6628_L1,seed_ready
+694,TTHA,K1,565,23.91,694_L1,seed_ready
+1019,TETA,K1,567,15.31,1019_L1,seed_ready
+7301,DO3A-B,K1,569,18.8,7301_L1,seed_ready
+8902,"1,3,5-Tris(butylamino)-1,3,5-trideoxy-cis-inositol",B(Lu3H-6L3),570,-17.6,,review metal stoichiometry or proton distribution
+2208,HBED,K1,573,20.70,2208_L1,seed_ready
+2208,HBED,K1,574,20.38,2208_L1,seed_ready
+2208,HBED,K(Lu+H2L),574,7.06,2208_L1_H2,seed_ready
+6545,"1,4,7,10,13-Pentaazacyclopentadecane-N,N',N"",N""',N""""-pentaethanoic acid",K1,575,16.71,6545_L1,seed_ready
+6623,"1,4,7-Tris(carboxymethyl)-13,16-dioxa-1,4,7,10,19-pentaazacycloheneicosa-9,20-dione",K1,576,17.0,6623_L1,seed_ready
+7322,MEA,K1,577,18.00,7322_L1,parent formula mismatch
+1148,Arsenazo III,K(Lu+H5L),582,7.21,1148_L1_H5,seed_ready
+8113,"1,2-Bis(2-aminophenoxy)ethane-N,N,N',N'-tetraethanoic acid",K1,585,11.92,8113_L1,seed_ready
+2425,Tetraethylenepentamineheptaethanoic acid,K1,589,19.14,2425_L1,seed_ready
+2425,Tetraethylenepentamineheptaethanoic acid,K(Lu+HL),589,13.26,2425_L1_H1,seed_ready
+2425,Tetraethylenepentamineheptaethanoic acid,B(LuH-1L),589,5.11,,review metal stoichiometry or proton distribution
+7323,MMEA,K1,590,19.28,7323_L1,parent formula mismatch
+4164,"2,7-Bis(2'-arsono-5'-carboxyphenylazo)chromotropic acid",B(LuH12L2),594,96.8,,review metal stoichiometry or proton distribution
+6546,"1,4,7,10,13,16-Hexaazacyclooctadecane-N,N',N"",N""',N"""",N""""'-hexaethanoic acid",K1,596,24.26,6546_L1,seed_ready
+6546,"1,4,7,10,13,16-Hexaazacyclooctadecane-N,N',N"",N""',N"""",N""""'-hexaethanoic acid",K(Lu+H2L),596,17.03,6546_L1_H2,seed_ready
+7324,HEMEA,K1,597,17.75,7324_L1,parent formula mismatch
+8980,"9,20-Dihydroxy-10,21-dioxo-23,24-dioxa-3,6,14,17-tetraazatricyclotetracosatetraenet etraethanoic:",K1,601,16.5,8980_L1,unresolved ligand connectivity
+8980,"9,20-Dihydroxy-10,21-dioxo-23,24-dioxa-3,6,14,17-tetraazatricyclotetracosatetraenet etraethanoic:",K(Lu+H2L),601,8.26,8980_L1_H2,unresolved ligand connectivity
+8980,"9,20-Dihydroxy-10,21-dioxo-23,24-dioxa-3,6,14,17-tetraazatricyclotetracosatetraenet etraethanoic:",K(Lu+H3L),601,6.1,8980_L1_H3,unresolved ligand connectivity
+8941,"3,6,14,17,23,24-Hexaazatricyclotetracosa-1,8,10,12,19,21-hexaene-3,6,14,17-tetraace tic acid",K1,602,21.7,8941_L1,seed_ready
+7295,"1,8,14,17,24,31-Hexaazatricyclo[25.3.1.1.0.0]dotriaconta-10,12,14,26,28,",K1,603,6.0,7295_L1,unresolved ligand connectivity
+432,Xylenol orange,K(Lu+H2L),609,9.94,432_L1_H2,unresolved ligand connectivity
+432,Xylenol orange,K(Lu+HL),610,14.09,432_L1_H1,unresolved ligand connectivity
+9178,"Tris[6-((2-N,N-diethylcarbamoyl)pyridyl)methyl]amine",K1,612,1.79,9178_L1,seed_ready
+6946,a-Cyclodextrin,K1,614,2.3,6946_L1,seed_ready
+428,MeThymol Blue,K(Lu+H3L),616,4.80,428_L1_H3,unresolved ligand connectivity
+428,MeThymol Blue,K(Lu+H2L),616,7.94,428_L1_H2,unresolved ligand connectivity

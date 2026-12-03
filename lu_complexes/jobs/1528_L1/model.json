@@ -1,0 +1,19 @@
+{
+  "id": "1528_L1",
+  "charge": 3,
+  "ligand_end": 41,
+  "donors": [
+    [
+      1,
+      8,
+      11,
+      18
+    ]
+  ],
+  "smiles": [
+    "c1ccc(CN(Cc2ccccn2)Cc2ccccn2)nc1"
+  ],
+  "protons": [
+    0
+  ]
+}

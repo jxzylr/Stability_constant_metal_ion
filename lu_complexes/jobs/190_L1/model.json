@@ -1,0 +1,20 @@
+{
+  "id": "190_L1",
+  "charge": 1,
+  "ligand_end": 18,
+  "donors": [
+    [
+      2,
+      5,
+      6,
+      9,
+      10
+    ]
+  ],
+  "smiles": [
+    "CN(CC(=O)[O-])CC(=O)[O-]"
+  ],
+  "protons": [
+    0
+  ]
+}

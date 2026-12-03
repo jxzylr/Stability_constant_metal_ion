@@ -1,0 +1,22 @@
+{
+  "id": "1996_L1_H1",
+  "charge": 1,
+  "ligand_end": 25,
+  "donors": [
+    [
+      1,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18
+    ]
+  ],
+  "smiles": [
+    "O=C([O-])c1cc(S(=O)(=O)[O-])c2ccccc2c1O"
+  ],
+  "protons": [
+    1
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1880_L1",
+  "charge": 1,
+  "ligand_end": 30,
+  "donors": [
+    [
+      7,
+      9,
+      12,
+      13,
+      16,
+      17
+    ]
+  ],
+  "smiles": [
+    "Cc1cccc(CN(CC(=O)[O-])CC(=O)[O-])n1"
+  ],
+  "protons": [
+    0
+  ]
+}

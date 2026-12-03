@@ -1,0 +1,8 @@
+failed crest.log:  as input for CREST. (Only recommended if structure is intact)
+
+    B) Restart the same CREST call as before, but ignore the topology change
+       by using the "--noreftopo" keyword. (May produce artifacts)
+
+    C) Fix the initial input geometry by introducing bond length constraints
+       or by using a method with fixed topology (e.g. GFN-FF).
+

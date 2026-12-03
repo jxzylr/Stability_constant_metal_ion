@@ -1,0 +1,27 @@
+{
+  "id": "4_L2_H1-1",
+  "charge": 1,
+  "ligand_end": 47,
+  "donors": [
+    [
+      1,
+      10,
+      12,
+      13
+    ],
+    [
+      24,
+      33,
+      35,
+      36
+    ]
+  ],
+  "smiles": [
+    "N[C@@H](Cc1ccc(O)cc1)C(=O)[O-]",
+    "N[C@@H](Cc1ccc(O)cc1)C(=O)[O-]"
+  ],
+  "protons": [
+    1,
+    1
+  ]
+}

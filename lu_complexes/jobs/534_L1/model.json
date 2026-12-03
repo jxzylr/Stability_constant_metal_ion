@@ -1,0 +1,17 @@
+{
+  "id": "534_L1",
+  "charge": 1,
+  "ligand_end": 13,
+  "donors": [
+    [
+      2,
+      4
+    ]
+  ],
+  "smiles": [
+    "[O-]c1ccccc1[O-]"
+  ],
+  "protons": [
+    0
+  ]
+}

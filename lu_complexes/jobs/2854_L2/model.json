@@ -1,0 +1,27 @@
+{
+  "id": "2854_L2",
+  "charge": -1,
+  "ligand_end": 67,
+  "donors": [
+    [
+      7,
+      8,
+      10,
+      11
+    ],
+    [
+      40,
+      41,
+      43,
+      44
+    ]
+  ],
+  "smiles": [
+    "CCCCC(CCCC)(C(=O)[O-])C(=O)[O-]",
+    "CCCCC(CCCC)(C(=O)[O-])C(=O)[O-]"
+  ],
+  "protons": [
+    0,
+    0
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "399_L1_H1",
+  "charge": 1,
+  "ligand_end": 19,
+  "donors": [
+    [
+      1,
+      3,
+      7,
+      8,
+      9,
+      10,
+      14
+    ]
+  ],
+  "smiles": [
+    "O=C([O-])c1cc(S(=O)(=O)[O-])ccc1O"
+  ],
+  "protons": [
+    1
+  ]
+}

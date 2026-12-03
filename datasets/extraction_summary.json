@@ -1,0 +1,38 @@
+{
+  "experiments": 1409,
+  "experiment_status_counts": {
+    "exclude": 320,
+    "include": 827,
+    "review": 262
+  },
+  "main_rows_by_metal": {
+    "Yb3+": 667,
+    "Lu3+": 530
+  },
+  "unique_ligands_by_metal": {
+    "Yb3+": 288,
+    "Lu3+": 240
+  },
+  "main_constant_types": {
+    "stepwise": 705,
+    "explicit_ligand_addition": 137,
+    "cumulative": 294,
+    "proton_coupled_formation": 11,
+    "cumulative_explicit_complex": 50
+  },
+  "missing_cas_rows": 215,
+  "source_CAS_not_reported_rows": 139,
+  "source_CAS_invalid_rows": 76,
+  "K1_only_rows": 632,
+  "deferred_constants": 1141,
+  "experiment_reasons": {
+    "metal_not_trivalent": 5,
+    "electron_redox": 5,
+    "ionic_strength_above_1": 52,
+    "non_aqueous_or_mixed_solvent": 258,
+    "ionic_strength_unknown_or_variable": 56,
+    "aqueous_medium_not_confirmed": 179,
+    "organic_solvent_mentioned_check_phase": 26,
+    "source_warns_constant_definition_uncertain": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "3129_L4",
+  "charge": -1,
+  "ligand_end": 57,
+  "donors": [
+    [
+      1,
+      9
+    ],
+    [
+      15,
+      23
+    ],
+    [
+      29,
+      37
+    ],
+    [
+      43,
+      51
+    ]
+  ],
+  "smiles": [
+    "O=c1cccccc1[O-]",
+    "O=c1cccccc1[O-]",
+    "O=c1cccccc1[O-]",
+    "O=c1cccccc1[O-]"
+  ],
+  "protons": [
+    0,
+    0,
+    0,
+    0
+  ]
+}

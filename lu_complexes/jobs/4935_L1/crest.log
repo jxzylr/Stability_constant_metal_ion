@@ -1,0 +1,639 @@
+
+       ╔════════════════════════════════════════════╗
+       ║            ___ ___ ___ ___ _____           ║
+       ║           / __| _ \ __/ __|_   _|          ║
+       ║          | (__|   / _|\__ \ | |            ║
+       ║           \___|_|_\___|___/ |_|            ║
+       ║                                            ║
+       ║  Conformer-Rotamer Ensemble Sampling Tool  ║
+       ║          based on the xTB methods          ║
+       ║                                            ║
+       ╚════════════════════════════════════════════╝
+       Version 3.0.2, Sun, 25 August 20:02:44, 08/25/2024
+       commit (af7eb99) compiled by 'usr@fv-az732-492'
+
+   Cite work conducted with this code as
+
+   • P.Pracht, F.Bohle, S.Grimme, PCCP, 2020, 22, 7169-7192.
+   • S.Grimme, JCTC, 2019, 15, 2847-2862.
+   • P.Pracht, S.Grimme, C.Bannwarth, F.Bohle, S.Ehlert,
+     G.Feldmann, J.Gorges, M.Müller, T.Neudecker, C.Plett,
+     S.Spicher, P.Steinbach, P.Wesołowski, F.Zeller,
+     J. Chem. Phys., 2024, 160, 114110.
+
+   for works involving QCG cite
+
+   • S.Spicher, C.Plett, P.Pracht, A.Hansen, S.Grimme,
+     JCTC, 2022, 18 (5), 3174-3189.
+   • C.Plett, S. Grimme,
+     Angew. Chem. Int. Ed. 2023, 62, e202214477.
+
+   for works involving MECP screening cite
+
+   • P.Pracht, C.Bannwarth, JCTC, 2022, 18 (10), 6370-6385.
+
+   Original code
+     P.Pracht, S.Grimme, Universität Bonn, MCTC
+   with help from (alphabetical order):
+     C.Bannwarth, F.Bohle, S.Ehlert, G.Feldmann, J.Gorges,
+     S.Grimme, C.Plett, P.Pracht, S.Spicher, P.Steinbach,
+     P.Wesolowski, F.Zeller
+
+   Online documentation is available at
+   https://crest-lab.github.io/crest-docs/
+
+   This program is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+   GNU Lesser General Public License (LGPL) for more details.
+
+ Command line input:
+ $ /workspace/lu-tools/crest/crest input.xyz --gfn2 --alpb water --chrg -1 --uhf 0 --quick -T 1
+
+  --gfn2               : Use of GFN2-xTB requested.
+  --alpb water : implicit solvation
+  --chrg -1
+  --uhf 0
+  -T 1 (CPUs/Threads selected)
+
+> Setting up backup calculator ... done.
+ ----------------
+ Calculation info
+ ----------------
+> User-defined calculation level:
+ : xTB calculation via tblite lib
+ : GFN2-xTB level
+ :   Molecular charge    : -1
+ :   Solvation model     : alpb
+ :   Solvent             : water
+ :   Fermi temperature   : 300.00000
+ :   Accuracy            : 1.00000
+ :   max SCC cycles      : 500
+
+
+ -----------------------------
+ Initial Geometry Optimization
+ -----------------------------
+ Geometry successfully optimized.
+
+          ┍━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┑
+          │              CREST iMTD-GC SAMPLING             │
+          ┕━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┙
+
+ Input structure:
+  54
+
+ Lu        -1.4100925971        0.2805770901        0.1553749049
+ O         -0.5853577154       -1.8361024072        0.2434924689
+ C          0.1231480698       -2.8477530268       -0.0214634591
+ O         -0.2898093431       -4.0126358309        0.0146690227
+ C          1.6111209817       -2.6186283814       -0.3707290003
+ N          1.8178534753       -1.3689696140       -1.0562433893
+ C          1.2510877945       -1.3886844018       -2.3921617890
+ C         -0.2144421011       -0.9626260480       -2.2518833638
+ O         -1.1323162280       -1.6813779916       -2.6856543796
+ O         -0.4062169822        0.1434174283       -1.6826165086
+ C          3.1431399013       -0.7802074056       -0.9530628505
+ C          3.0733953520        0.7536072901       -0.9007569694
+ C          4.4293879975        1.3500934048       -1.3187312445
+ C          5.5630137723        0.9104721589       -0.3998462999
+ N          2.7202357588        1.2936019005        0.4229973833
+ C          2.0678984629        2.6011282502        0.2912513314
+ C          0.5961629956        2.4866872576       -0.1589536716
+ O         -0.2535549046        2.0888908322        0.6934720834
+ O          0.2818963532        2.7947198579       -1.3243355935
+ C          1.9074352096        0.4596211617        1.2846238421
+ C          2.5032611753       -0.6846528837        2.1374853998
+ O          3.7058210840       -0.9838665251        2.1158571312
+ O          1.6234654905       -1.2483232349        2.8430959099
+ H          2.1405930022       -2.6039181145        0.5864879000
+ H          1.9642201519       -3.4967244520       -0.9442368437
+ H          1.7573706995       -0.6509401253       -3.0175483135
+ H          1.3146385835       -2.3834770888       -2.8612925531
+ H          3.7688875335       -1.0766614766       -1.8097136508
+ H          3.6229609691       -1.1414074332       -0.0446211357
+ H          2.3047607752        1.0624502621       -1.6329655137
+ H          4.6378983451        1.0539605440       -2.3486718189
+ H          4.3532486711        2.4370811386       -1.2932993658
+ H          6.4424966110        1.5275474919       -0.5601149536
+ H          5.8276280901       -0.1287315556       -0.5758195637
+ H          5.2424868540        0.9978776322        0.6349979995
+ H          2.1026221205        3.0874898933        1.2692345504
+ H          2.6113297325        3.2028482284       -0.4360972907
+ H          1.0771959981       -0.0214176468        0.7287083791
+ H          1.4638672747        1.1170457331        2.0398700312
+ O         -2.9780198968        1.5647621300        1.4775749248
+ H         -3.7922383477        1.2691118805        1.9199862492
+ H         -2.5466161427        2.1732373876        2.0977896060
+ O         -2.4085510456        2.1329438190       -1.1858090085
+ H         -1.5559072255        2.5196424679       -1.4852987363
+ H         -2.9596116808        2.8886790923       -0.9223279449
+ O         -3.1592129203       -1.1831859538        1.2498568992
+ H         -3.9971407744       -1.3676541308        0.7928320441
+ H         -2.6830509824       -2.0268114782        1.2565919180
+ O         -0.8719125610       -0.1532728630        2.5488336053
+ H         -1.4579319901       -0.4801741582        3.2511815797
+ H         -0.0022453680       -0.5931518095        2.7257843107
+ O         -3.2240306997       -0.4944925719       -1.3567934235
+ H         -2.6872561724       -1.0370995285       -1.9772884968
+ H         -3.7463940335        0.0979585390       -1.9240726085
+
+ ------------------------------------------------
+ Generating MTD length from a flexibility measure
+ ------------------------------------------------
+ Calculating GFN0-xTB WBOs   ... done.
+ Calculating NCI flexibility ... done.
+     covalent flexibility measure :   0.244
+ non-covalent flexibility measure :   0.370
+ flexibility measure :   0.213
+ t(MTD) / ps    :     4.0
+ Σ(t(MTD)) / ps :    24.0 (6 MTDs)
+
+ -----------------------------------
+ Starting trial MTD to test settings
+ -----------------------------------
+ Trial MTD 1 runtime (1.0 ps) ...        0 min, 14.403 sec
+ Estimated runtime for one MTD (4.0 ps) on a single thread: 58 sec
+ Estimated runtime for a batch of 6 MTDs on 1 threads: 5 min 46 sec
+
+******************************************************************************************
+**                         N E W   I T E R A T I O N  C Y C L E                         **
+******************************************************************************************
+
+ ------------------------------
+ Meta-Dynamics Iteration 1
+ ------------------------------
+ list of applied metadynamics Vbias parameters:
+$metadyn    0.10800   1.200
+$metadyn    0.05400   1.200
+$metadyn    0.10800   0.600
+$metadyn    0.05400   0.600
+$metadyn    0.10800   0.300
+$metadyn    0.05400   0.300
+
+  ::::::::::::: starting MTD    1 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.1080 Eh       |
+  |   Vbias exponent (α)   :  1.2000 bohr⁻²   |
+*MTD   1 completed successfully ...        0 min, 57.378 sec
+  ::::::::::::: starting MTD    2 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.0540 Eh       |
+  |   Vbias exponent (α)   :  1.2000 bohr⁻²   |
+*MTD   2 completed successfully ...        0 min, 56.041 sec
+  ::::::::::::: starting MTD    3 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.1080 Eh       |
+  |   Vbias exponent (α)   :  0.6000 bohr⁻²   |
+*MTD   3 completed successfully ...        0 min, 55.649 sec
+  ::::::::::::: starting MTD    4 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.0540 Eh       |
+  |   Vbias exponent (α)   :  0.6000 bohr⁻²   |
+*MTD   4 completed successfully ...        0 min, 55.179 sec
+  ::::::::::::: starting MTD    5 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.1080 Eh       |
+  |   Vbias exponent (α)   :  0.3000 bohr⁻²   |
+*MTD   5 completed successfully ...        0 min, 53.530 sec
+  ::::::::::::: starting MTD    6 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.0540 Eh       |
+  |   Vbias exponent (α)   :  0.3000 bohr⁻²   |
+*MTD   6 completed successfully ...        0 min, 58.752 sec
+
+ ======================================
+ |  Multilevel Ensemble Optimization  |
+ ======================================
+ Optimizing all 234 structures from file "crest_dynamics.trj" ...
+ ----------------------
+ crude pre-optimization
+ ----------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.500E-03 Eh, 0.100E-01 Eh/a0
+ maximum optimization steps: 200
+ |>0.4% |>10.3% |>20.1% |>30.3% |>40.2% |>50.0% |>60.3% |>70.1% |>80.3% |>90.2% |>100.0%
+ done.
+> 234 of 234 structures successfully optimized (100.0% success)
+> Total runtime for 234 optimizations:
+ * wall-time:     0 d,  0 h,  7 min, 29.667 sec
+ *  cpu-time:     0 d,  0 h,  7 min, 28.511 sec
+ * ratio c/w:     0.997 speedup
+> Corresponding to approximately 1.922 sec per processed structure
+
+CREGEN> number of topology-based structure removals: 133
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45512
+ 44 structures remain within    10.00 kcal/mol window
+ ------------------------------------
+ optimization with regular thresholds
+ ------------------------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.500E-05 Eh, 0.100E-02 Eh/a0
+ maximum optimization steps: 200
+ |>2.3% |>11.4% |>20.5% |>31.8% |>40.9% |>50.0% |>61.4% |>70.5% |>81.8% |>90.9% |>100.0%
+ done.
+> 44 of 44 structures successfully optimized (100.0% success)
+> Total runtime for 44 optimizations:
+ * wall-time:     0 d,  0 h,  1 min, 40.914 sec
+ *  cpu-time:     0 d,  0 h,  1 min, 40.260 sec
+ * ratio c/w:     0.994 speedup
+> Corresponding to approximately 2.294 sec per processed structure
+
+CREGEN> number of topology-based structure removals: 5
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45533
+ 16 structures remain within     5.00 kcal/mol window
+
+ ------------------------------
+ Meta-Dynamics Iteration 2
+ ------------------------------
+ list of applied metadynamics Vbias parameters:
+$metadyn    0.10800   1.200
+$metadyn    0.05400   1.200
+$metadyn    0.10800   0.600
+$metadyn    0.05400   0.600
+$metadyn    0.10800   0.300
+$metadyn    0.05400   0.300
+
+  ::::::::::::: starting MTD    1 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.1080 Eh       |
+  |   Vbias exponent (α)   :  1.2000 bohr⁻²   |
+*MTD   1 completed successfully ...        1 min,  1.048 sec
+  ::::::::::::: starting MTD    2 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.0540 Eh       |
+  |   Vbias exponent (α)   :  1.2000 bohr⁻²   |
+*MTD   2 completed successfully ...        1 min,  2.701 sec
+  ::::::::::::: starting MTD    3 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.1080 Eh       |
+  |   Vbias exponent (α)   :  0.6000 bohr⁻²   |
+*MTD   3 completed successfully ...        1 min,  2.161 sec
+  ::::::::::::: starting MTD    4 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.0540 Eh       |
+  |   Vbias exponent (α)   :  0.6000 bohr⁻²   |
+*MTD   4 completed successfully ...        1 min,  4.541 sec
+  ::::::::::::: starting MTD    5 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.1080 Eh       |
+  |   Vbias exponent (α)   :  0.3000 bohr⁻²   |
+*MTD   5 completed successfully ...        1 min,  2.927 sec
+  ::::::::::::: starting MTD    6 :::::::::::::
+  |   MD simulation time   :     4.0 ps       |
+  |   target T             :   300.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+  |   dump interval(Vbias) :    1.00 ps       |
+  |   Vbias prefactor (k)  :  0.0540 Eh       |
+  |   Vbias exponent (α)   :  0.3000 bohr⁻²   |
+*MTD   6 completed successfully ...        0 min, 56.342 sec
+
+ ======================================
+ |  Multilevel Ensemble Optimization  |
+ ======================================
+ Optimizing all 234 structures from file "crest_dynamics.trj" ...
+ ----------------------
+ crude pre-optimization
+ ----------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.500E-03 Eh, 0.100E-01 Eh/a0
+ maximum optimization steps: 200
+ |>0.4% |>10.3% |>20.1% |>30.3% |>40.2% |>50.0% |>60.3% |>70.1% |>80.3% |>90.2% |>100.0%
+ done.
+> 234 of 234 structures successfully optimized (100.0% success)
+> Total runtime for 234 optimizations:
+ * wall-time:     0 d,  0 h,  8 min,  3.163 sec
+ *  cpu-time:     0 d,  0 h,  8 min,  1.886 sec
+ * ratio c/w:     0.997 speedup
+> Corresponding to approximately 2.065 sec per processed structure
+
+CREGEN> number of topology-based structure removals: 158
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45507
+ 30 structures remain within    10.00 kcal/mol window
+ ------------------------------------
+ optimization with regular thresholds
+ ------------------------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.500E-05 Eh, 0.100E-02 Eh/a0
+ maximum optimization steps: 200
+ |>3.3% |>10.0% |>20.0% |>30.0% |>40.0% |>50.0% |>60.0% |>73.3% |>80.0% |>93.3% |>100.0%
+ done.
+> 30 of 30 structures successfully optimized (100.0% success)
+> Total runtime for 30 optimizations:
+ * wall-time:     0 d,  0 h,  1 min,  9.338 sec
+ *  cpu-time:     0 d,  0 h,  1 min,  8.761 sec
+ * ratio c/w:     0.992 speedup
+> Corresponding to approximately 2.311 sec per processed structure
+
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45533
+ 12 structures remain within     5.00 kcal/mol window
+
+========================================
+           MTD Simulations done         
+========================================
+ Collecting ensmbles.
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45533
+ 20 structures remain within     5.00 kcal/mol window
+ init_shake: metal bond            1           2 not constrained
+ init_shake: metal bond            1           8 not constrained
+ init_shake: metal bond            1          10 not constrained
+ init_shake: metal bond            1          18 not constrained
+ init_shake: metal bond            1          40 not constrained
+ init_shake: metal bond            1          43 not constrained
+ init_shake: metal bond            1          49 not constrained
+
+
+ ===============================================
+ Additional regular MDs on lowest 2 conformer(s)
+ ===============================================
+  :::::::::::::: starting MD   4 ::::::::::::::
+  |   MD simulation time   :     2.0 ps       |
+  |   target T             :   500.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+*MD   4 completed successfully ...        0 min, 30.850 sec
+  :::::::::::::: starting MD   3 ::::::::::::::
+  |   MD simulation time   :     2.0 ps       |
+  |   target T             :   500.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+*MD   3 completed successfully ...        0 min, 26.910 sec
+  :::::::::::::: starting MD   2 ::::::::::::::
+  |   MD simulation time   :     2.0 ps       |
+  |   target T             :   400.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+*MD   2 completed successfully ...        0 min, 28.834 sec
+  :::::::::::::: starting MD   1 ::::::::::::::
+  |   MD simulation time   :     2.0 ps       |
+  |   target T             :   400.0 K        |
+  |   timestep dt          :     5.0 fs       |
+  |   dump interval(trj)   :   100.0 fs       |
+  |   SHAKE algorithm      : true (all bonds) |
+*MD   1 completed successfully ...        0 min, 27.031 sec
+ Appending file crest_rotamers_1.xyz with new structures
+ Optimizing all 96 structures from file "crest_rotamers_1.xyz" ...
+ ------------------------------------
+ optimization with regular thresholds
+ ------------------------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.500E-05 Eh, 0.100E-02 Eh/a0
+ maximum optimization steps: 200
+ |>1.0% |>10.4% |>20.8% |>30.2% |>40.6% |>50.0% |>60.4% |>70.8% |>80.2% |>90.6% |>100.0%
+ done.
+> 96 of 96 structures successfully optimized (100.0% success)
+> Total runtime for 96 optimizations:
+ * wall-time:     0 d,  0 h,  6 min, 21.008 sec
+ *  cpu-time:     0 d,  0 h,  6 min, 19.819 sec
+ * ratio c/w:     0.997 speedup
+> Corresponding to approximately 3.969 sec per processed structure
+
+CREGEN> number of topology-based structure removals: 57
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45533
+ 28 structures remain within     5.00 kcal/mol window
+
+     ========================================
+     |        Structure Crossing (GC)       |
+     ========================================
+
+ =============================
+  # threads =           1
+ =============================
+input  file name : crest_rotamers_2.xyz
+number of atoms                :      54
+number of points on xyz files  :      28
+conformer energy window  /kcal :    5.00
+CN per atom difference cut-off :  0.3000
+RMSD threshold (Ang, Bohr)     :  0.2500  0.4724
+max. # of generated structures :      100
+ # in E window          28
+  11.9 % done
+  36.0 % done
+  61.1 % done
+  86.0 % done
+ 100.0 % done
+ finished.
+ average rmsd w.r.t input     :     0.78736
+ number of clash discarded    :         377
+ removed identical structures :           0
+
+ 1 structures written to confcross.xyz
+
+
+ ======================================
+ |  Multilevel Ensemble Optimization  |
+ ======================================
+ Optimizing all 1 structures from file "confcross.xyz" ...
+ ----------------------
+ crude pre-optimization
+ ----------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.500E-03 Eh, 0.100E-01 Eh/a0
+ maximum optimization steps: 200
+ |>100.0%
+ done.
+> 1 of 1 structures successfully optimized (100.0% success)
+> Total runtime for 1 optimizations:
+ * wall-time:     0 d,  0 h,  0 min,  0.296 sec
+ *  cpu-time:     0 d,  0 h,  0 min,  0.296 sec
+ * ratio c/w:     1.000 speedup
+> Corresponding to approximately 0.296 sec per processed structure
+
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45527
+ 1 structures remain within    10.00 kcal/mol window
+ ------------------------------------
+ optimization with regular thresholds
+ ------------------------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.500E-05 Eh, 0.100E-02 Eh/a0
+ maximum optimization steps: 200
+ |>100.0%
+ done.
+> 1 of 1 structures successfully optimized (100.0% success)
+> Total runtime for 1 optimizations:
+ * wall-time:     0 d,  0 h,  0 min,  0.563 sec
+ *  cpu-time:     0 d,  0 h,  0 min,  0.561 sec
+ * ratio c/w:     0.995 speedup
+> Corresponding to approximately 0.563 sec per processed structure
+
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45532
+ 1 structures remain within     5.00 kcal/mol window
+appending new structures to crest_rotamers_2.xyz
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45533
+
+
+   ================================================
+   |           Final Geometry Optimization        |
+   ================================================
+ Optimizing all 28 structures from file "crest_rotamers_3.xyz" ...
+ ----------------------------------
+ optimization with tight thresholds
+ ----------------------------------
+ Optimization engine: ANCOPT
+ Hessian update type: BFGS
+ E/G convergence criteria:  0.100E-05 Eh, 0.800E-03 Eh/a0
+ maximum optimization steps: 200
+ |>3.6% |>10.7% |>21.4% |>32.1% |>42.9% |>50.0% |>60.7% |>71.4% |>82.1% |>92.9% |>100.0%
+ done.
+> 28 of 28 structures successfully optimized (100.0% success)
+> Total runtime for 28 optimizations:
+ * wall-time:     0 d,  0 h,  0 min, 21.674 sec
+ *  cpu-time:     0 d,  0 h,  0 min, 21.652 sec
+ * ratio c/w:     0.999 speedup
+> Corresponding to approximately 0.774 sec per processed structure
+
+CREGEN> running RMSDs ... done.
+CREGEN> E lowest :   -99.45532
+ 28 structures remain within     5.00 kcal/mol window
+
+
+ --------------------------
+ Final Ensemble Information
+ --------------------------
+ input  file name : crest_rotamers_3.xyz
+ output file name : crest_rotamers_4.xyz
+ number of atoms                :   54
+ number of points on xyz files  :   28
+ RMSD threshold                 :   0.1250
+ Bconst threshold               :   0.0100
+ population threshold           :   0.0500
+ # fragment in coord            :     1
+ # bonds in reference structure :    55
+ number of reliable points      :    28
+ sorting energy window (EWIN)   :    5.0000 / kcal*mol⁻¹
+ reference state Etot           :  -99.455322499999994
+ number of doubles removed by rot/RMSD         :           0
+ total number unique points considered further :          28
+       Erel/kcal        Etot weight/tot  conformer     set   degen     origin
+       1   0.000   -99.45532    0.04057    0.55456       1      14
+       2   0.000   -99.45532    0.04055
+       3   0.001   -99.45532    0.04053
+       4   0.001   -99.45532    0.04049
+       5   0.001   -99.45532    0.04048
+       6   0.003   -99.45532    0.04038
+       7   0.006   -99.45531    0.04017
+       8   0.007   -99.45531    0.04011
+       9   0.007   -99.45531    0.04009
+      10   0.009   -99.45531    0.03999
+      11   0.041   -99.45526    0.03785
+      12   0.041   -99.45526    0.03784
+      13   0.043   -99.45525    0.03776
+      14   0.043   -99.45525    0.03775
+      15   0.050   -99.45524    0.03726    0.43082       2      12
+      16   0.056   -99.45523    0.03690
+      17   0.075   -99.45520    0.03577
+      18   0.075   -99.45520    0.03576
+      19   0.075   -99.45520    0.03573
+      20   0.076   -99.45520    0.03572
+      21   0.076   -99.45520    0.03570
+      22   0.076   -99.45520    0.03568
+      23   0.077   -99.45520    0.03566
+      24   0.077   -99.45520    0.03561
+      25   0.078   -99.45520    0.03559
+      26   0.080   -99.45519    0.03545
+      27   1.015   -99.45371    0.00733    0.01462       3       2
+      28   1.018   -99.45370    0.00729
+T /K                                  :   298.15
+E lowest                              :   -99.45532
+ensemble average energy (kcal)        :    0.054
+ensemble entropy (J/mol K, cal/mol K) :   27.400    6.549
+ensemble free energy (kcal/mol)       :   -1.952
+population of lowest in %             :   55.456
+ number of unique conformers for further calc            3
+ list of relative energies saved as "crest.energies"
+
+ -----------------
+ Wall Time Summary
+ -----------------
+ CREST runtime (total)               0 d,  0 h, 39 min,  2.310 sec
+ ------------------------------------------------------------------
+ Trial metadynamics (MTD)   ...        0 min, 14.405 sec (  0.615%)
+ Metadynamics (MTD)         ...       11 min, 46.446 sec ( 30.160%)
+ Geometry optimization      ...       25 min,  6.651 sec ( 64.323%)
+ Molecular dynamics (MD)    ...        1 min, 53.632 sec (  4.851%)
+ Genetic crossing (GC)      ...        0 min,  0.876 sec (  0.037%)
+ I/O and setup              ...        0 min,  0.300 sec (  0.013%)
+ ------------------------------------------------------------------
+ * wall-time:     0 d,  0 h, 39 min,  2.310 sec
+ *  cpu-time:     0 d,  0 h, 38 min, 54.102 sec
+ * ratio c/w:     0.996 speedup
+ ------------------------------------------------------------------
+ * Total number of energy+grad calls: 33823
+
+ CREST terminated normally.

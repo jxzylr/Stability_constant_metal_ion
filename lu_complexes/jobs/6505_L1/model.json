@@ -1,0 +1,28 @@
+{
+  "id": "6505_L1",
+  "charge": 0,
+  "ligand_end": 56,
+  "donors": [
+    [
+      1,
+      4,
+      5,
+      8,
+      9,
+      13,
+      16,
+      17,
+      20,
+      23,
+      24,
+      27,
+      28
+    ]
+  ],
+  "smiles": [
+    "CNC(=O)CN(CCN(CCN(CC(=O)[O-])CC(=O)NC)CC(=O)[O-])CC(=O)[O-]"
+  ],
+  "protons": [
+    0
+  ]
+}

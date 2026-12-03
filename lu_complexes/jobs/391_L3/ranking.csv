@@ -1,0 +1,63 @@
+crest_frame,status,nwater,energy_Eh
+1,accepted,3,-94.4793592632
+2,accepted,3,-94.479411429039
+3,accepted,3,-94.479443503904
+4,accepted,3,-94.479390976049
+5,accepted,3,-94.479431864284
+6,accepted,3,-94.47937287501
+7,accepted,3,-94.479293347542
+8,accepted,3,-94.479374489055
+9,accepted,3,-94.479346411747
+10,accepted,3,-94.479228978101
+11,accepted,3,-94.479230833655
+12,accepted,3,-94.479336298724
+13,accepted,3,-94.478874207179
+14,accepted,3,-94.478542513005
+15,accepted,3,-94.478573618084
+16,accepted,3,-94.4786277114
+17,accepted,3,-94.478333771033
+18,accepted,3,-94.4785758057
+19,accepted,3,-94.478324995544
+20,accepted,3,-94.478296225582
+21,accepted,3,-94.478331057582
+22,accepted,3,-94.478047337457
+23,accepted,3,-94.478058665074
+24,accepted,3,-94.478057879322
+25,accepted,3,-94.478028208882
+26,accepted,3,-94.478092919716
+27,accepted,3,-94.478013028958
+28,accepted,3,-94.47803657324
+29,accepted,3,-94.477873690437
+30,accepted,3,-94.477888921313
+31,accepted,3,-94.478054233186
+32,accepted,3,-94.477934941206
+33,accepted,3,-94.478071815047
+34,accepted,3,-94.477847428281
+35,accepted,3,-94.477671691993
+36,accepted,3,-94.477695391269
+37,accepted,3,-94.477521607433
+38,accepted,3,-94.477487860385
+39,accepted,3,-94.477505385617
+40,accepted,3,-94.476698055005
+41,accepted,3,-94.476706621746
+42,accepted,3,-94.476672399831
+43,accepted,3,-94.476738839461
+44,accepted,3,-94.476711049015
+45,accepted,3,-94.476706608239
+46,accepted,3,-94.476745358578
+47,accepted,3,-94.476336589974
+48,accepted,3,-94.476445098965
+49,accepted,3,-94.47613604279
+50,"failed xtb.log: , 15.826 sec
+ * ratio c/w:     0.998 speedup
+ SCF:
+ * wall-time:     0 d,  0 h,  0 min,  0.097 sec
+ *  cpu-time:     0 d,  0 h,  0 min,  0.093 sec
+ * ratio c/w:     0.957 speedup
+ ANC optimizer:
+ * wall-time:     0 d,  0 h,  0 min, 15.738 sec
+ *  cpu-time:     0 d,  0 h,  0 min, 15.718 sec
+ * ratio c/w:     0.999 speedup
+
+normal termination of xtb
+",,

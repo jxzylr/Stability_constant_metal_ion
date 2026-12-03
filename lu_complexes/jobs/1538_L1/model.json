@@ -1,0 +1,16 @@
+{
+  "id": "1538_L1",
+  "charge": 3,
+  "ligand_end": 18,
+  "donors": [
+    [
+      1
+    ]
+  ],
+  "smiles": [
+    "c1ccc2ncccc2c1"
+  ],
+  "protons": [
+    0
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "2695_L1_H1",
+  "charge": 3,
+  "ligand_end": 35,
+  "donors": [
+    [
+      1,
+      4,
+      8,
+      10,
+      12
+    ]
+  ],
+  "smiles": [
+    "O=c1cc(CO)oc(CN2CCCCC2)c1O"
+  ],
+  "protons": [
+    1
+  ]
+}

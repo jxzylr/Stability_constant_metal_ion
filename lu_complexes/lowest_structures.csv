@@ -1,0 +1,314 @@
+﻿job,ligand_name,coordinated_waters,energy_Eh,xyz_file
+268_L1,Carbonate,6,-45.925773891284,jobs/268_L1/lowest_nwater_6.xyz
+268_L1_H1,Carbonate,7,-51.224949531395,jobs/268_L1_H1/lowest_nwater_7.xyz
+268_L2,Carbonate,3,-45.670336860387,jobs/268_L2/lowest_nwater_3.xyz
+50_L1,Chloride,8,-45.995323991815,jobs/50_L1/lowest_nwater_8.xyz
+201_L1,Fluoride,7,-41.096221093294,jobs/201_L1/lowest_nwater_7.xyz
+201_L2,Fluoride,7,-46.22857592856,jobs/201_L2/lowest_nwater_7.xyz
+288_L1,Nitrate,6,-46.244408337037,jobs/288_L1/lowest_nwater_6.xyz
+198_L2,Pyrophosphate,3,-86.112721073191,jobs/198_L2/lowest_nwater_3.xyz
+15_L1,Sulfate,5,-46.058328963922,jobs/15_L1/lowest_nwater_5.xyz
+15_L3,Sulfate,2,-71.387893029092,jobs/15_L3/lowest_nwater_2.xyz
+1142_L1,Glyoxylic acid,7,-53.295731101158,jobs/1142_L1/lowest_nwater_7.xyz
+1142_L2,Glyoxylic acid,5,-60.402589645868,jobs/1142_L2/lowest_nwater_5.xyz
+1142_L3,Glyoxylic acid,3,-67.540250393942,jobs/1142_L3/lowest_nwater_3.xyz
+24_L1,Oxalic acid,6,-52.120575304854,jobs/24_L1/lowest_nwater_6.xyz
+24_L2,Oxalic acid,5,-68.268865031639,jobs/24_L2/lowest_nwater_5.xyz
+24_L3,Oxalic acid,3,-79.35752604099,jobs/24_L3/lowest_nwater_3.xyz
+24_L4,Oxalic acid,1,-90.426142230659,jobs/24_L4/lowest_nwater_1.xyz
+36_L1,Acetic acid,7,-50.294824962089,jobs/36_L1/lowest_nwater_7.xyz
+36_L2,Acetic acid,5,-54.401644225752,jobs/36_L2/lowest_nwater_5.xyz
+596_L1_H1,Thioglycolic,6,-48.417630133729,jobs/596_L1_H1/lowest_nwater_6.xyz
+596_L2_H1-1,Thioglycolic,4,-55.76876169887,jobs/596_L2_H1-1/lowest_nwater_4.xyz
+33_L1,Glycolic acid,7,-54.354268456775,jobs/33_L1/lowest_nwater_7.xyz
+33_L2,Glycolic acid,4,-57.405900291461,jobs/33_L2/lowest_nwater_4.xyz
+33_L3,Glycolic acid,2,-65.587868887122,jobs/33_L3/lowest_nwater_2.xyz
+5706_L1_H2,"Ethene-1,1-diphosphonic acid",6,-67.634010764165,jobs/5706_L1_H2/lowest_nwater_6.xyz
+79_L1,Malonic acid,5,-50.191858194731,jobs/79_L1/lowest_nwater_5.xyz
+79_L2,Malonic acid,2,-59.320994926695,jobs/79_L2/lowest_nwater_2.xyz
+79_L1_H1,Malonic acid,5,-50.366923854871,jobs/79_L1_H1/lowest_nwater_5.xyz
+79_L3,Malonic acid,1,-78.67965680901,jobs/79_L3/lowest_nwater_1.xyz
+79_L2_H0-1,Malonic acid,2,-59.495042528427,jobs/79_L2_H0-1/lowest_nwater_2.xyz
+79_L2_H1-1,Malonic acid,2,-59.664586422447,jobs/79_L2_H1-1/lowest_nwater_2.xyz
+4233_L1,Dihydroxypropanedioic acid,6,-63.468812902028,jobs/4233_L1/lowest_nwater_6.xyz
+35_L1,Propionic acid,7,-53.458000802506,jobs/35_L1/lowest_nwater_7.xyz
+35_L2,Propionic acid,5,-60.724782129626,jobs/35_L2/lowest_nwater_5.xyz
+82_L1,L-Lactic acid,6,-52.408351960405,jobs/82_L1/lowest_nwater_6.xyz
+82_L2,L-Lactic acid,3,-58.631950849441,jobs/82_L2/lowest_nwater_3.xyz
+82_L3,L-Lactic acid,2,-75.103455609245,jobs/82_L3/lowest_nwater_2.xyz
+82_L4,L-Lactic acid,2,-96.672526620514,jobs/82_L4/lowest_nwater_2.xyz
+29_L1,Methoxyacetic,6,-52.394933923447,jobs/29_L1/lowest_nwater_6.xyz
+29_L2,Methoxyacetic,4,-63.730312230498,jobs/29_L2/lowest_nwater_4.xyz
+86_L1,Alanine,7,-56.877037070567,jobs/86_L1/lowest_nwater_7.xyz
+86_L1,Alanine,6,-51.764418152662,jobs/86_L1/lowest_nwater_6.xyz
+439_L1,Squaric acid,6,-56.324029387732,jobs/439_L1/lowest_nwater_6.xyz
+439_L2,Squaric acid,5,-76.709192715035,jobs/439_L2/lowest_nwater_5.xyz
+111_L1,Maleic acid,6,-57.424441279567,jobs/111_L1/lowest_nwater_6.xyz
+111_L2,Maleic acid,3,-68.66161735304,jobs/111_L2/lowest_nwater_3.xyz
+289_L1,Fumaric acid,6,-57.3920867393,jobs/289_L1/lowest_nwater_6.xyz
+289_L1_H1,Fumaric acid,7,-62.701092001839,jobs/289_L1_H1/lowest_nwater_7.xyz
+6992_L1,Methylacrylic,7,-55.570860013445,jobs/6992_L1/lowest_nwater_7.xyz
+112_L1,Succinic acid,6,-58.487781651279,jobs/112_L1/lowest_nwater_6.xyz
+816_L1,Me-Malonic Acid,5,-53.359847366324,jobs/816_L1/lowest_nwater_5.xyz
+816_L2,Me-Malonic Acid,2,-65.658152762163,jobs/816_L2/lowest_nwater_2.xyz
+393_L1_H1,Malic acid,6,-62.718628815365,jobs/393_L1_H1/lowest_nwater_6.xyz
+393_L1,Malic acid,6,-62.536253153337,jobs/393_L1/lowest_nwater_6.xyz
+393_L2,Malic acid,2,-73.802200070851,jobs/393_L2/lowest_nwater_2.xyz
+243_L1,Diglycolic acid,6,-62.550306445572,jobs/243_L1/lowest_nwater_6.xyz
+243_L2,Diglycolic acid,3,-78.883658562307,jobs/243_L2/lowest_nwater_3.xyz
+92_L1,L-Tartaric acid,6,-66.606644004803,jobs/92_L1/lowest_nwater_6.xyz
+21_L1_H1,Aspartic acid,6,-62.091594332142,jobs/21_L1_H1/lowest_nwater_6.xyz
+21_L1,Aspartic acid,6,-61.916019415224,jobs/21_L1/lowest_nwater_6.xyz
+21_L2,Aspartic acid,1,-67.432039057464,jobs/21_L2/lowest_nwater_1.xyz
+118_L2,IDA,5,-87.797457770144,jobs/118_L2/lowest_nwater_5.xyz
+118_L3,IDA,2,-103.49709070548,jobs/118_L3/lowest_nwater_2.xyz
+118_L1_H2,IDA,6,-62.256465060575,jobs/118_L1_H2/lowest_nwater_6.xyz
+17_L1,Asparagine,6,-61.457922727629,jobs/17_L1/lowest_nwater_6.xyz
+17_L2,Asparagine,2,-71.617477984822,jobs/17_L2/lowest_nwater_2.xyz
+1025_L1,HDA,6,-65.316910956034,jobs/1025_L1/lowest_nwater_6.xyz
+1025_L3,HDA,1,-108.672354346394,jobs/1025_L3/lowest_nwater_1.xyz
+573_L1,Isobutyric acid,7,-56.624042060393,jobs/573_L1/lowest_nwater_7.xyz
+573_L2,Isobutyric acid,5,-67.061818306274,jobs/573_L2/lowest_nwater_5.xyz
+81_L1,2-Hydroxy-2-methylpropanoic acid,7,-60.692499939956,jobs/81_L1/lowest_nwater_7.xyz
+81_L2,2-Hydroxy-2-methylpropanoic acid,5,-75.213165751941,jobs/81_L2/lowest_nwater_5.xyz
+81_L3,2-Hydroxy-2-methylpropanoic acid,3,-89.729759080511,jobs/81_L3/lowest_nwater_3.xyz
+81_L4,2-Hydroxy-2-methylpropanoic acid,1,-104.262367065878,jobs/81_L4/lowest_nwater_1.xyz
+2326_L1,"2,3-Dihydroxy-2-methylpropanoic acid",6,-59.65793667023,jobs/2326_L1/lowest_nwater_6.xyz
+2326_L2,"2,3-Dihydroxy-2-methylpropanoic acid",4,-78.242784773458,jobs/2326_L2/lowest_nwater_4.xyz
+2326_L3,"2,3-Dihydroxy-2-methylpropanoic acid",2,-96.83164785218,jobs/2326_L3/lowest_nwater_2.xyz
+2365_L1,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",6,-63.728725812029,jobs/2365_L1/lowest_nwater_6.xyz
+2365_L2,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",3,-81.263657632928,jobs/2365_L2/lowest_nwater_3.xyz
+2365_L3,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",2,-109.009583980162,jobs/2365_L3/lowest_nwater_2.xyz
+1643_L1,Croconic acid,7,-67.65846179045,jobs/1643_L1/lowest_nwater_7.xyz
+1643_L2,Croconic acid,5,-89.120698952902,jobs/1643_L2/lowest_nwater_5.xyz
+1879_L1,Pyrazine-2-carboxylic acid,7,-62.544487278223,jobs/1879_L1/lowest_nwater_7.xyz
+1879_L2,Pyrazine-2-carboxylic acid,5,-78.899452316014,jobs/1879_L2/lowest_nwater_5.xyz
+1879_L3,Pyrazine-2-carboxylic acid,3,-95.278262009652,jobs/1879_L3/lowest_nwater_3.xyz
+398_L1,Itaconic acid,7,-65.701599274109,jobs/398_L1/lowest_nwater_7.xyz
+398_L1_H1,Itaconic acid,7,-65.879706841247,jobs/398_L1_H1/lowest_nwater_7.xyz
+164_L1,Acetylacetone,6,-53.580093290202,jobs/164_L1/lowest_nwater_6.xyz
+164_L2,Acetylacetone,5,-71.211052393924,jobs/164_L2/lowest_nwater_5.xyz
+164_L3,Acetylacetone,4,-88.856063442365,jobs/164_L3/lowest_nwater_4.xyz
+3022_L1,"2,3,4-Trihydroxypentanedioic acid, Trihydroxyglutaric acid",6,-73.854945506266,jobs/3022_L1/lowest_nwater_6.xyz
+44_L2,Proline,5,-78.216942143452,jobs/44_L2/lowest_nwater_5.xyz
+416_L2,Hydroxyproline,5,-86.352292814798,jobs/416_L2/lowest_nwater_5.xyz
+190_L2,MIDA,3,-83.955386118273,jobs/190_L2/lowest_nwater_3.xyz
+190_L3,MIDA,0,-102.632030850303,jobs/190_L3/lowest_nwater_0.xyz
+3612_L1,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",7,-63.858854486629,jobs/3612_L1/lowest_nwater_7.xyz
+3612_L2,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",5,-81.528122974208,jobs/3612_L2/lowest_nwater_5.xyz
+3612_L3,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",3,-99.219464980124,jobs/3612_L3/lowest_nwater_3.xyz
+3612_L3,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",2,-94.117398155341,jobs/3612_L3/lowest_nwater_2.xyz
+474_L1,2-Hydroxypentanoic acid,7,-63.854972620059,jobs/474_L1/lowest_nwater_7.xyz
+4297_L1,"2,2-Bis(hydroxymethyl)propanoic acid",6,-62.83072799699,jobs/4297_L1/lowest_nwater_6.xyz
+4297_L2,"2,2-Bis(hydroxymethyl)propanoic acid",3,-79.464386302022,jobs/4297_L2/lowest_nwater_3.xyz
+2327_L1,"2,3-Dihydroxy-2-methylbutanoic acid",7,-67.938818450047,jobs/2327_L1/lowest_nwater_7.xyz
+2327_L2,"2,3-Dihydroxy-2-methylbutanoic acid",4,-84.576768459282,jobs/2327_L2/lowest_nwater_4.xyz
+2327_L3,"2,3-Dihydroxy-2-methylbutanoic acid",3,-111.442015958755,jobs/2327_L3/lowest_nwater_3.xyz
+43_L1,Valine,7,-63.211158684345,jobs/43_L1/lowest_nwater_7.xyz
+391_L1,Picolinic acid,7,-62.279817574159,jobs/391_L1/lowest_nwater_7.xyz
+391_L2,Picolinic acid,5,-78.380963924018,jobs/391_L2/lowest_nwater_5.xyz
+391_L3,Picolinic acid,3,-94.479443503904,jobs/391_L3/lowest_nwater_3.xyz
+419_L1,Nicotinic acid,7,-62.280628923841,jobs/419_L1/lowest_nwater_7.xyz
+890_L1,4-Nitrocatechol,7,-70.11581639481,jobs/890_L1/lowest_nwater_7.xyz
+2711_L1,"2,4-Dihydroxy-1-nitrobenzene",7,-70.134979896638,jobs/2711_L1/lowest_nwater_7.xyz
+1084_L1,6-Bromo-5-hydroxy-2-(hydroxymethyl)-4H-pyran-4-one,7,-71.733829259322,jobs/1084_L1/lowest_nwater_7.xyz
+1085_L1,6-Iodo-5-hydroxy-2-hydroxymethyl-4H-pyran-4-one,7,-71.462702754268,jobs/1085_L1/lowest_nwater_7.xyz
+534_L1,Catechol,6,-54.533886179771,jobs/534_L1/lowest_nwater_6.xyz
+1800_L1,Kojic acid,6,-62.870345634088,jobs/1800_L1/lowest_nwater_6.xyz
+104_L1,Tiron,5,-80.047205568014,jobs/104_L1/lowest_nwater_5.xyz
+104_L2_H0-1,Tiron,2,-119.267536229115,jobs/104_L2_H0-1/lowest_nwater_2.xyz
+95_L2,Citric acid,2,-100.374763627006,jobs/95_L2/lowest_nwater_2.xyz
+95_L1_H1,Citric acid,6,-76.015741476997,jobs/95_L1_H1/lowest_nwater_6.xyz
+95_L2_H1-1,Citric acid,2,-100.727113731068,jobs/95_L2_H1-1/lowest_nwater_2.xyz
+191_L1,NTA,5,-70.088033342839,jobs/191_L1/lowest_nwater_5.xyz
+3649_L2,1-Hydroxycyclopentanecarboxylic acid,5,-85.837676080951,jobs/3649_L2/lowest_nwater_5.xyz
+3649_L3,1-Hydroxycyclopentanecarboxylic acid,3,-105.68088988553,jobs/3649_L3/lowest_nwater_3.xyz
+401_L1,Adipic acid,6,-64.773554405041,jobs/401_L1/lowest_nwater_6.xyz
+242_L1,"1,2-Bis(carboxymethoxy)ethane",5,-67.827873344765,jobs/242_L1/lowest_nwater_5.xyz
+1191_L1,Saccharic acid,6,-81.090215994354,jobs/1191_L1/lowest_nwater_6.xyz
+192_L2,HIMDA,1,-88.15574447576,jobs/192_L2/lowest_nwater_1.xyz
+119_L1,EDDA,6,-71.658057047334,jobs/119_L1/lowest_nwater_6.xyz
+119_L2,EDDA,3,-97.091084267121,jobs/119_L2/lowest_nwater_3.xyz
+1246_L1,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",5,-60.879907486988,jobs/1246_L1/lowest_nwater_5.xyz
+1246_L2,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",4,-90.901272244678,jobs/1246_L2/lowest_nwater_4.xyz
+904_L1,Gluconic acid,6,-78.206232328253,jobs/904_L1/lowest_nwater_6.xyz
+904_L2,Gluconic acid,4,-115.307750818839,jobs/904_L2/lowest_nwater_4.xyz
+1846_L1,6-Aminohexanoic acid,7,-66.383154233189,jobs/1846_L1/lowest_nwater_7.xyz
+1846_L2,6-Aminohexanoic acid,5,-86.576035568351,jobs/1846_L2/lowest_nwater_5.xyz
+2124_L1,Bicine,6,-69.404242962489,jobs/2124_L1/lowest_nwater_6.xyz
+2124_L2,Bicine,4,-97.751150452778,jobs/2124_L2/lowest_nwater_4.xyz
+490_L1,3-Nitrobenzoic acid,7,-72.453320619487,jobs/490_L1/lowest_nwater_7.xyz
+489_L1,4-Nitrobenzoic acid,7,-72.47516608138,jobs/489_L1/lowest_nwater_7.xyz
+5711_L1,3-Fluorobenzoic acid,7,-66.240973711839,jobs/5711_L1/lowest_nwater_7.xyz
+5710_L1,4-Fluorobenzoic acid,7,-66.241724893503,jobs/5710_L1/lowest_nwater_7.xyz
+3129_L1,Tropolone,7,-61.962643551231,jobs/3129_L1/lowest_nwater_7.xyz
+3129_L2,Tropolone,5,-77.746533854929,jobs/3129_L2/lowest_nwater_5.xyz
+3129_L3,Tropolone,3,-93.526956865591,jobs/3129_L3/lowest_nwater_3.xyz
+3129_L4,Tropolone,2,-114.409133380697,jobs/3129_L4/lowest_nwater_2.xyz
+462_L1,Benzoic Acid,7,-62.009729009565,jobs/462_L1/lowest_nwater_7.xyz
+14_L1_H1,Salicylic acid,7,-66.084472940174,jobs/14_L1_H1/lowest_nwater_7.xyz
+14_L2_H1-1,Salicylic acid,5,-85.97800796718,jobs/14_L2_H1-1/lowest_nwater_5.xyz
+1370_L1_H1,3-Hydroxybenzoic acid,7,-66.089975785588,jobs/1370_L1_H1/lowest_nwater_7.xyz
+1371_L1,4-Hydroxybenzoic acid,7,-65.879619940955,jobs/1371_L1/lowest_nwater_7.xyz
+1371_L1_H1,4-Hydroxybenzoic acid,7,-66.091990885238,jobs/1371_L1_H1/lowest_nwater_7.xyz
+399_L1,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",5,-70.967276135471,jobs/399_L1/lowest_nwater_5.xyz
+399_L2,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",2,-100.853398811764,jobs/399_L2/lowest_nwater_2.xyz
+399_L1_H1,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",5,-71.181996390719,jobs/399_L1_H1/lowest_nwater_5.xyz
+2659_L1,"3,5-Disulfosalicylic acid",5,-86.49018400887,jobs/2659_L1/lowest_nwater_5.xyz
+2659_L2,"3,5-Disulfosalicylic acid",2,-131.889207174305,jobs/2659_L2/lowest_nwater_2.xyz
+1589_L2,Anthranilic,5,-84.723393836187,jobs/1589_L2/lowest_nwater_5.xyz
+1376_L1,4-Aminobenzoic acid,7,-65.456346127036,jobs/1376_L1/lowest_nwater_7.xyz
+7899_L1,3-Amino-5-sulfosalicylic acid,6,-79.536772105702,jobs/7899_L1/lowest_nwater_6.xyz
+2686_L1,Methyl kojic,7,-71.15660378276,jobs/2686_L1/lowest_nwater_7.xyz
+2687_L1,"3-Hydroxy-2,6-bis(hydroxymethyl)-4H-pyran-4-one",6,-70.104211988884,jobs/2687_L1/lowest_nwater_6.xyz
+71_L1,"Cyclopentane-1,1-dicarboxylic acid",6,-66.966575517929,jobs/71_L1/lowest_nwater_6.xyz
+71_L2,"Cyclopentane-1,1-dicarboxylic acid",3,-87.752476173453,jobs/71_L2/lowest_nwater_3.xyz
+3163_L1,"Piperidine-2,6-dicarboxylic acid",7,-75.484470219939,jobs/3163_L1/lowest_nwater_7.xyz
+3163_L2,"Piperidine-2,6-dicarboxylic acid",5,-104.767347088855,jobs/3163_L2/lowest_nwater_5.xyz
+2926_L1,"2-Aminobutanoic-N-propane-1,3-dioic acid",7,-83.460822188111,jobs/2926_L1/lowest_nwater_7.xyz
+482_L1,Diethylpropanedioic acid (Diethylmalonic acid),7,-73.077386130888,jobs/482_L1/lowest_nwater_7.xyz
+482_L2,Diethylpropanedioic acid (Diethylmalonic acid),2,-84.654890769776,jobs/482_L2/lowest_nwater_2.xyz
+2578_L1,Quinic acid,6,-76.2969275918,jobs/2578_L1/lowest_nwater_6.xyz
+6266_L1,"3-Hydroxy-3,4-dimethyl-pentanoic acid",7,-70.188677944445,jobs/6266_L1/lowest_nwater_7.xyz
+6266_L2,"3-Hydroxy-3,4-dimethyl-pentanoic acid",5,-94.201101328415,jobs/6266_L2/lowest_nwater_5.xyz
+1619_L1,Isophthalic aci,6,-67.003291853587,jobs/1619_L1/lowest_nwater_6.xyz
+2337_L1,o-Anisic acid,7,-69.244182066078,jobs/2337_L1/lowest_nwater_7.xyz
+80_L1,Mandelic Acid,6,-64.124691356233,jobs/80_L1/lowest_nwater_6.xyz
+80_L2,Mandelic Acid,5,-92.287126855814,jobs/80_L2/lowest_nwater_5.xyz
+2804_L1,m-Anisic acid,7,-69.244688104607,jobs/2804_L1/lowest_nwater_7.xyz
+1373_L1,p-Anisic acid,7,-69.246358198182,jobs/1373_L1/lowest_nwater_7.xyz
+138_L1,"7-Oxa-bicyclo[2.2.1]-heptan-2,3-dicarboxylic acid",7,-78.265292948559,jobs/138_L1/lowest_nwater_7.xyz
+138_L2,"7-Oxa-bicyclo[2.2.1]-heptan-2,3-dicarboxylic acid",4,-105.274757439738,jobs/138_L2/lowest_nwater_4.xyz
+2608_L1,Amino-di(butanedioic acid),4,-78.271441933384,jobs/2608_L1/lowest_nwater_4.xyz
+2608_L2,Amino-di(butanedioic acid),1,-120.542324875759,jobs/2608_L2/lowest_nwater_1.xyz
+2608_L1_H1,Amino-di(butanedioic acid),6,-88.65876381967,jobs/2608_L1_H1/lowest_nwater_6.xyz
+4536_L1_H1,(alpha-Hydroxy-alpha-methylbenzyl)phosphonic acid,6,-72.401728884928,jobs/4536_L1_H1/lowest_nwater_6.xyz
+4537_L1,"1,2-Diaminoethane-N,N'-dimalonic acid",5,-86.780794737185,jobs/4537_L1/lowest_nwater_5.xyz
+4537_L2,"1,2-Diaminoethane-N,N'-dimalonic acid",1,-127.37696760206,jobs/4537_L2/lowest_nwater_1.xyz
+2224_L1,"Cyclohexane-1,4-dicarboxylic acid",7,-75.219537043835,jobs/2224_L1/lowest_nwater_7.xyz
+2436_L1_H4,EDDADPO,3,-93.411854465485,jobs/2436_L1_H4/lowest_nwater_3.xyz
+2827_L1,Bis-tris,6,-80.976380053046,jobs/2827_L1/lowest_nwater_6.xyz
+3850_L1,"2,2'-(Ethylenedi-imino)bis(propylphosphonic acid)",3,-78.844790195309,jobs/3850_L1/lowest_nwater_3.xyz
+3889_L1,7-Bromo-8-hydroxyquinoline-5-sulfonic acid,5,-74.311783880732,jobs/3889_L1/lowest_nwater_5.xyz
+3889_L2,7-Bromo-8-hydroxyquinoline-5-sulfonic acid,2,-107.556618242557,jobs/3889_L2/lowest_nwater_2.xyz
+1621_L1_H1,Hemimellitic ac,6,-77.344054915047,jobs/1621_L1_H1/lowest_nwater_6.xyz
+1538_L1,Quinoline,7,-61.732431223237,jobs/1538_L1/lowest_nwater_7.xyz
+707_L1,TAR,5,-68.340206969512,jobs/707_L1/lowest_nwater_5.xyz
+707_L1_H1,TAR,5,-68.519108994085,jobs/707_L1_H1/lowest_nwater_5.xyz
+3855_L1,3-Carboxy-4-methyltropolone,6,-70.141156979729,jobs/3855_L1/lowest_nwater_6.xyz
+3855_L2,3-Carboxy-4-methyltropolone,3,-94.09693624002,jobs/3855_L2/lowest_nwater_3.xyz
+3855_L3,3-Carboxy-4-methyltropolone,1,-123.163917272322,jobs/3855_L3/lowest_nwater_1.xyz
+8407_L1,"Bicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylic acid",6,-70.158876213198,jobs/8407_L1/lowest_nwater_6.xyz
+1600_L1,2-Phenyl-2-methoxyethanoic acid,7,-72.396516692847,jobs/1600_L1/lowest_nwater_7.xyz
+1600_L2,2-Phenyl-2-methoxyethanoic acid,4,-93.488587955973,jobs/1600_L2/lowest_nwater_4.xyz
+1601_L1,Tropic acid,7,-72.402698894603,jobs/1601_L1/lowest_nwater_7.xyz
+1601_L2,Tropic acid,5,-98.628430443939,jobs/1601_L2/lowest_nwater_5.xyz
+2_L1,Phenylalanine,7,-71.765157181992,jobs/2_L1/lowest_nwater_7.xyz
+2_L2,Phenylalanine,5,-97.344934375557,jobs/2_L2/lowest_nwater_5.xyz
+4_L1_H1,Tyrosine,7,-75.848188075249,jobs/4_L1_H1/lowest_nwater_7.xyz
+4_L2_H1-1,Tyrosine,5,-105.498081160349,jobs/4_L2_H1-1/lowest_nwater_5.xyz
+2924_L1,"2,3-Diaminopropanoic-N,N'-di-1,3-propanedioic acid",6,-102.037261526335,jobs/2924_L1/lowest_nwater_6.xyz
+3881_L1,"2,6-Dicarboxypiperidyl-N-ethanoic acid",6,-83.667169524883,jobs/3881_L1/lowest_nwater_6.xyz
+3881_L2,"2,6-Dicarboxypiperidyl-N-ethanoic acid",1,-110.94595213181,jobs/3881_L2/lowest_nwater_1.xyz
+5717_L1,MEDTA,5,-82.993618817893,jobs/5717_L1/lowest_nwater_5.xyz
+485_L1,Dipropylpropanedioic acid (Di-n-propylmalonic acid),6,-74.30608862125,jobs/485_L1/lowest_nwater_6.xyz
+485_L2,Dipropylpropanedioic acid (Di-n-propylmalonic acid),2,-97.322937239152,jobs/485_L2/lowest_nwater_2.xyz
+519_L1,Pyromellitic Ac,6,-87.262427928902,jobs/519_L1/lowest_nwater_6.xyz
+519_L1_H1,Pyromellitic Ac,6,-87.458058663731,jobs/519_L1_H1/lowest_nwater_6.xyz
+2668_L1,"1-Nitroso-2-naphthol, alpha-Nitroso-beta-naphthol",6,-66.678695688077,jobs/2668_L1/lowest_nwater_6.xyz
+2676_L1,1-Nitroso-2-hydroxynaphalene-7-sulfonic acid,5,-76.863360324053,jobs/2676_L1/lowest_nwater_5.xyz
+4766_L1,1-Nitroso-2-hydroxynaphthalene-6-sulfonic acid,5,-76.860046414454,jobs/4766_L1/lowest_nwater_5.xyz
+1814_L1,2-Nitroso-1-hydroxynaphthalene-8-sulfonic acid,5,-76.927805875632,jobs/1814_L1/lowest_nwater_5.xyz
+877_L1,DHNSA,5,-74.302314584964,jobs/877_L1/lowest_nwater_5.xyz
+877_L2_H0-1,DHNSA,2,-107.746288934976,jobs/877_L2_H0-1/lowest_nwater_2.xyz
+2394_L1,"1,2-Phenylenedioxodiethanoic acid",5,-76.381981412125,jobs/2394_L1/lowest_nwater_5.xyz
+967_L1,2-Pyridylmethyliminodiethanoic acid,6,-80.210141107258,jobs/967_L1/lowest_nwater_6.xyz
+967_L2,2-Pyridylmethyliminodiethanoic acid,1,-104.032651225421,jobs/967_L2/lowest_nwater_1.xyz
+2181_L1,ADP,4,-110.084544175462,jobs/2181_L1/lowest_nwater_4.xyz
+1100_L1,EDDS,6,-98.222912570316,jobs/1100_L1/lowest_nwater_6.xyz
+1100_L1_H1,EDDS,6,-98.393006849658,jobs/1100_L1_H1/lowest_nwater_6.xyz
+120_L1,EDTA,6,-98.229225910243,jobs/120_L1/lowest_nwater_6.xyz
+403_L1,ATP,4,-125.347831282003,jobs/403_L1/lowest_nwater_4.xyz
+403_L1_H1,ATP,4,-125.537002153516,jobs/403_L1_H1/lowest_nwater_4.xyz
+392_L1,HEDTA,6,-95.34685984784,jobs/392_L1/lowest_nwater_6.xyz
+4753_L1,"N,N'-Diethylethylenedinitrilo-N,N'-diethanoic acid",6,-84.298398016991,jobs/4753_L1/lowest_nwater_6.xyz
+7643_L1,"1,4,7,10-Tetraazacyclododecane-1,7-bis(methanephosphonic acid)",6,-106.287425035672,jobs/7643_L1/lowest_nwater_6.xyz
+1996_L1,1-Hydroxy-4-sulfo-2-naphthoic acid,5,-80.570593256679,jobs/1996_L1/lowest_nwater_5.xyz
+1996_L2,1-Hydroxy-4-sulfo-2-naphthoic acid,2,-120.066213567467,jobs/1996_L2/lowest_nwater_2.xyz
+1996_L1_H1,1-Hydroxy-4-sulfo-2-naphthoic acid,5,-80.782194098466,jobs/1996_L1_H1/lowest_nwater_5.xyz
+1995_L1,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",5,-95.885984262482,jobs/1995_L1/lowest_nwater_5.xyz
+1995_L2,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",2,-150.668436300532,jobs/1995_L2/lowest_nwater_2.xyz
+1995_L1_H1,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",5,-96.073221385077,jobs/1995_L1_H1/lowest_nwater_5.xyz
+636_L1_H1,PAR,6,-75.700521948669,jobs/636_L1_H1/lowest_nwater_6.xyz
+3_L1,Tryptophan,7,-79.506820095336,jobs/3_L1/lowest_nwater_7.xyz
+3_L2,Tryptophan,5,-112.828018111692,jobs/3_L2/lowest_nwater_5.xyz
+1603_L1,HBIDA,6,-83.823660137308,jobs/1603_L1/lowest_nwater_6.xyz
+1603_L2,HBIDA,1,-111.282520660997,jobs/1603_L2/lowest_nwater_1.xyz
+1603_L1_H1,HBIDA,5,-78.934516653381,jobs/1603_L1_H1/lowest_nwater_5.xyz
+1880_L1,N-(6-Methyl-2-pyridylmethyl)iminodiethanoic acid,6,-83.407826817346,jobs/1880_L1/lowest_nwater_6.xyz
+1880_L2,N-(6-Methyl-2-pyridylmethyl)iminodiethanoic acid,2,-115.515508252973,jobs/1880_L2/lowest_nwater_2.xyz
+2696_L1_H1,3-Hydroxy-6-(hydroxymethyl)-2-(4-morpholinylmethyl)-4H-pyran-4-one,6,-85.349680391438,jobs/2696_L1_H1/lowest_nwater_6.xyz
+1655_L1,PDTA,6,-101.367450150811,jobs/1655_L1/lowest_nwater_6.xyz
+2573_L1,"1,3-Diaminopropane-N,N'-di(1,4-butanedioic acid)",6,-101.401286885681,jobs/2573_L1/lowest_nwater_6.xyz
+923_L1,"1,3-Diaminopropane-N,N,N',N'-tetraethanoic acid",5,-96.278837051496,jobs/923_L1/lowest_nwater_5.xyz
+431_L1,HDPTA,6,-105.466439628202,jobs/431_L1/lowest_nwater_6.xyz
+2562_L1,"2-Hydroxy-1,3-diaminopropane-N,N'-di(1,4-butanedioic) acid",2,-85.069674203354,jobs/2562_L1/lowest_nwater_2.xyz
+2854_L1,"2,2-Dibutylpropanedioic acid",5,-75.517202622574,jobs/2854_L1/lowest_nwater_5.xyz
+1055_L1,2-Chloro-4-dimethylamino-benzylidenepyruvic acid,7,-87.307592805174,jobs/1055_L1/lowest_nwater_7.xyz
+1054_L1,4-Dimethylamino-benzylidenepyruvic acid,6,-78.136356494193,jobs/1054_L1/lowest_nwater_6.xyz
+2695_L1_H1,3-Hydroxy-6-(hydroxymethyl)-2-(1-piperidinylmethyl)-4H-pyran-4-one,5,-79.307026998286,jobs/2695_L1_H1/lowest_nwater_5.xyz
+1595_L1,2-Nitroso-5-(N-propyl-3-sulfopropylamino)phenol,6,-94.827696284204,jobs/1595_L1/lowest_nwater_6.xyz
+2587_L1,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",5,-98.434463071674,jobs/2587_L1/lowest_nwater_5.xyz
+4935_L1,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",5,-99.455316194965,jobs/4935_L1/lowest_nwater_5.xyz
+1101_L1,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",5,-99.445441155356,jobs/1101_L1/lowest_nwater_5.xyz
+3388_L1,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",4,-94.322935714635,jobs/3388_L1/lowest_nwater_4.xyz
+922_L1,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",6,-104.561445495165,jobs/922_L1/lowest_nwater_6.xyz
+1742_L1,BDTA,6,-104.543138920901,jobs/1742_L1/lowest_nwater_6.xyz
+3992_L1,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",6,-104.540969564188,jobs/3992_L1/lowest_nwater_6.xyz
+3394_L1,TEDTA,6,-107.81233396753,jobs/3394_L1/lowest_nwater_6.xyz
+2112_L1,EEDTA,4,-98.381267618185,jobs/2112_L1/lowest_nwater_4.xyz
+7929_L1,"trans-1,3-Cyclopentanediaminotetraethanoic acid",6,-106.703322819117,jobs/7929_L1/lowest_nwater_6.xyz
+7929_L1,"trans-1,3-Cyclopentanediaminotetraethanoic acid",5,-101.595536504192,jobs/7929_L1/lowest_nwater_5.xyz
+921_L1,(Pentamethylenedinitrilo)tetraethanoic acid,5,-102.631795611423,jobs/921_L1/lowest_nwater_5.xyz
+921_L1_H1,(Pentamethylenedinitrilo)tetraethanoic acid,3,-92.611868942143,jobs/921_L1_H1/lowest_nwater_3.xyz
+5004_L1,"1,2-Diaminopentane-N,N,N',N'-tetraethanoic acid",6,-107.731757830026,jobs/5004_L1/lowest_nwater_6.xyz
+7164_L1,"2,4-Diaminopentane-N,N,N',N'-tetraethanoic acid",6,-107.729361047523,jobs/7164_L1/lowest_nwater_6.xyz
+5003_L1,"3-Methyl-1,2-diaminobutane-N,N,N',N'-tetraethanoic acid",6,-107.734328469818,jobs/5003_L1/lowest_nwater_6.xyz
+5602_L1,DETAP,6,-111.759340359269,jobs/5602_L1/lowest_nwater_6.xyz
+5602_L1_H1,DETAP,4,-101.707508242721,jobs/5602_L1_H1/lowest_nwater_4.xyz
+1901_L1,"1,2-Diaminobenzene-N,N,N',N'-tetraethanoic acid",6,-106.801318839967,jobs/1901_L1/lowest_nwater_6.xyz
+2846_L1,"cis-1,2-CDTA",6,-109.863528619376,jobs/2846_L1/lowest_nwater_6.xyz
+2847_L1,"cis-1,3-CDTA",6,-109.854754910451,jobs/2847_L1/lowest_nwater_6.xyz
+200_L1,CDTA,3,-94.555680440809,jobs/200_L1/lowest_nwater_3.xyz
+2843_L1,"trans-1,4-CDTA",6,-109.860644047024,jobs/2843_L1/lowest_nwater_6.xyz
+238_L1,DTPA,6,-121.273295635696,jobs/238_L1/lowest_nwater_6.xyz
+7165_L1,"1,2-Diaminohexane-N,N,N',N'-tetraethanoic acid",6,-110.89271267622,jobs/7165_L1/lowest_nwater_6.xyz
+920_L1_H1,HMDTA,5,-105.949242562352,jobs/920_L1_H1/lowest_nwater_5.xyz
+5076_L1,"4-Methyl-1,2-diaminopentane-N,N,N',N'-tetraethanoic acid",6,-110.90664584021,jobs/5076_L1/lowest_nwater_6.xyz
+2936_L1_H1,EDTP,6,-111.020202582137,jobs/2936_L1_H1/lowest_nwater_6.xyz
+2936_L1_H2,EDTP,2,-90.791297342633,jobs/2936_L1_H2/lowest_nwater_2.xyz
+5077_L1,BPETA,5,-109.829532670277,jobs/5077_L1/lowest_nwater_5.xyz
+5077_L1_H1,BPETA,3,-99.794982813868,jobs/5077_L1_H1/lowest_nwater_3.xyz
+349_L1,EGTA,5,-113.903574623849,jobs/349_L1/lowest_nwater_5.xyz
+5601_L1,DEATA,6,-114.325357977246,jobs/5601_L1/lowest_nwater_6.xyz
+5601_L1,DEATA,5,-109.219858807376,jobs/5601_L1/lowest_nwater_5.xyz
+5078_L1,"((N-(2-Hydroxyethyl)-2,2'-iminodiethylene)dinitrilo)tetraethanoic acid",6,-118.394900155797,jobs/5078_L1/lowest_nwater_6.xyz
+2944_L1,BEDTA,4,-92.772564565315,jobs/2944_L1/lowest_nwater_4.xyz
+5127_L1,"Diethylenetriamine-N,N,N"",N""-tetraethanoic acid-N'-propanoic acid",5,-119.346446547935,jobs/5127_L1/lowest_nwater_5.xyz
+5127_L1,"Diethylenetriamine-N,N,N"",N""-tetraethanoic acid-N'-propanoic acid",4,-114.243672729143,jobs/5127_L1/lowest_nwater_4.xyz
+6100_L1,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",5,-119.330638558274,jobs/6100_L1/lowest_nwater_5.xyz
+6100_L1_H1,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",4,-114.438517746045,jobs/6100_L1_H1/lowest_nwater_4.xyz
+7685_L1,"Diethylenetriamine-N,N,N',N"",N""-pentaethanoic acid N'-methylamide",5,-118.877649352796,jobs/7685_L1/lowest_nwater_5.xyz
+5085_L1,"Diethylenetriamine-N,N,N',N"",N""-pentaethanoic acid N-methylamide",6,-123.985279183202,jobs/5085_L1/lowest_nwater_6.xyz
+2609_L1_H2,Thorin I,5,-121.538835280086,jobs/2609_L1_H2/lowest_nwater_5.xyz
+1919_L1,"1-Phenyl-ethylenediamine-N,N,N',N'-tetraethanoic acid (DL)",4,-102.904800853932,jobs/1919_L1/lowest_nwater_4.xyz
+5138_L1,"1,2-Diaminooctane-N,N,N',N'-tetraethanoic acid",6,-117.230206593965,jobs/5138_L1/lowest_nwater_6.xyz
+1528_L1,Tris(2-pyridylmethyl)amine,7,-95.407035997083,jobs/1528_L1/lowest_nwater_7.xyz
+3501_L1,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",6,-109.174580787075,jobs/3501_L1/lowest_nwater_6.xyz
+3501_L1_H1,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",5,-104.300310934585,jobs/3501_L1_H1/lowest_nwater_5.xyz
+3501_L1_H2,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",5,-104.475342515236,jobs/3501_L1_H2/lowest_nwater_5.xyz
+429_L1,EHPG,6,-109.184483211775,jobs/429_L1/lowest_nwater_6.xyz
+429_L1,EHPG,5,-104.077802981233,jobs/429_L1/lowest_nwater_5.xyz
+5600_L1,BEATA,4,-112.663187646238,jobs/5600_L1/lowest_nwater_4.xyz
+6628_L1,"3,6,14,17,23,24-Hexaazatricyclo[17.3.1.1]tetracosa-1(23),8,10,12(24),19,21-hexaene",4,-90.043231702015,jobs/6628_L1/lowest_nwater_4.xyz
+2208_L1,HBED,6,-115.498088553951,jobs/2208_L1/lowest_nwater_6.xyz

@@ -1,0 +1,26 @@
+{
+  "id": "5600_L1",
+  "charge": -1,
+  "ligand_end": 51,
+  "donors": [
+    [
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      21,
+      24,
+      25,
+      28,
+      29
+    ]
+  ],
+  "smiles": [
+    "O=C([O-])CN(CCN(CCN(CC(=O)[O-])CC(=O)[O-])c1ccccc1)CC(=O)[O-]"
+  ],
+  "protons": [
+    0
+  ]
+}

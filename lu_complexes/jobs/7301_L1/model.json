@@ -1,0 +1,28 @@
+{
+  "id": "7301_L1",
+  "charge": 0,
+  "ligand_end": 63,
+  "donors": [
+    [
+      1,
+      4,
+      5,
+      8,
+      11,
+      12,
+      15,
+      18,
+      19,
+      22,
+      25,
+      27,
+      29
+    ]
+  ],
+  "smiles": [
+    "O=C([O-])CN1CCN(CC(=O)[O-])CCN(C(CO)C(O)CO)CCN(CC(=O)[O-])CC1"
+  ],
+  "protons": [
+    0
+  ]
+}

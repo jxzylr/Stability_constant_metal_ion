@@ -1,0 +1,21 @@
+{
+  "id": "4753_L1",
+  "charge": 1,
+  "ligand_end": 35,
+  "donors": [
+    [
+      3,
+      6,
+      7,
+      10,
+      15,
+      16
+    ]
+  ],
+  "smiles": [
+    "CCN(CCN(CC)CC(=O)[O-])CC(=O)[O-]"
+  ],
+  "protons": [
+    0
+  ]
+}

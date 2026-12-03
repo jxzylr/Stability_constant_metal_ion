@@ -1,0 +1,23 @@
+{
+  "id": "1595_L1",
+  "charge": 1,
+  "ligand_end": 37,
+  "donors": [
+    [
+      1,
+      2,
+      9,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  ],
+  "smiles": [
+    "CCCN(CCCS(=O)(=O)[O-])c1ccc(N=O)c([O-])c1"
+  ],
+  "protons": [
+    0
+  ]
+}

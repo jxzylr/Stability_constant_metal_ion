@@ -1,0 +1,21 @@
+{
+  "id": "2827_L1",
+  "charge": 3,
+  "ligand_end": 34,
+  "donors": [
+    [
+      1,
+      4,
+      7,
+      10,
+      12,
+      14
+    ]
+  ],
+  "smiles": [
+    "OCCN(CCO)C(CO)(CO)CO"
+  ],
+  "protons": [
+    0
+  ]
+}

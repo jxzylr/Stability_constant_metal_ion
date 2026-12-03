@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "all_source_experiments_accounted_for": 1409,
+  "main_rows_checked_against_pdf_page_text": 1197,
+  "manual_source_spotchecks": 8,
+  "selected_constant_keys_unique": true,
+  "ionic_strength_and_metal_filters_pass": true,
+  "split_csvs_match_combined": true,
+  "nonblank_CAS_checksum_pass": true,
+  "source_pdf_sha256": {
+    "Yb.pdf": "4daa23fa4b79b8572ac6ef9d0a8ce35a063069e89a99eb4f46116d0cb184895e",
+    "Lu.pdf": "0b2b89d9f2ec1b08ce3d724a5a953b09e336ab93dfd1afc3a36bb70deedc4567"
+  }
+}

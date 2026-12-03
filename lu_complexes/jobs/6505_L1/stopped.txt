@@ -1,0 +1,1 @@
+User stopped the calculation before completion.

@@ -1,0 +1,25 @@
+{
+  "id": "1846_L2",
+  "charge": 1,
+  "ligand_end": 43,
+  "donors": [
+    [
+      1,
+      8,
+      9
+    ],
+    [
+      22,
+      29,
+      30
+    ]
+  ],
+  "smiles": [
+    "NCCCCCC(=O)[O-]",
+    "NCCCCCC(=O)[O-]"
+  ],
+  "protons": [
+    0,
+    0
+  ]
+}

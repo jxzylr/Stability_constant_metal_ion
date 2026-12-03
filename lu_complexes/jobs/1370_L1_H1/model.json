@@ -1,0 +1,18 @@
+{
+  "id": "1370_L1_H1",
+  "charge": 2,
+  "ligand_end": 16,
+  "donors": [
+    [
+      1,
+      6,
+      7
+    ]
+  ],
+  "smiles": [
+    "O=C([O-])c1cccc(O)c1"
+  ],
+  "protons": [
+    1
+  ]
+}

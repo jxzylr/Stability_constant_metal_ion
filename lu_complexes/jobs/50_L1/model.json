@@ -1,0 +1,16 @@
+{
+  "id": "50_L1",
+  "charge": 2,
+  "ligand_end": 2,
+  "donors": [
+    [
+      1
+    ]
+  ],
+  "smiles": [
+    "[Cl-]"
+  ],
+  "protons": [
+    0
+  ]
+}

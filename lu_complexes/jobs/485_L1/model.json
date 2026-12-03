@@ -1,0 +1,19 @@
+{
+  "id": "485_L1",
+  "charge": 1,
+  "ligand_end": 28,
+  "donors": [
+    [
+      9,
+      10,
+      12,
+      13
+    ]
+  ],
+  "smiles": [
+    "CCCC(CCC)(C(=O)[O-])C(=O)[O-]"
+  ],
+  "protons": [
+    0
+  ]
+}

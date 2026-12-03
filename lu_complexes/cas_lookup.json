@@ -1,0 +1,427 @@
+{
+ "99-96-7": {
+  "smiles": "C1=CC(=CC=C1C(=O)O)O",
+  "name": "4-oxidanylbenzoic acid",
+  "cid": "135"
+ },
+ "118-92-3": {
+  "smiles": "C1=CC=C(C(=C1)C(=O)O)N",
+  "name": "2-azanylbenzoic acid",
+  "cid": "227"
+ },
+ "60-32-2": {
+  "smiles": "C(CCC(=O)O)CCN",
+  "name": "6-azanylhexanoic acid",
+  "cid": "564"
+ },
+ "526-95-4": {
+  "smiles": "C(C(C(C(C(C(=O)O)O)O)O)O)O",
+  "name": "2,3,4,5,6-pentakis(oxidanyl)hexanoic acid",
+  "cid": "604"
+ },
+ "298-12-4": {
+  "smiles": "C(=O)C(=O)O",
+  "name": "oxaldehydic acid",
+  "cid": "760"
+ },
+ "150-13-0": {
+  "smiles": "C1=CC(=CC=C1C(=O)O)N",
+  "name": "4-azanylbenzoic acid",
+  "cid": "978"
+ },
+ "103-82-2": {
+  "smiles": "C1=CC=C(C=C1)CC(=O)O",
+  "name": "2-phenylethanoic acid",
+  "cid": "999"
+ },
+ "98-98-6": {
+  "smiles": "C1=CC=NC(=C1)C(=O)O",
+  "name": "pyridine-2-carboxylic acid",
+  "cid": "1018"
+ },
+ "98-97-5": {
+  "smiles": "C1=CN=C(C=N1)C(=O)O",
+  "name": "pyrazine-2-carboxylic acid",
+  "cid": "1047"
+ },
+ "67-43-6": {
+  "smiles": "C(CN(CC(=O)O)CC(=O)O)N(CCN(CC(=O)O)CC(=O)O)CC(=O)O",
+  "name": "2-[bis[2-[bis(2-hydroxy-2-oxoethyl)amino]ethyl]amino]ethanoic acid",
+  "cid": "3053"
+ },
+ "501-30-4": {
+  "smiles": "C1=C(OC=C(C1=O)O)CO",
+  "name": "2-(hydroxymethyl)-5-oxidanyl-pyran-4-one",
+  "cid": "3840"
+ },
+ "51-35-4": {
+  "smiles": "C1[C@H](CN[C@@H]1C(=O)O)O",
+  "name": "(2s,4r)-4-oxidanylpyrrolidine-2-carboxylic acid",
+  "cid": "5810"
+ },
+ "56-41-7": {
+  "smiles": "C[C@@H](C(=O)O)N",
+  "name": "(2s)-2-azanylpropanoic acid",
+  "cid": "5950"
+ },
+ "56-65-5": {
+  "smiles": "C1=NC2=C(C(=N1)N)N=CN2[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O",
+  "name": "[[(2r,3s,4r,5r)-5-(6-aminopurin-9-yl)-3,4-bis(oxidanyl)oxolan-2-yl]methoxy-oxidanyl-phosphoryl] phosphono hydrogen phosphate",
+  "cid": "5957"
+ },
+ "56-84-8": {
+  "smiles": "C([C@@H](C(=O)O)N)C(=O)O",
+  "name": "(2s)-2-azanylbutanedioic acid",
+  "cid": "5960"
+ },
+ "60-18-4": {
+  "smiles": "C1=CC(=CC=C1C[C@@H](C(=O)O)N)O",
+  "name": "(2s)-2-azanyl-3-(4-hydroxyphenyl)propanoic acid",
+  "cid": "6057"
+ },
+ "62-23-7": {
+  "smiles": "C1=CC(=CC=C1C(=O)O)[N+](=O)[O-]",
+  "name": "4-nitrobenzoic acid",
+  "cid": "6108"
+ },
+ "67-42-5": {
+  "smiles": "C(COCCOCCN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+  "name": "2-[2-[2-[2-[bis(2-hydroxy-2-oxoethyl)amino]ethoxy]ethoxy]ethyl-(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "6207"
+ },
+ "70-47-3": {
+  "smiles": "C([C@@H](C(=O)O)N)C(=O)N",
+  "name": "(2s)-2,4-bis(azanyl)-4-oxidanylidene-butanoic acid",
+  "cid": "6267"
+ },
+ "72-18-4": {
+  "smiles": "CC(C)[C@@H](C(=O)O)N",
+  "name": "(2s)-2-azanyl-3-methyl-butanoic acid",
+  "cid": "6287"
+ },
+ "73-22-3": {
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+  "name": "(2s)-2-azanyl-3-(1h-indol-3-yl)propanoic acid",
+  "cid": "6305"
+ },
+ "77-95-2": {
+  "smiles": "C1[C@H](C([C@@H](CC1(C(=O)O)O)O)O)O",
+  "name": "(3r,5r)-1,3,4,5-tetrakis(oxidanyl)cyclohexane-1-carboxylic acid",
+  "cid": "6508"
+ },
+ "93-62-9": {
+  "smiles": "C(CO)N(CC(=O)O)CC(=O)O",
+  "name": "2-[2-hydroxyethyl(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "7152"
+ },
+ "99-06-9": {
+  "smiles": "C1=CC(=CC(=C1)O)C(=O)O",
+  "name": "3-oxidanylbenzoic acid",
+  "cid": "7420"
+ },
+ "100-09-4": {
+  "smiles": "COC1=CC=C(C=C1)C(=O)O",
+  "name": "4-methoxybenzoic acid",
+  "cid": "7478"
+ },
+ "121-92-6": {
+  "smiles": "C1=CC(=CC(=C1)[N+](=O)[O-])C(=O)O",
+  "name": "3-nitrobenzoic acid",
+  "cid": "8497"
+ },
+ "131-91-9": {
+  "smiles": "C1=CC=C2C(=C1)C=CC(=C2N=O)O",
+  "name": "1-nitrosonaphthalen-2-ol",
+  "cid": "8580"
+ },
+ "139-13-9": {
+  "smiles": "C(C(=O)O)N(CC(=O)O)CC(=O)O",
+  "name": "2-[bis(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "8758"
+ },
+ "150-25-4": {
+  "smiles": "C(CO)N(CCO)CC(=O)O",
+  "name": "2-[bis(2-hydroxyethyl)amino]ethanoic acid",
+  "cid": "8761"
+ },
+ "150-39-0": {
+  "smiles": "C(CN(CC(=O)O)CC(=O)O)N(CCO)CC(=O)O",
+  "name": "2-[2-[bis(2-hydroxy-2-oxoethyl)amino]ethyl-(2-hydroxyethyl)amino]ethanoic acid",
+  "cid": "8773"
+ },
+ "142-73-4": {
+  "smiles": "C(C(=O)O)NCC(=O)O",
+  "name": "2-(2-hydroxy-2-oxoethylamino)ethanoic acid",
+  "cid": "8897"
+ },
+ "482-54-2": {
+  "smiles": "C1CCC(C(C1)N(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+  "name": "2-[[2-[bis(2-hydroxy-2-oxoethyl)amino]cyclohexyl]-(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "10213"
+ },
+ "498-21-5": {
+  "smiles": "CC(CC(=O)O)C(=O)O",
+  "name": "2-methylbutanedioic acid",
+  "cid": "10349"
+ },
+ "529-64-6": {
+  "smiles": "C1=CC=C(C=C1)C(CO)C(=O)O",
+  "name": "3-oxidanyl-2-phenyl-propanoic acid",
+  "cid": "10726"
+ },
+ "533-75-5": {
+  "smiles": "C1=CC=C(C(=O)C=C1)O",
+  "name": "2-oxidanylcyclohepta-2,4,6-trien-1-one",
+  "cid": "10789"
+ },
+ "569-51-7": {
+  "smiles": "C1=CC(=C(C(=C1)C(=O)O)C(=O)O)C(=O)O",
+  "name": "benzene-1,2,3-tricarboxylic acid",
+  "cid": "11288"
+ },
+ "579-75-9": {
+  "smiles": "COC1=CC=CC=C1C(=O)O",
+  "name": "2-methoxybenzoic acid",
+  "cid": "11370"
+ },
+ "586-38-9": {
+  "smiles": "COC1=CC=CC(=C1)C(=O)O",
+  "name": "3-methoxybenzoic acid",
+  "cid": "11461"
+ },
+ "2892-51-5": {
+  "smiles": "C1(=C(C(=O)C1=O)O)O",
+  "name": "3,4-bis(oxidanyl)cyclobut-3-ene-1,2-dione",
+  "cid": "17913"
+ },
+ "3148-72-9": {
+  "smiles": "C(C(CN(CC(=O)O)CC(=O)O)O)N(CC(=O)O)CC(=O)O",
+  "name": "2-[[3-[bis(2-hydroxy-2-oxoethyl)amino]-2-oxidanyl-propyl]-(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "18465"
+ },
+ "4408-64-4": {
+  "smiles": "CN(CC(=O)O)CC(=O)O",
+  "name": "2-[2-hydroxy-2-oxoethyl(methyl)amino]ethanoic acid",
+  "cid": "20441"
+ },
+ "10016-20-3": {
+  "smiles": "C(C1[C@@H]2C(C([C@H](O1)O[C@@H]3C(O[C@@H](C(C3O)O)O[C@@H]4C(O[C@@H](C(C4O)O)O[C@@H]5C(O[C@@H](C(C5O)O)O[C@@H]6C(O[C@@H](C(C6O)O)O[C@@H]7C(O[C@H](O2)C(C7O)O)CO)CO)CO)CO)CO)O)O)O",
+  "name": "",
+  "cid": "24796"
+ },
+ "87-73-0": {
+  "smiles": "[C@H]([C@@H]([C@@H](C(=O)O)O)O)([C@H](C(=O)O)O)O",
+  "name": "(2s,3s,4s,5r)-2,3,4,5-tetrakis(oxidanyl)hexanedioic acid",
+  "cid": "33037"
+ },
+ "5657-17-0": {
+  "smiles": "C(CNCC(=O)O)NCC(=O)O",
+  "name": "2-[2-(2-hydroxy-2-oxoethylamino)ethylamino]ethanoic acid",
+  "cid": "61975"
+ },
+ "510-20-3": {
+  "smiles": "CCC(CC)(C(=O)O)C(=O)O",
+  "name": "2,2-diethylpropanedioic acid",
+  "cid": "68185"
+ },
+ "1633-00-7": {
+  "smiles": "C(CCCN(CC(=O)O)CC(=O)O)CCN(CC(=O)O)CC(=O)O",
+  "name": "2-[6-[bis(2-hydroxy-2-oxoethyl)amino]hexyl-(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "74209"
+ },
+ "1878-49-5": {
+  "smiles": "CC1=CC=CC=C1OCC(=O)O",
+  "name": "2-(2-methylphenoxy)ethanoic acid",
+  "cid": "74651"
+ },
+ "2310-83-0": {
+  "smiles": "C(CN(CC(=O)O)CP(=O)(O)O)N(CC(=O)O)CP(=O)(O)O",
+  "name": "2-[2-[2-hydroxy-2-oxoethyl(phosphonomethyl)amino]ethyl-(phosphonomethyl)amino]ethanoic acid",
+  "cid": "75326"
+ },
+ "4767-03-7": {
+  "smiles": "CC(CO)(CO)C(=O)O",
+  "name": "2-(hydroxymethyl)-2-methyl-3-oxidanyl-propanoic acid",
+  "cid": "78501"
+ },
+ "6976-37-0": {
+  "smiles": "C(CO)N(CCO)C(CO)(CO)CO",
+  "name": "2-[bis(2-hydroxyethyl)amino]-2-(hydroxymethyl)propane-1,3-diol",
+  "cid": "81462"
+ },
+ "19247-05-3": {
+  "smiles": "C(C(=O)O)N(CC(=O)O)N",
+  "name": "2-[azanyl(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "87983"
+ },
+ "3739-30-8": {
+  "smiles": "CCC(C)(C(=O)O)O",
+  "name": "2-methyl-2-oxidanyl-butanoic acid",
+  "cid": "95433"
+ },
+ "617-31-2": {
+  "smiles": "CCCC(C(=O)O)O",
+  "name": "2-oxidanylpentanoic acid",
+  "cid": "98009"
+ },
+ "15872-28-3": {
+  "smiles": "C1C2C=CC1C(=C2C(=O)O)C(=O)O",
+  "name": "bicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylic acid",
+  "cid": "139991"
+ },
+ "147-85-3": {
+  "smiles": "C1C[C@H](NC1)C(=O)O",
+  "name": "(2s)-pyrrolidine-2-carboxylic acid",
+  "cid": "145742"
+ },
+ "87-69-4": {
+  "smiles": "[C@@H]([C@H](C(=O)O)O)(C(=O)O)O",
+  "name": "(2r,3r)-2,3-bis(oxidanyl)butanedioic acid",
+  "cid": "444305"
+ },
+ "488-86-8": {
+  "smiles": "C1(=C(C(=O)C(=O)C1=O)O)O",
+  "name": "4,5-bis(oxidanyl)cyclopent-4-ene-1,2,3-trione",
+  "cid": "546874"
+ },
+ "3316-09-4": {
+  "smiles": "C1=CC(=C(C=C1[N+](=O)[O-])O)O",
+  "name": "4-nitrobenzene-1,2-diol",
+  "cid": "3505109"
+ },
+ "1141-59-9": {
+  "smiles": "C1=CC=NC(=C1)NN=C2C=CC(=O)C=C2O",
+  "name": "3-oxidanyl-4-(pyridin-2-ylhydrazinylidene)cyclohexa-2,5-dien-1-one",
+  "cid": "5382656"
+ },
+ "64-19-7": {
+  "smiles": "CC(=O)O",
+  "name": "ethanoic acid",
+  "cid": "176"
+ },
+ "124-04-9": {
+  "smiles": "C(CCC(=O)O)CC(=O)O",
+  "name": "hexanedioic acid",
+  "cid": "196"
+ },
+ "65-85-0": {
+  "smiles": "C1=CC=C(C=C1)C(=O)O",
+  "name": "benzoic acid",
+  "cid": "243"
+ },
+ "120-80-9": {
+  "smiles": "C1=CC=C(C(=C1)O)O",
+  "name": "benzene-1,2-diol",
+  "cid": "289"
+ },
+ "77-92-9": {
+  "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+  "name": "2-oxidanylpropane-1,2,3-tricarboxylic acid",
+  "cid": "311"
+ },
+ "69-72-7": {
+  "smiles": "C1=CC=C(C(=C1)C(=O)O)O",
+  "name": "2-oxidanylbenzoic acid",
+  "cid": "338"
+ },
+ "110-94-1": {
+  "smiles": "C(CC(=O)O)CC(=O)O",
+  "name": "pentanedioic acid",
+  "cid": "743"
+ },
+ "79-14-1": {
+  "smiles": "C(C(=O)O)O",
+  "name": "2-oxidanylethanoic acid",
+  "cid": "757"
+ },
+ "97-65-4": {
+  "smiles": "C=C(CC(=O)O)C(=O)O",
+  "name": "2-methylidenebutanedioic acid",
+  "cid": "811"
+ },
+ "141-82-2": {
+  "smiles": "C(C(=O)O)C(=O)O",
+  "name": "propanedioic acid",
+  "cid": "867"
+ },
+ "59-67-6": {
+  "smiles": "C1=CC(=CN=C1)C(=O)O",
+  "name": "pyridine-3-carboxylic acid",
+  "cid": "938"
+ },
+ "144-62-7": {
+  "smiles": "C(=O)(C(=O)O)O",
+  "name": "ethanedioic acid",
+  "cid": "971"
+ },
+ "79-09-4": {
+  "smiles": "CCC(=O)O",
+  "name": "propanoic acid",
+  "cid": "1032"
+ },
+ "110-15-6": {
+  "smiles": "C(CC(=O)O)C(=O)O",
+  "name": "butanedioic acid",
+  "cid": "1110"
+ },
+ "68-11-1": {
+  "smiles": "C(C(=O)O)S",
+  "name": "2-sulfanylethanoic acid",
+  "cid": "1133"
+ },
+ "60-00-4": {
+  "smiles": "C(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+  "name": "2-[2-[bis(2-hydroxy-2-oxoethyl)amino]ethyl-(2-hydroxy-2-oxoethyl)amino]ethanoic acid",
+  "cid": "6049"
+ },
+ "63-91-2": {
+  "smiles": "C1=CC=C(C=C1)C[C@@H](C(=O)O)N",
+  "name": "(2s)-2-azanyl-3-phenyl-propanoic acid",
+  "cid": "6140"
+ },
+ "79-31-2": {
+  "smiles": "CC(C)C(=O)O",
+  "name": "2-methylpropanoic acid",
+  "cid": "6590"
+ },
+ "89-05-4": {
+  "smiles": "C1=C(C(=CC(=C1C(=O)O)C(=O)O)C(=O)O)C(=O)O",
+  "name": "benzene-1,2,4,5-tetracarboxylic acid",
+  "cid": "6961"
+ },
+ "91-22-5": {
+  "smiles": "C1=CC=C2C(=C1)C=CC=N2",
+  "name": "quinoline",
+  "cid": "7047"
+ },
+ "110-99-6": {
+  "smiles": "C(C(=O)O)OCC(=O)O",
+  "name": "2-(2-hydroxy-2-oxoethyloxy)ethanoic acid",
+  "cid": "8088"
+ },
+ "594-61-6": {
+  "smiles": "CC(C)(C(=O)O)O",
+  "name": "2-methyl-2-oxidanyl-propanoic acid",
+  "cid": "11671"
+ },
+ "625-45-6": {
+  "smiles": "COCC(=O)O",
+  "name": "2-methoxyethanoic acid",
+  "cid": "12251"
+ },
+ "123-54-6": {
+  "smiles": "CC(=O)CC(=O)C",
+  "name": "pentane-2,4-dione",
+  "cid": "31261"
+ },
+ "110-16-7": {
+  "smiles": "C(=C\\C(=O)O)\\C(=O)O",
+  "name": "(z)-but-2-enedioic acid",
+  "cid": "444266"
+ },
+ "110-17-8": {
+  "smiles": "C(=C/C(=O)O)\\C(=O)O",
+  "name": "(e)-but-2-enedioic acid",
+  "cid": "444972"
+ }
+}
