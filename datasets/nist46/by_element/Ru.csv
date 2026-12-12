@@ -1,0 +1,7 @@
+﻿source,record_id,category,element,metal_ion,metal_id,ligand_id,ligand_name,chemical_formula,parent,logk,constant_label,constant_type,ligand_state,quotient,definition_id,temperature_C,ionic_strength,ionic_strength_unit,solvent,electrolyte,footnote_id,footnote,source_error,source_value,status
+NIST SRD 46 v8.0,176051,metal,Ru,Ru2+,163,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,1.89,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,1.89,selected
+NIST SRD 46 v8.0,176052,metal,Ru,Ru2+,163,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,1.70,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,1.70,selected
+NIST SRD 46 v8.0,176054,metal,Ru,Ru2+,163,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,2.72,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,2.72,selected
+NIST SRD 46 v8.0,176086,metal,Ru,Ru4+,165,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,1.47,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,1.47,selected
+NIST SRD 46 v8.0,176087,metal,Ru,Ru4+,165,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,1.31,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,1.31,selected
+NIST SRD 46 v8.0,176089,metal,Ru,Ru4+,165,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,2.24,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,2.24,selected

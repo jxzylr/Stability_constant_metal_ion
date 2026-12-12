@@ -1,0 +1,31 @@
+{
+  "candidate_pairs": 1047,
+  "combined_K1": 46243,
+  "combined_elements": 76,
+  "combined_sources": {
+    "NIST": 27992,
+    "SC": 59800,
+    "SC+NIST": 472
+  },
+  "combined_values": 88264,
+  "comparison_pairs": 11126,
+  "linked_ligands": 600,
+  "media": {
+    "different_medium": 243,
+    "same_medium": 1331,
+    "unit_uncertain": 12,
+    "unspecified_salt": 9540
+  },
+  "nist_rows": 28465,
+  "nist_status": {
+    "absent_from_SC_selection": 1830,
+    "different_condition_or_reaction": 3907,
+    "equal_value_medium": 472,
+    "same_T_I_only": 6188,
+    "same_medium_different_value": 413,
+    "unresolved_ligand": 15655
+  },
+  "review_abs_delta_over_0_5": 146,
+  "same_medium_median_abs_delta": "0.02",
+  "sc_rows": 62137
+}

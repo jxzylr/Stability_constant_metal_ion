@@ -1,0 +1,28 @@
+{
+  "K1": 16771,
+  "bibliography_rows": 43164,
+  "ligand_ids": 2955,
+  "reaction_types": {
+    "cumulative": 6873,
+    "cumulative_polynuclear": 669,
+    "cumulative_protonated_ligand": 447,
+    "explicit_ligand_addition": 2565,
+    "proton_coupled_formation": 1091,
+    "stepwise": 16820
+  },
+  "selected_elements": 70,
+  "selected_species": 115,
+  "selection": {
+    "ionic_strength_above_1": 3239,
+    "missing_ligand_or_definition": 12,
+    "nonmetal_or_proton": 15006,
+    "other_or_unresolved_reaction": 11302,
+    "qualified_value": 2509,
+    "selected": 28465,
+    "separate_metalloid": 7
+  },
+  "sha256": "0a7c3cfe00e99b338b77076ed26c40882f7ac687bd33f1c2b7a16a3173486ec9",
+  "source": "NIST SRD 46 v8.0",
+  "source_K": 60540,
+  "url": "https://raw.githubusercontent.com/n-hatada/stability-constant-explorer/5188495b1eae8331291e33dd5ec2c2010f8c1b59/NIST_SRD_46_ported.db"
+}

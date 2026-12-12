@@ -1,0 +1,20 @@
+﻿source,record_id,category,element,metal_ion,metal_id,ligand_id,ligand_name,chemical_formula,parent,logk,constant_label,constant_type,ligand_state,quotient,definition_id,temperature_C,ionic_strength,ionic_strength_unit,solvent,electrolyte,footnote_id,footnote,source_error,source_value,status
+NIST SRD 46 v8.0,93877,metal,Ti,Ti3+,187,5760,Aminoacetic acid (Glycine),C2H5N1O2,HL,9.30,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,9.30,selected
+NIST SRD 46 v8.0,93878,metal,Ti,Ti3+,187,5760,Aminoacetic acid (Glycine),C2H5N1O2,HL,1.76,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,1.0,source_unspecified,H2O,,,,0,1.76,selected
+NIST SRD 46 v8.0,108655,metal,Ti,TiO(2+),189,6277,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,H4L,17.5,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,17.5,selected
+NIST SRD 46 v8.0,108656,metal,Ti,TiO(2+),189,6277,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,H4L,17.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,17.3,selected
+NIST SRD 46 v8.0,152333,metal,Ti,Ti3+,187,8873,Propanedioic acid (Malonic acid),C3H4O4,H2L,6.83,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,KCl,12,KCl used as background electrolyte.,0,6.83,selected
+NIST SRD 46 v8.0,152334,metal,Ti,Ti3+,187,8873,Propanedioic acid (Malonic acid),C3H4O4,H2L,11.82,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,KCl,12,KCl used as background electrolyte.,0,11.82,selected
+NIST SRD 46 v8.0,152335,metal,Ti,Ti3+,187,8873,Propanedioic acid (Malonic acid),C3H4O4,H2L,14.66,B3,cumulative,L,[ML3]/[M][L]^3,872,25,1.0,source_unspecified,H2O,KCl,12,KCl used as background electrolyte.,0,14.66,selected
+NIST SRD 46 v8.0,168638,metal,Ti,Ti3+,187,9893,"N,3-Diphenylpropenohydroxamic acid (N-Cinnamoyl-N-phenylhydroxylamine)",C15H13N1O2,HL,13.3,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,13.3,selected
+NIST SRD 46 v8.0,168639,metal,Ti,Ti3+,187,9893,"N,3-Diphenylpropenohydroxamic acid (N-Cinnamoyl-N-phenylhydroxylamine)",C15H13N1O2,HL,26.4,B2,cumulative,L,[ML2]/[M][L]^2,840,20,1.0,source_unspecified,H2O,,,,0,26.4,selected
+NIST SRD 46 v8.0,168640,metal,Ti,Ti3+,187,9893,"N,3-Diphenylpropenohydroxamic acid (N-Cinnamoyl-N-phenylhydroxylamine)",C15H13N1O2,HL,39.3,B3,cumulative,L,[ML3]/[M][L]^3,872,20,1.0,source_unspecified,H2O,,,,0,39.3,selected
+NIST SRD 46 v8.0,168641,metal,Ti,Ti3+,187,9893,"N,3-Diphenylpropenohydroxamic acid (N-Cinnamoyl-N-phenylhydroxylamine)",C15H13N1O2,HL,52.0,B4,cumulative,L,[ML4]/[M][L]^4,894,20,1.0,source_unspecified,H2O,,,,0,52.0,selected
+NIST SRD 46 v8.0,170747,metal,Ti,Ti3+,187,10076,Hydroxide ion,H1O1/-,L/-,11.8,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,+1,11.8,selected
+NIST SRD 46 v8.0,170748,metal,Ti,Ti3+,187,10076,Hydroxide ion,H1O1/-,L/-,11.4,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,+/-2,11.4,selected
+NIST SRD 46 v8.0,170750,metal,Ti,Ti3+,187,10076,Hydroxide ion,H1O1/-,L/-,12.7,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,12.7,selected
+NIST SRD 46 v8.0,170753,metal,Ti,Ti3+,187,10076,Hydroxide ion,H1O1/-,L/-,24.6,B(M2L2),cumulative_polynuclear,L,[M2L2]/[M]^2[L]^2,519,25,1.0,source_unspecified,H2O,,,,0,24.6,selected
+NIST SRD 46 v8.0,175370,metal,Ti,Ti4+,188,10143,Hydrogen peroxide,H2O2,H2L,3.86,K(M+H2L),explicit_ligand_addition,H2L,[MH2L]/[M][H2L],732,25,1.0,source_unspecified,H2O,,,,+/-0,3.86,selected
+NIST SRD 46 v8.0,175375,metal,Ti,Ti4+,188,10143,Hydrogen peroxide,H2O2,H2L,6.3,B(M(H2L)2),cumulative_protonated_ligand,H2L,[M(H2L)2]/[M][H2L]^2,156,25,1.0,source_unspecified,H2O,,,,0,6.3,selected
+NIST SRD 46 v8.0,176073,metal,Ti,TiO(2+),189,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,2.5,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,2.5,selected
+NIST SRD 46 v8.0,177382,metal,Ti,Ti3+,187,10163,Chloride ion,Cl1/-,L/-,0.34,K1,stepwise,L,[ML]/[M][L],812,40,0.5,source_unspecified,H2O,,,,0,0.34,selected

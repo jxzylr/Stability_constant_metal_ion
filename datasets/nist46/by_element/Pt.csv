@@ -1,0 +1,26 @@
+﻿source,record_id,category,element,metal_ion,metal_id,ligand_id,ligand_name,chemical_formula,parent,logk,constant_label,constant_type,ligand_state,quotient,definition_id,temperature_C,ionic_strength,ionic_strength_unit,solvent,electrolyte,footnote_id,footnote,source_error,source_value,status
+NIST SRD 46 v8.0,119982,metal,Pt,Pt2+,146,6797,Methylamine,C1H5N1,L,40.1,B4,cumulative,L,[ML4]/[M][L]^4,894,18,1.0,source_unspecified,H2O,,,,0,40.1,selected
+NIST SRD 46 v8.0,120032,metal,Pt,Pt2+,146,6798,Ethylamine,C2H7N1,L,37.0,B4,cumulative,L,[ML4]/[M][L]^4,894,18,1.0,source_unspecified,H2O,,,,0,37.0,selected
+NIST SRD 46 v8.0,122507,metal,Pt,Pt2+,146,7029,Ethylenediamine,C2H8N2,L,36.5,B2,cumulative,L,[ML2]/[M][L]^2,840,18,1.0,source_unspecified,H2O,,,,0,36.5,selected
+NIST SRD 46 v8.0,141828,metal,Pt,Pt2+,146,8332,Aminomethylphosphonic acid (Gly-P),C1H6N1O3P1,H2L,21.62,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,21.62,selected
+NIST SRD 46 v8.0,142189,metal,Pt,Pt2+,146,8363,Aminomethanoylaminomethylphosphonic acid (Gly-Gly-P),C3H9N2O4P1,H2L,20.40,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,20.40,selected
+NIST SRD 46 v8.0,156841,metal,Pt,Pt2+,146,9023,Oxybis(ethylenethioacetic acid),C8H14O5S2,H2L,3.80,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,3.80,selected
+NIST SRD 46 v8.0,157917,metal,Pt,Pt2+,146,9067,DL-(Carboxymethylthio)butanedioic acid,C6H8O6S1,H3L,4.6,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,4.6,selected
+NIST SRD 46 v8.0,168388,metal,Pt,Pt2+,146,9868,3-(Diphenylphosphino)benzenesulfonic acid (3-Sulfotriphenylphosphine),C18H15O3P1S1,HL,41.5,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.1,source_unspecified,H2O,,,,0,41.5,selected
+NIST SRD 46 v8.0,169494,metal,Pt,Pt2+,146,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,38.6,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,38.6,selected
+NIST SRD 46 v8.0,169773,metal,Pt,Pt2+,146,10022,Selenocarbamide (Selenourea),C1H4N2Se1,L,39.4,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.1,source_unspecified,H2O,,,,0,39.4,selected
+NIST SRD 46 v8.0,171979,metal,Pt,Pt2+,146,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,41.0,B4,cumulative,L,[ML4]/[M][L]^4,894,18,1.0,source_unspecified,H2O,,,,0,41.0,selected
+NIST SRD 46 v8.0,172380,metal,Pt,Pt2+,146,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,33.6,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,33.6,selected
+NIST SRD 46 v8.0,173806,metal,Pt,Pt2+,146,10108,Hydrogen nitrite (Nitrous acid),H1N1O2,HL,24.1,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,24.1,selected
+NIST SRD 46 v8.0,175588,metal,Pt,Pt2+,146,10147,Hydrogen sulfite (Sulfurous acid),H2O3S1,H2L,37.9,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.7,source_unspecified,H2O,,,,0,37.9,selected
+NIST SRD 46 v8.0,176284,metal,Pt,Pt2+,146,10149,Hydrogen thiosulfate (Thiosulfuric acid),H2O3S2,H2L,43.7,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,43.7,selected
+NIST SRD 46 v8.0,177521,metal,Pt,Pt2+,146,10163,Chloride ion,Cl1/-,L/-,5.0,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,5.0,selected
+NIST SRD 46 v8.0,177522,metal,Pt,Pt2+,146,10163,Chloride ion,Cl1/-,L/-,9.0,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,9.0,selected
+NIST SRD 46 v8.0,177523,metal,Pt,Pt2+,146,10163,Chloride ion,Cl1/-,L/-,11.9,B3,cumulative,L,[ML3]/[M][L]^3,872,25,1.0,source_unspecified,H2O,,,,0,11.9,selected
+NIST SRD 46 v8.0,177524,metal,Pt,Pt2+,146,10163,Chloride ion,Cl1/-,L/-,14.0,B4,cumulative,L,[ML4]/[M][L]^4,894,25,1.0,source_unspecified,H2O,,,,0,14.0,selected
+NIST SRD 46 v8.0,178090,metal,Pt,Pt2+,146,10168,Bromide ion,Br1/-,L/-,5.28,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,5.28,selected
+NIST SRD 46 v8.0,178091,metal,Pt,Pt2+,146,10168,Bromide ion,Br1/-,L/-,9.7,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,9.7,selected
+NIST SRD 46 v8.0,178092,metal,Pt,Pt2+,146,10168,Bromide ion,Br1/-,L/-,13.3,B3,cumulative,L,[ML3]/[M][L]^3,872,25,1.0,source_unspecified,H2O,,,,0,13.3,selected
+NIST SRD 46 v8.0,178093,metal,Pt,Pt2+,146,10168,Bromide ion,Br1/-,L/-,16.1,B4,cumulative,L,[ML4]/[M][L]^4,894,25,1.0,source_unspecified,H2O,,,,0,16.1,selected
+NIST SRD 46 v8.0,178482,metal,Pt,Pt2+,146,10171,Iodide ion,I1/-,L/-,4.98,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,4.98,selected
+NIST SRD 46 v8.0,178485,metal,Pt,Pt2+,146,10171,Iodide ion,I1/-,L/-,29.6,B4,cumulative,L,[ML4]/[M][L]^4,894,18,1.0,source_unspecified,H2O,,,,0,29.6,selected

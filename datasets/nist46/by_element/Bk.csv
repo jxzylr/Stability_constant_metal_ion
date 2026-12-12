@@ -1,0 +1,14 @@
+﻿source,record_id,category,element,metal_ion,metal_id,ligand_id,ligand_name,chemical_formula,parent,logk,constant_label,constant_type,ligand_state,quotient,definition_id,temperature_C,ionic_strength,ionic_strength_unit,solvent,electrolyte,footnote_id,footnote,source_error,source_value,status
+NIST SRD 46 v8.0,108517,metal,Bk,Bk3+,22,6277,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,H4L,17.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,17.9,selected
+NIST SRD 46 v8.0,108518,metal,Bk,Bk3+,22,6277,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,H4L,18.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,49,NH4^+ salt used as background electrolyte.,0,18.9,selected
+NIST SRD 46 v8.0,109752,metal,Bk,Bk3+,22,6301,"trans-1,2-Cyclohexylenedinitrilotetraacetic acid (CDTA)",C14H22N2O8,H4L,20.1,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,64,K^+ salt and adjusted to protonation constant.,+/-3,20.1,selected
+NIST SRD 46 v8.0,110505,metal,Bk,Bk3+,22,6311,Trimethylenedinitrilotetraacetic acid (TMDTA),C11H18N2O8,H4L,14.36,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,14.36,selected
+NIST SRD 46 v8.0,112651,metal,Bk,Bk3+,22,6356,Diethylenetrinitrilopentaacetic acid (DTPA),C14H23N3O10,H5L,22.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,49,NH4^+ salt used as background electrolyte.,0,22.8,selected
+NIST SRD 46 v8.0,151700,metal,Bk,Bk3+,22,8872,Ethanedioic acid (Oxalic acid),C2H2O4,H2L,5.45,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,5.45,selected
+NIST SRD 46 v8.0,151701,metal,Bk,Bk3+,22,8872,Ethanedioic acid (Oxalic acid),C2H2O4,H2L,9.14,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,9.14,selected
+NIST SRD 46 v8.0,157592,metal,Bk,Bk3+,22,9058,"2-Hydroxypropane-1,2,3-tricarboxylic acid (Citric acid)",C6H8O7,H3L,7.89,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,7.89,selected
+NIST SRD 46 v8.0,172166,metal,Bk,Bk3+,22,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,0.49,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,0.49,selected
+NIST SRD 46 v8.0,175928,metal,Bk,Bk3+,22,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,3.71,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,3.71,selected
+NIST SRD 46 v8.0,175929,metal,Bk,Bk3+,22,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,5.6,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,5.6,selected
+NIST SRD 46 v8.0,176841,metal,Bk,Bk3+,22,10162,Hydrogen fluoride (Hydrofluoric acid),H1F1,HL,2.89,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,2.89,selected
+NIST SRD 46 v8.0,177308,metal,Bk,Bk3+,22,10163,Chloride ion,Cl1/-,L/-,-0.02,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,-0.02,selected

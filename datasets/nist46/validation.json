@@ -1,0 +1,12 @@
+{
+  "Cu_Ni_Zn_candidates_checked": 583,
+  "EDTA_K1_checks": 3,
+  "K_rows_checked": 60540,
+  "comparison_pairs_checked": 11126,
+  "element_tables_checked": 70,
+  "merged_values": 88264,
+  "selected_checked": 28465,
+  "sqlite_integrity": "ok",
+  "status": "PASS",
+  "unique_source_ids_in_merge": 90602
+}

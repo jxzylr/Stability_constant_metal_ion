@@ -1,0 +1,585 @@
+﻿source,record_id,category,element,metal_ion,metal_id,ligand_id,ligand_name,chemical_formula,parent,logk,constant_label,constant_type,ligand_state,quotient,definition_id,temperature_C,ionic_strength,ionic_strength_unit,solvent,electrolyte,footnote_id,footnote,source_error,source_value,status
+NIST SRD 46 v8.0,93914,metal,Hg,MeHg(1+),93,5760,Aminoacetic acid (Glycine),C2H5N1O2,HL,7.88,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.88,selected
+NIST SRD 46 v8.0,93915,metal,Hg,MeHg(1+),93,5760,Aminoacetic acid (Glycine),C2H5N1O2,HL,7.52,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,7.52,selected
+NIST SRD 46 v8.0,93916,metal,Hg,MeHg(1+),93,5760,Aminoacetic acid (Glycine),C2H5N1O2,HL,9.5,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,9.5,selected
+NIST SRD 46 v8.0,93993,metal,Hg,Hg2+,71,5760,Aminoacetic acid (Glycine),C2H5N1O2,HL,10.3,K1,stepwise,L,[ML]/[M][L],812,20,0.5,source_unspecified,H2O,,,,0,10.3,selected
+NIST SRD 46 v8.0,93994,metal,Hg,Hg2+,71,5760,Aminoacetic acid (Glycine),C2H5N1O2,HL,19.2,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.5,source_unspecified,H2O,,,,0,19.2,selected
+NIST SRD 46 v8.0,94243,metal,Hg,Hg2+,71,7655,"13,16,21,24-Tetramethyl-4,7-dioxa-1,10,13,16,21,24-hexaazabicyclo[8.8.8]hexacosane",C22H48N6O2,L,26.1,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,26.1,selected
+NIST SRD 46 v8.0,94300,metal,Hg,MeHg(1+),93,5761,L-2-Aminopropanoic acid (Alanine),C3H7N1O2,HL,7.52,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,7.52,selected
+NIST SRD 46 v8.0,94607,metal,Hg,MeHg(1+),93,5765,L-2-Amino-3-methylbutanoic acid (Valine),C5H11N1O2,HL,7.27,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,7.27,selected
+NIST SRD 46 v8.0,95303,metal,Hg,MeHg(1+),93,5788,3-Aminopropanoic acid (beta-Alanine),C3H7N1O2,HL,7.25,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.25,selected
+NIST SRD 46 v8.0,95314,metal,Hg,Hg2+,71,5788,3-Aminopropanoic acid (beta-Alanine),C3H7N1O2,HL,11.31,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,11.31,selected
+NIST SRD 46 v8.0,95375,metal,Hg,Hg2+,71,5790,cis-2-Aminocyclopentane-1-carboxylic acid,C6H11N1O2,HL,11.17,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,11.17,selected
+NIST SRD 46 v8.0,95384,metal,Hg,Hg2+,71,5792,cis-2-Aminocyclohexane-1-carboxylic acid,C7H13N1O2,HL,11.46,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,11.46,selected
+NIST SRD 46 v8.0,95390,metal,Hg,Hg2+,71,5793,trans-2-Aminocyclohexane-1-carboxylic acid,C7H13N1O2,HL,11.29,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,11.29,selected
+NIST SRD 46 v8.0,95396,metal,Hg,Hg2+,71,5794,cis-2-Amino-4-cyclohexene-1-carboxylic acid,C7H11N1O2,HL,15.90,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,15.90,selected
+NIST SRD 46 v8.0,95401,metal,Hg,Hg2+,71,5795,trans-2-Amino-4-cyclohexene-1-carboxylic acid,C7H11N1O2,HL,25.18,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,25.18,selected
+NIST SRD 46 v8.0,95457,metal,Hg,MeHg(1+),93,5797,4-Aminobutanoic acid,C4H9N1O2,HL,7.54,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.54,selected
+NIST SRD 46 v8.0,95481,metal,Hg,MeHg(1+),93,5798,5-Aminopentanoic acid,C5H11N1O2,HL,7.75,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.75,selected
+NIST SRD 46 v8.0,95510,metal,Hg,MeHg(1+),93,5799,6-Aminohexanoic acid,C6H13N1O2,HL,7.83,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.83,selected
+NIST SRD 46 v8.0,96605,metal,Hg,MeHg(1+),93,5828,L-2-Amino-3-hydroxypropanoic acid (Serine),C3H7N1O3,HL,6.93,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.93,selected
+NIST SRD 46 v8.0,97106,metal,Hg,MeHg(1+),93,5843,L-2-Aminobutanedioic acid 4-amide (Asparagine),C4H8N2O3,HL,6.32,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,6.32,selected
+NIST SRD 46 v8.0,97434,metal,Hg,MeHg(1+),93,5856,L-2-Amino-3-mercaptopropanoic acid (Cysteine),C3H7N1O2S1,H2L,16.46,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,16.46,selected
+NIST SRD 46 v8.0,97435,metal,Hg,MeHg(1+),93,5856,L-2-Amino-3-mercaptopropanoic acid (Cysteine),C3H7N1O2S1,H2L,15.7,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,15.7,selected
+NIST SRD 46 v8.0,97436,metal,Hg,MeHg(1+),93,5856,L-2-Amino-3-mercaptopropanoic acid (Cysteine),C3H7N1O2S1,H2L,15.11,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,0,15.11,selected
+NIST SRD 46 v8.0,97437,metal,Hg,MeHg(1+),93,5856,L-2-Amino-3-mercaptopropanoic acid (Cysteine),C3H7N1O2S1,H2L,14.81,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,1.0,source_unspecified,H2O,,,,0,14.81,selected
+NIST SRD 46 v8.0,97477,metal,Hg,Hg2+,71,5856,L-2-Amino-3-mercaptopropanoic acid (Cysteine),C3H7N1O2S1,H2L,14.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,14.4,selected
+NIST SRD 46 v8.0,97584,metal,Hg,MeHg(1+),93,5857,D-2-Amino-3-mercapto-3-methylbutanoic acid (Penicillamine),C5H11N1O2S1,H2L,16.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-2,16.8,selected
+NIST SRD 46 v8.0,97585,metal,Hg,MeHg(1+),93,5857,D-2-Amino-3-mercapto-3-methylbutanoic acid (Penicillamine),C5H11N1O2S1,H2L,14.77,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,+/-2,14.77,selected
+NIST SRD 46 v8.0,97619,metal,Hg,Hg2+,71,5857,D-2-Amino-3-mercapto-3-methylbutanoic acid (Penicillamine),C5H11N1O2S1,H2L,18.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.8,selected
+NIST SRD 46 v8.0,97620,metal,Hg,Hg2+,71,5857,D-2-Amino-3-mercapto-3-methylbutanoic acid (Penicillamine),C5H11N1O2S1,H2L,24.9,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,24.9,selected
+NIST SRD 46 v8.0,97694,metal,Hg,Hg2+,71,5860,DL-2-Amino-3-(2-mercaptoimidazo-4-yl)propanoic acid (Thiohistidine),C6H9N3O2S1,H2L,12.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,12.4,selected
+NIST SRD 46 v8.0,97731,metal,Hg,Hg2+,71,5861,L-2-Amino-3-(methylthio)propanoic acid (S-Methylcysteine),C4H9N1O2S1,HL,7.20,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,7.20,selected
+NIST SRD 46 v8.0,97732,metal,Hg,Hg2+,71,5861,L-2-Amino-3-(methylthio)propanoic acid (S-Methylcysteine),C4H9N1O2S1,HL,13.01,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,13.01,selected
+NIST SRD 46 v8.0,97850,metal,Hg,MeHg(1+),93,5863,L-2-Amino-4-(methylthio)butanoic acid (Methionine),C5H11N1O2S1,HL,7.40,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,7.40,selected
+NIST SRD 46 v8.0,97851,metal,Hg,MeHg(1+),93,5863,L-2-Amino-4-(methylthio)butanoic acid (Methionine),C5H11N1O2S1,HL,7.2,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,7.2,selected
+NIST SRD 46 v8.0,97852,metal,Hg,MeHg(1+),93,5863,L-2-Amino-4-(methylthio)butanoic acid (Methionine),C5H11N1O2S1,HL,1.94,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,0,1.94,selected
+NIST SRD 46 v8.0,97859,metal,Hg,Hg2+,71,5863,L-2-Amino-4-(methylthio)butanoic acid (Methionine),C5H11N1O2S1,HL,6.52,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,6.52,selected
+NIST SRD 46 v8.0,97924,metal,Hg,Hg2+,71,5864,L-2-Amino-4-(ethylthio)butanoic acid (Ethionine),C6H13N1O2S1,HL,7.25,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,7.25,selected
+NIST SRD 46 v8.0,98190,metal,Hg,Hg2+,71,5883,"L-2,3-Diaminopropanoic acid",C3H8N2O2,HL,8.37,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.37,selected
+NIST SRD 46 v8.0,98192,metal,Hg,Hg2+,71,5883,"L-2,3-Diaminopropanoic acid",C3H8N2O2,HL,4.78,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,0,4.78,selected
+NIST SRD 46 v8.0,98354,metal,Hg,Hg2+,71,5886,"L-2,5-Diaminopentanoic acid (Ornithine)",C5H12N2O2,HL,4.52,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,1.0,source_unspecified,H2O,,,,0,4.52,selected
+NIST SRD 46 v8.0,98355,metal,Hg,Hg2+,71,5886,"L-2,5-Diaminopentanoic acid (Ornithine)",C5H12N2O2,HL,7.81,B(M(HL)2),cumulative_protonated_ligand,HL,[M(HL)2]/[M][HL]^2,194,25,1.0,source_unspecified,H2O,,,,0,7.81,selected
+NIST SRD 46 v8.0,98684,metal,Hg,Hg2+,71,5893,"L-Methylenedithio-3,3'-bis(2-aminopropanoic acid) (Dienkolic acid)",C7H14N2O4S2,H2L,19.0,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,19.0,selected
+NIST SRD 46 v8.0,98689,metal,Hg,Hg2+,71,5894,"L-Ethylenedithio-3,3'-bis(2-aminopropanoic acid)",C8H16N2O4S2,H2L,19.8,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,19.8,selected
+NIST SRD 46 v8.0,98694,metal,Hg,Hg2+,71,5895,"L-Trimethylenedithio-3,3'-bis(2-aminopropanoic acid)",C9H18N2O4S2,H2L,20.1,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,20.1,selected
+NIST SRD 46 v8.0,98699,metal,Hg,Hg2+,71,5896,"L-Tetramethylenedithio-3,3'-bis(2-aminopropanoic acid)",C10H20N2O4S2,H2L,20.2,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,20.2,selected
+NIST SRD 46 v8.0,99977,metal,Hg,MeHg(1+),93,5947,DL-[1-Carboxy-2-(2-mercapto-4-imidazolyl)ethyl](trimethyl)ammonium (chloride) (Ergothioneine),C9H16N3O2S1/+,H2L/+,13.7,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,13.7,selected
+NIST SRD 46 v8.0,100667,metal,Hg,Hg2+,71,5983,Ethylenediiminodipropanedioic acid (EDDM),C8H12N2O8,H4L,18.6,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.6,selected
+NIST SRD 46 v8.0,100668,metal,Hg,Hg2+,71,5983,Ethylenediiminodipropanedioic acid (EDDM),C8H12N2O8,H4L,14.1,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,0,14.1,selected
+NIST SRD 46 v8.0,100783,metal,Hg,Hg2+,71,5984,Ethylenediiminodibutanedioic acid (EDDS),C10H16N2O8,H4L,12.5,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,0,12.5,selected
+NIST SRD 46 v8.0,100851,metal,Hg,Hg2+,71,5985,Ethylenediiminodi-2-pentanedioic acid (EDDG),C12H20N2O8,H4L,16.64,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,16.64,selected
+NIST SRD 46 v8.0,100852,metal,Hg,Hg2+,71,5985,Ethylenediiminodi-2-pentanedioic acid (EDDG),C12H20N2O8,H4L,12.00,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,0,12.00,selected
+NIST SRD 46 v8.0,100853,metal,Hg,Hg2+,71,5985,Ethylenediiminodi-2-pentanedioic acid (EDDG),C12H20N2O8,H4L,8.2,K(M+H2L),explicit_ligand_addition,H2L,[MH2L]/[M][H2L],732,25,0.1,source_unspecified,H2O,,,,0,8.2,selected
+NIST SRD 46 v8.0,100886,metal,Hg,Hg2+,71,5986,"meso-(1,2-Dimethylethylene)diiminodipropanedioic acid",C10H16N2O8,H4L,18.60,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.60,selected
+NIST SRD 46 v8.0,100908,metal,Hg,Hg2+,71,5987,"meso-(1,2-Dimethylethylene)diiminodibutanedioic acid",C12H20N2O8,H4L,17.10,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,17.10,selected
+NIST SRD 46 v8.0,100941,metal,Hg,Hg2+,71,5988,"trans-1,2-Cyclohexylenediiminodipropanedioic acid",C12H18N2O8,H4L,19.62,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.62,selected
+NIST SRD 46 v8.0,100964,metal,Hg,Hg2+,71,5989,"trans-1,2-Cyclohexylenediiminodibutanedioic acid",C14H22N2O8,H4L,18.37,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.37,selected
+NIST SRD 46 v8.0,100987,metal,Hg,Hg2+,71,5990,DL-Trimethylenediiminodibutanedioic acid,C11H18N2O8,H4L,17.09,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,17.09,selected
+NIST SRD 46 v8.0,101045,metal,Hg,Hg2+,71,5993,"DL-2,3-Diaminopropanoic-N,N'-dipropanedioic acid",C9H12N2O10,H4L,17.64,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,17.64,selected
+NIST SRD 46 v8.0,101231,metal,Hg,Hg2+,71,6001,"2-Hydroxy-1,3-propylenediiminodipropanedioic acid",C9H14N2O9,H4L,19.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.3,selected
+NIST SRD 46 v8.0,101269,metal,Hg,Hg2+,71,6002,"2-Hydroxy-1,3-propylenediiminodibutanedioic acid (rac- or meso-isomer not stated)",C11H18N2O9,H4L,17.73,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,17.73,selected
+NIST SRD 46 v8.0,101310,metal,Hg,Hg2+,71,6005,Oxybis(ethyleneiminopropanedioic acid),C10H16N2O9,H4L,19.90,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.90,selected
+NIST SRD 46 v8.0,103512,metal,Hg,Hg2+,71,6102,"1,4,7,10-Tetraazacyclododecane-N,N',N'',N'''-tetraacetic acid (DOTA)",C16H28N4O8,H4L,26.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,26.4,selected
+NIST SRD 46 v8.0,103718,metal,Hg,Hg2+,71,6109,"1,4,8,11-Tetraazacyclotetradecane-N,N',N'',N'''-tetraacetic acid (TETA)",C18H32N4O8,H4L,25.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,25.7,selected
+NIST SRD 46 v8.0,103874,metal,Hg,Hg2+,71,6115,"1,4,7,10,13-Pentaazacyclopentadecane-N,N',N'',N''',N''''-pentaacetic acid (PEPA)",C20H35N5O10,H5L,27.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,27.8,selected
+NIST SRD 46 v8.0,103934,metal,Hg,Hg2+,71,6116,"1,4,7,10,13,16-Hexaazacyclooctadecane-N,N',N'',N''',N'''',N'''''-hexaacetic acid (HEHA)",C24H42N6O12,H6L,25.27,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,25.27,selected
+NIST SRD 46 v8.0,103937,metal,Hg,Hg2+,71,6116,"1,4,7,10,13,16-Hexaazacyclooctadecane-N,N',N'',N''',N'''',N'''''-hexaacetic acid (HEHA)",C24H42N6O12,H6L,21.26,K(M+H2L),explicit_ligand_addition,H2L,[MH2L]/[M][H2L],732,25,0.1,source_unspecified,H2O,,,,0,21.26,selected
+NIST SRD 46 v8.0,104103,metal,Hg,MeHg(1+),93,6126,"(Carboxymethyl)trimethylammonium (nitrate) (N,N,N,-Trimethylglycine) (Betaine)",C5H12N1O2/+,HL/+,1.71,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,1.71,selected
+NIST SRD 46 v8.0,104576,metal,Hg,Hg2+,71,6135,L-2-(Carboxymethyl)iminodiacetic acid,C6H9N1O6,H3L,13.12,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,13.12,selected
+NIST SRD 46 v8.0,104608,metal,Hg,Hg2+,71,6137,DL-2-Carboxy-2'-ethyliminodiacetic acid,C7H11N1O6,H3L,13.03,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,13.03,selected
+NIST SRD 46 v8.0,105657,metal,Hg,Hg2+,71,6165,Nitrilotriacetic acid (NTA),C6H9N1O6,H3L,14.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,KNO3,20,KNO3 used as background electrolyte.,+2,14.3,selected
+NIST SRD 46 v8.0,105658,metal,Hg,Hg2+,71,6165,Nitrilotriacetic acid (NTA),C6H9N1O6,H3L,13.5,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,13.5,selected
+NIST SRD 46 v8.0,106207,metal,Hg,Hg2+,71,6191,DL-2-(2-Carboxyethyl)nitrilotriacetic acid,C9H13N1O8,H4L,14.33,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,14.33,selected
+NIST SRD 46 v8.0,108158,metal,Hg,Hg2+,71,6275,N-(2-Hydroxyethyl)ethylenedinitrilotriacetic acid (HEDTA),C10H18N2O7,H3L,20.1,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,+/-0,20.1,selected
+NIST SRD 46 v8.0,108159,metal,Hg,Hg2+,71,6275,N-(2-Hydroxyethyl)ethylenedinitrilotriacetic acid (HEDTA),C10H18N2O7,H3L,19.4,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,19.4,selected
+NIST SRD 46 v8.0,108748,metal,Hg,Hg2+,71,6277,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,H4L,21.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-1,21.5,selected
+NIST SRD 46 v8.0,108749,metal,Hg,Hg2+,71,6277,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,H4L,20.8,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,20.8,selected
+NIST SRD 46 v8.0,108750,metal,Hg,Hg2+,71,6277,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,H4L,20.6,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,20.6,selected
+NIST SRD 46 v8.0,108916,metal,Hg,Hg2+,71,6278,DL-(Methylethylene)dinitrilotetraacetic acid (PDTA),C11H18N2O8,H4L,22.8,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,+/-3,22.8,selected
+NIST SRD 46 v8.0,109099,metal,Hg,Hg2+,71,6284,DL-(Hexylethylene)dinitrilotetraacetic acid,C16H28N2O8,H4L,22.77,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,22.77,selected
+NIST SRD 46 v8.0,109135,metal,Hg,Hg2+,71,6286,"(1,1-Dimethylethylene)dinitrilotetraacetic acid",C12H20N2O8,H4L,22.51,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,22.51,selected
+NIST SRD 46 v8.0,109200,metal,Hg,Hg2+,71,6287,"rac-(1,2-Dimethylethylene)dinitrilotetraacetic acid",C12H20N2O8,H4L,24.1,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,24.1,selected
+NIST SRD 46 v8.0,109261,metal,Hg,Hg2+,71,6288,"meso-(1,2-Dimethylethylene)dinitrilotetraacetic acid",C12H20N2O8,H4L,22.1,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,22.1,selected
+NIST SRD 46 v8.0,109307,metal,Hg,Hg2+,71,6289,DL-(Phenylethylene)dinitrilotetraacetic acid,C16H20N2O8,H4L,22.1,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,22.1,selected
+NIST SRD 46 v8.0,109332,metal,Hg,Hg2+,71,6290,"rac-(1,2-Diphenylethylene)dinitrilotetraacetic acid",C22H24N2O8,H4L,23.0,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,23.0,selected
+NIST SRD 46 v8.0,109345,metal,Hg,Hg2+,71,6291,"meso-(1,2-Diphenylethylene)dinitrilotetraacetic acid",C22H24N2O8,H4L,17.50,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,17.50,selected
+NIST SRD 46 v8.0,109379,metal,Hg,Hg2+,71,6292,"DL-Ethylenedinitrilo-N,N'-di(2-propanoic)-N,N'-diacetic acid",C12H20N2O8,H4L,21.33,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,21.33,selected
+NIST SRD 46 v8.0,109408,metal,Hg,Hg2+,71,6293,"DL-Ethylenedinitrilo-N,N'-di(2-butanoic)-N,N'-diacetic acid",C14H24N2O8,H4L,20.53,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,20.53,selected
+NIST SRD 46 v8.0,109437,metal,Hg,Hg2+,71,6294,"DL-Ethylenedinitrilo-N,N'-di(2-pentanoic)-N,N'-diacetic acid",C16H28N2O8,H4L,20.54,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,20.54,selected
+NIST SRD 46 v8.0,109465,metal,Hg,Hg2+,71,6295,"DL-Ethylenedinitrilo-N,N'-bis(3-methyl-2-butanoic)-N,N'-diacetic acid",C16H28N2O8,H4L,18.03,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,18.03,selected
+NIST SRD 46 v8.0,109481,metal,Hg,Hg2+,71,6296,Ethylenedinitrilotetra-2-propanoic acid,C14H24N2O8,H4L,8.72,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,17,Not corrected for chloride ion.,0,8.72,selected
+NIST SRD 46 v8.0,109562,metal,Hg,Hg2+,71,6298,"trans-1,2-Cyclopentylenedinitrilotetraacetic acid",C13H20N2O8,H4L,23.2,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,+7,23.2,selected
+NIST SRD 46 v8.0,109824,metal,Hg,Hg2+,71,6301,"trans-1,2-Cyclohexylenedinitrilotetraacetic acid (CDTA)",C14H22N2O8,H4L,24.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,64,K^+ salt and adjusted to protonation constant.,+3,24.8,selected
+NIST SRD 46 v8.0,110564,metal,Hg,Hg2+,71,6311,Trimethylenedinitrilotetraacetic acid (TMDTA),C11H18N2O8,H4L,19.77,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,19.77,selected
+NIST SRD 46 v8.0,110565,metal,Hg,Hg2+,71,6311,Trimethylenedinitrilotetraacetic acid (TMDTA),C11H18N2O8,H4L,19.92,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,+10,19.92,selected
+NIST SRD 46 v8.0,110766,metal,Hg,Hg2+,71,6313,Tetramethylenedinitrilotetraacetic acid,C12H20N2O8,H4L,20.64,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,64,K^+ salt and adjusted to protonation constant.,0,20.64,selected
+NIST SRD 46 v8.0,110767,metal,Hg,Hg2+,71,6313,Tetramethylenedinitrilotetraacetic acid,C12H20N2O8,H4L,20.89,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,64,K^+ salt and adjusted to protonation constant.,+/-1,20.89,selected
+NIST SRD 46 v8.0,110999,metal,Hg,Hg2+,71,6315,Hexamethylenedinitrilotetraacetic acid,C14H24N2O8,H4L,21.21,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,64,K^+ salt and adjusted to protonation constant.,0,21.21,selected
+NIST SRD 46 v8.0,111000,metal,Hg,Hg2+,71,6315,Hexamethylenedinitrilotetraacetic acid,C14H24N2O8,H4L,21.48,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,64,K^+ salt and adjusted to protonation constant.,+/-2,21.48,selected
+NIST SRD 46 v8.0,111066,metal,Hg,Hg2+,71,6316,Octamethylenedinitrilotetraacetic acid,C16H28N2O8,H4L,21.58,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,21.58,selected
+NIST SRD 46 v8.0,111067,metal,Hg,Hg2+,71,6316,Octamethylenedinitrilotetraacetic acid,C16H28N2O8,H4L,21.83,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,21.83,selected
+NIST SRD 46 v8.0,111120,metal,Hg,Hg2+,71,6319,"rac-(1,3-Dimethyltrimethylene)dinitrilotetraacetic acid",C13H22N2O8,H4L,20.68,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,20.68,selected
+NIST SRD 46 v8.0,111211,metal,Hg,Hg2+,71,6322,DL-(Carboxyethylene)dinitrilotetraacetic acid,C11H16N2O10,H5L,20.33,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,20.33,selected
+NIST SRD 46 v8.0,111667,metal,Hg,Hg2+,71,6333,(2-Hydroxytrimethylene)dinitrilotetraacetic acid,C11H18N2O9,H4L,18.35,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,18.35,selected
+NIST SRD 46 v8.0,111669,metal,Hg,Hg2+,71,6333,(2-Hydroxytrimethylene)dinitrilotetraacetic acid,C11H18N2O9,H4L,26.4,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,26.4,selected
+NIST SRD 46 v8.0,111817,metal,Hg,Hg2+,71,6335,Oxybis(ethylenenitrilo)tetraacetic acid (EEDTA),C12H20N2O9,H4L,22.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,-2,22.8,selected
+NIST SRD 46 v8.0,111906,metal,Hg,Hg2+,71,6337,Oxybis(trimethylenenitrilo)tetraacetic acid,C14H24N2O9,H4L,21.67,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,21.67,selected
+NIST SRD 46 v8.0,112107,metal,Hg,Hg2+,71,6342,Ethylenebis(oxyethylenenitrilo)tetraacetic acid (EGTA),C14H24N2O10,H4L,22.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,+/-1,22.9,selected
+NIST SRD 46 v8.0,112310,metal,Hg,Hg2+,71,6348,Thiobis(ethylenenitrilo)tetraacetic acid (TEDTA),C12H20N2O8S1,H4L,23.6,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,23.6,selected
+NIST SRD 46 v8.0,112381,metal,Hg,Hg2+,71,6350,Ethylenebis(thioethylenenitrilo)tetraacetic acid,C14H24N2O8S2,H4L,23.93,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,23.93,selected
+NIST SRD 46 v8.0,112406,metal,Hg,Hg2+,71,6352,N-Methyliminobis(ethylenenitrilo)tetraacetic acid,C13H23N3O8,H4L,24.66,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,24.66,selected
+NIST SRD 46 v8.0,112468,metal,Hg,Hg2+,71,6355,Ethylenebis[(N-methylimino)ethylenenitrilo]tetraacetic acid,C16H30N4O8,H4L,27.68,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,27.68,selected
+NIST SRD 46 v8.0,112752,metal,Hg,Hg2+,71,6356,Diethylenetrinitrilopentaacetic acid (DTPA),C14H23N3O10,H5L,26.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,+/-2,26.4,selected
+NIST SRD 46 v8.0,113209,metal,Hg,Hg2+,71,6366,Triethylenetetranitrilohexaacetic acid (TTHA),C18H30N4O12,H6L,26.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,+/-1,26.9,selected
+NIST SRD 46 v8.0,113293,metal,Hg,Hg2+,71,6367,Tetraethylenepentanitriloheptaacetic acid (TPHA),C22H37N5O14,H7L,27.0,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,27.0,selected
+NIST SRD 46 v8.0,114734,metal,Hg,Hg2+,71,6422,beta-Alanyl-L-histidine (L-Carnosine),C9H14N4O3,HL,8.08,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.08,selected
+NIST SRD 46 v8.0,116656,metal,Hg,MeHg(1+),93,6592,L-5-Glutamyl-L-cysteinylglycine (Glutathione),C10H17N3O6S1,H3L,16.0,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,16.0,selected
+NIST SRD 46 v8.0,116657,metal,Hg,MeHg(1+),93,6592,L-5-Glutamyl-L-cysteinylglycine (Glutathione),C10H17N3O6S1,H3L,16.0,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,16.0,selected
+NIST SRD 46 v8.0,116684,metal,Hg,Hg2+,71,6592,L-5-Glutamyl-L-cysteinylglycine (Glutathione),C10H17N3O6S1,H3L,26.0,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,26.0,selected
+NIST SRD 46 v8.0,116685,metal,Hg,Hg2+,71,6592,L-5-Glutamyl-L-cysteinylglycine (Glutathione),C10H17N3O6S1,H3L,33.4,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,33.4,selected
+NIST SRD 46 v8.0,117835,metal,Hg,Hg2+,71,6731,N-Phenyliminodiacetic acid,C10H11N1O4,H2L,12.9,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,12.9,selected
+NIST SRD 46 v8.0,118130,metal,Hg,Hg2+,71,6750,Ethylenebis(oxybenzene-2-nitrilodiacetic acid),C22H24N2O10,H4L,18.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,18.75,selected
+NIST SRD 46 v8.0,118297,metal,Hg,Hg2+,71,6751,"1,2-Phenylenedinitrilotetraacetic acid",C14H16N2O8,H4L,17.38,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,17.38,selected
+NIST SRD 46 v8.0,118937,metal,Hg,Hg2+,71,6762,Pyridine-2-carboxylic acid (Picolinic acid),C6H5N1O2,HL,7.70,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,7.70,selected
+NIST SRD 46 v8.0,118938,metal,Hg,Hg2+,71,6762,Pyridine-2-carboxylic acid (Picolinic acid),C6H5N1O2,HL,8.16,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,8.16,selected
+NIST SRD 46 v8.0,118940,metal,Hg,Hg2+,71,6762,Pyridine-2-carboxylic acid (Picolinic acid),C6H5N1O2,HL,15.34,B2,cumulative,L,[ML2]/[M][L]^2,840,20,1.0,source_unspecified,H2O,,,,0,15.34,selected
+NIST SRD 46 v8.0,118997,metal,Hg,Hg2+,71,6763,6-Methylpyridine-2-carboxylic acid,C7H7N1O2,HL,16.2,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,16.2,selected
+NIST SRD 46 v8.0,119026,metal,Hg,MeHg(1+),93,6764,Quinoline-2-carboxylic acid (Quinaldic acid),C10H7N1O2,HL,5.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,5.75,selected
+NIST SRD 46 v8.0,119027,metal,Hg,PhHg(1+),136,6764,Quinoline-2-carboxylic acid (Quinaldic acid),C10H7N1O2,HL,6.35,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,6.35,selected
+NIST SRD 46 v8.0,119535,metal,Hg,Hg2+,71,6774,"Pyridine-2,6-dicarboxylic acid (Dipicolinic acid)",C7H5N1O4,H2L,20.28,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,20.28,selected
+NIST SRD 46 v8.0,119564,metal,Hg,MeHg(1+),93,6778,4-Hydroxyquinoline-2-carboxylic acid,C10H7N1O3,H2L,8.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.4,selected
+NIST SRD 46 v8.0,119565,metal,Hg,Hg2+,71,6778,4-Hydroxyquinoline-2-carboxylic acid,C10H7N1O3,H2L,22.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,22.8,selected
+NIST SRD 46 v8.0,119625,metal,Hg,Hg2+,71,6780,"4-Aminopyridine-2,6-dicarboxylic acid",C7H6N2O4,H2L,15.80,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,15.80,selected
+NIST SRD 46 v8.0,119626,metal,Hg,Hg2+,71,6780,"4-Aminopyridine-2,6-dicarboxylic acid",C7H6N2O4,H2L,24.49,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,24.49,selected
+NIST SRD 46 v8.0,119686,metal,Hg,Hg2+,71,6784,2-Pyridylacetic acid (Pyridine-2-acetic acid),C7H7N1O2,HL,6.68,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,6.68,selected
+NIST SRD 46 v8.0,119687,metal,Hg,Hg2+,71,6784,2-Pyridylacetic acid (Pyridine-2-acetic acid),C7H7N1O2,HL,10.60,B2,cumulative,L,[ML2]/[M][L]^2,840,20,1.0,source_unspecified,H2O,,,,0,10.60,selected
+NIST SRD 46 v8.0,119836,metal,Hg,Hg2+,71,6793,N-(2-Pyridylmethyl)iminodiacetic acid,C10H12N2O4,H2L,14.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,14.75,selected
+NIST SRD 46 v8.0,119839,metal,Hg,Hg2+,71,6793,N-(2-Pyridylmethyl)iminodiacetic acid,C10H12N2O4,H2L,23.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,23.8,selected
+NIST SRD 46 v8.0,119922,metal,Hg,Hg2+,71,6794,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,H2L,14.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,14.75,selected
+NIST SRD 46 v8.0,119923,metal,Hg,Hg2+,71,6794,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,H2L,14.90,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,14.90,selected
+NIST SRD 46 v8.0,119926,metal,Hg,Hg2+,71,6794,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,H2L,23.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,23.8,selected
+NIST SRD 46 v8.0,119927,metal,Hg,Hg2+,71,6794,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,H2L,24.0,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,24.0,selected
+NIST SRD 46 v8.0,119981,metal,Hg,MeHg(1+),93,6797,Methylamine,C1H5N1,L,7.57,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.57,selected
+NIST SRD 46 v8.0,119991,metal,Hg,Hg2+,71,6797,Methylamine,C1H5N1,L,8.66,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.66,selected
+NIST SRD 46 v8.0,119992,metal,Hg,Hg2+,71,6797,Methylamine,C1H5N1,L,17.86,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,17.86,selected
+NIST SRD 46 v8.0,119993,metal,Hg,Hg2+,71,6797,Methylamine,C1H5N1,L,18.2,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,0,18.2,selected
+NIST SRD 46 v8.0,119994,metal,Hg,Hg2+,71,6797,Methylamine,C1H5N1,L,18.5,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,18.5,selected
+NIST SRD 46 v8.0,120031,metal,Hg,MeHg(1+),93,6798,Ethylamine,C2H7N1,L,7.64,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.64,selected
+NIST SRD 46 v8.0,120036,metal,Hg,Hg2+,71,6798,Ethylamine,C2H7N1,L,8.90,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.90,selected
+NIST SRD 46 v8.0,120037,metal,Hg,Hg2+,71,6798,Ethylamine,C2H7N1,L,18.44,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,18.44,selected
+NIST SRD 46 v8.0,120087,metal,Hg,Hg2+,71,6800,Butylamine,C4H11N1,L,8.74,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.74,selected
+NIST SRD 46 v8.0,120088,metal,Hg,Hg2+,71,6800,Butylamine,C4H11N1,L,18.14,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,18.14,selected
+NIST SRD 46 v8.0,120089,metal,Hg,Hg2+,71,6800,Butylamine,C4H11N1,L,19.0,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,0,19.0,selected
+NIST SRD 46 v8.0,120090,metal,Hg,Hg2+,71,6800,Butylamine,C4H11N1,L,20.0,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,20.0,selected
+NIST SRD 46 v8.0,120137,metal,Hg,MeHg(1+),93,6803,2-Propylamine (Isopropylamine),C3H9N1,L,7.56,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.56,selected
+NIST SRD 46 v8.0,120138,metal,Hg,Hg2+,71,6803,2-Propylamine (Isopropylamine),C3H9N1,L,8.75,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.75,selected
+NIST SRD 46 v8.0,120139,metal,Hg,Hg2+,71,6803,2-Propylamine (Isopropylamine),C3H9N1,L,18.27,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,18.27,selected
+NIST SRD 46 v8.0,120163,metal,Hg,Hg2+,71,6806,3-Pentylamine,C5H13N1,L,8.67,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.67,selected
+NIST SRD 46 v8.0,120164,metal,Hg,Hg2+,71,6806,3-Pentylamine,C5H13N1,L,18.08,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,18.08,selected
+NIST SRD 46 v8.0,120184,metal,Hg,MeHg(1+),93,6808,2-Methyl-2-propylamine (t-Butylamine),C4H11N1,L,7.52,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.52,selected
+NIST SRD 46 v8.0,120185,metal,Hg,Hg2+,71,6808,2-Methyl-2-propylamine (t-Butylamine),C4H11N1,L,8.77,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.77,selected
+NIST SRD 46 v8.0,120186,metal,Hg,Hg2+,71,6808,2-Methyl-2-propylamine (t-Butylamine),C4H11N1,L,18.00,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,18.00,selected
+NIST SRD 46 v8.0,120204,metal,Hg,Hg2+,71,6810,Cyclopentylamine,C5H11N1,L,8.89,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.89,selected
+NIST SRD 46 v8.0,120205,metal,Hg,Hg2+,71,6810,Cyclopentylamine,C5H11N1,L,18.51,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,18.51,selected
+NIST SRD 46 v8.0,120240,metal,Hg,Hg2+,71,6816,Cyanomethylamine,C2H4N2,L,5.69,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,5.69,selected
+NIST SRD 46 v8.0,120241,metal,Hg,Hg2+,71,6816,Cyanomethylamine,C2H4N2,L,10.56,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,10.56,selected
+NIST SRD 46 v8.0,120262,metal,Hg,Hg+,72,6817,Aminobenzene (Aniline),C6H7N1,L,3.71,K1,stepwise,L,[ML]/[M][L],812,27,1.0,source_unspecified,H2O,,,,0,3.71,selected
+NIST SRD 46 v8.0,120263,metal,Hg,Hg2+,71,6817,Aminobenzene (Aniline),C6H7N1,L,4.61,K1,stepwise,L,[ML]/[M][L],812,27,1.0,source_unspecified,H2O,,,,0,4.61,selected
+NIST SRD 46 v8.0,120264,metal,Hg,Hg2+,71,6817,Aminobenzene (Aniline),C6H7N1,L,9.21,B2,cumulative,L,[ML2]/[M][L]^2,840,27,1.0,source_unspecified,H2O,,,,0,9.21,selected
+NIST SRD 46 v8.0,120396,metal,Hg,Hg2+,71,6843,Benzylamine (Phenylmethylamine),C7H9N1,L,7.51,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,7.51,selected
+NIST SRD 46 v8.0,120397,metal,Hg,Hg2+,71,6843,Benzylamine (Phenylmethylamine),C7H9N1,L,16.52,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,16.52,selected
+NIST SRD 46 v8.0,120495,metal,Hg,MeHg(1+),93,6860,4-Aminobenzenesulfonic acid (Sulfanilic acid),C6H7N1O3S1,HL,2.60,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,2.60,selected
+NIST SRD 46 v8.0,120855,metal,Hg,Hg2+,71,6887,2-Aminoethanol (Ethanolamine),C2H7N1O1,L,8.51,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.51,selected
+NIST SRD 46 v8.0,120856,metal,Hg,Hg2+,71,6887,2-Aminoethanol (Ethanolamine),C2H7N1O1,L,8.56,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,8.56,selected
+NIST SRD 46 v8.0,120859,metal,Hg,Hg2+,71,6887,2-Aminoethanol (Ethanolamine),C2H7N1O1,L,17.32,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,17.32,selected
+NIST SRD 46 v8.0,120860,metal,Hg,Hg2+,71,6887,2-Aminoethanol (Ethanolamine),C2H7N1O1,L,17.33,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,17.33,selected
+NIST SRD 46 v8.0,121996,metal,Hg,Hg2+,71,7008,L-Cysteine methyl ester,C4H9N1O2S1,HL,6.33,K2,stepwise,L,[ML2]/[ML][L],868,25,0.1,source_unspecified,H2O,,,,0,6.33,selected
+NIST SRD 46 v8.0,122504,metal,Hg,MeHg(1+),93,7029,Ethylenediamine,C2H8N2,L,8.25,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,8.25,selected
+NIST SRD 46 v8.0,122573,metal,Hg,Hg2+,71,7029,Ethylenediamine,C2H8N2,L,14.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,14.3,selected
+NIST SRD 46 v8.0,122574,metal,Hg,Hg2+,71,7029,Ethylenediamine,C2H8N2,L,14.3,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,14.3,selected
+NIST SRD 46 v8.0,122578,metal,Hg,Hg2+,71,7029,Ethylenediamine,C2H8N2,L,23.19,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,+/-5,23.19,selected
+NIST SRD 46 v8.0,122579,metal,Hg,Hg2+,71,7029,Ethylenediamine,C2H8N2,L,23.44,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,23.44,selected
+NIST SRD 46 v8.0,123111,metal,Hg,Hg2+,71,7041,"Tetramethylenediamine (1,4-Butylenediamine) (Putrescine)",C4H12N2,L,17.96,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,17.96,selected
+NIST SRD 46 v8.0,123112,metal,Hg,Hg2+,71,7041,"Tetramethylenediamine (1,4-Butylenediamine) (Putrescine)",C4H12N2,L,10.99,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,20,1.0,source_unspecified,H2O,,,,0,10.99,selected
+NIST SRD 46 v8.0,123113,metal,Hg,Hg2+,71,7041,"Tetramethylenediamine (1,4-Butylenediamine) (Putrescine)",C4H12N2,L,17.82,B(M(HL)2),cumulative_protonated_ligand,HL,[M(HL)2]/[M][HL]^2,194,20,1.0,source_unspecified,H2O,,,,0,17.82,selected
+NIST SRD 46 v8.0,123140,metal,Hg,Hg2+,71,7042,Pentamethylenediamine (Cadaverine),C5H14N2,L,17.92,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,17.92,selected
+NIST SRD 46 v8.0,123141,metal,Hg,Hg2+,71,7042,Pentamethylenediamine (Cadaverine),C5H14N2,L,11.36,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,20,1.0,source_unspecified,H2O,,,,0,11.36,selected
+NIST SRD 46 v8.0,123142,metal,Hg,Hg2+,71,7042,Pentamethylenediamine (Cadaverine),C5H14N2,L,18.41,B(M(HL)2),cumulative_protonated_ligand,HL,[M(HL)2]/[M][HL]^2,194,20,1.0,source_unspecified,H2O,,,,0,18.41,selected
+NIST SRD 46 v8.0,123507,metal,Hg,Hg2+,71,7061,"4,7-Dioxa-1,10-diazadecane (Ethylenebis(oxyethyleneamine))",C6H16N2O2,L,18.55,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,18.55,selected
+NIST SRD 46 v8.0,123527,metal,Hg,Hg2+,71,7062,"DL-2,3-Diaminopropanoic acid methyl ester",C4H10N2O2,L,6.38,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,6.38,selected
+NIST SRD 46 v8.0,124024,metal,Hg,Hg2+,71,7092,"1,2,3-Triaminopropane",C3H11N3,L,19.7,K1,stepwise,L,[ML]/[M][L],812,20,0.5,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,19.7,selected
+NIST SRD 46 v8.0,124249,metal,Hg,Hg2+,71,7099,"1,1,2,2-Tetrakis(2-aminoethylthio)ethane (Ethanediylidenetetrakis(thioethyleneamine))",C10H26N4S4,L,10.35,K(M+H2L),explicit_ligand_addition,H2L,[MH2L]/[M][H2L],732,25,0.1,source_unspecified,H2O,,,,0,10.35,selected
+NIST SRD 46 v8.0,124250,metal,Hg,Hg2+,71,7099,"1,1,2,2-Tetrakis(2-aminoethylthio)ethane (Ethanediylidenetetrakis(thioethyleneamine))",C10H26N4S4,L,18.57,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.57,selected
+NIST SRD 46 v8.0,124255,metal,Hg,Hg2+,71,7100,"1,1,3,3-Tetrakis(2-aminoethylthio)propane (Propane-1,3-diylidenetetrakis(thioethyleneamine))",C11H28N4S4,L,18.79,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.79,selected
+NIST SRD 46 v8.0,124260,metal,Hg,Hg2+,71,7101,"1,1,4,4-Tetrakis(2-aminoethylthio)butane (Butane-1,4-diylidenetetrakis(thioethyleneamine))",C12H30N4S4,L,19.36,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.36,selected
+NIST SRD 46 v8.0,124265,metal,Hg,Hg2+,71,7102,"1,1,5,5-Tetrakis(2-aminoethylthio)pentane (Pentane-1,5-diylidenetetrakis(thioethyleneamine))",C13H32N4S4,L,19.55,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.55,selected
+NIST SRD 46 v8.0,124307,metal,Hg,MeHg(1+),93,7109,Dimethylamine,C2H7N1,L,6.76,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,6.76,selected
+NIST SRD 46 v8.0,124633,metal,Hg,Hg2+,71,7145,"2,2'-Iminodiethanol (Diethanolamine)",C4H11N1O2,L,7.84,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.84,selected
+NIST SRD 46 v8.0,124636,metal,Hg,Hg2+,71,7145,"2,2'-Iminodiethanol (Diethanolamine)",C4H11N1O2,L,15.66,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,15.66,selected
+NIST SRD 46 v8.0,124851,metal,Hg,Hg2+,71,7161,N-Methylethylenediamine,C3H10N2,L,22.65,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,22.65,selected
+NIST SRD 46 v8.0,125258,metal,Hg,Hg2+,71,7184,"Ethylenediiminodi-2-ethanol [N,N'-Bis(2-hydroxyethyl)ethylenediamine]",C6H16N2O2,L,12.10,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,12.10,selected
+NIST SRD 46 v8.0,125701,metal,Hg,Hg2+,71,7212,"1,4,7-Triazaheptane (Diethylenetriamine)(dien)(2,2-tri)",C4H13N3,L,21.8,K1,stepwise,L,[ML]/[M][L],812,20,0.5,source_unspecified,H2O,,,,0,21.8,selected
+NIST SRD 46 v8.0,125702,metal,Hg,Hg2+,71,7212,"1,4,7-Triazaheptane (Diethylenetriamine)(dien)(2,2-tri)",C4H13N3,L,25.0,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,25.0,selected
+NIST SRD 46 v8.0,125703,metal,Hg,Hg2+,71,7212,"1,4,7-Triazaheptane (Diethylenetriamine)(dien)(2,2-tri)",C4H13N3,L,29,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.5,source_unspecified,H2O,,,,0,29,selected
+NIST SRD 46 v8.0,126076,metal,Hg,Hg2+,71,7224,"1,4,7,10-Tetraazadecane (Triethylenetetramine)(trien)(2,2,2-tet)",C6H18N4,L,24.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-3,24.7,selected
+NIST SRD 46 v8.0,126077,metal,Hg,Hg2+,71,7224,"1,4,7,10-Tetraazadecane (Triethylenetetramine)(trien)(2,2,2-tet)",C6H18N4,L,24.0,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,+/-3,24.0,selected
+NIST SRD 46 v8.0,126078,metal,Hg,Hg2+,71,7224,"1,4,7,10-Tetraazadecane (Triethylenetetramine)(trien)(2,2,2-tet)",C6H18N4,L,24.3,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,+/-2,24.3,selected
+NIST SRD 46 v8.0,126161,metal,Hg,Hg2+,71,7225,"1,4,8,11-Tetraazaundecane (2,3,2-tet)",C7H20N4,L,22.1,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,22.1,selected
+NIST SRD 46 v8.0,126162,metal,Hg,Hg2+,71,7225,"1,4,8,11-Tetraazaundecane (2,3,2-tet)",C7H20N4,L,23.3,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,23.3,selected
+NIST SRD 46 v8.0,126208,metal,Hg,Hg2+,71,7226,"1,4,9,12-Tetraazadodecane (2,4,2-tet)",C8H22N4,L,22.2,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,22.2,selected
+NIST SRD 46 v8.0,126211,metal,Hg,Hg2+,71,7226,"1,4,9,12-Tetraazadodecane (2,4,2-tet)",C8H22N4,L,11.4,K(M+H2L),explicit_ligand_addition,H2L,[MH2L]/[M][H2L],732,25,1.0,source_unspecified,H2O,,,,0,11.4,selected
+NIST SRD 46 v8.0,126357,metal,Hg,Hg2+,71,7232,"1,5,9,13-Tetraazatridecane (3,3,3-tet)(Thermine)(tripn)",C9H24N4,L,20.49,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,20.49,selected
+NIST SRD 46 v8.0,126577,metal,Hg,Hg2+,71,7244,"1,4,7,10,13-Pentaazatridecane (Tetraethylenepentamine)(tetren)(2,2,2,2-pent)",C8H23N5,L,26,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,+/-1,26,selected
+NIST SRD 46 v8.0,126917,metal,Hg,MeHg(1+),93,7255,Trimethylamine,C3H9N1,L,5.05,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,5.05,selected
+NIST SRD 46 v8.0,126948,metal,Hg,Hg2+,71,7260,Triethylamine,C6H15N1,L,7.8,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.8,selected
+NIST SRD 46 v8.0,126949,metal,Hg,Hg2+,71,7260,Triethylamine,C6H15N1,L,15,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,15,selected
+NIST SRD 46 v8.0,127158,metal,Hg,Hg2+,71,7285,"2,2',2''-Nitrilotriethanol (Triethanolamine)",C6H15N1O3,L,6.97,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,6.97,selected
+NIST SRD 46 v8.0,127159,metal,Hg,Hg2+,71,7285,"2,2',2''-Nitrilotriethanol (Triethanolamine)",C6H15N1O3,L,13.22,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,13.22,selected
+NIST SRD 46 v8.0,128158,metal,Hg,Hg2+,71,7345,Nitrilotris(ethyleneamine) [Tris(2-aminoethyl)amine] (Tren),C6H18N4,L,22.8,K1,stepwise,L,[ML]/[M][L],812,20,0.5,source_unspecified,H2O,,,,0,22.8,selected
+NIST SRD 46 v8.0,128249,metal,Hg,Hg2+,71,7348,Ethylenedinitrilotetrakis(ethyleneamine) (Penten),C10H28N6,L,29.6,K1,stepwise,L,[ML]/[M][L],812,20,0.5,source_unspecified,H2O,,,,0,29.6,selected
+NIST SRD 46 v8.0,128443,metal,Hg,Hg2+,71,7359,Pentamethyleneimine (Piperidine)(Azacyclohexane),C5H11N1,L,8.74,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.74,selected
+NIST SRD 46 v8.0,128446,metal,Hg,Hg2+,71,7359,Pentamethyleneimine (Piperidine)(Azacyclohexane),C5H11N1,L,17.4,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,17.4,selected
+NIST SRD 46 v8.0,128570,metal,Hg,MeHg(1+),93,7374,4-Mercapto-N-methylpiperidine,C6H13N1S1,HL,16.06,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,16.06,selected
+NIST SRD 46 v8.0,128880,metal,Hg,Hg2+,71,7402,"1,4,7-Triazacyclononane ([9]aneN3)",C6H15N3,L,12.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,12.5,selected
+NIST SRD 46 v8.0,129207,metal,Hg,Hg2+,71,7428,"1,4,7,10-Tetraazacyclotridecane ([13]aneN4)",C9H22N4,L,25.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,25.3,selected
+NIST SRD 46 v8.0,129365,metal,Hg,Hg2+,71,7439,"1,4,8,11-Tetraazacyclotetradecane ([14]aneN4)(Cyclam)",C10H24N4,L,23.0,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,23.0,selected
+NIST SRD 46 v8.0,129507,metal,Hg,Hg2+,71,7457,"1,4,8,11-Tetramethyl-1,4,8,11-tetraazacyclotetradecane",C14H32N4,L,20.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,20.3,selected
+NIST SRD 46 v8.0,129557,metal,Hg,Hg2+,71,7464,"anti-6,13-Diamino-6,13-dimethyl-1,4,8,11-tetraazacyclotetradecane",C12H29N6,L,21.4,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,KNO3,20,KNO3 used as background electrolyte.,0,21.4,selected
+NIST SRD 46 v8.0,129666,metal,Hg,Hg2+,71,7475,"1,4,8,12-Tetraazacyclopentadecane ([15]aneN4)",C11H26N4,L,23.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,23.7,selected
+NIST SRD 46 v8.0,129974,metal,Hg,Hg2+,71,7499,"1,4,7,10,13-Pentaazacyclopentadecane ([15]aneN5)",C10H25N5,L,28.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,28.5,selected
+NIST SRD 46 v8.0,130010,metal,Hg,Hg2+,71,7500,"1,4,7,10,13-Pentaazacyclohexadecane ([16]aneN5)",C11H27N5,L,27.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,27.4,selected
+NIST SRD 46 v8.0,130063,metal,Hg,Hg2+,71,7506,"1,4,7,11,14-Pentaazacycloheptadecane",C12H29N5,L,26.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,26.5,selected
+NIST SRD 46 v8.0,130181,metal,Hg,Hg2+,71,7511,"1,4,7,10,13,16-Hexaazacyclooctadecane ([18]aneN6)",C12H30N6,L,29.1,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,29.1,selected
+NIST SRD 46 v8.0,131131,metal,Hg,Hg2+,71,7574,"1,4-Dioxa-7,11-diazacyclotridecane ([13]aneN2O2)",C9H20N2O2,L,13.30,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,13.30,selected
+NIST SRD 46 v8.0,131163,metal,Hg,Hg2+,71,7579,"1,4,10-Trioxa-7,13-diazacyclopentadecane ([15]aneN2O3)",C10H22N2O3,L,16.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,16.7,selected
+NIST SRD 46 v8.0,131236,metal,Hg,Hg2+,71,7582,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane ([18]aneN2O4)",C10H22N2O4,L,17.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,17.8,selected
+NIST SRD 46 v8.0,131281,metal,Hg,Hg2+,71,7584,"7,16-Dimethyl-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",C14H30N2O4,L,15.20,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,15.20,selected
+NIST SRD 46 v8.0,131428,metal,Hg,Hg2+,71,7596,"4,7,13,18-Tetraoxa-1,10-diazabicyclo[8.5.5]eicosane ([2.1.1]cryptand)",C14H28N2O4,L,15.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,15.4,selected
+NIST SRD 46 v8.0,131449,metal,Hg,Hg2+,71,7597,"4,7,13,16-Tetraoxa-1,10-diazabicyclo[8.8.2]eicosane ([2.2.C2]cryptand)",C14H28N2O4,L,13.4,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,13.4,selected
+NIST SRD 46 v8.0,131483,metal,Hg,Hg2+,71,7599,"4,7,13,16-Tetraoxa-1,10-diazabicyclo[8.8.8]hexacosane ([2.2.C8]cryptand)",C20H40N2O4,L,16.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,16.5,selected
+NIST SRD 46 v8.0,131537,metal,Hg,Hg2+,71,7600,"4,7,13,16,21-Pentaoxa-1,10-diazabicyclo[8.8.5]tricosane ([2.2.1]cryptand)",C16H32N2O5,L,19.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,19.5,selected
+NIST SRD 46 v8.0,131605,metal,Hg,Hg2+,71,7601,"4,7,13,16,21,24-Hexaoxa-1,10-diazabicyclo[8.8.8]hexacosane ([2.2.2]cryptand)",C18H36N2O6,L,18.2,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,18.2,selected
+NIST SRD 46 v8.0,131701,metal,Hg,Hg2+,71,7606,"1-Oxa-4,7,10-triazacyclododecane ([12]aneN3O)",C8H19N3O1,L,14.83,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,14.83,selected
+NIST SRD 46 v8.0,131745,metal,Hg,Hg2+,71,7609,"1-Oxa-4,7,11-triazacyclotridecane ([13]aneN3O)",C9H21N3O1,L,18.05,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.05,selected
+NIST SRD 46 v8.0,131972,metal,Hg,Hg2+,71,7628,"7-Methyl-4,13,16,21,24-pentaoxa-1,7,10-triazabicyclo[8.8.8]hexacosane",C19H39N3O5,L,21.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,21.7,selected
+NIST SRD 46 v8.0,132001,metal,Hg,Hg2+,71,7630,"4,7-Dimethyl-13,18-dioxa-1,4,7,10-tetraazabicyclo[8.5.5]eicosane",C16H34N4O2,L,26.6,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,26.6,selected
+NIST SRD 46 v8.0,132071,metal,Hg,Hg2+,71,7634,"21,24-Dimethyl-4,7,13,16-tetraoxa-1,10,21,24-tetraazabicyclo[8.8.8]hexacosane",C20H42N4O4,L,24.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,24.9,selected
+NIST SRD 46 v8.0,132548,metal,Hg,Hg2+,71,7669,"1,4,8,11-Tetrakis(2-hydroxyethyl)-1,4,8,11-tetraazacyclotetradecane",C18H40N4O4,L,17.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,17.9,selected
+NIST SRD 46 v8.0,132614,metal,Hg,Hg2+,71,7675,"1,4,7,10-Tetrakis(2-methoxyethyl)-1,4,7,10-tetraazacyclododecane",C20H37N4O4,L,18.57,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,18.57,selected
+NIST SRD 46 v8.0,132627,metal,Hg,Hg2+,71,7676,"1,4,7,10-Tetrakis(2-methoxypropyl)-1,4,7,10-tetraazacyclododecane",C24H45N4O4,L,18.63,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,18.63,selected
+NIST SRD 46 v8.0,132642,metal,Hg,Hg2+,71,7677,"1,4,7,10-Tetraazacyclododecane-1,4,7,10-tetraacetic acid tetraamide (DOTAM)",C16H32N8O2,L,15.53,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,NaNO3,10,NaNO3 used as background electrolyte.,0,15.53,selected
+NIST SRD 46 v8.0,132967,metal,Hg,Hg2+,71,7723,"14-Oxo-1,4,7,10,13-pentaazacyclohexadecane",C11H25N5O1,L,22.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,22.8,selected
+NIST SRD 46 v8.0,133026,metal,Hg,Hg2+,71,7726,"14,16-Dioxo-1,4,7,10,13-pentaazacyclohexadecane",C11H23N5O2,L,19.0,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,19.0,selected
+NIST SRD 46 v8.0,133078,metal,Hg,Hg2+,71,7732,"Trimethylenebis(14,16-dioxo-1,4,7,10,13-pentaazacyclohexadecan-15-yl)",C25H50N10O4,L,19.55,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.55,selected
+NIST SRD 46 v8.0,133105,metal,Hg,Hg2+,71,7738,"1(4)-Hydroxy-3,6,12,15-tetraoxa-9-thia-1(2,6)-pyridinacyclohexadecaphane",C15H23N1O5S1,HL,9.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,9.75,selected
+NIST SRD 46 v8.0,133106,metal,Hg,Hg2+,71,7738,"1(4)-Hydroxy-3,6,12,15-tetraoxa-9-thia-1(2,6)-pyridinacyclohexadecaphane",C15H23N1O5S1,HL,3.99,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,0,3.99,selected
+NIST SRD 46 v8.0,133297,metal,Hg,Hg2+,71,7751,"1-Thia-4,7,10-triazacyclododecane ([12]aneN3S)",C8H19N3S1,L,24.32,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,24.32,selected
+NIST SRD 46 v8.0,133364,metal,Hg,Hg2+,71,7755,"1-Thia-4,7,11,14-tetraazacyclohexadecane ([16]aneN4S)",C11H26N4S1,L,25.15,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,25.15,selected
+NIST SRD 46 v8.0,133369,metal,Hg,Hg2+,71,7756,"8,10-Dioxo-1-thia-4,7,11,14-tetraazacyclohexadecane",C11H22N4O2S1,L,8.40,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.40,selected
+NIST SRD 46 v8.0,133950,metal,Hg,MeHg(1+),93,7795,"1,3-Diazole (Imidazole)",C3H4N2,L,6.93,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,6.93,selected
+NIST SRD 46 v8.0,133951,metal,Hg,MeHg(1+),93,7795,"1,3-Diazole (Imidazole)",C3H4N2,L,7.14,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,7.14,selected
+NIST SRD 46 v8.0,134020,metal,Hg,Hg2+,71,7795,"1,3-Diazole (Imidazole)",C3H4N2,L,16.83,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,16.83,selected
+NIST SRD 46 v8.0,134075,metal,Hg,MeHg(1+),93,7796,1-Methylimidazole,C4H6N2,L,6.96,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,6.96,selected
+NIST SRD 46 v8.0,134787,metal,Hg,Hg2+,71,7853,L-Histidine methyl ester,C7H11N3O2,L,5.33,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,17,Not corrected for chloride ion.,0,5.33,selected
+NIST SRD 46 v8.0,134788,metal,Hg,Hg2+,71,7853,L-Histidine methyl ester,C7H11N3O2,L,9.47,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,17,Not corrected for chloride ion.,0,9.47,selected
+NIST SRD 46 v8.0,134905,metal,Hg,Hg2+,71,7862,2-(2-Pyridyl)imidazole,C8H7N3,L,10.07,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,10.07,selected
+NIST SRD 46 v8.0,134906,metal,Hg,Hg2+,71,7862,2-(2-Pyridyl)imidazole,C8H7N3,L,18.28,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,18.28,selected
+NIST SRD 46 v8.0,135302,metal,Hg,MeHg(1+),93,7890,Pyridine (Azine),C5H5N1,L,4.72,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,4.72,selected
+NIST SRD 46 v8.0,135327,metal,Hg,Hg2+,71,7890,Pyridine (Azine),C5H5N1,L,5.2,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,22,Ligand NO3 used as background electrolyte.,0,5.2,selected
+NIST SRD 46 v8.0,135330,metal,Hg,Hg2+,71,7890,Pyridine (Azine),C5H5N1,L,10.0,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,22,Ligand NO3 used as background electrolyte.,0,10.0,selected
+NIST SRD 46 v8.0,135333,metal,Hg,Hg2+,71,7890,Pyridine (Azine),C5H5N1,L,10.3,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,22,Ligand NO3 used as background electrolyte.,0,10.3,selected
+NIST SRD 46 v8.0,135334,metal,Hg,Hg2+,71,7890,Pyridine (Azine),C5H5N1,L,10.6,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,22,Ligand NO3 used as background electrolyte.,0,10.6,selected
+NIST SRD 46 v8.0,137005,metal,Hg,Hg2+,71,8054,2-(Methylsulfonamidomethyl)pyridine,C7H10N2O2S1,HL,9.51,K1,stepwise,L,[ML]/[M][L],812,30,0.1,source_unspecified,H2O,,,,0,9.51,selected
+NIST SRD 46 v8.0,137006,metal,Hg,Hg2+,71,8054,2-(Methylsulfonamidomethyl)pyridine,C7H10N2O2S1,HL,17.61,B2,cumulative,L,[ML2]/[M][L]^2,840,30,0.1,source_unspecified,H2O,,,,0,17.61,selected
+NIST SRD 46 v8.0,137291,metal,Hg,Hg2+,71,8072,"4-(2-Pyridyl)-1,3-thiazole",C8H6N2S1,L,8.73,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.73,selected
+NIST SRD 46 v8.0,137292,metal,Hg,Hg2+,71,8072,"4-(2-Pyridyl)-1,3-thiazole",C8H6N2S1,L,14.97,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,14.97,selected
+NIST SRD 46 v8.0,137496,metal,Hg,Hg2+,71,8081,2-(Aminomethyl)pyridine (2-Picolylamine),C6H8N2,L,20.08,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,20.08,selected
+NIST SRD 46 v8.0,137757,metal,Hg,Hg2+,71,8112,2-(Methylaminomethyl)pyridine,C7H10N2,L,18.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,18.8,selected
+NIST SRD 46 v8.0,137891,metal,Hg,MeHg(1+),93,8123,2-[4-(Dimethylamino)phenylazo]pyridine,C13H14N4,L,5.75,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,5.75,selected
+NIST SRD 46 v8.0,137896,metal,Hg,Hg2+,71,8123,2-[4-(Dimethylamino)phenylazo]pyridine,C13H14N4,L,5.06,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,5.06,selected
+NIST SRD 46 v8.0,137903,metal,Hg,MeHg(1+),93,8124,Benzo[b]pyridine (Quinoline),C9H7N1,L,4.05,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,4.05,selected
+NIST SRD 46 v8.0,137991,metal,Hg,MeHg(1+),93,8126,8-Hydroxyquinoline (8-Quinolinol)(Oxine),C9H7N1O1,HL,8.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.8,selected
+NIST SRD 46 v8.0,138187,metal,Hg,MeHg(1+),93,8134,8-Hydroxyquinoline-5-sulfonic acid (Sulfoxine),C9H7N1O4S1,H2L,8.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.3,selected
+NIST SRD 46 v8.0,138188,metal,Hg,PhHg(1+),136,8134,8-Hydroxyquinoline-5-sulfonic acid (Sulfoxine),C9H7N1O4S1,H2L,8.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.9,selected
+NIST SRD 46 v8.0,138283,metal,Hg,MeHg(1+),93,8136,8-Hydroxy-7-iodoquinoline-5-sulfonic acid (Ferron),C9H6I1N1O4S1,H2L,8.1,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.1,selected
+NIST SRD 46 v8.0,138284,metal,Hg,PhHg(1+),136,8136,8-Hydroxy-7-iodoquinoline-5-sulfonic acid (Ferron),C9H6I1N1O4S1,H2L,8.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.7,selected
+NIST SRD 46 v8.0,138293,metal,Hg,Hg2+,71,8136,8-Hydroxy-7-iodoquinoline-5-sulfonic acid (Ferron),C9H6I1N1O4S1,H2L,21.2,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,21.2,selected
+NIST SRD 46 v8.0,138498,metal,Hg,MeHg(1+),93,8152,"1,2-Dimethylquinoline-4-thione (1-Methylquinaldine-4-thione)",C11H11N1S1,HL,9.7,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,9.7,selected
+NIST SRD 46 v8.0,138652,metal,Hg,MeHg(1+),93,8156,"2,2'-Bipyridyl",C10H8N2,L,5.86,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,5.86,selected
+NIST SRD 46 v8.0,138685,metal,Hg,Hg2+,71,8156,"2,2'-Bipyridyl",C10H8N2,L,9.64,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,9.64,selected
+NIST SRD 46 v8.0,138686,metal,Hg,Hg2+,71,8156,"2,2'-Bipyridyl",C10H8N2,L,16.7,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,-1,16.7,selected
+NIST SRD 46 v8.0,138687,metal,Hg,Hg2+,71,8156,"2,2'-Bipyridyl",C10H8N2,L,19.5,B3,cumulative,L,[ML3]/[M][L]^3,872,20,0.1,source_unspecified,H2O,,,,0,19.5,selected
+NIST SRD 46 v8.0,138757,metal,Hg,Hg2+,71,8163,Methylenedi-2-pyridine (Di-2-pyridylmethane),C11H10N2,L,7.8,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,7.8,selected
+NIST SRD 46 v8.0,138758,metal,Hg,Hg2+,71,8163,Methylenedi-2-pyridine (Di-2-pyridylmethane),C11H10N2,L,14.3,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,14.3,selected
+NIST SRD 46 v8.0,138777,metal,Hg,Hg2+,71,8164,"Ethylenedi-2-pyridine (1,2-Di-2-pyridylethane)",C12H12N2,L,7.0,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,7.0,selected
+NIST SRD 46 v8.0,138778,metal,Hg,Hg2+,71,8164,"Ethylenedi-2-pyridine (1,2-Di-2-pyridylethane)",C12H12N2,L,11.4,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,11.4,selected
+NIST SRD 46 v8.0,138792,metal,Hg,Hg2+,71,8165,"Trimethylenedi-2-pyridine (1,3-Di-2-pyridylpropane)",C13H14N2,L,7.8,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,7.8,selected
+NIST SRD 46 v8.0,138793,metal,Hg,Hg2+,71,8165,"Trimethylenedi-2-pyridine (1,3-Di-2-pyridylpropane)",C13H14N2,L,11.8,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,11.8,selected
+NIST SRD 46 v8.0,138803,metal,Hg,Hg2+,71,8166,"Tetramethylenedi-2-pyridine (1,4-Di-2-pyridylbutane)",C14H16N2,L,8.3,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,8.3,selected
+NIST SRD 46 v8.0,138804,metal,Hg,Hg2+,71,8166,"Tetramethylenedi-2-pyridine (1,4-Di-2-pyridylbutane)",C14H16N2,L,11.5,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,11.5,selected
+NIST SRD 46 v8.0,138814,metal,Hg,Hg2+,71,8167,"Pentamethylenedi-2-pyridine (1,5-Di-2-pyridylpentane)",C15H18N2,L,9.6,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,9.6,selected
+NIST SRD 46 v8.0,138828,metal,Hg,Hg2+,71,8168,"Hexamethylenedi-2-pyridine (1,6-Di-2-pyridylhexane)",C16H20N2,L,9.2,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,9.2,selected
+NIST SRD 46 v8.0,138935,metal,Hg,Hg2+,71,8174,Iminobis(methylene-2-pyridine) (Di-2-picolylamine)(DPA),C12H13N3,L,22.25,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,22.25,selected
+NIST SRD 46 v8.0,139014,metal,Hg,Hg2+,71,8177,"Ethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,2-diaminoethane)",C14H18N4,L,19.1,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.1,selected
+NIST SRD 46 v8.0,139017,metal,Hg,Hg2+,71,8177,"Ethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,2-diaminoethane)",C14H18N4,L,24.7,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,24.7,selected
+NIST SRD 46 v8.0,139052,metal,Hg,Hg2+,71,8178,"Trimethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,3-diaminopropane)",C15H20N4,L,18.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.8,selected
+NIST SRD 46 v8.0,139087,metal,Hg,Hg2+,71,8179,"Tetramethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,4-diaminobutane)",C16H22N4,L,17.52,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,17.52,selected
+NIST SRD 46 v8.0,139334,metal,Hg,MeHg(1+),93,8191,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,L,7.15,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,7.15,selected
+NIST SRD 46 v8.0,139368,metal,Hg,Hg2+,71,8191,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,L,9.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,9.9,selected
+NIST SRD 46 v8.0,139369,metal,Hg,Hg2+,71,8191,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,L,19.04,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,19.04,selected
+NIST SRD 46 v8.0,139370,metal,Hg,Hg2+,71,8191,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,L,19.65,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,19.65,selected
+NIST SRD 46 v8.0,139371,metal,Hg,Hg2+,71,8191,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,L,23.13,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,23.13,selected
+NIST SRD 46 v8.0,139372,metal,Hg,Hg2+,71,8191,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,L,23.35,B3,cumulative,L,[ML3]/[M][L]^3,872,20,0.1,source_unspecified,H2O,,,,0,23.35,selected
+NIST SRD 46 v8.0,139682,metal,Hg,Hg2+,71,8205,Nitrilotris(methylene-2-pyridine) (Tri-2-picolylamine)(TPA),C18H18N4,L,16.87,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,16.87,selected
+NIST SRD 46 v8.0,139685,metal,Hg,Hg2+,71,8205,Nitrilotris(methylene-2-pyridine) (Tri-2-picolylamine)(TPA),C18H18N4,L,23.73,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,23.73,selected
+NIST SRD 46 v8.0,139724,metal,Hg,Hg2+,71,8206,Nitrilotris[methylene(6-methyl-2-pyridine)] (Tris-6-methyl-2-picolylamine)(TLA),C19H20N4,L,15.35,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,15.35,selected
+NIST SRD 46 v8.0,139784,metal,Hg,Hg2+,71,8209,"Ethylenedinitrilotetrakis(methylene-2-pyridine) (N,N,N',N'-Tetra-2-picolylethylenediamine)(TPEN)",C26H28N6,L,24.67,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,24.67,selected
+NIST SRD 46 v8.0,144356,metal,Hg,MeHg(1+),93,8464,Methanoic acid (Formic acid),C1H2O2,HL,2.67,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,2.67,selected
+NIST SRD 46 v8.0,144357,metal,Hg,MeHg(1+),93,8464,Methanoic acid (Formic acid),C1H2O2,HL,2.68,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaNO3,10,NaNO3 used as background electrolyte.,0,2.68,selected
+NIST SRD 46 v8.0,144371,metal,Hg,Hg2+,71,8464,Methanoic acid (Formic acid),C1H2O2,HL,2.85,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,2.85,selected
+NIST SRD 46 v8.0,144372,metal,Hg,Hg2+,71,8464,Methanoic acid (Formic acid),C1H2O2,HL,2.78,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,2.78,selected
+NIST SRD 46 v8.0,144373,metal,Hg,Hg2+,71,8464,Methanoic acid (Formic acid),C1H2O2,HL,2.88,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,2.88,selected
+NIST SRD 46 v8.0,144376,metal,Hg,Hg2+,71,8464,Methanoic acid (Formic acid),C1H2O2,HL,3.5,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,3.5,selected
+NIST SRD 46 v8.0,144823,metal,Hg,MeHg(1+),93,8465,Ethanoic acid (Acetic acid),C2H4O2,HL,3.18,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,3.18,selected
+NIST SRD 46 v8.0,144824,metal,Hg,MeHg(1+),93,8465,Ethanoic acid (Acetic acid),C2H4O2,HL,3.19,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaNO3,10,NaNO3 used as background electrolyte.,0,3.19,selected
+NIST SRD 46 v8.0,144825,metal,Hg,MeHg(1+),93,8465,Ethanoic acid (Acetic acid),C2H4O2,HL,5.2,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,25,1.0,source_unspecified,H2O,NaNO3,10,NaNO3 used as background electrolyte.,0,5.2,selected
+NIST SRD 46 v8.0,144891,metal,Hg,Hg2+,71,8465,Ethanoic acid (Acetic acid),C2H4O2,HL,3.74,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,3.74,selected
+NIST SRD 46 v8.0,144892,metal,Hg,Hg2+,71,8465,Ethanoic acid (Acetic acid),C2H4O2,HL,3.59,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,3.59,selected
+NIST SRD 46 v8.0,144893,metal,Hg,Hg2+,71,8465,Ethanoic acid (Acetic acid),C2H4O2,HL,3.57,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,+/-4,3.57,selected
+NIST SRD 46 v8.0,144896,metal,Hg,Hg2+,71,8465,Ethanoic acid (Acetic acid),C2H4O2,HL,4.3,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,4.3,selected
+NIST SRD 46 v8.0,145201,metal,Hg,MeHg(1+),93,8467,Propanoic acid (Propionic acid),C3H6O2,HL,3.39,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,3.39,selected
+NIST SRD 46 v8.0,145215,metal,Hg,Hg2+,71,8467,Propanoic acid (Propionic acid),C3H6O2,HL,3.90,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,3.90,selected
+NIST SRD 46 v8.0,145295,metal,Hg,Hg2+,71,8468,Butanoic acid (Butyric acid),C4H8O2,HL,3.73,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,3.73,selected
+NIST SRD 46 v8.0,145296,metal,Hg,Hg2+,71,8468,Butanoic acid (Butyric acid),C4H8O2,HL,3.60,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,3.60,selected
+NIST SRD 46 v8.0,145297,metal,Hg,Hg2+,71,8468,Butanoic acid (Butyric acid),C4H8O2,HL,3.60,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,3.60,selected
+NIST SRD 46 v8.0,145702,metal,Hg,MeHg(1+),93,8484,"2,2-Dimethylpropanoic acid (Pivalic acid)",C5H10O2,HL,3.50,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,3.50,selected
+NIST SRD 46 v8.0,145704,metal,Hg,Hg2+,71,8484,"2,2-Dimethylpropanoic acid (Pivalic acid)",C5H10O2,HL,5.92,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,5.92,selected
+NIST SRD 46 v8.0,146323,metal,Hg,MeHg(1+),93,8558,Chloroacetic acid,C2H3Cl1O2,HL,2.19,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,2.19,selected
+NIST SRD 46 v8.0,146360,metal,Hg,MeHg(1+),93,8559,Dichloroacetic acid,C2H2Cl2O2,HL,1.14,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,1.14,selected
+NIST SRD 46 v8.0,146381,metal,Hg,Hg2+,71,8560,Trichloroacetic acid,C2H1Cl3O2,HL,3.08,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,3.08,selected
+NIST SRD 46 v8.0,149846,metal,Hg,MeHg(1+),93,8693,2-Oxopropanoic acid (Pyruvic acid),C3H4O3,HL,2.31,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,2.31,selected
+NIST SRD 46 v8.0,149896,metal,Hg,MeHg(1+),93,8696,4-Oxopentanoic acid (Levulinic acid),C5H8O3,HL,2.51,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,2.51,selected
+NIST SRD 46 v8.0,149948,metal,Hg,MeHg(1+),93,8703,N-Acetylglycine,C4H7N1O3,HL,2.68,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,2.68,selected
+NIST SRD 46 v8.0,150610,metal,Hg,MeHg(1+),93,8766,Mercaptoacetic acid (Thioglycolic acid),C2H4O2S1,H2L,16.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-0,16.9,selected
+NIST SRD 46 v8.0,150611,metal,Hg,MeHg(1+),93,8766,Mercaptoacetic acid (Thioglycolic acid),C2H4O2S1,H2L,10.58,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,+/-6,10.58,selected
+NIST SRD 46 v8.0,150619,metal,Hg,Hg2+,71,8766,Mercaptoacetic acid (Thioglycolic acid),C2H4O2S1,H2L,43.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,43.8,selected
+NIST SRD 46 v8.0,150826,metal,Hg,MeHg(1+),93,8773,N-Acetyl-D-penicillamine,C7H13N1O3S1,H2L,16.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-1,16.5,selected
+NIST SRD 46 v8.0,151481,metal,Hg,Hg2+,71,8866,Diphenylphosphinoacetic acid (Carboxymethyldiphenylphosphine),C14H13O2P1,HL,18.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,18.7,selected
+NIST SRD 46 v8.0,151482,metal,Hg,Hg2+,71,8866,Diphenylphosphinoacetic acid (Carboxymethyldiphenylphosphine),C14H13O2P1,HL,28.9,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,28.9,selected
+NIST SRD 46 v8.0,151483,metal,Hg,Hg2+,71,8866,Diphenylphosphinoacetic acid (Carboxymethyldiphenylphosphine),C14H13O2P1,HL,35.4,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,35.4,selected
+NIST SRD 46 v8.0,151484,metal,Hg,Hg2+,71,8866,Diphenylphosphinoacetic acid (Carboxymethyldiphenylphosphine),C14H13O2P1,HL,37.2,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.1,source_unspecified,H2O,,,,0,37.2,selected
+NIST SRD 46 v8.0,151849,metal,Hg,Hg2+,71,8872,Ethanedioic acid (Oxalic acid),C2H2O4,H2L,9.66,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,9.66,selected
+NIST SRD 46 v8.0,152898,metal,Hg,Hg+,72,8887,"Propane-2,2-dicarboxylic acid (Dimethylmalonic acid)",C5H8O4,H2L,7.52,B2,cumulative,L,[ML2]/[M][L]^2,840,27,0.7,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,7.52,selected
+NIST SRD 46 v8.0,154490,metal,Hg,Hg+,72,8938,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,H2L,4.90,B(M2L2),cumulative_polynuclear,L,[M2L2]/[M]^2[L]^2,519,20,0.1,source_unspecified,H2O,,,,0,4.90,selected
+NIST SRD 46 v8.0,155073,metal,Hg,Hg2+,71,8955,"D-2,3-Dihydroxybutanedioic acid (D-Tartaric acid)",C4H6O6,H2L,7.0,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,7.0,selected
+NIST SRD 46 v8.0,155705,metal,Hg,Hg2+,71,8974,Oxydiacetic acid (Diglycolic acid),C4H6O5,H2L,6.7,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.7,selected
+NIST SRD 46 v8.0,156094,metal,Hg,MeHg(1+),93,8995,DL-Mercaptobutanedioic acid (Thiomalic acid),C4H6O4S1,H3L,17.2,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-1,17.2,selected
+NIST SRD 46 v8.0,156095,metal,Hg,MeHg(1+),93,8995,DL-Mercaptobutanedioic acid (Thiomalic acid),C4H6O4S1,H3L,11.7,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,,,+/-1,11.7,selected
+NIST SRD 46 v8.0,156096,metal,Hg,MeHg(1+),93,8995,DL-Mercaptobutanedioic acid (Thiomalic acid),C4H6O4S1,H3L,10.4,K(M+H2L),explicit_ligand_addition,H2L,[MH2L]/[M][H2L],732,25,0.1,source_unspecified,H2O,,,,+/-3,10.4,selected
+NIST SRD 46 v8.0,156122,metal,Hg,Hg2+,71,8995,DL-Mercaptobutanedioic acid (Thiomalic acid),C4H6O4S1,H3L,9.94,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,9.94,selected
+NIST SRD 46 v8.0,156189,metal,Hg,MeHg(1+),93,8997,"meso-2,3-Dimercaptobutanedioic acid (meso-Dithiotartaric acid)",C4H6O4S2,H4L,0.44,K(M+H2L=MHL+H),proton_coupled_formation,H2L,[MHL][H]/[M][H2L],780,25,0.5,source_unspecified,H2O,,,,0,0.44,selected
+NIST SRD 46 v8.0,156398,metal,Hg,Hg2+,71,8998,Thiodiacetic acid,C4H6O4S1,H2L,8.83,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.83,selected
+NIST SRD 46 v8.0,156399,metal,Hg,Hg2+,71,8998,Thiodiacetic acid,C4H6O4S1,H2L,15.95,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,15.95,selected
+NIST SRD 46 v8.0,156400,metal,Hg,Hg2+,71,8998,Thiodiacetic acid,C4H6O4S1,H2L,6.65,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.5,source_unspecified,H2O,,,,0,6.65,selected
+NIST SRD 46 v8.0,156757,metal,Hg,Hg2+,71,9015,(Ethylenedithio)diacetic acid,C6H10O4S2,H2L,18.99,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,18.99,selected
+NIST SRD 46 v8.0,156981,metal,Hg,Hg2+,71,9032,P-Ethylphosphinodiacetic acid [Bis(carboxymethyl)ethylphosphine],C6H11O4P1,H2L,40.9,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.1,source_unspecified,H2O,,,,0,40.9,selected
+NIST SRD 46 v8.0,156996,metal,Hg,Hg2+,71,9033,P-Phenylphosphinodiacetic acid [Bis(carboxymethyl)phenylphosphine],C10H11O4P1,H2L,19.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.7,selected
+NIST SRD 46 v8.0,156997,metal,Hg,Hg2+,71,9033,P-Phenylphosphinodiacetic acid [Bis(carboxymethyl)phenylphosphine],C10H11O4P1,H2L,31.92,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,31.92,selected
+NIST SRD 46 v8.0,156998,metal,Hg,Hg2+,71,9033,P-Phenylphosphinodiacetic acid [Bis(carboxymethyl)phenylphosphine],C10H11O4P1,H2L,34.21,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,34.21,selected
+NIST SRD 46 v8.0,157015,metal,Hg,Hg2+,71,9034,As-Phenylarsinodiacetic acid [Bis(carboxymethyl)phenylarsine],C10H11As1O4,H2L,14.7,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,14.7,selected
+NIST SRD 46 v8.0,157016,metal,Hg,Hg2+,71,9034,As-Phenylarsinodiacetic acid [Bis(carboxymethyl)phenylarsine],C10H11As1O4,H2L,19.92,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,19.92,selected
+NIST SRD 46 v8.0,157787,metal,Hg,Hg2+,71,9058,"2-Hydroxypropane-1,2,3-tricarboxylic acid (Citric acid)",C6H8O7,H3L,10.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,10.9,selected
+NIST SRD 46 v8.0,157948,metal,Hg,Hg2+,71,9069,Phosphinotriacetic acid [Tris(carboxymethyl)phosphine],C6H9O6P1,H3L,19.93,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.93,selected
+NIST SRD 46 v8.0,157949,metal,Hg,Hg2+,71,9069,Phosphinotriacetic acid [Tris(carboxymethyl)phosphine],C6H9O6P1,H3L,32.27,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,32.27,selected
+NIST SRD 46 v8.0,157950,metal,Hg,Hg2+,71,9069,Phosphinotriacetic acid [Tris(carboxymethyl)phosphine],C6H9O6P1,H3L,34.16,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,34.16,selected
+NIST SRD 46 v8.0,158223,metal,Hg,Hg2+,71,9075,rac-Oxybis(butanedioic acid),C8H10O9,H4L,13.82,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,13.82,selected
+NIST SRD 46 v8.0,158268,metal,Hg,Hg2+,71,9076,meso-Oxybis(butanedioic acid),C8H10O9,H4L,14.37,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,14.37,selected
+NIST SRD 46 v8.0,158308,metal,Hg,Hg2+,71,9077,"rac-1-Hydroxy-3-oxapentane-1,2,4,5-tetracarboxylic acid (TMS)",C8H10O10,H4L,14.18,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,14.18,selected
+NIST SRD 46 v8.0,158369,metal,Hg,Hg2+,71,9084,"(1,3-Propanediylidenetetrathio)tetraacetic acid",C11H16O8S4,H4L,16.6,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,16.6,selected
+NIST SRD 46 v8.0,158381,metal,Hg,Hg2+,71,9085,"(1,4-Butanediylidenetetrathio)tetraacetic acid",C12H18O8S4,H4L,16.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,16.9,selected
+NIST SRD 46 v8.0,158392,metal,Hg,Hg2+,71,9086,"(1,5-Pentanediylidenetetrathio)tetraacetic acid",C13H20O8S4,H4L,19.0,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,19.0,selected
+NIST SRD 46 v8.0,158397,metal,Hg,Hg2+,71,9087,(Ethanediylidenetetrathio)tetrapropanoic acid,C14H22O8S4,H4L,17.3,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,17.3,selected
+NIST SRD 46 v8.0,158406,metal,Hg,Hg2+,71,9088,"(1,3-Propanediylidenetetrathio)tetrapropanoic acid",C15H24O8S4,H4L,17.5,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,17.5,selected
+NIST SRD 46 v8.0,158415,metal,Hg,Hg2+,71,9089,"(1,4-Butanediylidenetetrathio)tetrapropanoic acid",C16H26O8S4,H4L,17.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,17.7,selected
+NIST SRD 46 v8.0,158424,metal,Hg,Hg2+,71,9090,"(1,5-Pentanediylidenetetrathio)tetrapropanoic acid",C17H28O8S4,H4L,17.9,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,17.9,selected
+NIST SRD 46 v8.0,158435,metal,Hg,Hg2+,71,9091,"Benzene-1,2-bis[methylbis(thioacetic acid)] [(1,2-Phthalylidenetetrathio)tetraacetic acid]",C18H20O8S4,H4L,18.8,K(M+H2L),explicit_ligand_addition,H2L,[MH2L]/[M][H2L],732,25,0.1,source_unspecified,H2O,,,,0,18.8,selected
+NIST SRD 46 v8.0,158606,metal,Hg,Hg2+,71,9096,"rac-3,6-Dioxaoctane-1,2,4,5,7,8-hexacarboxylic acid (TDS)",C12H14O14,H6L,15.49,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,15.49,selected
+NIST SRD 46 v8.0,159682,metal,Hg,Hg2+,71,9169,"D-myo-Inositol-1,2,6-tris(dihydrogenphosphate)",C6H15O12P3,H6L,9.27,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,9.27,selected
+NIST SRD 46 v8.0,159683,metal,Hg,Hg2+,71,9169,"D-myo-Inositol-1,2,6-tris(dihydrogenphosphate)",C6H15O12P3,H6L,20.9,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,20.9,selected
+NIST SRD 46 v8.0,159684,metal,Hg,Hg2+,71,9169,"D-myo-Inositol-1,2,6-tris(dihydrogenphosphate)",C6H15O12P3,H6L,25.54,B(M3L),cumulative_polynuclear,L,[M3L]/[M]^3[L],638,25,0.1,source_unspecified,H2O,,53,Tetraalkyl ammonium salt used as background electrolyte.,0,25.54,selected
+NIST SRD 46 v8.0,159884,metal,Hg,Hg2+,71,9192,Hydroxybenzene (Phenol),C6H6O1,HL,8.23,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,8.23,selected
+NIST SRD 46 v8.0,159885,metal,Hg,Hg2+,71,9192,Hydroxybenzene (Phenol),C6H6O1,HL,15.75,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,15.75,selected
+NIST SRD 46 v8.0,160106,metal,Hg,Hg2+,71,9238,4-Nitrophenol,C6H5N1O3,HL,6.29,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.29,selected
+NIST SRD 46 v8.0,160107,metal,Hg,Hg2+,71,9238,4-Nitrophenol,C6H5N1O3,HL,12.34,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,12.34,selected
+NIST SRD 46 v8.0,162133,metal,Hg,Hg2+,71,9358,"1,2-Dihydroxybenzene-3,5-disulfonic acid (Tiron)",C6H6O8S2,H4L,-0.22,K(M+H2L=ML+2H),proton_coupled_formation,H2L,[ML][H]^2/[M][H2L],823,25,0.1,source_unspecified,H2O,,,,0,-0.22,selected
+NIST SRD 46 v8.0,165461,metal,Hg,Hg2+,71,9526,"Pentane-2,4-dione (Acetylacetone)",C5H8O2,HL,21.5,B2,cumulative,L,[ML2]/[M][L]^2,840,30,0.5,source_unspecified,H2O,,,,0,21.5,selected
+NIST SRD 46 v8.0,165569,metal,Hg,Hg2+,71,9549,"4-Phenylbutane-2,4-dione (Benzoylacetone)",C10H10O2,HL,11.93,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,11.93,selected
+NIST SRD 46 v8.0,165570,metal,Hg,Hg2+,71,9549,"4-Phenylbutane-2,4-dione (Benzoylacetone)",C10H10O2,HL,23.39,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,51,Value adjusted to be compatible with listed protonation constants.,0,23.39,selected
+NIST SRD 46 v8.0,165643,metal,Hg,Hg2+,71,9553,"4-Phenyl-1,1,1-trifluoropentane-2,4-dione (Benzoyltrifluoroacetone)",C11H7F3O2,HL,8.65,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,8.65,selected
+NIST SRD 46 v8.0,165644,metal,Hg,Hg2+,71,9553,"4-Phenyl-1,1,1-trifluoropentane-2,4-dione (Benzoyltrifluoroacetone)",C11H7F3O2,HL,15.10,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,15.10,selected
+NIST SRD 46 v8.0,167453,metal,Hg,Hg2+,71,9674,"1,4,7,10,13-Pentaoxacyclopentadecane (15-Crown-5)",C10H20O5,L,1.68,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,1.68,selected
+NIST SRD 46 v8.0,167548,metal,Hg,Hg2+,71,9676,"1,4,7,10,13,16-Hexaoxacyclooctadecane (18-Crown-6)",C12H24O6,L,2.42,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,2.42,selected
+NIST SRD 46 v8.0,167589,metal,Hg,Hg+,72,9677,"cis-syn-cis-2,5,8,15,18,21-Hexaoxatricyclo[20.4.0.0(9,14)]hexacosane (A-Dicyclohexyl-18-Crown-6)",C20H36O6,L,1.93,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,1.93,selected
+NIST SRD 46 v8.0,167592,metal,Hg,Hg+,72,9677,"cis-syn-cis-2,5,8,15,18,21-Hexaoxatricyclo[20.4.0.0(9,14)]hexacosane (A-Dicyclohexyl-18-Crown-6)",C20H36O6,L,3.1,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,3.1,selected
+NIST SRD 46 v8.0,167598,metal,Hg,Hg2+,71,9677,"cis-syn-cis-2,5,8,15,18,21-Hexaoxatricyclo[20.4.0.0(9,14)]hexacosane (A-Dicyclohexyl-18-Crown-6)",C20H36O6,L,2.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,2.75,selected
+NIST SRD 46 v8.0,167632,metal,Hg,Hg+,72,9678,"cis-anti-cis-2,5,8,15,18,21-Hexaoxatricyclo[20.4.0.0(9,14)]hexacosane (B-Dicyclohexyl-18-Crown-6)",C20H36O6,L,1.57,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,1.57,selected
+NIST SRD 46 v8.0,167635,metal,Hg,Hg+,72,9678,"cis-anti-cis-2,5,8,15,18,21-Hexaoxatricyclo[20.4.0.0(9,14)]hexacosane (B-Dicyclohexyl-18-Crown-6)",C20H36O6,L,2.7,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,2.7,selected
+NIST SRD 46 v8.0,167641,metal,Hg,Hg2+,71,9678,"cis-anti-cis-2,5,8,15,18,21-Hexaoxatricyclo[20.4.0.0(9,14)]hexacosane (B-Dicyclohexyl-18-Crown-6)",C20H36O6,L,2.60,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,2.60,selected
+NIST SRD 46 v8.0,167724,metal,Hg,Hg2+,71,9697,"2,2'-Thiodiethanol (beta-Thiodiglycol)",C4H10O2S1,L,6.4,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,6.4,selected
+NIST SRD 46 v8.0,167727,metal,Hg,Hg2+,71,9697,"2,2'-Thiodiethanol (beta-Thiodiglycol)",C4H10O2S1,L,10.47,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,10.47,selected
+NIST SRD 46 v8.0,167733,metal,Hg,Hg2+,71,9697,"2,2'-Thiodiethanol (beta-Thiodiglycol)",C4H10O2S1,L,14.1,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,14.1,selected
+NIST SRD 46 v8.0,167758,metal,Hg,Hg2+,71,9700,"5,8,11-Trioxa-2,14-dithiapentadecane",C10H22O3S2,L,5.3,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,5.3,selected
+NIST SRD 46 v8.0,167766,metal,Hg,Hg2+,71,9701,"2,8,14-Trioxa-5,11-dithiapentadecane",C10H22O3S2,L,3.22,K2,stepwise,L,[ML2]/[ML][L],868,25,0.0,source_unspecified,H2O,,,,0,3.22,selected
+NIST SRD 46 v8.0,167774,metal,Hg,Hg2+,71,9702,"4,10,13-Trioxa-1,7-dithiacyclopentadecane",C10H20O3S2,L,2.91,K2,stepwise,L,[ML2]/[ML][L],868,25,0.0,source_unspecified,H2O,,,,0,2.91,selected
+NIST SRD 46 v8.0,167785,metal,Hg,Hg2+,71,9703,"7,10,13-Trioxa-1,4-dithiacyclopentadecane",C10H20O3S2,L,5.1,K2,stepwise,L,[ML2]/[ML][L],868,25,0.0,source_unspecified,H2O,,,,0,5.1,selected
+NIST SRD 46 v8.0,167801,metal,Hg,Hg2+,71,9704,"4,7,13,16-Tetraoxa-1,10-dithiacyclooctadecane",C12H24O4S2,L,19.5,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,19.5,selected
+NIST SRD 46 v8.0,167822,metal,Hg,Hg2+,71,9705,"7,10,13,16-Tetraoxa-1,4-dithiacyclooctadecane",C12H24O4S2,L,22.2,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,22.2,selected
+NIST SRD 46 v8.0,167842,metal,Hg,Hg2+,71,9708,"2,14-Dioxa-5,8,11-trithiapentadecane",C10H22O2S3,L,4.7,K2,stepwise,L,[ML2]/[ML][L],868,25,0.0,source_unspecified,H2O,,,,0,4.7,selected
+NIST SRD 46 v8.0,167903,metal,Hg,MeHg(1+),93,9724,2-Mercaptoethyltrimethylammonium (perchlorate) (Thiocholine),C5H14N1S1/+,HL/+,14.60,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,14.60,selected
+NIST SRD 46 v8.0,167923,metal,Hg,MeHg(1+),93,9738,4-Nitrobenzenethiol (p-Nitrothiophenol),C6H5N1O2S1,HL,12.3,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,12.3,selected
+NIST SRD 46 v8.0,167950,metal,Hg,MeHg(1+),93,9747,2-Mercaptoethanol,C2H6O1S1,HL,15.91,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-5,15.91,selected
+NIST SRD 46 v8.0,167953,metal,Hg,MeHg(1+),93,9747,2-Mercaptoethanol,C2H6O1S1,HL,22.39,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,20,0.1,source_unspecified,H2O,,,,0,22.39,selected
+NIST SRD 46 v8.0,168010,metal,Hg,MeHg(1+),93,9750,Mercaptoacetic acid methyl ester,C3H6O2S1,HL,14.98,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,14.98,selected
+NIST SRD 46 v8.0,168052,metal,Hg,MeHg(1+),93,9758,"2,3-Dimercaptopropanesulfonic acid (Unithiol)",C3H8O3S3,H3L,9.63,K(M+HL=ML+H),proton_coupled_formation,HL,[ML][H]/[M][HL],821,25,0.1,source_unspecified,H2O,,,,0,9.63,selected
+NIST SRD 46 v8.0,168053,metal,Hg,MeHg(1+),93,9758,"2,3-Dimercaptopropanesulfonic acid (Unithiol)",C3H8O3S3,H3L,-1.12,K(ML+HL=ML2+H),proton_coupled_formation,HL,[ML2][H]/[ML][HL],846,25,0.1,source_unspecified,H2O,,,,0,-1.12,selected
+NIST SRD 46 v8.0,168080,metal,Hg,MeHg(1+),93,9759,"2,3-Dimercaptopropanol (BAL)",C3H8O1S2,H2L,19.56,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,19.56,selected
+NIST SRD 46 v8.0,168081,metal,Hg,MeHg(1+),93,9759,"2,3-Dimercaptopropanol (BAL)",C3H8O1S2,H2L,30.02,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,30.02,selected
+NIST SRD 46 v8.0,168087,metal,Hg,Hg2+,71,9759,"2,3-Dimercaptopropanol (BAL)",C3H8O1S2,H2L,25.7,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,25.7,selected
+NIST SRD 46 v8.0,168088,metal,Hg,Hg2+,71,9759,"2,3-Dimercaptopropanol (BAL)",C3H8O1S2,H2L,34.3,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,34.3,selected
+NIST SRD 46 v8.0,168110,metal,Hg,MeHg(1+),93,9761,"erythro-1,4-Dimercaptobutane-2,3-diol (Dithioerythritol)",C4H10O2S2,H2L,17.0,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,17.0,selected
+NIST SRD 46 v8.0,168163,metal,Hg,Hg2+,71,9776,Cyclohexene,C6H10,L,4.34,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,4.34,selected
+NIST SRD 46 v8.0,168370,metal,Hg,MeHg(1+),93,9867,2-Hydroxyethyldiethylphosphine,C6H15O1P1,L,14.6,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,14.6,selected
+NIST SRD 46 v8.0,168371,metal,Hg,Hg2+,71,9867,2-Hydroxyethyldiethylphosphine,C6H15O1P1,L,37.59,K1,stepwise,L,[ML]/[M][L],812,20,1.0,source_unspecified,H2O,,,,0,37.59,selected
+NIST SRD 46 v8.0,168382,metal,Hg,MeHg(1+),93,9868,3-(Diphenylphosphino)benzenesulfonic acid (3-Sulfotriphenylphosphine),C18H15O3P1S1,HL,9.15,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,9.15,selected
+NIST SRD 46 v8.0,168391,metal,Hg,Hg2+,71,9868,3-(Diphenylphosphino)benzenesulfonic acid (3-Sulfotriphenylphosphine),C18H15O3P1S1,HL,14.46,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,14.46,selected
+NIST SRD 46 v8.0,168392,metal,Hg,Hg2+,71,9868,3-(Diphenylphosphino)benzenesulfonic acid (3-Sulfotriphenylphosphine),C18H15O3P1S1,HL,24.72,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,24.72,selected
+NIST SRD 46 v8.0,168393,metal,Hg,Hg2+,71,9868,3-(Diphenylphosphino)benzenesulfonic acid (3-Sulfotriphenylphosphine),C18H15O3P1S1,HL,29.76,B3,cumulative,L,[ML3]/[M][L]^3,872,25,1.0,source_unspecified,H2O,,,,0,29.76,selected
+NIST SRD 46 v8.0,168394,metal,Hg,Hg2+,71,9868,3-(Diphenylphosphino)benzenesulfonic acid (3-Sulfotriphenylphosphine),C18H15O3P1S1,HL,32.4,B4,cumulative,L,[ML4]/[M][L]^4,894,25,1.0,source_unspecified,H2O,,,,0,32.4,selected
+NIST SRD 46 v8.0,169425,metal,Hg,Hg2+,71,10003,Carbamide (Urea),C1H4N2O1,L,2.1,K1,stepwise,L,[ML]/[M][L],812,30,0.1,source_unspecified,H2O,,,,0,2.1,selected
+NIST SRD 46 v8.0,169530,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,11.4,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,11.4,selected
+NIST SRD 46 v8.0,169533,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,21.7,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,+5,21.7,selected
+NIST SRD 46 v8.0,169534,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,22.1,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,22.1,selected
+NIST SRD 46 v8.0,169540,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,24.6,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,+/-1,24.6,selected
+NIST SRD 46 v8.0,169541,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,25.1,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,0,25.1,selected
+NIST SRD 46 v8.0,169547,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,26.6,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.1,source_unspecified,H2O,,,,+/-2,26.6,selected
+NIST SRD 46 v8.0,169548,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,27.1,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,27.1,selected
+NIST SRD 46 v8.0,169554,metal,Hg,Hg2+,71,10004,Thiocarbamide (Thiourea),C1H4N2S1,L,36.0,B(M2L3),cumulative_polynuclear,L,[M2L3]/[M]^2[L]^3,540,25,0.5,source_unspecified,H2O,,,,0,36.0,selected
+NIST SRD 46 v8.0,169751,metal,Hg,Hg2+,71,10017,N-Allylthiourea,C4H8N2S1,L,27.1,B4,cumulative,L,[ML4]/[M][L]^4,894,25,1.0,source_unspecified,H2O,,,,0,27.1,selected
+NIST SRD 46 v8.0,169760,metal,Hg,Hg2+,71,10019,N-Phenylthiourea,C7H8N2S1,L,25.0,B4,cumulative,L,[ML4]/[M][L]^4,894,40,0.1,source_unspecified,H2O,,,,0,25.0,selected
+NIST SRD 46 v8.0,169776,metal,Hg,Hg2+,71,10022,Selenocarbamide (Selenourea),C1H4N2Se1,L,24.4,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,24.4,selected
+NIST SRD 46 v8.0,169779,metal,Hg,Hg2+,71,10022,Selenocarbamide (Selenourea),C1H4N2Se1,L,30.7,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,30.7,selected
+NIST SRD 46 v8.0,169782,metal,Hg,Hg2+,71,10022,Selenocarbamide (Selenourea),C1H4N2Se1,L,33.6,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.1,source_unspecified,H2O,,,,0,33.6,selected
+NIST SRD 46 v8.0,169814,metal,Hg,Hg2+,71,10023,Semicarbazide,C1H5N3O1,L,11.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,11.8,selected
+NIST SRD 46 v8.0,169817,metal,Hg,Hg2+,71,10023,Semicarbazide,C1H5N3O1,L,15.4,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,15.4,selected
+NIST SRD 46 v8.0,169888,metal,Hg,Hg2+,71,10025,Thiosemicarbazide,C1H5N3S1,L,22.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,22.8,selected
+NIST SRD 46 v8.0,169891,metal,Hg,Hg2+,71,10025,Thiosemicarbazide,C1H5N3S1,L,25.3,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,25.3,selected
+NIST SRD 46 v8.0,169894,metal,Hg,Hg2+,71,10025,Thiosemicarbazide,C1H5N3S1,L,25.8,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.7,source_unspecified,H2O,,,,0,25.8,selected
+NIST SRD 46 v8.0,169970,metal,Hg,Hg2+,71,10037,Selenosemicarbazide,C1H5N3Se1,L,26.9,B2,cumulative,L,[ML2]/[M][L]^2,840,30,0.1,source_unspecified,H2O,,,,0,26.9,selected
+NIST SRD 46 v8.0,169971,metal,Hg,Hg2+,71,10037,Selenosemicarbazide,C1H5N3Se1,L,31.0,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.1,source_unspecified,H2O,,,,0,31.0,selected
+NIST SRD 46 v8.0,169974,metal,Hg,Hg2+,71,10037,Selenosemicarbazide,C1H5N3Se1,L,33.2,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.1,source_unspecified,H2O,,,,0,33.2,selected
+NIST SRD 46 v8.0,170886,metal,Hg,Hg+,72,10076,Hydroxide ion,H1O1/-,L/-,8.7,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,8.7,selected
+NIST SRD 46 v8.0,170890,metal,Hg,MeHg(1+),93,10076,Hydroxide ion,H1O1/-,L/-,9.23,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-3,9.23,selected
+NIST SRD 46 v8.0,170891,metal,Hg,MeHg(1+),93,10076,Hydroxide ion,H1O1/-,L/-,9.10,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,9.10,selected
+NIST SRD 46 v8.0,170894,metal,Hg,MeHg(1+),93,10076,Hydroxide ion,H1O1/-,L/-,11.79,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,25,0.1,source_unspecified,H2O,,,,0,11.79,selected
+NIST SRD 46 v8.0,170895,metal,Hg,MeHg(1+),93,10076,Hydroxide ion,H1O1/-,L/-,12.06,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,25,1.0,source_unspecified,H2O,,,,0,12.06,selected
+NIST SRD 46 v8.0,170897,metal,Hg,PhHg(1+),136,10076,Hydroxide ion,H1O1/-,L/-,9.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,9.75,selected
+NIST SRD 46 v8.0,170985,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,10.04,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,10.04,selected
+NIST SRD 46 v8.0,170986,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,10.14,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,10.14,selected
+NIST SRD 46 v8.0,170988,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,10.60,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,10.60,selected
+NIST SRD 46 v8.0,170993,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,21.2,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,21.2,selected
+NIST SRD 46 v8.0,170994,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,21.2,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,21.2,selected
+NIST SRD 46 v8.0,170995,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,21.3,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,21.3,selected
+NIST SRD 46 v8.0,170998,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,21.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,21.8,selected
+NIST SRD 46 v8.0,171003,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,20.9,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.0,source_unspecified,H2O,,,,0,20.9,selected
+NIST SRD 46 v8.0,171005,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,10.7,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,25,0.0,source_unspecified,H2O,,,,0,10.7,selected
+NIST SRD 46 v8.0,171009,metal,Hg,Hg2+,71,10076,Hydroxide ion,H1O1/-,L/-,35.6,B(M3L3),cumulative_polynuclear,L,[M3L3]/[M]^3[L]^3,645,25,0.0,source_unspecified,H2O,,,,0,35.6,selected
+NIST SRD 46 v8.0,171804,metal,Hg,MeHg(1+),93,10086,Hexacyanocobaltate(III) ion,C6Co1N6/3-,L/---,4.15,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,4.15,selected
+NIST SRD 46 v8.0,171805,metal,Hg,MeHg(1+),93,10086,Hexacyanocobaltate(III) ion,C6Co1N6/3-,L/---,7.65,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,20,0.1,source_unspecified,H2O,,,,0,7.65,selected
+NIST SRD 46 v8.0,171968,metal,Hg,MeHg(1+),93,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,13.8,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,+/-0,13.8,selected
+NIST SRD 46 v8.0,172054,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,18.00,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,18.00,selected
+NIST SRD 46 v8.0,172055,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,17.97,K1,stepwise,L,[ML]/[M][L],812,10,0.0,source_unspecified,H2O,,,,0,17.97,selected
+NIST SRD 46 v8.0,172056,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,17.00,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,17.00,selected
+NIST SRD 46 v8.0,172057,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,16.26,K1,stepwise,L,[ML]/[M][L],812,40,0.0,source_unspecified,H2O,,,,0,16.26,selected
+NIST SRD 46 v8.0,172062,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,34.71,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,34.71,selected
+NIST SRD 46 v8.0,172065,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,34.71,B2,cumulative,L,[ML2]/[M][L]^2,840,10,0.0,source_unspecified,H2O,,,,0,34.71,selected
+NIST SRD 46 v8.0,172066,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,32.75,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,32.75,selected
+NIST SRD 46 v8.0,172067,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,31.28,B2,cumulative,L,[ML2]/[M][L]^2,840,40,0.0,source_unspecified,H2O,,,,0,31.28,selected
+NIST SRD 46 v8.0,172072,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,38.54,B3,cumulative,L,[ML3]/[M][L]^3,872,20,0.1,source_unspecified,H2O,,,,0,38.54,selected
+NIST SRD 46 v8.0,172074,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,38.52,B3,cumulative,L,[ML3]/[M][L]^3,872,10,0.0,source_unspecified,H2O,,,,0,38.52,selected
+NIST SRD 46 v8.0,172075,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,36.31,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.0,source_unspecified,H2O,,,,0,36.31,selected
+NIST SRD 46 v8.0,172076,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,34.65,B3,cumulative,L,[ML3]/[M][L]^3,872,40,0.0,source_unspecified,H2O,,,,0,34.65,selected
+NIST SRD 46 v8.0,172081,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,41.52,B4,cumulative,L,[ML4]/[M][L]^4,894,20,0.1,source_unspecified,H2O,,,,0,41.52,selected
+NIST SRD 46 v8.0,172083,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,41.33,B4,cumulative,L,[ML4]/[M][L]^4,894,10,0.0,source_unspecified,H2O,,,,0,41.33,selected
+NIST SRD 46 v8.0,172084,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,38.97,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.0,source_unspecified,H2O,,,,0,38.97,selected
+NIST SRD 46 v8.0,172085,metal,Hg,Hg2+,71,10090,Hydrogen cyanide (Hydrocyanic acid),C1H1N1,HL,37.07,B4,cumulative,L,[ML4]/[M][L]^4,894,40,0.0,source_unspecified,H2O,,,,0,37.07,selected
+NIST SRD 46 v8.0,172360,metal,Hg,MeHg(1+),93,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,6.05,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,6.05,selected
+NIST SRD 46 v8.0,172361,metal,Hg,MeHg(1+),93,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,7.70,B(M2L),cumulative_polynuclear,L,[M2L]/[M]^2[L],502,20,0.1,source_unspecified,H2O,,,,0,7.70,selected
+NIST SRD 46 v8.0,172362,metal,Hg,EtHg(1+),53,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,-0.10,K2,stepwise,L,[ML2]/[ML][L],868,25,1.0,source_unspecified,H2O,,,,0,-0.10,selected
+NIST SRD 46 v8.0,172363,metal,Hg,EtHg(1+),53,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,0.20,K3,stepwise,L,[ML3]/[ML2][L],888,25,1.0,source_unspecified,H2O,,,,0,0.20,selected
+NIST SRD 46 v8.0,172364,metal,Hg,PhHg(1+),136,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,6.66,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.66,selected
+NIST SRD 46 v8.0,172456,metal,Hg,Hg2+,71,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,9.08,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,9.08,selected
+NIST SRD 46 v8.0,172457,metal,Hg,Hg2+,71,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,9.64,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,9.64,selected
+NIST SRD 46 v8.0,172462,metal,Hg,Hg2+,71,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,16.86,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,16.86,selected
+NIST SRD 46 v8.0,172463,metal,Hg,Hg2+,71,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,17.50,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,17.50,selected
+NIST SRD 46 v8.0,172466,metal,Hg,Hg2+,71,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,19.7,B3,cumulative,L,[ML3]/[M][L]^3,872,25,1.0,source_unspecified,H2O,,,,0,19.7,selected
+NIST SRD 46 v8.0,172469,metal,Hg,Hg2+,71,10092,Hydrogen thiocyanate (Thiocyanic acid),C1H1N1S1,HL,21.7,B4,cumulative,L,[ML4]/[M][L]^4,894,25,1.0,source_unspecified,H2O,,,,0,21.7,selected
+NIST SRD 46 v8.0,172576,metal,Hg,MeHg(1+),93,10093,Selenocyanate ion,C1N1Se1/-,L/-,6.79,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,6.79,selected
+NIST SRD 46 v8.0,172598,metal,Hg,Hg2+,71,10093,Selenocyanate ion,C1N1Se1/-,L/-,26.4,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,0,26.4,selected
+NIST SRD 46 v8.0,172599,metal,Hg,Hg2+,71,10093,Selenocyanate ion,C1N1Se1/-,L/-,28.9,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,0,28.9,selected
+NIST SRD 46 v8.0,172600,metal,Hg,Hg2+,71,10093,Selenocyanate ion,C1N1Se1/-,L/-,28.7,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.7,source_unspecified,H2O,,,,0,28.7,selected
+NIST SRD 46 v8.0,172897,metal,Hg,MeHg(1+),93,10096,Hydrogen carbonate (Carbonic acid),C1H2O3,H2L,6.10,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.10,selected
+NIST SRD 46 v8.0,172920,metal,Hg,Hg2+,71,10096,Hydrogen carbonate (Carbonic acid),C1H2O3,H2L,14.5,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,14.5,selected
+NIST SRD 46 v8.0,172921,metal,Hg,Hg2+,71,10096,Hydrogen carbonate (Carbonic acid),C1H2O3,H2L,5.48,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.5,source_unspecified,H2O,,,,0,5.48,selected
+NIST SRD 46 v8.0,173385,metal,Hg,MeHg(1+),93,10103,Ammonia,H3N1,L,7.60,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,7.60,selected
+NIST SRD 46 v8.0,173386,metal,Hg,MeHg(1+),93,10103,Ammonia,H3N1,L,7.25,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,7.25,selected
+NIST SRD 46 v8.0,173697,metal,Hg,Hg2+,71,10106,Hydrogen azide (Hydrazoic acid),H1N3,HL,7.42,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,7.42,selected
+NIST SRD 46 v8.0,173698,metal,Hg,Hg2+,71,10106,Hydrogen azide (Hydrazoic acid),H1N3,HL,6.98,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.98,selected
+NIST SRD 46 v8.0,173699,metal,Hg,Hg2+,71,10106,Hydrogen azide (Hydrazoic acid),H1N3,HL,7.80,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,7.80,selected
+NIST SRD 46 v8.0,173702,metal,Hg,Hg2+,71,10106,Hydrogen azide (Hydrazoic acid),H1N3,HL,14.63,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.1,source_unspecified,H2O,,,,0,14.63,selected
+NIST SRD 46 v8.0,173703,metal,Hg,Hg2+,71,10106,Hydrogen azide (Hydrazoic acid),H1N3,HL,14.39,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,14.39,selected
+NIST SRD 46 v8.0,173704,metal,Hg,Hg2+,71,10106,Hydrogen azide (Hydrazoic acid),H1N3,HL,15.36,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,15.36,selected
+NIST SRD 46 v8.0,173820,metal,Hg,Hg2+,71,10108,Hydrogen nitrite (Nitrous acid),H1N1O2,HL,5.94,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,5.94,selected
+NIST SRD 46 v8.0,173821,metal,Hg,Hg2+,71,10108,Hydrogen nitrite (Nitrous acid),H1N1O2,HL,9.91,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,9.91,selected
+NIST SRD 46 v8.0,173822,metal,Hg,Hg2+,71,10108,Hydrogen nitrite (Nitrous acid),H1N1O2,HL,11.45,B3,cumulative,L,[ML3]/[M][L]^3,872,25,1.0,source_unspecified,H2O,,,,0,11.45,selected
+NIST SRD 46 v8.0,173823,metal,Hg,Hg2+,71,10108,Hydrogen nitrite (Nitrous acid),H1N1O2,HL,11.86,B4,cumulative,L,[ML4]/[M][L]^4,894,25,1.0,source_unspecified,H2O,,,,0,11.86,selected
+NIST SRD 46 v8.0,174019,metal,Hg,Hg+,72,10109,Nitrate ion,N1O3/-,L/-,0.08,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,0.08,selected
+NIST SRD 46 v8.0,174181,metal,Hg,MeHg(1+),93,10112,Hydrogen phosphite (Phosphorous acid),H3O3P1,H2L,4.67,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,4.67,selected
+NIST SRD 46 v8.0,174498,metal,Hg,MeHg(1+),93,10113,Hydrogen phosphate (Phosphoric acid),H3O4P1,H3L,5.03,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,20,0.1,source_unspecified,H2O,,48,K^+ salt used as background electrolyte.,0,5.03,selected
+NIST SRD 46 v8.0,174499,metal,Hg,MeHg(1+),93,10113,Hydrogen phosphate (Phosphoric acid),H3O4P1,H3L,4.56,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,1.0,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,4.56,selected
+NIST SRD 46 v8.0,174740,metal,Hg,Hg+,72,10114,Hydrogen diphosphate (Pyrophosphoric acid),H4O7P2,H4L,12.38,B(M2L2),cumulative_polynuclear,L,[M2L2]/[M]^2[L]^2,519,27,0.7,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,12.38,selected
+NIST SRD 46 v8.0,174958,metal,Hg,Hg+,72,10117,Hydrogen triphosphate (Triphosphoric acid),H5O10P3,H5L,11.23,B2,cumulative,L,[ML2]/[M][L]^2,840,27,0.7,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,11.23,selected
+NIST SRD 46 v8.0,175451,metal,Hg,MeHg(1+),93,10144,Hydrogen sulfide (Hydrosulfuric acid),H2S1,H2L,7.0,K(M+HL=ML+H),proton_coupled_formation,HL,[ML][H]/[M][HL],821,20,0.1,source_unspecified,H2O,,,,0,7.0,selected
+NIST SRD 46 v8.0,175475,metal,Hg,Hg2+,71,10144,Hydrogen sulfide (Hydrosulfuric acid),H2S1,H2L,37.71,B(M(HL)2),cumulative_protonated_ligand,HL,[M(HL)2]/[M][HL]^2,194,20,1.0,source_unspecified,H2O,,,,0,37.71,selected
+NIST SRD 46 v8.0,175582,metal,Hg,MeHg(1+),93,10147,Hydrogen sulfite (Sulfurous acid),H2O3S1,H2L,8.11,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,8.11,selected
+NIST SRD 46 v8.0,175591,metal,Hg,Hg2+,71,10147,Hydrogen sulfite (Sulfurous acid),H2O3S1,H2L,22.33,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,22.33,selected
+NIST SRD 46 v8.0,175593,metal,Hg,Hg2+,71,10147,Hydrogen sulfite (Sulfurous acid),H2O3S1,H2L,24.07,B2,cumulative,L,[ML2]/[M][L]^2,840,18,0.0,source_unspecified,H2O,,,,0,24.07,selected
+NIST SRD 46 v8.0,175596,metal,Hg,Hg2+,71,10147,Hydrogen sulfite (Sulfurous acid),H2O3S1,H2L,24.1,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,0,24.1,selected
+NIST SRD 46 v8.0,175597,metal,Hg,Hg2+,71,10147,Hydrogen sulfite (Sulfurous acid),H2O3S1,H2L,25.96,B3,cumulative,L,[ML3]/[M][L]^3,872,18,0.0,source_unspecified,H2O,,,,0,25.96,selected
+NIST SRD 46 v8.0,176101,metal,Hg,Hg+,72,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,1.30,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,1.30,selected
+NIST SRD 46 v8.0,176102,metal,Hg,Hg+,72,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,2.40,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,2.40,selected
+NIST SRD 46 v8.0,176107,metal,Hg,MeHg(1+),93,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,0.94,K1,stepwise,L,[ML]/[M][L],812,25,0.7,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,0.94,selected
+NIST SRD 46 v8.0,176145,metal,Hg,Hg2+,71,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,1.34,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,1.34,selected
+NIST SRD 46 v8.0,176146,metal,Hg,Hg2+,71,10148,Hydrogen sulfate ion (Sulfuric acid),H1O4S1/-,HL/-,2.4,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,NaClO4,2,NaClO4 used as background electrolyte.,0,2.4,selected
+NIST SRD 46 v8.0,176272,metal,Hg,MeHg(1+),93,10149,Hydrogen thiosulfate (Thiosulfuric acid),H2O3S2,H2L,10.75,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,10.75,selected
+NIST SRD 46 v8.0,176328,metal,Hg,Hg2+,71,10150,Selenosulfate ion,O3S1Se1/2-,L/2-,36.8,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,36.8,selected
+NIST SRD 46 v8.0,176466,metal,Hg,MeHg(1+),93,10157,Hydrogen selenite (Selenous acid),H2O3Se1,H2L,6.46,K1,stepwise,L,[ML]/[M][L],812,25,0.7,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,6.46,selected
+NIST SRD 46 v8.0,176467,metal,Hg,MeHg(1+),93,10157,Hydrogen selenite (Selenous acid),H2O3Se1,H2L,2.70,K(M+HL),explicit_ligand_addition,HL,[MHL]/[M][HL],779,25,0.7,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,2.70,selected
+NIST SRD 46 v8.0,176470,metal,Hg,Hg2+,71,10157,Hydrogen selenite (Selenous acid),H2O3Se1,H2L,12.5,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,NaNO3,10,NaNO3 used as background electrolyte.,0,12.5,selected
+NIST SRD 46 v8.0,176520,metal,Hg,MeHg(1+),93,10158,Hydrogen selenate ion (Selenic acid),H1O4Se1/-,HL/-,1.12,K1,stepwise,L,[ML]/[M][L],812,25,0.7,source_unspecified,H2O,,47,Na^+ salt used as background electrolyte.,0,1.12,selected
+NIST SRD 46 v8.0,177065,metal,Hg,MeHg(1+),93,10162,Hydrogen fluoride (Hydrofluoric acid),H1F1,HL,1.50,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,1.50,selected
+NIST SRD 46 v8.0,177094,metal,Hg,Hg2+,71,10162,Hydrogen fluoride (Hydrofluoric acid),H1F1,HL,1.03,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,1.03,selected
+NIST SRD 46 v8.0,177095,metal,Hg,Hg2+,71,10162,Hydrogen fluoride (Hydrofluoric acid),H1F1,HL,1.6,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,1.6,selected
+NIST SRD 46 v8.0,177470,metal,Hg,MeHg(1+),93,10163,Chloride ion,Cl1/-,L/-,5.18,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,-1,5.18,selected
+NIST SRD 46 v8.0,177471,metal,Hg,MeHg(1+),93,10163,Chloride ion,Cl1/-,L/-,5.41,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,+/-10,5.41,selected
+NIST SRD 46 v8.0,177475,metal,Hg,EtHg(1+),53,10163,Chloride ion,Cl1/-,L/-,5.32,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,5.32,selected
+NIST SRD 46 v8.0,177476,metal,Hg,PhHg(1+),136,10163,Chloride ion,Cl1/-,L/-,5.77,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,5.77,selected
+NIST SRD 46 v8.0,177572,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,6.74,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,-10,6.74,selected
+NIST SRD 46 v8.0,177573,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,6.72,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.72,selected
+NIST SRD 46 v8.0,177575,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,7.30,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,7.30,selected
+NIST SRD 46 v8.0,177580,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,13.22,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,-20,13.22,selected
+NIST SRD 46 v8.0,177581,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,13.23,B2,cumulative,L,[ML2]/[M][L]^2,840,25,1.0,source_unspecified,H2O,,,,0,13.23,selected
+NIST SRD 46 v8.0,177583,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,14.00,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,14.00,selected
+NIST SRD 46 v8.0,177588,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,14.2,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,+/-1,14.2,selected
+NIST SRD 46 v8.0,177589,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,14.2,B3,cumulative,L,[ML3]/[M][L]^3,872,25,1.0,source_unspecified,H2O,,,,+/-0,14.2,selected
+NIST SRD 46 v8.0,177592,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,15.0,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.0,source_unspecified,H2O,,,,0,15.0,selected
+NIST SRD 46 v8.0,177597,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,15.2,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,+/-1,15.2,selected
+NIST SRD 46 v8.0,177598,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,15.3,B4,cumulative,L,[ML4]/[M][L]^4,894,25,1.0,source_unspecified,H2O,,,,+/-0,15.3,selected
+NIST SRD 46 v8.0,177601,metal,Hg,Hg2+,71,10163,Chloride ion,Cl1/-,L/-,15.6,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.0,source_unspecified,H2O,,,,0,15.6,selected
+NIST SRD 46 v8.0,178045,metal,Hg,MeHg(1+),93,10168,Bromide ion,Br1/-,L/-,6.49,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,-1,6.49,selected
+NIST SRD 46 v8.0,178046,metal,Hg,MeHg(1+),93,10168,Bromide ion,Br1/-,L/-,6.37,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.37,selected
+NIST SRD 46 v8.0,178050,metal,Hg,PhHg(1+),136,10168,Bromide ion,Br1/-,L/-,6.62,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,6.62,selected
+NIST SRD 46 v8.0,178151,metal,Hg,Hg2+,71,10168,Bromide ion,Br1/-,L/-,9.07,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,+/-2,9.07,selected
+NIST SRD 46 v8.0,178159,metal,Hg,Hg2+,71,10168,Bromide ion,Br1/-,L/-,17.27,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,+/-6,17.27,selected
+NIST SRD 46 v8.0,178165,metal,Hg,Hg2+,71,10168,Bromide ion,Br1/-,L/-,19.7,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,+/-1,19.7,selected
+NIST SRD 46 v8.0,178171,metal,Hg,Hg2+,71,10168,Bromide ion,Br1/-,L/-,21.2,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,+/-2,21.2,selected
+NIST SRD 46 v8.0,178455,metal,Hg,MeHg(1+),93,10171,Iodide ion,I1/-,L/-,8.50,K1,stepwise,L,[ML]/[M][L],812,25,0.1,source_unspecified,H2O,,,,0,8.50,selected
+NIST SRD 46 v8.0,178456,metal,Hg,MeHg(1+),93,10171,Iodide ion,I1/-,L/-,8.60,K1,stepwise,L,[ML]/[M][L],812,20,0.1,source_unspecified,H2O,,,,0,8.60,selected
+NIST SRD 46 v8.0,178457,metal,Hg,MeHg(1+),93,10171,Iodide ion,I1/-,L/-,8.86,B2,cumulative,L,[ML2]/[M][L]^2,840,20,0.1,source_unspecified,H2O,,,,0,8.86,selected
+NIST SRD 46 v8.0,178459,metal,Hg,EtHg(1+),53,10171,Iodide ion,I1/-,L/-,-0.67,K2,stepwise,L,[ML2]/[ML][L],868,25,1.0,source_unspecified,H2O,,,,0,-0.67,selected
+NIST SRD 46 v8.0,178460,metal,Hg,EtHg(1+),53,10171,Iodide ion,I1/-,L/-,0.75,K3,stepwise,L,[ML3]/[ML2][L],888,25,1.0,source_unspecified,H2O,,,,0,0.75,selected
+NIST SRD 46 v8.0,178462,metal,Hg,PhHg(1+),136,10171,Iodide ion,I1/-,L/-,8.82,K1,stepwise,L,[ML]/[M][L],812,25,1.0,source_unspecified,H2O,,,,0,8.82,selected
+NIST SRD 46 v8.0,178529,metal,Hg,Hg2+,71,10171,Iodide ion,I1/-,L/-,12.87,K1,stepwise,L,[ML]/[M][L],812,25,0.5,source_unspecified,H2O,,,,0,12.87,selected
+NIST SRD 46 v8.0,178533,metal,Hg,Hg2+,71,10171,Iodide ion,I1/-,L/-,23.82,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.5,source_unspecified,H2O,,,,0,23.82,selected
+NIST SRD 46 v8.0,178536,metal,Hg,Hg2+,71,10171,Iodide ion,I1/-,L/-,27.6,B3,cumulative,L,[ML3]/[M][L]^3,872,25,0.5,source_unspecified,H2O,,,,-1,27.6,selected
+NIST SRD 46 v8.0,178537,metal,Hg,Hg2+,71,10171,Iodide ion,I1/-,L/-,29.8,B4,cumulative,L,[ML4]/[M][L]^4,894,25,0.5,source_unspecified,H2O,,,,+/-1,29.8,selected

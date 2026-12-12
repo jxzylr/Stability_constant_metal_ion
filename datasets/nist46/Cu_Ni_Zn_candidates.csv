@@ -1,0 +1,584 @@
+﻿uid,source,element,metal_ion,ligand_key,ligand_name,chemical_formula,constant_label,logk,temperature_C,ionic_strength,unit,electrolyte,reference,source_record,sc_audit_match
+NIST:94201,NIST,Ni,Ni2+,SC:5909,"6,9,19,22-Tetraoxa-3,12,16,25-tetraaza-1,14(2,6)-dipyridinacyclohexacosanophane (O2-BISBAMP)",C26H42N6O4,K1,11.30,25,0.1,source_unspecified,,,94201,no
+NIST:94207,NIST,Cu,Cu2+,SC:5909,"6,9,19,22-Tetraoxa-3,12,16,25-tetraaza-1,14(2,6)-dipyridinacyclohexacosanophane (O2-BISBAMP)",C26H42N6O4,K1,14.81,25,0.1,source_unspecified,,,94207,no
+NIST:94216,NIST,Zn,Zn2+,SC:5909,"6,9,19,22-Tetraoxa-3,12,16,25-tetraaza-1,14(2,6)-dipyridinacyclohexacosanophane (O2-BISBAMP)",C26H42N6O4,K1,8.70,25,0.1,source_unspecified,,,94216,no
+NIST:94947,NIST,Cu,Cu2+,SC:3170,1-Aminocyclohexanecarboxylic acid,C7H13N1O2,K1,8.59,20,0.1,source_unspecified,,,94947,no
+NIST:94948,NIST,Cu,Cu2+,SC:3170,1-Aminocyclohexanecarboxylic acid,C7H13N1O2,B2,15.85,20,0.1,source_unspecified,,,94948,no
+NIST:94957,NIST,Cu,Cu2+,SC:3235,1-Aminocycloheptanecarboxylic acid,C8H15N1O2,K1,8.62,20,0.1,source_unspecified,,,94957,no
+NIST:94958,NIST,Cu,Cu2+,SC:3235,1-Aminocycloheptanecarboxylic acid,C8H15N1O2,B2,15.99,20,0.1,source_unspecified,,,94958,no
+NIST:94959,NIST,Cu,Cu2+,SC:3235,1-Aminocycloheptanecarboxylic acid,C8H15N1O2,K(M+HL),2.9,20,0.1,source_unspecified,,,94959,no
+NIST:97319,NIST,Cu,Cu2+,SC:5195,N(6)-d-Biotinyl-L-lysine (d-Biocytin),C16H28N4O4S1,K1,7.7,25,0.1,source_unspecified,,,97319,no
+NIST:97320,NIST,Cu,Cu2+,SC:5195,N(6)-d-Biotinyl-L-lysine (d-Biocytin),C16H28N4O4S1,B2,14.3,25,0.1,source_unspecified,,,97320,no
+NIST:97321,NIST,Zn,Zn2+,SC:5195,N(6)-d-Biotinyl-L-lysine (d-Biocytin),C16H28N4O4S1,K1,4.4,25,0.1,source_unspecified,,,97321,no
+NIST:97324,NIST,Cu,Cu2+,SC:6302,d-Biocytin sulfoxide,C16H28N4O5S1,K1,7.9,25,0.1,source_unspecified,,,97324,no
+NIST:97325,NIST,Zn,Zn2+,SC:6302,d-Biocytin sulfoxide,C16H28N4O5S1,K1,4.3,25,0.1,source_unspecified,,,97325,no
+NIST:100661,NIST,Cu,Cu2+,SC:4537,Ethylenediiminodipropanedioic acid (EDDM),C8H12N2O8,K1,15.9,25,0.1,source_unspecified,,,100661,no
+NIST:100662,NIST,Cu,Cu2+,SC:4537,Ethylenediiminodipropanedioic acid (EDDM),C8H12N2O8,K1,16.05,20,0.1,source_unspecified,,,100662,no
+NIST:100666,NIST,Zn,Zn2+,SC:4537,Ethylenediiminodipropanedioic acid (EDDM),C8H12N2O8,K1,11.1,25,0.1,source_unspecified,,,100666,no
+NIST:100769,NIST,Cu,Cu2+,SC:1100,Ethylenediiminodibutanedioic acid (EDDS),C10H16N2O8,K1,18.4,25,0.1,source_unspecified,,,100769,no
+NIST:100770,NIST,Cu,Cu2+,SC:1100,Ethylenediiminodibutanedioic acid (EDDS),C10H16N2O8,K1,18.5,20,0.1,source_unspecified,,,100770,no
+NIST:100771,NIST,Cu,Cu2+,SC:1100,Ethylenediiminodibutanedioic acid (EDDS),C10H16N2O8,K(M+HL),12.0,25,0.1,source_unspecified,,,100771,no
+NIST:100772,NIST,Cu,Cu2+,SC:1100,Ethylenediiminodibutanedioic acid (EDDS),C10H16N2O8,K(M+H2L),4.15,25,0.1,source_unspecified,,,100772,no
+NIST:101188,NIST,Cu,Cu2+,SC:4548,Ethylenediiminobis(3-hydroxy-2-propanoic acid) (rac- or meso-isomer not stated),C8H16N2O6,K1,14.70,20,0.1,source_unspecified,,,101188,no
+NIST:102031,NIST,Ni,Ni2+,SC:2208,"N,N'-Bis(2-hydroxybenzyl)ethylenedinitrilodiacetic acid (HBED)",C20H24N2O6,K1,20.07,25,0.1,source_unspecified,,,102031,no
+NIST:102034,NIST,Cu,Cu2+,SC:2208,"N,N'-Bis(2-hydroxybenzyl)ethylenedinitrilodiacetic acid (HBED)",C20H24N2O6,K1,22.95,25,0.1,source_unspecified,,,102034,no
+NIST:102039,NIST,Zn,Zn2+,SC:2208,"N,N'-Bis(2-hydroxybenzyl)ethylenedinitrilodiacetic acid (HBED)",C20H24N2O6,K1,18.95,25,0.1,source_unspecified,,,102039,no
+NIST:102160,NIST,Cu,Cu2+,SC:5896,"N,N'-Bis(3-hydroxy-5-phosphomethyl-2-methyl-4-pyridylmethyl)ethylenedinitrilodiacetic acid (DPDP)",C22H32N4O14P2,K1,22.1,25,0.1,source_unspecified,,,102160,no
+NIST:102170,NIST,Zn,Zn2+,SC:5896,"N,N'-Bis(3-hydroxy-5-phosphomethyl-2-methyl-4-pyridylmethyl)ethylenedinitrilodiacetic acid (DPDP)",C22H32N4O14P2,K1,18.9,25,0.1,source_unspecified,,,102170,no
+NIST:102909,NIST,Cu,Cu2+,SC:5589,"1,4,7-Triazacyclononane-N,N',N''-triacetic acid (NOTA)",C12H21N3O6,K1,21.63,25,1.0,source_unspecified,,,102909,no
+NIST:103485,NIST,Ni,Ni2+,SC:1017,"1,4,7,10-Tetraazacyclododecane-N,N',N'',N'''-tetraacetic acid (DOTA)",C16H28N4O8,K1,20.5,25,0.1,source_unspecified,,,103485,no
+NIST:103491,NIST,Cu,Cu2+,SC:1017,"1,4,7,10-Tetraazacyclododecane-N,N',N'',N'''-tetraacetic acid (DOTA)",C16H28N4O8,K1,22.7,25,0.1,source_unspecified,,,103491,no
+NIST:103501,NIST,Zn,Zn2+,SC:1017,"1,4,7,10-Tetraazacyclododecane-N,N',N'',N'''-tetraacetic acid (DOTA)",C16H28N4O8,K1,18.7,25,0.1,source_unspecified,,,103501,no
+NIST:103566,NIST,Ni,Ni2+,SC:1018,"1,4,7,10-Tetraazacyclotridecane-N,N',N'',N'''-tetraacetic acid (TRITA)",C17H30N4O8,K1,20.5,25,0.1,source_unspecified,,,103566,no
+NIST:103571,NIST,Cu,Cu2+,SC:1018,"1,4,7,10-Tetraazacyclotridecane-N,N',N'',N'''-tetraacetic acid (TRITA)",C17H30N4O8,K1,21.5,25,0.1,source_unspecified,,,103571,no
+NIST:103578,NIST,Zn,Zn2+,SC:1018,"1,4,7,10-Tetraazacyclotridecane-N,N',N'',N'''-tetraacetic acid (TRITA)",C17H30N4O8,K1,18.7,25,0.1,source_unspecified,,,103578,no
+NIST:103693,NIST,Ni,Ni2+,SC:1019,"1,4,8,11-Tetraazacyclotetradecane-N,N',N'',N'''-tetraacetic acid (TETA)",C18H32N4O8,K1,20.00,25,0.1,source_unspecified,,,103693,no
+NIST:103699,NIST,Cu,Cu2+,SC:1019,"1,4,8,11-Tetraazacyclotetradecane-N,N',N'',N'''-tetraacetic acid (TETA)",C18H32N4O8,K1,21.74,25,0.1,source_unspecified,,,103699,no
+NIST:103709,NIST,Zn,Zn2+,SC:1019,"1,4,8,11-Tetraazacyclotetradecane-N,N',N'',N'''-tetraacetic acid (TETA)",C18H32N4O8,K1,16.62,25,0.1,source_unspecified,,,103709,no
+NIST:105012,NIST,Ni,Ni2+,SC:966,N-Benzyliminodiacetic acid,C11H13N1O4,K1,7.91,25,0.1,source_unspecified,,,105012,no
+NIST:105013,NIST,Ni,Ni2+,SC:966,N-Benzyliminodiacetic acid,C11H13N1O4,B2,14.1,25,0.1,source_unspecified,,,105013,no
+NIST:105014,NIST,Cu,Cu2+,SC:966,N-Benzyliminodiacetic acid,C11H13N1O4,K1,10.5,25,0.1,source_unspecified,,,105014,no
+NIST:105015,NIST,Cu,Cu2+,SC:966,N-Benzyliminodiacetic acid,C11H13N1O4,B2,15.6,25,0.1,source_unspecified,,,105015,no
+NIST:107023,NIST,Cu,Cu2+,SC:3171,N-(2-Methoxyethyl)iminodiacetic acid,C7H13N1O5,K1,12.34,20,0.1,source_unspecified,,,107023,no
+NIST:107024,NIST,Cu,Cu2+,SC:3171,N-(2-Methoxyethyl)iminodiacetic acid,C7H13N1O5,B2,16.59,20,0.1,source_unspecified,,,107024,no
+NIST:107586,NIST,Cu,Cu2+,SC:3184,N-[2-(Methylthio)ethyl]iminodiacetic acid,C7H13N1O4S1,K1,12.63,20,0.1,source_unspecified,,,107586,no
+NIST:107587,NIST,Cu,Cu2+,SC:3184,N-[2-(Methylthio)ethyl]iminodiacetic acid,C7H13N1O4S1,B2,16.71,20,0.1,source_unspecified,,,107587,no
+NIST:108126,NIST,Cu,Cu2+,SC:392,N-(2-Hydroxyethyl)ethylenedinitrilotriacetic acid (HEDTA),C10H18N2O7,K1,17.4,25,0.1,source_unspecified,,,108126,no
+NIST:108207,NIST,Ni,Ni2+,SC:6954,N-(2-Hydroxybenzyl)ethylenedinitrilotriacetic acid (HBET),C15H20N2O7,K1,18.89,25,0.1,source_unspecified,,,108207,no
+NIST:108210,NIST,Cu,Cu2+,SC:6954,N-(2-Hydroxybenzyl)ethylenedinitrilotriacetic acid (HBET),C15H20N2O7,K1,19.85,25,0.1,source_unspecified,,,108210,no
+NIST:108215,NIST,Zn,Zn2+,SC:6954,N-(2-Hydroxybenzyl)ethylenedinitrilotriacetic acid (HBET),C15H20N2O7,K1,16.93,25,0.1,source_unspecified,,,108215,no
+NIST:108604,NIST,Cu,Cu2+,SC:120,Ethylenedinitrilotetraacetic acid (EDTA),C10H16N2O8,K1,18.78,25,0.1,source_unspecified,,,108604,no
+NIST:109782,NIST,Ni,Ni2+,SC:200,"trans-1,2-Cyclohexylenedinitrilotetraacetic acid (CDTA)",C14H22N2O8,K1,20.2,25,0.1,source_unspecified,,,109782,no
+NIST:109786,NIST,Cu,Cu2+,SC:200,"trans-1,2-Cyclohexylenedinitrilotetraacetic acid (CDTA)",C14H22N2O8,K1,22.0,25,0.1,source_unspecified,,,109786,no
+NIST:110376,NIST,Ni,Ni2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K1,10.38,25,0.1,source_unspecified,,,110376,no
+NIST:110377,NIST,Ni,Ni2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K1,8.95,25,0.5,source_unspecified,,,110377,no
+NIST:110378,NIST,Ni,Ni2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K(M+HL),4.84,25,0.1,source_unspecified,,,110378,no
+NIST:110379,NIST,Ni,Ni2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K(M+HL),3.9,25,0.5,source_unspecified,,,110379,no
+NIST:110380,NIST,Cu,Cu2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K1,14.85,25,0.1,source_unspecified,,,110380,no
+NIST:110381,NIST,Cu,Cu2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K1,12.26,25,0.5,source_unspecified,,,110381,no
+NIST:110382,NIST,Cu,Cu2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K(M+HL),9.06,25,0.1,source_unspecified,,,110382,no
+NIST:110383,NIST,Cu,Cu2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K(M+HL),7.77,25,0.5,source_unspecified,,,110383,no
+NIST:110384,NIST,Cu,Cu2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K(M+H2L),5.46,25,0.1,source_unspecified,,,110384,no
+NIST:110385,NIST,Cu,Cu2+,SC:2936,Ethylenedinitrilotetra(3-propanoic acid) (EDTP),C14H24N2O8,K(M+H2L),5.24,25,0.5,source_unspecified,,,110385,no
+NIST:110844,NIST,Ni,Ni2+,SC:921,Pentamethylenedinitrilotetraacetic acid,C13H22N2O8,K1,13.7,25,0.1,source_unspecified,,,110844,no
+NIST:110845,NIST,Ni,Ni2+,SC:921,Pentamethylenedinitrilotetraacetic acid,C13H22N2O8,K1,13.8,20,0.1,source_unspecified,,,110845,no
+NIST:110849,NIST,Cu,Cu2+,SC:921,Pentamethylenedinitrilotetraacetic acid,C13H22N2O8,K1,16.04,25,0.1,source_unspecified,,,110849,no
+NIST:110850,NIST,Cu,Cu2+,SC:921,Pentamethylenedinitrilotetraacetic acid,C13H22N2O8,K1,16.18,20,0.1,source_unspecified,,,110850,no
+NIST:111645,NIST,Ni,Ni2+,SC:431,(2-Hydroxytrimethylene)dinitrilotetraacetic acid,C11H18N2O9,K1,16.63,25,0.1,source_unspecified,,,111645,no
+NIST:111647,NIST,Cu,Cu2+,SC:431,(2-Hydroxytrimethylene)dinitrilotetraacetic acid,C11H18N2O9,K1,17.21,25,0.1,source_unspecified,,,111647,no
+NIST:111795,NIST,Cu,Cu2+,SC:2112,Oxybis(ethylenenitrilo)tetraacetic acid (EEDTA),C12H20N2O9,K1,18.0,25,0.1,source_unspecified,,,111795,no
+NIST:111894,NIST,Ni,Ni2+,SC:1593,Oxybis(trimethylenenitrilo)tetraacetic acid,C14H24N2O9,K1,15.26,25,0.1,source_unspecified,,,111894,no
+NIST:111896,NIST,Cu,Cu2+,SC:1593,Oxybis(trimethylenenitrilo)tetraacetic acid,C14H24N2O9,K1,16.96,25,0.1,source_unspecified,,,111896,no
+NIST:112143,NIST,Ni,Ni2+,SC:2371,"N,N'-Diglycyl-1,2-diaminoethane-N'',N'',N''',N'''-tetraacetic acid (DGENTA)",C14H22N4O10,K1,9.95,25,0.1,source_unspecified,,,112143,no
+NIST:112145,NIST,Ni,Ni2+,SC:2371,"N,N'-Diglycyl-1,2-diaminoethane-N'',N'',N''',N'''-tetraacetic acid (DGENTA)",C14H22N4O10,B(M2L),18.75,25,0.1,source_unspecified,,,112145,no
+NIST:112146,NIST,Cu,Cu2+,SC:2371,"N,N'-Diglycyl-1,2-diaminoethane-N'',N'',N''',N'''-tetraacetic acid (DGENTA)",C14H22N4O10,K1,11.22,25,0.1,source_unspecified,,,112146,no
+NIST:112150,NIST,Cu,Cu2+,SC:2371,"N,N'-Diglycyl-1,2-diaminoethane-N'',N'',N''',N'''-tetraacetic acid (DGENTA)",C14H22N4O10,B(M2L),7.32,25,0.1,source_unspecified,,,112150,no
+NIST:112165,NIST,Ni,Ni2+,SC:5587,"N,N'-Diglycyl-1,4-diaminobutane-N'',N'',N''',N'''-tetraacetic acid (DGBNTA)",C16H26N4O10,K1,10.00,25,0.1,source_unspecified,,,112165,no
+NIST:112167,NIST,Ni,Ni2+,SC:5587,"N,N'-Diglycyl-1,4-diaminobutane-N'',N'',N''',N'''-tetraacetic acid (DGBNTA)",C16H26N4O10,B(M2L),5.81,25,0.1,source_unspecified,,,112167,no
+NIST:112168,NIST,Cu,Cu2+,SC:5587,"N,N'-Diglycyl-1,4-diaminobutane-N'',N'',N''',N'''-tetraacetic acid (DGBNTA)",C16H26N4O10,K1,10.4,25,0.1,source_unspecified,,,112168,no
+NIST:112183,NIST,Ni,Ni2+,SC:5586,"N-(Glycylglycyl)-1,2-diaminoethane-N',N',N'',N''-tetraacetic acid (GGENTA)",C14H22N4O10,K1,11.3,25,0.1,source_unspecified,,,112183,no
+NIST:112185,NIST,Ni,Ni2+,SC:5586,"N-(Glycylglycyl)-1,2-diaminoethane-N',N',N'',N''-tetraacetic acid (GGENTA)",C14H22N4O10,B(M2L),4.2,25,0.1,source_unspecified,,,112185,no
+NIST:112186,NIST,Cu,Cu2+,SC:5586,"N-(Glycylglycyl)-1,2-diaminoethane-N',N',N'',N''-tetraacetic acid (GGENTA)",C14H22N4O10,K1,11.7,25,0.1,source_unspecified,,,112186,no
+NIST:112200,NIST,Ni,Ni2+,SC:5584,"N,N'-Bis(2-aminoethyl)oxalamide-N'',N'',N''',N'''-tetraacetic acid (BAOTA)",C14H22N4O10,K1,11.36,25,0.1,source_unspecified,,,112200,no
+NIST:112202,NIST,Ni,Ni2+,SC:5584,"N,N'-Bis(2-aminoethyl)oxalamide-N'',N'',N''',N'''-tetraacetic acid (BAOTA)",C14H22N4O10,B(M2L),4.30,25,0.1,source_unspecified,,,112202,no
+NIST:112204,NIST,Cu,Cu2+,SC:5584,"N,N'-Bis(2-aminoethyl)oxalamide-N'',N'',N''',N'''-tetraacetic acid (BAOTA)",C14H22N4O10,K1,12.06,25,0.1,source_unspecified,,,112204,no
+NIST:112215,NIST,Ni,Ni2+,SC:5585,"N,N'-Bis(2-aminoethyl)malonamide-N'',N'',N''',N'''-tetraacetic acid (BAMTA)",C15H24N4O10,K1,11.59,25,0.1,source_unspecified,,,112215,no
+NIST:112217,NIST,Ni,Ni2+,SC:5585,"N,N'-Bis(2-aminoethyl)malonamide-N'',N'',N''',N'''-tetraacetic acid (BAMTA)",C15H24N4O10,B(M2L),4.16,25,0.1,source_unspecified,,,112217,no
+NIST:112218,NIST,Cu,Cu2+,SC:5585,"N,N'-Bis(2-aminoethyl)malonamide-N'',N'',N''',N'''-tetraacetic acid (BAMTA)",C15H24N4O10,K1,12.48,25,0.1,source_unspecified,,,112218,no
+NIST:112290,NIST,Ni,Ni2+,SC:3394,Thiobis(ethylenenitrilo)tetraacetic acid (TEDTA),C12H20N2O8S1,K1,15.6,25,0.1,source_unspecified,,,112290,no
+NIST:112294,NIST,Cu,Cu2+,SC:3394,Thiobis(ethylenenitrilo)tetraacetic acid (TEDTA),C12H20N2O8S1,K1,16.45,25,0.1,source_unspecified,,,112294,no
+NIST:112694,NIST,Ni,Ni2+,SC:238,Diethylenetrinitrilopentaacetic acid (DTPA),C14H23N3O10,K1,20.1,25,0.1,source_unspecified,,,112694,no
+NIST:112702,NIST,Cu,Cu2+,SC:238,Diethylenetrinitrilopentaacetic acid (DTPA),C14H23N3O10,K1,21.2,25,0.1,source_unspecified,,,112702,no
+NIST:113153,NIST,Ni,Ni2+,SC:694,Triethylenetetranitrilohexaacetic acid (TTHA),C18H30N4O12,K1,18.9,25,0.1,source_unspecified,,,113153,no
+NIST:113194,NIST,Zn,Zn2+,SC:694,Triethylenetetranitrilohexaacetic acid (TTHA),C18H30N4O12,K1,17.9,25,0.1,source_unspecified,,,113194,no
+NIST:113195,NIST,Zn,Zn2+,SC:694,Triethylenetetranitrilohexaacetic acid (TTHA),C18H30N4O12,K1,18.1,20,0.1,source_unspecified,,,113195,no
+NIST:113637,NIST,Cu,Cu2+,SC:9057,Glycyl-beta-alanine (Glycyl-3-aminopropanoic acid),C5H10N2O3,K1,5.71,25,0.1,source_unspecified,,,113637,no
+NIST:113775,NIST,Cu,Cu2+,SC:3776,Glycyl-DL-norvaline,C7H14N2O3,K1,5.85,25,0.1,source_unspecified,,,113775,no
+NIST:113781,NIST,Cu,Cu2+,SC:3837,Glycyl-DL-norleucine,C8H16N2O3,K1,5.95,25,0.1,source_unspecified,,,113781,no
+NIST:115066,NIST,Cu,Cu2+,SC:724,L-Valyl-L-valine,C10H20N2O3,K1,5.20,25,0.1,source_unspecified,,,115066,no
+NIST:115373,NIST,Cu,Cu2+,SC:5505,2-Methylalanyl-2-methylalanine,C8H16N2O3,K1,6.03,25,0.1,source_unspecified,,,115373,no
+NIST:116057,NIST,Cu,Cu2+,SC:4453,Glycylglycyl-beta-alanine,C7H13N3O4,K(M+HL),4.5,25,0.1,source_unspecified,,,116057,no
+NIST:116063,NIST,Cu,Cu2+,SC:9058,Glycyl-beta-alanylglycine,C7H13N3O4,K(M+HL),4.3,25,0.1,source_unspecified,,,116063,no
+NIST:116738,NIST,Cu,Cu2+,SC:1849,Glycylglycylglycylglycine (Tetraglycine),C8H14N4O5,K1,5.10,25,0.1,source_unspecified,,,116738,no
+NIST:117613,NIST,Cu,Cu2+,SC:3873,2-(Ethylamino)benzoic acid,C9H11N1O2,K1,3.45,22,0.1,source_unspecified,,,117613,no
+NIST:117614,NIST,Cu,Cu2+,SC:3873,2-(Ethylamino)benzoic acid,C9H11N1O2,B2,6.25,22,0.1,source_unspecified,,,117614,no
+NIST:118989,NIST,Cu,Cu2+,SC:3154,6-Methylpyridine-2-carboxylic acid,C7H7N1O2,K1,7.05,20,0.1,source_unspecified,,,118989,no
+NIST:118990,NIST,Cu,Cu2+,SC:3154,6-Methylpyridine-2-carboxylic acid,C7H7N1O2,B2,12.65,20,0.1,source_unspecified,,,118990,no
+NIST:119025,NIST,Cu,Cu2+,SC:2209,Quinoline-2-carboxylic acid (Quinaldic acid),C10H7N1O2,K1,5.91,25,0.0,source_unspecified,,,119025,no
+NIST:119167,NIST,Ni,Ni2+,SC:873,Quinoline-8-carboxylic acid,C10H7N1O2,K1,4.46,25,0.0,source_unspecified,,,119167,yes
+NIST:119168,NIST,Ni,Ni2+,SC:873,Quinoline-8-carboxylic acid,C10H7N1O2,B2,8.13,25,0.0,source_unspecified,,,119168,yes
+NIST:119169,NIST,Cu,Cu2+,SC:873,Quinoline-8-carboxylic acid,C10H7N1O2,K1,6.08,25,0.0,source_unspecified,,,119169,no
+NIST:119241,NIST,Cu,Cu2+,SC:567,"Pyridine-2,3-dicarboxylic acid (Quinolinic acid)",C7H5N1O4,B2,14.15,20,0.5,source_unspecified,,,119241,no
+NIST:119495,NIST,Cu,Cu2+,SC:418,"Pyridine-2,6-dicarboxylic acid (Dipicolinic acid)",C7H5N1O4,K1,9.10,25,0.1,source_unspecified,,,119495,no
+NIST:119496,NIST,Cu,Cu2+,SC:418,"Pyridine-2,6-dicarboxylic acid (Dipicolinic acid)",C7H5N1O4,K1,8.88,25,0.5,source_unspecified,,,119496,no
+NIST:119497,NIST,Cu,Cu2+,SC:418,"Pyridine-2,6-dicarboxylic acid (Dipicolinic acid)",C7H5N1O4,K1,8.8,25,1.0,source_unspecified,,,119497,no
+NIST:119502,NIST,Cu,Cu2+,SC:418,"Pyridine-2,6-dicarboxylic acid (Dipicolinic acid)",C7H5N1O4,B2,16.40,25,0.1,source_unspecified,,,119502,no
+NIST:119503,NIST,Cu,Cu2+,SC:418,"Pyridine-2,6-dicarboxylic acid (Dipicolinic acid)",C7H5N1O4,B2,16.17,25,0.5,source_unspecified,,,119503,no
+NIST:119504,NIST,Cu,Cu2+,SC:418,"Pyridine-2,6-dicarboxylic acid (Dipicolinic acid)",C7H5N1O4,B2,16.1,25,1.0,source_unspecified,,,119504,no
+NIST:119584,NIST,Ni,Ni2+,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid (Chelidamic acid)",C7H5N1O5,K1,9.2,20,0.1,source_unspecified,,,119584,yes
+NIST:119585,NIST,Ni,Ni2+,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid (Chelidamic acid)",C7H5N1O5,B2,17.3,20,0.1,source_unspecified,,,119585,yes
+NIST:119589,NIST,Cu,Cu2+,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid (Chelidamic acid)",C7H5N1O5,K1,12.20,20,0.1,source_unspecified,,,119589,no
+NIST:119590,NIST,Cu,Cu2+,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid (Chelidamic acid)",C7H5N1O5,B2,22.1,20,0.1,source_unspecified,,,119590,no
+NIST:119594,NIST,Zn,Zn2+,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid (Chelidamic acid)",C7H5N1O5,K1,9.3,20,0.1,source_unspecified,,,119594,yes
+NIST:119595,NIST,Zn,Zn2+,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid (Chelidamic acid)",C7H5N1O5,B2,17.8,20,0.1,source_unspecified,,,119595,yes
+NIST:119814,NIST,Cu,Cu2+,SC:967,N-(2-Pyridylmethyl)iminodiacetic acid,C10H12N2O4,K1,14.09,25,0.1,source_unspecified,,,119814,no
+NIST:119897,NIST,Ni,Ni2+,SC:1880,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,K1,11.39,25,0.1,source_unspecified,,,119897,no
+NIST:119898,NIST,Ni,Ni2+,SC:1880,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,K1,11.45,20,0.1,source_unspecified,,,119898,no
+NIST:119901,NIST,Cu,Cu2+,SC:1880,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,K1,12.65,25,0.1,source_unspecified,,,119901,no
+NIST:119902,NIST,Cu,Cu2+,SC:1880,N-(6-Methyl-2-pyridylmethyl)iminodiacetic acid,C11H14N2O4,K1,12.70,20,0.1,source_unspecified,,,119902,no
+NIST:119949,NIST,Cu,Cu2+,SC:1401,"1-Ethyl-1,4-dihydro-7-methyl-4-oxo-1,8-naphthyridine-3-carboxylic acid (Nalidixic acid)",C12H12N2O3,K1,6.00,37,0.15,source_unspecified,,,119949,no
+NIST:119950,NIST,Cu,Cu2+,SC:1401,"1-Ethyl-1,4-dihydro-7-methyl-4-oxo-1,8-naphthyridine-3-carboxylic acid (Nalidixic acid)",C12H12N2O3,B2,11.54,37,0.15,source_unspecified,,,119950,no
+NIST:119964,NIST,Ni,Ni2+,SC:155,Methylamine,C1H5N1,K1,2.23,25,1.0,source_unspecified,,,119964,no
+NIST:120013,NIST,Ni,Ni2+,SC:156,Ethylamine,C2H7N1,K1,1.81,25,1.0,source_unspecified,,,120013,no
+NIST:120130,NIST,Ni,Ni2+,SC:157,2-Propylamine (Isopropylamine),C3H9N1,K1,1.56,25,1.0,source_unspecified,,,120130,yes
+NIST:120256,NIST,Ni,Ni2+,SC:583,Aminobenzene (Aniline),C6H7N1,K1,1.6,25,0.1,source_unspecified,,,120256,no
+NIST:120664,NIST,Cu,Cu2+,SC:251,"2-(3,4-Dihydroxyphenyl)ethylamine (Dopamine)",C8H11N1O2,K(M+HL),11.16,25,0.1,source_unspecified,,,120664,no
+NIST:120665,NIST,Cu,Cu2+,SC:251,"2-(3,4-Dihydroxyphenyl)ethylamine (Dopamine)",C8H11N1O2,K(M+HL),11.24,20,0.5,source_unspecified,,,120665,no
+NIST:120666,NIST,Cu,Cu2+,SC:251,"2-(3,4-Dihydroxyphenyl)ethylamine (Dopamine)",C8H11N1O2,K(M+HL),11.15,25,0.5,source_unspecified,,,120666,no
+NIST:120667,NIST,Cu,Cu2+,SC:251,"2-(3,4-Dihydroxyphenyl)ethylamine (Dopamine)",C8H11N1O2,B(M(HL)2),19.8,25,0.1,source_unspecified,,,120667,no
+NIST:120668,NIST,Cu,Cu2+,SC:251,"2-(3,4-Dihydroxyphenyl)ethylamine (Dopamine)",C8H11N1O2,B(M(HL)2),20.2,20,0.5,source_unspecified,,,120668,no
+NIST:120669,NIST,Cu,Cu2+,SC:251,"2-(3,4-Dihydroxyphenyl)ethylamine (Dopamine)",C8H11N1O2,B(M(HL)2),19.9,25,0.5,source_unspecified,,,120669,no
+NIST:121668,NIST,Zn,Zn2+,SC:6039,Methylaminoacetohydroxamic acid (Sarcosinehydroxamic acid),C3H8N2O2,K1,5.27,25,0.1,source_unspecified,,,121668,no
+NIST:121669,NIST,Zn,Zn2+,SC:6039,Methylaminoacetohydroxamic acid (Sarcosinehydroxamic acid),C3H8N2O2,B2,9.65,25,0.1,source_unspecified,,,121669,no
+NIST:121672,NIST,Zn,Zn2+,SC:6039,Methylaminoacetohydroxamic acid (Sarcosinehydroxamic acid),C3H8N2O2,B(M2L3),17.9,25,0.1,source_unspecified,,,121672,no
+NIST:123659,NIST,Cu,Cu2+,SC:6627,"N,N'-Bis(3-aminopropyl)oxamide (6,7-Dioxo-1,5,8,12-tetraazadodecane)",C8H18N4O2,K1,11.46,25,0.1,source_unspecified,,,123659,no
+NIST:124301,NIST,Ni,Ni2+,SC:802,Dimethylamine,C2H7N1,K1,1.47,25,1.0,source_unspecified,,,124301,no
+NIST:124620,NIST,Zn,Zn2+,SC:89,"2,2'-Iminodiethanol (Diethanolamine)",C4H11N1O2,K1,2.13,25,0.5,source_unspecified,,,124620,yes
+NIST:124622,NIST,Zn,Zn2+,SC:89,"2,2'-Iminodiethanol (Diethanolamine)",C4H11N1O2,B2,3.53,25,0.5,source_unspecified,,,124622,yes
+NIST:125276,NIST,Cu,Cu2+,SC:1403,D(+)-Ethylenebis(2-iminobutanol) (Ethambutol),C10H24N2O2,K1,9.90,37,0.15,source_unspecified,,,125276,no
+NIST:126143,NIST,Cu,Cu2+,SC:12,"1,4,8,11-Tetraazaundecane (2,3,2-tet)",C7H20N4,K1,23.2,25,0.1,source_unspecified,,,126143,no
+NIST:126144,NIST,Cu,Cu2+,SC:12,"1,4,8,11-Tetraazaundecane (2,3,2-tet)",C7H20N4,K1,23.9,25,0.5,source_unspecified,,,126144,no
+NIST:126145,NIST,Cu,Cu2+,SC:12,"1,4,8,11-Tetraazaundecane (2,3,2-tet)",C7H20N4,K1,23.2,25,1.0,source_unspecified,,,126145,no
+NIST:126191,NIST,Cu,Cu2+,SC:1545,"1,4,9,12-Tetraazadodecane (2,4,2-tet)",C8H22N4,K1,19.34,25,1.0,source_unspecified,,,126191,no
+NIST:126194,NIST,Cu,Cu2+,SC:1545,"1,4,9,12-Tetraazadodecane (2,4,2-tet)",C8H22N4,K(M+H2L),7.37,25,1.0,source_unspecified,,,126194,no
+NIST:126294,NIST,Cu,Cu2+,SC:4494,"1,5,8,12-Tetraazadodecane (3,2,3-tet)",C8H22N4,K1,21.65,25,0.1,source_unspecified,,,126294,no
+NIST:126295,NIST,Cu,Cu2+,SC:4494,"1,5,8,12-Tetraazadodecane (3,2,3-tet)",C8H22N4,K1,21.84,25,0.5,source_unspecified,,,126295,no
+NIST:126296,NIST,Cu,Cu2+,SC:4494,"1,5,8,12-Tetraazadodecane (3,2,3-tet)",C8H22N4,K1,21.22,25,0.0,source_unspecified,,,126296,no
+NIST:126683,NIST,Cu,Cu2+,SC:6455,"2,5,8,11,14,17-Hexaazaoctadecane (Me2pentaen)",C12H32N6,K1,21.58,25,0.1,source_unspecified,,,126683,no
+NIST:126710,NIST,Cu,Cu2+,SC:6456,"2,5,8,11,14,17,20-Heptaazaheneicosane (Me2hexaen)",C14H37N7,K1,20.73,25,0.1,source_unspecified,,,126710,no
+NIST:126719,NIST,Zn,Zn2+,SC:6456,"2,5,8,11,14,17,20-Heptaazaheneicosane (Me2hexaen)",C14H37N7,K1,13.52,25,0.1,source_unspecified,,,126719,no
+NIST:126879,NIST,Ni,Ni2+,SC:5871,"1,3-Bis(2,5,8,11-tetraazaundecyl)benzene (MXTRIEN)",C20H42N8,K1,14.13,25,0.1,source_unspecified,,,126879,no
+NIST:126887,NIST,Cu,Cu2+,SC:5871,"1,3-Bis(2,5,8,11-tetraazaundecyl)benzene (MXTRIEN)",C20H42N8,K1,20.15,25,0.1,source_unspecified,,,126887,no
+NIST:126895,NIST,Zn,Zn2+,SC:5871,"1,3-Bis(2,5,8,11-tetraazaundecyl)benzene (MXTRIEN)",C20H42N8,K1,12.20,25,0.1,source_unspecified,,,126895,no
+NIST:128280,NIST,Ni,Ni2+,SC:5715,Ethylenedinitrilotetrakis(trimethyleneamine) (TAPEN),C14H36N6,K1,13.79,25,0.5,source_unspecified,,,128280,no
+NIST:128285,NIST,Cu,Cu2+,SC:5715,Ethylenedinitrilotetrakis(trimethyleneamine) (TAPEN),C14H36N6,K1,19.58,25,0.5,source_unspecified,,,128285,no
+NIST:128297,NIST,Zn,Zn2+,SC:5715,Ethylenedinitrilotetrakis(trimethyleneamine) (TAPEN),C14H36N6,K1,12.28,25,0.5,source_unspecified,,,128297,no
+NIST:128689,NIST,Cu,Cu2+,SC:7541,Bis(2-piperazinylethyl)amine,C12H27N5,K1,10.56,25,0.1,source_unspecified,NaCl,,128689,no
+NIST:128698,NIST,Cu,Cu2+,SC:7542,Bis(2-piperazinylethyl)methylamine,C13H29N5,K1,9.46,25,0.1,source_unspecified,NaCl,,128698,no
+NIST:128756,NIST,Cu,Cu2+,SC:8363,"Piperazine-N,N'-diacetohydroxamic acid",C8H16N4O4,B(M2L),17.12,20,0.1,source_unspecified,,,128756,no
+NIST:128757,NIST,Cu,Cu2+,SC:8363,"Piperazine-N,N'-diacetohydroxamic acid",C8H16N4O4,B(M2L2),20.40,20,0.1,source_unspecified,,,128757,no
+NIST:128817,NIST,Cu,Cu2+,SC:4909,"N-(2-Aminoethyl)-1,4-diazacycloheptane",C7H17N3,K1,14.31,25,0.1,source_unspecified,,,128817,no
+NIST:128943,NIST,Cu,Cu2+,SC:101,"1,4,7-Triazacyclodecane ([10]aneN3)",C7H17N3,K1,15.5,25,0.1,source_unspecified,,,128943,no
+NIST:128944,NIST,Cu,Cu2+,SC:101,"1,4,7-Triazacyclodecane ([10]aneN3)",C7H17N3,K1,16.1,25,0.5,source_unspecified,,,128944,no
+NIST:128947,NIST,Cu,Cu2+,SC:101,"1,4,7-Triazacyclodecane ([10]aneN3)",C7H17N3,B2,26.4,25,0.5,source_unspecified,,,128947,no
+NIST:128964,NIST,Cu,Cu2+,SC:2403,"1,4,8-Triazacycloundecane ([11]aneN3)",C8H19N3,K1,14.4,25,0.1,source_unspecified,,,128964,no
+NIST:128978,NIST,Cu,Cu2+,SC:1531,"1,5,9-Triazacyclododecane ([12]aneN3)",C9H21N3,K1,12.5,25,0.1,source_unspecified,,,128978,no
+NIST:128979,NIST,Cu,Cu2+,SC:1531,"1,5,9-Triazacyclododecane ([12]aneN3)",C9H21N3,K1,13.0,25,0.5,source_unspecified,,,128979,no
+NIST:128980,NIST,Cu,Cu2+,SC:1531,"1,5,9-Triazacyclododecane ([12]aneN3)",C9H21N3,B2,20.5,25,0.5,source_unspecified,,,128980,no
+NIST:129002,NIST,Cu,Cu2+,SC:6828,"1-(3-Aminopropyl)-1,5,9-triazacyclododecane",C12H28N4,K1,16.0,25,0.1,source_unspecified,,,129002,no
+NIST:129168,NIST,Cu,Cu2+,SC:2883,"1,4,7,10-Tetramethyl-1,4,7,10-tetraazacyclododecane",C12H28N4,K1,18.37,25,0.1,source_unspecified,,,129168,no
+NIST:129199,NIST,Cu,Cu2+,SC:9,"1,4,7,10-Tetraazacyclotridecane ([13]aneN4)",C9H22N4,K1,24.4,25,0.5,source_unspecified,,,129199,no
+NIST:129238,NIST,Cu,Cu2+,SC:286,"1,4,7,10-Tetraazacyclotetradecane",C10H24N4,K1,22.36,25,0.5,source_unspecified,,,129238,no
+NIST:129241,NIST,Zn,Zn2+,SC:286,"1,4,7,10-Tetraazacyclotetradecane",C10H24N4,K1,12.90,25,0.1,source_unspecified,,,129241,no
+NIST:129256,NIST,Ni,Ni2+,SC:868,"1,4,7,10-Tetraazacyclopentadecane",C11H26N4,K1,11.74,25,0.1,source_unspecified,,,129256,no
+NIST:129257,NIST,Ni,Ni2+,SC:868,"1,4,7,10-Tetraazacyclopentadecane",C11H26N4,K1,11.75,25,0.5,source_unspecified,,,129257,no
+NIST:129301,NIST,Cu,Cu2+,SC:142,"1,4,7,11-Tetraazacyclotetradecane (Isocyclam)",C10H24N4,K1,27.3,25,0.1,source_unspecified,,,129301,no
+NIST:129483,NIST,Ni,Ni2+,SC:935,"1,4,8,11-Tetramethyl-1,4,8,11-tetraazacyclotetradecane",C14H32N4,K1,8.65,25,0.1,source_unspecified,,,129483,no
+NIST:129500,NIST,Cu,Cu2+,SC:935,"1,4,8,11-Tetramethyl-1,4,8,11-tetraazacyclotetradecane",C14H32N4,K1,18.3,25,0.1,source_unspecified,,,129500,no
+NIST:129503,NIST,Zn,Zn2+,SC:935,"1,4,8,11-Tetramethyl-1,4,8,11-tetraazacyclotetradecane",C14H32N4,K1,10.4,25,0.1,source_unspecified,,,129503,no
+NIST:129658,NIST,Cu,Cu2+,SC:7,"1,4,8,12-Tetraazacyclopentadecane ([15]aneN4)",C11H26N4,K1,24.4,25,0.1,source_unspecified,,,129658,no
+NIST:129963,NIST,Cu,Cu2+,SC:99,"1,4,7,10,13-Pentaazacyclopentadecane ([15]aneN5)",C10H25N5,K1,27.0,25,0.1,source_unspecified,,,129963,no
+NIST:129997,NIST,Ni,Ni2+,SC:98,"1,4,7,10,13-Pentaazacyclohexadecane ([16]aneN5)",C11H27N5,K1,17.7,25,0.1,source_unspecified,,,129997,no
+NIST:130000,NIST,Cu,Cu2+,SC:98,"1,4,7,10,13-Pentaazacyclohexadecane ([16]aneN5)",C11H27N5,K1,27.1,25,0.1,source_unspecified,,,130000,no
+NIST:130054,NIST,Cu,Cu2+,SC:97,"1,4,7,11,14-Pentaazacycloheptadecane",C12H29N5,K1,23.8,25,0.1,source_unspecified,,,130054,no
+NIST:130165,NIST,Ni,Ni2+,SC:143,"1,4,7,10,13,16-Hexaazacyclooctadecane ([18]aneN6)",C12H30N6,K1,21.1,25,0.1,source_unspecified,,,130165,no
+NIST:130169,NIST,Cu,Cu2+,SC:143,"1,4,7,10,13,16-Hexaazacyclooctadecane ([18]aneN6)",C12H30N6,K1,24.40,25,0.1,source_unspecified,,,130169,no
+NIST:130205,NIST,Ni,Ni2+,SC:7075,"1,10-Dimethyl-1,4,7,10,13,16-hexaazacyclooctadecane",C14H34N6,K1,21.42,25,0.1,source_unspecified,,,130205,no
+NIST:130207,NIST,Cu,Cu2+,SC:7075,"1,10-Dimethyl-1,4,7,10,13,16-hexaazacyclooctadecane",C14H34N6,K1,22.49,25,0.1,source_unspecified,,,130207,no
+NIST:130213,NIST,Zn,Zn2+,SC:7075,"1,10-Dimethyl-1,4,7,10,13,16-hexaazacyclooctadecane",C14H34N6,K1,15.67,25,0.1,source_unspecified,,,130213,no
+NIST:130223,NIST,Ni,Ni2+,SC:6697,"1,4,7,13-Tetramethyl-1,4,7,10,13,16-hexaazacyclooctadecane",C16H38N6,K1,16.24,25,0.1,source_unspecified,,,130223,no
+NIST:130226,NIST,Cu,Cu2+,SC:6697,"1,4,7,13-Tetramethyl-1,4,7,10,13,16-hexaazacyclooctadecane",C16H38N6,K1,20.49,25,0.1,source_unspecified,,,130226,no
+NIST:130231,NIST,Zn,Zn2+,SC:6697,"1,4,7,13-Tetramethyl-1,4,7,10,13,16-hexaazacyclooctadecane",C16H38N6,K1,13.29,25,0.1,source_unspecified,,,130231,no
+NIST:130277,NIST,Ni,Ni2+,SC:5989,"1,5,9,13,17,21-Hexaazacyclotetracosane",C18H42N6,K1,10.66,25,1.0,source_unspecified,KNO3,,130277,no
+NIST:130278,NIST,Cu,Cu2+,SC:5989,"1,5,9,13,17,21-Hexaazacyclotetracosane",C18H42N6,K1,14.87,25,1.0,source_unspecified,KNO3,,130278,no
+NIST:130283,NIST,Zn,Zn2+,SC:5989,"1,5,9,13,17,21-Hexaazacyclotetracosane",C18H42N6,K1,10.68,25,1.0,source_unspecified,KNO3,,130283,no
+NIST:130643,NIST,Ni,Ni2+,SC:5588,"1,4,7,10,13,16,19,22-Octaazacyclotetracosane ([24]aneN8)",C16H40N8,K1,13.94,25,0.1,source_unspecified,,,130643,no
+NIST:130646,NIST,Ni,Ni2+,SC:5588,"1,4,7,10,13,16,19,22-Octaazacyclotetracosane ([24]aneN8)",C16H40N8,B(M2L),23.30,25,0.1,source_unspecified,,,130646,no
+NIST:130648,NIST,Cu,Cu2+,SC:5588,"1,4,7,10,13,16,19,22-Octaazacyclotetracosane ([24]aneN8)",C16H40N8,B(M2L),35.25,25,0.1,source_unspecified,,,130648,no
+NIST:130649,NIST,Cu,Cu2+,SC:5588,"1,4,7,10,13,16,19,22-Octaazacyclotetracosane ([24]aneN8)",C16H40N8,B(M2L),36.63,25,0.5,source_unspecified,,,130649,no
+NIST:130656,NIST,Zn,Zn2+,SC:5588,"1,4,7,10,13,16,19,22-Octaazacyclotetracosane ([24]aneN8)",C16H40N8,K1,13.49,25,0.1,source_unspecified,,,130656,no
+NIST:130728,NIST,Ni,Ni2+,SC:5838,"1,4,7,10,13,16,19,22,25-Nonaazacycloheptacosane ([27]aneN9)",C18H45N9,B(M2L),26.24,25,0.1,source_unspecified,,,130728,no
+NIST:130731,NIST,Cu,Cu2+,SC:5838,"1,4,7,10,13,16,19,22,25-Nonaazacycloheptacosane ([27]aneN9)",C18H45N9,B(M2L),36.03,25,0.1,source_unspecified,,,130731,no
+NIST:130738,NIST,Zn,Zn2+,SC:5838,"1,4,7,10,13,16,19,22,25-Nonaazacycloheptacosane ([27]aneN9)",C18H45N9,B(M2L),20.55,25,0.1,source_unspecified,,,130738,no
+NIST:130768,NIST,Ni,Ni2+,SC:5839,"1,4,7,10,13,16,19,22,25,28-Decaazacyclotriacontane ([30]aneN10)",C20H50N10,B(M2L),30.02,25,0.1,source_unspecified,,,130768,no
+NIST:130770,NIST,Cu,Cu2+,SC:5839,"1,4,7,10,13,16,19,22,25,28-Decaazacyclotriacontane ([30]aneN10)",C20H50N10,B(M2L),37.77,25,0.1,source_unspecified,,,130770,no
+NIST:130777,NIST,Zn,Zn2+,SC:5839,"1,4,7,10,13,16,19,22,25,28-Decaazacyclotriacontane ([30]aneN10)",C20H50N10,B(M2L),22.51,25,0.1,source_unspecified,,,130777,no
+NIST:130811,NIST,Ni,Ni2+,SC:5836,"1,4,7,10,13,16,19,22,25,28,31-Undecaazacyclotritriacontane ([33]aneN11)",C22H55N11,B(M2L),31.07,25,0.1,source_unspecified,,,130811,no
+NIST:130815,NIST,Cu,Cu2+,SC:5836,"1,4,7,10,13,16,19,22,25,28,31-Undecaazacyclotritriacontane ([33]aneN11)",C22H55N11,B(M2L),38.77,25,0.1,source_unspecified,,,130815,no
+NIST:130820,NIST,Cu,Cu2+,SC:5836,"1,4,7,10,13,16,19,22,25,28,31-Undecaazacyclotritriacontane ([33]aneN11)",C22H55N11,B(M3L),48.03,25,0.1,source_unspecified,,,130820,no
+NIST:130823,NIST,Zn,Zn2+,SC:5836,"1,4,7,10,13,16,19,22,25,28,31-Undecaazacyclotritriacontane ([33]aneN11)",C22H55N11,B(M2L),23.91,25,0.1,source_unspecified,,,130823,no
+NIST:130859,NIST,Ni,Ni2+,SC:5837,"1,4,7,10,13,16,19,22,25,28,31,34-Dodecaazacyclohexatriacontane ([36]aneN12)",C24H60N12,B(M2L),32.09,25,0.1,source_unspecified,,,130859,no
+NIST:130864,NIST,Cu,Cu2+,SC:5837,"1,4,7,10,13,16,19,22,25,28,31,34-Dodecaazacyclohexatriacontane ([36]aneN12)",C24H60N12,B(M2L),39.25,25,0.1,source_unspecified,,,130864,no
+NIST:130869,NIST,Cu,Cu2+,SC:5837,"1,4,7,10,13,16,19,22,25,28,31,34-Dodecaazacyclohexatriacontane ([36]aneN12)",C24H60N12,B(M3L),55.38,25,0.1,source_unspecified,,,130869,no
+NIST:130872,NIST,Zn,Zn2+,SC:5837,"1,4,7,10,13,16,19,22,25,28,31,34-Dodecaazacyclohexatriacontane ([36]aneN12)",C24H60N12,B(M2L),26.27,25,0.1,source_unspecified,,,130872,no
+NIST:131095,NIST,Cu,Cu2+,SC:6586,"1-Oxa-4,8-diazacyclodecane ([10]aneN2O)",C7H16N2O1,K1,9.30,25,0.1,source_unspecified,,,131095,no
+NIST:131096,NIST,Cu,Cu2+,SC:6586,"1-Oxa-4,8-diazacyclodecane ([10]aneN2O)",C7H16N2O1,B2,15.80,25,0.1,source_unspecified,,,131096,no
+NIST:131128,NIST,Cu,Cu2+,SC:5662,"1,4-Dioxa-7,11-diazacyclotridecane ([13]aneN2O2)",C9H20N2O2,K1,8.39,25,0.1,source_unspecified,,,131128,no
+NIST:131691,NIST,Cu,Cu2+,SC:4430,"1-Oxa-4,7,10-triazacyclododecane ([12]aneN3O)",C8H19N3O1,K1,15.74,25,0.1,source_unspecified,,,131691,no
+NIST:131707,NIST,Ni,Ni2+,SC:6392,"4,7,10-Trimethyl-1-oxa-4,7,10-triazacyclododecane",C11H25N3O1,K1,11.42,25,0.1,source_unspecified,,,131707,no
+NIST:131709,NIST,Cu,Cu2+,SC:6392,"4,7,10-Trimethyl-1-oxa-4,7,10-triazacyclododecane",C11H25N3O1,K1,14.98,25,0.1,source_unspecified,,,131709,no
+NIST:131736,NIST,Cu,Cu2+,SC:2479,"1-Oxa-4,7,11-triazacyclotridecane ([13]aneN3O)",C9H21N3O1,K1,16.8,25,0.1,source_unspecified,,,131736,no
+NIST:131737,NIST,Cu,Cu2+,SC:2479,"1-Oxa-4,7,11-triazacyclotridecane ([13]aneN3O)",C9H21N3O1,K(M+HL),3.0,25,0.1,source_unspecified,,,131737,no
+NIST:131757,NIST,Cu,Cu2+,SC:6453,"1-Oxa-4,8,12-triazacyclotetradecane ([14]aneN3O)",C10H23N3O1,K1,15.8,25,0.1,source_unspecified,,,131757,no
+NIST:131758,NIST,Cu,Cu2+,SC:6453,"1-Oxa-4,8,12-triazacyclotetradecane ([14]aneN3O)",C10H23N3O1,K(M+HL),6.0,25,0.1,source_unspecified,,,131758,no
+NIST:131772,NIST,Ni,Ni2+,SC:6454,"4,8,12-Trimethyl-1-oxa-4,8,12-triazacyclotetradecane",C13H29N3O1,K1,6.41,25,0.1,source_unspecified,,,131772,no
+NIST:131774,NIST,Cu,Cu2+,SC:6454,"4,8,12-Trimethyl-1-oxa-4,8,12-triazacyclotetradecane",C13H29N3O1,K1,13.60,25,0.1,source_unspecified,,,131774,no
+NIST:131799,NIST,Cu,Cu2+,SC:5875,"1,4-Dioxa-7,10,13-triazacyclopentadecane ([15]aneN3O2)",C10H23N3O2,K1,15.6,25,0.1,source_unspecified,,,131799,no
+NIST:131809,NIST,Ni,Ni2+,SC:5876,"7,10,13-Tris(2-hydroxypropyl)-1,4-dioxa-7,10,13-triazacyclopentadecane",C19H41N3O5,K1,7.76,25,0.1,source_unspecified,,,131809,no
+NIST:131810,NIST,Cu,Cu2+,SC:5876,"7,10,13-Tris(2-hydroxypropyl)-1,4-dioxa-7,10,13-triazacyclopentadecane",C19H41N3O5,K1,12.68,25,0.1,source_unspecified,,,131810,no
+NIST:131811,NIST,Zn,Zn2+,SC:5876,"7,10,13-Tris(2-hydroxypropyl)-1,4-dioxa-7,10,13-triazacyclopentadecane",C19H41N3O5,K1,7.21,25,0.1,source_unspecified,,,131811,no
+NIST:131835,NIST,Ni,Ni2+,SC:7053,"1,4-Dioxa-7,11,15-triazacycloheptadecane ([17]aneN3O2)",C12H27N3O2,K1,7.69,25,0.1,source_unspecified,,,131835,no
+NIST:131836,NIST,Cu,Cu2+,SC:7053,"1,4-Dioxa-7,11,15-triazacycloheptadecane ([17]aneN3O2)",C12H27N3O2,K1,12.34,25,0.1,source_unspecified,,,131836,no
+NIST:131854,NIST,Cu,Cu2+,SC:7051,"1-Oxa-4,7,10,13-tetraazacyclopentadecane ([15]aneN4O)",C10H24N4O1,K1,20.26,25,0.1,source_unspecified,,,131854,no
+NIST:131868,NIST,Ni,Ni2+,SC:7856,"1-Oxa-4,7,11,14-tetraazacyclohexadecane ([16]aneN4O)",C11H26N4O1,K1,13.15,25,0.1,source_unspecified,,,131868,no
+NIST:131869,NIST,Ni,Ni2+,SC:7856,"1-Oxa-4,7,11,14-tetraazacyclohexadecane ([16]aneN4O)",C11H26N4O1,K1,12.30,35,0.1,source_unspecified,,,131869,no
+NIST:131870,NIST,Cu,Cu2+,SC:7856,"1-Oxa-4,7,11,14-tetraazacyclohexadecane ([16]aneN4O)",C11H26N4O1,K1,22.18,25,0.1,source_unspecified,,,131870,no
+NIST:131871,NIST,Cu,Cu2+,SC:7856,"1-Oxa-4,7,11,14-tetraazacyclohexadecane ([16]aneN4O)",C11H26N4O1,K1,15.62,35,0.1,source_unspecified,,,131871,no
+NIST:132013,NIST,Cu,Cu2+,SC:6978,"16,21-Dimethyl-4,7,10-trioxa-1,13,16,21-tetraazabicyclo[11.5.5]tricosane",C18H38N4O3,K1,12.10,45,0.1,source_unspecified,,,132013,no
+NIST:132015,NIST,Zn,Zn2+,SC:6978,"16,21-Dimethyl-4,7,10-trioxa-1,13,16,21-tetraazabicyclo[11.5.5]tricosane",C18H38N4O3,K1,10.43,45,0.1,source_unspecified,,,132015,no
+NIST:132233,NIST,Ni,Ni2+,SC:7321,"1,13-Dioxa-4,7,10,16,20,24-hexaazacyclohexacosane (O-Bisdipen)",C18H42N6O2,K1,10.84,25,0.1,source_unspecified,,,132233,no
+NIST:132238,NIST,Cu,Cu2+,SC:7321,"1,13-Dioxa-4,7,10,16,20,24-hexaazacyclohexacosane (O-Bisdipen)",C18H42N6O2,K1,14.91,25,0.1,source_unspecified,,,132238,no
+NIST:132268,NIST,Ni,Ni2+,SC:8099,"1,15-Dioxa-4,8,12,18,22,26-hexaazacyclooctacosane (O-Bisdipn)",C20H46N6O2,K1,7.35,25,0.1,source_unspecified,,,132268,no
+NIST:132273,NIST,Cu,Cu2+,SC:8099,"1,15-Dioxa-4,8,12,18,22,26-hexaazacyclooctacosane (O-Bisdipn)",C20H46N6O2,K1,12.58,25,0.1,source_unspecified,,,132273,no
+NIST:132280,NIST,Zn,Zn2+,SC:8099,"1,15-Dioxa-4,8,12,18,22,26-hexaazacyclooctacosane (O-Bisdipn)",C20H46N6O2,K1,8.21,25,0.1,source_unspecified,,,132280,no
+NIST:132426,NIST,Ni,Ni2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,K1,11.70,25,0.1,source_unspecified,NaClO4,,132426,no
+NIST:132431,NIST,Ni,Ni2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,B(M2L),18.5,25,0.1,source_unspecified,NaClO4,,132431,no
+NIST:132433,NIST,Cu,Cu2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,K1,16.54,25,0.1,source_unspecified,KNO3,,132433,no
+NIST:132434,NIST,Cu,Cu2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,K1,17.34,25,1.0,source_unspecified,NaCl,,132434,no
+NIST:132435,NIST,Cu,Cu2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,K1,18.15,25,1.0,source_unspecified,NaBr,,132435,no
+NIST:132436,NIST,Cu,Cu2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,K1,18.65,25,1.0,source_unspecified,NaClO4,,132436,no
+NIST:132458,NIST,Zn,Zn2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,K1,11.86,25,0.1,source_unspecified,KCl,,132458,no
+NIST:132463,NIST,Zn,Zn2+,SC:5473,"7,19,30-Trioxa-1,4,10,13,16,22,27,33-octaazabicyclo[11.11.11]pentatriacontane (O-Bistren)",C24H54N8O3,B(M2L),18.22,25,0.1,source_unspecified,KCl,,132463,no
+NIST:133140,NIST,Cu,Cu2+,SC:6463,"1-Thia-4,8-diazacyclodecane ([10]aneN2S)",C7H16N2S1,K1,11.6,25,0.1,source_unspecified,,,133140,no
+NIST:133228,NIST,Cu,Cu2+,SC:5395,"1-Oxa-4,13-dithia-7,10-diazacyclopentadecane",C10H22N2O1S2,K1,13.3,25,0.1,source_unspecified,,,133228,no
+NIST:133292,NIST,Cu,Cu2+,SC:719,"1-Thia-4,7,10-triazacyclododecane ([12]aneN3S)",C8H19N3S1,K1,17.98,25,0.1,source_unspecified,NaClO4,,133292,no
+NIST:133293,NIST,Cu,Cu2+,SC:719,"1-Thia-4,7,10-triazacyclododecane ([12]aneN3S)",C8H19N3S1,K1,17.85,25,0.1,source_unspecified,,,133293,no
+NIST:133295,NIST,Zn,Zn2+,SC:719,"1-Thia-4,7,10-triazacyclododecane ([12]aneN3S)",C8H19N3S1,K1,9.58,25,0.1,source_unspecified,,,133295,no
+NIST:133363,NIST,Cu,Cu2+,SC:720,"1-Thia-4,7,11,14-tetraazacyclohexadecane ([16]aneN4S)",C11H26N4S1,K1,24.14,25,0.1,source_unspecified,,,133363,no
+NIST:133465,NIST,Cu,Cu2+,SC:707,"1,3-Dihydroxy-4-(1,3-thiazol-2-ylazo)benzene (TAR)",C9H7N3O2S1,K(M+HL),8.35,20,0.1,source_unspecified,,,133465,no
+NIST:133699,NIST,Cu,Cu2+,SC:2026,"1,5-Dimethyl-2-phenylpyrazol-3-one (Antipyrine)",C11H12N2O1,K1,0.5,25,0.5,source_unspecified,,,133699,no
+NIST:133700,NIST,Cu,Cu2+,SC:2026,"1,5-Dimethyl-2-phenylpyrazol-3-one (Antipyrine)",C11H12N2O1,B2,0.8,25,0.5,source_unspecified,,,133700,no
+NIST:133701,NIST,Cu,Cu2+,SC:2026,"1,5-Dimethyl-2-phenylpyrazol-3-one (Antipyrine)",C11H12N2O1,B3,0.9,25,0.5,source_unspecified,,,133701,no
+NIST:133738,NIST,Ni,Ni2+,SC:2030,"4-Dimethylamino-1,5-dimethyl-2-phenylpyrazol-3-one (Pyramidone) (Aminopyrine)",C13H17N3O1,K1,0.9,25,0.5,source_unspecified,,,133738,no
+NIST:133739,NIST,Ni,Ni2+,SC:2030,"4-Dimethylamino-1,5-dimethyl-2-phenylpyrazol-3-one (Pyramidone) (Aminopyrine)",C13H17N3O1,B2,1.1,25,0.5,source_unspecified,,,133739,no
+NIST:133740,NIST,Cu,Cu2+,SC:2030,"4-Dimethylamino-1,5-dimethyl-2-phenylpyrazol-3-one (Pyramidone) (Aminopyrine)",C13H17N3O1,K1,1.76,25,0.5,source_unspecified,,,133740,no
+NIST:133741,NIST,Cu,Cu2+,SC:2030,"4-Dimethylamino-1,5-dimethyl-2-phenylpyrazol-3-one (Pyramidone) (Aminopyrine)",C13H17N3O1,B2,2.8,25,0.5,source_unspecified,,,133741,no
+NIST:133742,NIST,Cu,Cu2+,SC:2030,"4-Dimethylamino-1,5-dimethyl-2-phenylpyrazol-3-one (Pyramidone) (Aminopyrine)",C13H17N3O1,B3,3.1,25,0.5,source_unspecified,,,133742,no
+NIST:134297,NIST,Cu,Cu2+,SC:52,"Benzo-1,3-diazole (Benzimidazole)",C7H6N2,K1,3.43,25,0.1,source_unspecified,,,134297,no
+NIST:134298,NIST,Cu,Cu2+,SC:52,"Benzo-1,3-diazole (Benzimidazole)",C7H6N2,K1,3.56,20,0.1,source_unspecified,,,134298,no
+NIST:134301,NIST,Cu,Cu2+,SC:52,"Benzo-1,3-diazole (Benzimidazole)",C7H6N2,B2,6.41,25,0.1,source_unspecified,,,134301,no
+NIST:134303,NIST,Cu,Cu2+,SC:52,"Benzo-1,3-diazole (Benzimidazole)",C7H6N2,B3,8.92,25,0.1,source_unspecified,,,134303,no
+NIST:134304,NIST,Cu,Cu2+,SC:52,"Benzo-1,3-diazole (Benzimidazole)",C7H6N2,B3,9.00,20,0.1,source_unspecified,,,134304,no
+NIST:134305,NIST,Cu,Cu2+,SC:52,"Benzo-1,3-diazole (Benzimidazole)",C7H6N2,B4,10.9,25,0.1,source_unspecified,,,134305,no
+NIST:134306,NIST,Cu,Cu2+,SC:52,"Benzo-1,3-diazole (Benzimidazole)",C7H6N2,B4,10.97,20,0.1,source_unspecified,,,134306,no
+NIST:134325,NIST,Cu,Cu2+,SC:8241,2-Methylbenzimidazole,C8H8N2,K1,2.42,25,0.5,source_unspecified,,,134325,no
+NIST:134326,NIST,Cu,Cu2+,SC:8241,2-Methylbenzimidazole,C8H8N2,B2,4.69,25,0.5,source_unspecified,,,134326,no
+NIST:134536,NIST,Cu,Cu2+,SC:5716,N-Cyano-N'-methyl-N''-[2-(5-methyl-4-imidazolylmethylthio)ethyl]guanidine (Cimetidine),C10H16N6S1,K1,4.15,37,0.15,source_unspecified,,,134536,no
+NIST:134538,NIST,Cu,Cu2+,SC:5716,N-Cyano-N'-methyl-N''-[2-(5-methyl-4-imidazolylmethylthio)ethyl]guanidine (Cimetidine),C10H16N6S1,B2,8.25,37,0.15,source_unspecified,,,134538,no
+NIST:134539,NIST,Cu,Cu2+,SC:5716,N-Cyano-N'-methyl-N''-[2-(5-methyl-4-imidazolylmethylthio)ethyl]guanidine (Cimetidine),C10H16N6S1,B3,10.73,37,0.15,source_unspecified,,,134539,no
+NIST:134557,NIST,Ni,Ni2+,SC:4294,2-(2-Aminoethyl)imidazole (Isohistamine),C5H9N3,K1,7.12,25,0.1,source_unspecified,,,134557,yes
+NIST:134558,NIST,Ni,Ni2+,SC:4294,2-(2-Aminoethyl)imidazole (Isohistamine),C5H9N3,B2,12.63,25,0.1,source_unspecified,,,134558,yes
+NIST:134559,NIST,Ni,Ni2+,SC:4294,2-(2-Aminoethyl)imidazole (Isohistamine),C5H9N3,B3,16.16,25,0.1,source_unspecified,,,134559,yes
+NIST:134752,NIST,Cu,Cu2+,SC:4424,4-(2-Dimethylaminoethyl)imidazole,C7H13N3,K1,6.56,25,0.1,source_unspecified,,,134752,no
+NIST:135561,NIST,Cu,Cu2+,SC:2055,4-Ethylpyridine,C7H9N1,K1,2.77,25,1.0,source_unspecified,,,135561,no
+NIST:135562,NIST,Cu,Cu2+,SC:2055,4-Ethylpyridine,C7H9N1,B2,5.07,25,1.0,source_unspecified,,,135562,no
+NIST:135618,NIST,Cu,Cu2+,SC:3728,"2,5-Dimethylpyridine (2,5-Lutidine)",C7H9N1,K1,1.78,25,0.5,source_unspecified,,,135618,no
+NIST:135619,NIST,Cu,Cu2+,SC:3728,"2,5-Dimethylpyridine (2,5-Lutidine)",C7H9N1,B2,2.8,25,0.5,source_unspecified,,,135619,no
+NIST:135652,NIST,Cu,Cu2+,SC:2056,"3,4-Dimethylpyridine (3,4-Lutidine)",C7H9N1,K1,3.01,25,0.5,source_unspecified,,,135652,no
+NIST:135653,NIST,Cu,Cu2+,SC:2056,"3,4-Dimethylpyridine (3,4-Lutidine)",C7H9N1,B2,5.38,25,0.5,source_unspecified,,,135653,no
+NIST:135654,NIST,Cu,Cu2+,SC:2056,"3,4-Dimethylpyridine (3,4-Lutidine)",C7H9N1,B3,7.42,25,0.5,source_unspecified,,,135654,no
+NIST:135655,NIST,Cu,Cu2+,SC:2056,"3,4-Dimethylpyridine (3,4-Lutidine)",C7H9N1,B4,8.8,25,0.5,source_unspecified,,,135655,no
+NIST:135683,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,K1,3.02,25,0.5,source_unspecified,,,135683,no
+NIST:135684,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,K1,2.98,25,1.0,source_unspecified,,,135684,no
+NIST:135685,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,B2,5.18,25,0.5,source_unspecified,,,135685,no
+NIST:135686,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,B2,5.29,25,1.0,source_unspecified,,,135686,no
+NIST:135687,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,B3,6.9,25,0.5,source_unspecified,,,135687,no
+NIST:135688,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,B3,7.1,25,1.0,source_unspecified,,,135688,no
+NIST:135689,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,B4,8.2,25,0.5,source_unspecified,,,135689,no
+NIST:135690,NIST,Cu,Cu2+,SC:323,"3,5-Dimethylpyridine (3,5-Lutidine)",C7H9N1,B4,8.4,25,1.0,source_unspecified,,,135690,no
+NIST:135723,NIST,Cu,Cu2+,SC:299,2-Vinylpyridine,C7H7N1,K1,1.72,25,0.1,source_unspecified,,,135723,no
+NIST:135731,NIST,Cu,Cu2+,SC:300,2-Prop-2-enylpyridine (2-Allylpyridine),C8H9N1,K1,1.8,25,0.1,source_unspecified,,,135731,no
+NIST:135755,NIST,Cu,Cu2+,SC:294,4-Vinylpyridine,C7H7N1,K1,2.73,25,0.1,source_unspecified,,,135755,no
+NIST:135867,NIST,Ni,Ni2+,SC:5520,"2,6-Dimethylpyridine-3-sulfonic acid",C7H9N1O3S1,K1,0.36,25,0.5,source_unspecified,,,135867,no
+NIST:135870,NIST,Zn,Zn2+,SC:5520,"2,6-Dimethylpyridine-3-sulfonic acid",C7H9N1O3S1,K1,0.15,25,0.5,source_unspecified,,,135870,no
+NIST:136233,NIST,Cu,Cu2+,SC:110,3-Hydroxy-5-hydroxymethyl-2-methylpyridine-4-carboxaldehyde (Pyridoxal),C8H9N1O3,K1,3.51,25,0.5,source_unspecified,,,136233,no
+NIST:136234,NIST,Cu,Cu2+,SC:110,3-Hydroxy-5-hydroxymethyl-2-methylpyridine-4-carboxaldehyde (Pyridoxal),C8H9N1O3,B2,7.0,25,0.5,source_unspecified,,,136234,no
+NIST:136317,NIST,Cu,Cu2+,SC:1175,4-Aminomethyl-3-hydroxy-5-hydroxymethyl-2-methylpyridine (Pyridoxamine),C8H12N2O2,K1,10.20,25,0.1,source_unspecified,,,136317,no
+NIST:136318,NIST,Cu,Cu2+,SC:1175,4-Aminomethyl-3-hydroxy-5-hydroxymethyl-2-methylpyridine (Pyridoxamine),C8H12N2O2,B2,15.97,25,0.1,source_unspecified,,,136318,no
+NIST:136377,NIST,Cu,Cu2+,SC:636,"1,3-Dihydroxy-4-(2-pyridylazo)benzene (PAR)",C11H9N3O2,K1,17.26,25,0.1,source_unspecified,,,136377,no
+NIST:136378,NIST,Cu,Cu2+,SC:636,"1,3-Dihydroxy-4-(2-pyridylazo)benzene (PAR)",C11H9N3O2,K1,17.29,25,1.0,source_unspecified,,,136378,no
+NIST:136379,NIST,Cu,Cu2+,SC:636,"1,3-Dihydroxy-4-(2-pyridylazo)benzene (PAR)",C11H9N3O2,K(M+HL),9.93,25,0.1,source_unspecified,,,136379,no
+NIST:136380,NIST,Cu,Cu2+,SC:636,"1,3-Dihydroxy-4-(2-pyridylazo)benzene (PAR)",C11H9N3O2,K(M+HL),10.25,20,0.1,source_unspecified,,,136380,no
+NIST:136381,NIST,Cu,Cu2+,SC:636,"1,3-Dihydroxy-4-(2-pyridylazo)benzene (PAR)",C11H9N3O2,K(M+HL),10.51,25,1.0,source_unspecified,,,136381,no
+NIST:136621,NIST,Cu,Cu2+,SC:1479,3-Acetylpyridine,C7H7N1O1,K1,1.76,25,0.5,source_unspecified,,,136621,no
+NIST:136622,NIST,Cu,Cu2+,SC:1479,3-Acetylpyridine,C7H7N1O1,B2,2.91,25,0.5,source_unspecified,,,136622,no
+NIST:136623,NIST,Cu,Cu2+,SC:1479,3-Acetylpyridine,C7H7N1O1,B3,3.27,25,0.5,source_unspecified,,,136623,no
+NIST:136639,NIST,Cu,Cu2+,SC:494,4-Acetylpyridine,C7H7N1O1,K1,1.83,25,0.5,source_unspecified,,,136639,no
+NIST:136640,NIST,Cu,Cu2+,SC:494,4-Acetylpyridine,C7H7N1O1,B2,3.13,25,0.5,source_unspecified,,,136640,no
+NIST:136641,NIST,Cu,Cu2+,SC:494,4-Acetylpyridine,C7H7N1O1,B3,3.89,25,0.5,source_unspecified,,,136641,no
+NIST:136642,NIST,Cu,Cu2+,SC:494,4-Acetylpyridine,C7H7N1O1,B4,4.11,25,0.5,source_unspecified,,,136642,no
+NIST:137014,NIST,Cu,Cu2+,SC:3768,2-(Methylthiomethyl)pyridine,C7H9N1S1,K1,3.27,25,0.1,source_unspecified,,,137014,no
+NIST:137902,NIST,Cu,Cu2+,SC:1538,Benzo[b]pyridine (Quinoline),C9H7N1,K1,2.65,25,0.1,source_unspecified,,,137902,no
+NIST:137971,NIST,Cu,Cu2+,SC:504,8-Hydroxyquinoline (8-Quinolinol)(Oxine),C9H7N1O1,K1,12.0,25,0.1,source_unspecified,,,137971,no
+NIST:137972,NIST,Cu,Cu2+,SC:504,8-Hydroxyquinoline (8-Quinolinol)(Oxine),C9H7N1O1,K1,12.56,20,0.0,source_unspecified,,,137972,no
+NIST:137973,NIST,Cu,Cu2+,SC:504,8-Hydroxyquinoline (8-Quinolinol)(Oxine),C9H7N1O1,B2,22.9,25,0.1,source_unspecified,,,137973,no
+NIST:138166,NIST,Cu,Cu2+,SC:448,8-Hydroxyquinoline-5-sulfonic acid (Sulfoxine),C9H7N1O4S1,K1,12.2,25,0.1,source_unspecified,,,138166,no
+NIST:138167,NIST,Cu,Cu2+,SC:448,8-Hydroxyquinoline-5-sulfonic acid (Sulfoxine),C9H7N1O4S1,K1,11.6,25,0.5,source_unspecified,,,138167,no
+NIST:138171,NIST,Cu,Cu2+,SC:448,8-Hydroxyquinoline-5-sulfonic acid (Sulfoxine),C9H7N1O4S1,B2,22.4,25,0.1,source_unspecified,,,138171,no
+NIST:138172,NIST,Cu,Cu2+,SC:448,8-Hydroxyquinoline-5-sulfonic acid (Sulfoxine),C9H7N1O4S1,B2,21.6,25,0.5,source_unspecified,,,138172,no
+NIST:138515,NIST,Cu,Cu2+,SC:503,8-Aminoquinoline,C9H8N2,K1,6.06,20,0.1,source_unspecified,,,138515,no
+NIST:138516,NIST,Cu,Cu2+,SC:503,8-Aminoquinoline,C9H8N2,B2,10.79,20,0.1,source_unspecified,,,138516,no
+NIST:138517,NIST,Cu,Cu2+,SC:503,8-Aminoquinoline,C9H8N2,B3,14.48,20,0.1,source_unspecified,,,138517,no
+NIST:138609,NIST,Cu,Cu2+,SC:25,"2,2'-Bipyridyl",C10H8N2,K1,8.12,25,0.1,source_unspecified,,,138609,no
+NIST:138610,NIST,Cu,Cu2+,SC:25,"2,2'-Bipyridyl",C10H8N2,K1,8.52,25,1.0,source_unspecified,,,138610,no
+NIST:138617,NIST,Cu,Cu2+,SC:25,"2,2'-Bipyridyl",C10H8N2,B2,13.63,25,0.1,source_unspecified,,,138617,no
+NIST:138618,NIST,Cu,Cu2+,SC:25,"2,2'-Bipyridyl",C10H8N2,B2,14.34,25,1.0,source_unspecified,,,138618,no
+NIST:138625,NIST,Cu,Cu2+,SC:25,"2,2'-Bipyridyl",C10H8N2,B3,17.0,25,0.1,source_unspecified,,,138625,no
+NIST:138626,NIST,Cu,Cu2+,SC:25,"2,2'-Bipyridyl",C10H8N2,B3,17.9,25,1.0,source_unspecified,,,138626,no
+NIST:139282,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,K1,8.7,25,0.1,source_unspecified,,,139282,no
+NIST:139283,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,K1,8.65,25,0.5,source_unspecified,,,139283,no
+NIST:139284,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,K1,8.65,25,1.0,source_unspecified,,,139284,no
+NIST:139285,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,K1,8.6,25,0.0,source_unspecified,,,139285,no
+NIST:139288,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B2,16.8,25,0.1,source_unspecified,,,139288,no
+NIST:139289,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B2,17.08,25,0.5,source_unspecified,,,139289,no
+NIST:139290,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B2,16.7,25,0.0,source_unspecified,,,139290,no
+NIST:139293,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B3,24.4,25,0.1,source_unspecified,,,139293,no
+NIST:139294,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B3,24.9,25,0.5,source_unspecified,,,139294,no
+NIST:139295,NIST,Ni,Ni2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B3,24.3,25,0.0,source_unspecified,,,139295,no
+NIST:139298,NIST,Cu,Cu2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,K1,9.13,25,0.1,source_unspecified,,,139298,no
+NIST:139299,NIST,Cu,Cu2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,K1,9.16,25,0.5,source_unspecified,,,139299,no
+NIST:139305,NIST,Cu,Cu2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B2,15.84,25,0.1,source_unspecified,,,139305,no
+NIST:139306,NIST,Cu,Cu2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B2,16.12,25,0.5,source_unspecified,,,139306,no
+NIST:139312,NIST,Cu,Cu2+,SC:144,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",C12H8N2,B3,21.03,25,0.1,source_unspecified,,,139312,no
+NIST:139421,NIST,Ni,Ni2+,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,K1,5.95,25,0.1,source_unspecified,,,139421,no
+NIST:139422,NIST,Ni,Ni2+,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,B2,11.8,25,0.1,source_unspecified,,,139422,no
+NIST:139423,NIST,Ni,Ni2+,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,B3,16.7,25,0.1,source_unspecified,,,139423,no
+NIST:139424,NIST,Cu,Cu2+,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,K1,7.40,25,0.1,source_unspecified,,,139424,no
+NIST:139425,NIST,Cu,Cu2+,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,K1,7.4,25,0.5,source_unspecified,,,139425,no
+NIST:139426,NIST,Cu,Cu2+,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,B2,13.85,25,0.1,source_unspecified,,,139426,no
+NIST:139427,NIST,Cu,Cu2+,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,B2,13.8,25,0.5,source_unspecified,,,139427,no
+NIST:139452,NIST,Ni,Ni2+,SC:2752,"5-Methyl-1,10-phenanthroline",C13H10N2,K1,8.30,25,0.1,source_unspecified,,,139452,no
+NIST:139453,NIST,Ni,Ni2+,SC:2752,"5-Methyl-1,10-phenanthroline",C13H10N2,B2,17.0,25,0.1,source_unspecified,,,139453,no
+NIST:139454,NIST,Ni,Ni2+,SC:2752,"5-Methyl-1,10-phenanthroline",C13H10N2,B3,24.7,25,0.1,source_unspecified,,,139454,no
+NIST:139455,NIST,Cu,Cu2+,SC:2752,"5-Methyl-1,10-phenanthroline",C13H10N2,K1,8.55,25,0.1,source_unspecified,,,139455,no
+NIST:139456,NIST,Cu,Cu2+,SC:2752,"5-Methyl-1,10-phenanthroline",C13H10N2,B2,15.0,25,0.1,source_unspecified,,,139456,no
+NIST:139457,NIST,Cu,Cu2+,SC:2752,"5-Methyl-1,10-phenanthroline",C13H10N2,B3,20.1,25,0.1,source_unspecified,,,139457,no
+NIST:139477,NIST,Ni,Ni2+,SC:450,"2,9-Dimethyl-1,10-phenanthroline",C14H12N2,K1,5.0,25,0.1,source_unspecified,,,139477,no
+NIST:139478,NIST,Ni,Ni2+,SC:450,"2,9-Dimethyl-1,10-phenanthroline",C14H12N2,B2,8.5,25,0.1,source_unspecified,,,139478,no
+NIST:139479,NIST,Cu,Cu2+,SC:450,"2,9-Dimethyl-1,10-phenanthroline",C14H12N2,K1,5.2,25,0.1,source_unspecified,,,139479,no
+NIST:139480,NIST,Cu,Cu2+,SC:450,"2,9-Dimethyl-1,10-phenanthroline",C14H12N2,K1,6.1,25,0.5,source_unspecified,,,139480,no
+NIST:139481,NIST,Cu,Cu2+,SC:450,"2,9-Dimethyl-1,10-phenanthroline",C14H12N2,B2,11.0,25,0.1,source_unspecified,,,139481,no
+NIST:139482,NIST,Cu,Cu2+,SC:450,"2,9-Dimethyl-1,10-phenanthroline",C14H12N2,B2,11.7,25,0.5,source_unspecified,,,139482,no
+NIST:139496,NIST,Ni,Ni2+,SC:3427,"4,7-Dimethyl-1,10-phenanthroline",C14H12N2,K1,8.44,25,0.1,source_unspecified,,,139496,no
+NIST:139497,NIST,Ni,Ni2+,SC:3427,"4,7-Dimethyl-1,10-phenanthroline",C14H12N2,B2,16.6,25,0.1,source_unspecified,,,139497,no
+NIST:139498,NIST,Ni,Ni2+,SC:3427,"4,7-Dimethyl-1,10-phenanthroline",C14H12N2,B3,25.0,25,0.1,source_unspecified,,,139498,no
+NIST:139499,NIST,Cu,Cu2+,SC:3427,"4,7-Dimethyl-1,10-phenanthroline",C14H12N2,K1,8.76,25,0.1,source_unspecified,,,139499,no
+NIST:139500,NIST,Cu,Cu2+,SC:3427,"4,7-Dimethyl-1,10-phenanthroline",C14H12N2,B2,16.0,25,0.1,source_unspecified,,,139500,no
+NIST:139501,NIST,Cu,Cu2+,SC:3427,"4,7-Dimethyl-1,10-phenanthroline",C14H12N2,B3,22.0,25,0.1,source_unspecified,,,139501,no
+NIST:139517,NIST,Ni,Ni2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,K1,8.25,25,0.1,source_unspecified,,,139517,no
+NIST:139518,NIST,Ni,Ni2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,B2,16.6,25,0.1,source_unspecified,,,139518,no
+NIST:139519,NIST,Ni,Ni2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,B3,24.8,25,0.1,source_unspecified,,,139519,no
+NIST:139520,NIST,Cu,Cu2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,K1,8.71,25,0.1,source_unspecified,,,139520,no
+NIST:139521,NIST,Cu,Cu2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,B2,15.7,25,0.1,source_unspecified,,,139521,no
+NIST:139522,NIST,Cu,Cu2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,B3,21.1,25,0.1,source_unspecified,,,139522,no
+NIST:139524,NIST,Zn,Zn2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,K1,6.87,25,0.1,source_unspecified,,,139524,yes
+NIST:139525,NIST,Zn,Zn2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,B2,12.9,25,0.1,source_unspecified,,,139525,yes
+NIST:139526,NIST,Zn,Zn2+,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,B3,18.6,25,0.1,source_unspecified,,,139526,yes
+NIST:139532,NIST,Ni,Ni2+,SC:3965,"2-Chloro-1,10-phenanthroline",C12H7Cl1N2,K1,4.58,25,0.1,source_unspecified,,,139532,no
+NIST:139533,NIST,Ni,Ni2+,SC:3965,"2-Chloro-1,10-phenanthroline",C12H7Cl1N2,B2,9.26,25,0.1,source_unspecified,,,139533,no
+NIST:139534,NIST,Ni,Ni2+,SC:3965,"2-Chloro-1,10-phenanthroline",C12H7Cl1N2,B3,13.6,25,0.1,source_unspecified,,,139534,no
+NIST:139535,NIST,Cu,Cu2+,SC:3965,"2-Chloro-1,10-phenanthroline",C12H7Cl1N2,K1,5.07,25,0.1,source_unspecified,,,139535,no
+NIST:139537,NIST,Cu,Cu2+,SC:3965,"2-Chloro-1,10-phenanthroline",C12H7Cl1N2,B2,10.07,25,0.1,source_unspecified,,,139537,no
+NIST:139539,NIST,Cu,Cu2+,SC:3965,"2-Chloro-1,10-phenanthroline",C12H7Cl1N2,B3,13.9,25,0.1,source_unspecified,,,139539,no
+NIST:139573,NIST,Ni,Ni2+,SC:449,"5-Nitro-1,10-phenanthroline",C12H7N3O2,K1,7.0,25,0.1,source_unspecified,,,139573,no
+NIST:139574,NIST,Ni,Ni2+,SC:449,"5-Nitro-1,10-phenanthroline",C12H7N3O2,B2,13.4,25,0.1,source_unspecified,,,139574,no
+NIST:139575,NIST,Ni,Ni2+,SC:449,"5-Nitro-1,10-phenanthroline",C12H7N3O2,B3,20.4,25,0.1,source_unspecified,,,139575,no
+NIST:139576,NIST,Cu,Cu2+,SC:449,"5-Nitro-1,10-phenanthroline",C12H7N3O2,K1,8.0,25,0.1,source_unspecified,,,139576,no
+NIST:139577,NIST,Cu,Cu2+,SC:449,"5-Nitro-1,10-phenanthroline",C12H7N3O2,B2,13.5,25,0.1,source_unspecified,,,139577,no
+NIST:139578,NIST,Cu,Cu2+,SC:449,"5-Nitro-1,10-phenanthroline",C12H7N3O2,B3,17.7,25,0.1,source_unspecified,,,139578,no
+NIST:139837,NIST,Ni,Ni2+,SC:620,"1,4-Diazine (Pyrazine)",C4H4N2,K1,1.01,25,1.0,source_unspecified,,,139837,yes
+NIST:139973,NIST,Cu,Cu2+,SC:2152,1-(beta-D-Ribofuranosyl)cytosine (Cytidine),C9H13N3O5,K1,1.5,25,0.1,source_unspecified,,,139973,no
+NIST:139974,NIST,Cu,Cu2+,SC:2152,1-(beta-D-Ribofuranosyl)cytosine (Cytidine),C9H13N3O5,K1,1.6,25,0.5,source_unspecified,,,139974,no
+NIST:139975,NIST,Cu,Cu2+,SC:2152,1-(beta-D-Ribofuranosyl)cytosine (Cytidine),C9H13N3O5,K1,1.8,20,1.0,source_unspecified,,,139975,no
+NIST:140032,NIST,Cu,Cu2+,SC:1243,Cytidine-5'-(dihydrogenphosphate) (CMP-5),C9H14N3O8P1,K1,2.84,25,0.1,source_unspecified,,,140032,no
+NIST:140033,NIST,Cu,Cu2+,SC:1243,Cytidine-5'-(dihydrogenphosphate) (CMP-5),C9H14N3O8P1,K1,2.97,25,0.1,source_unspecified,,,140033,no
+NIST:140069,NIST,Cu,Cu2+,SC:2187,Cytidine-5'-(trihydrogendiphosphate) (CDP),C9H15N3O11P2,K1,5.29,25,0.1,source_unspecified,,,140069,no
+NIST:140104,NIST,Cu,Cu2+,SC:406,Cytidine-5'-(tetrahydrogentriphosphate) (CTP),C9H16N3O14P3,K1,5.70,25,0.1,source_unspecified,,,140104,no
+NIST:140105,NIST,Cu,Cu2+,SC:406,Cytidine-5'-(tetrahydrogentriphosphate) (CTP),C9H16N3O14P3,K1,6.02,25,0.1,source_unspecified,,,140105,no
+NIST:140106,NIST,Cu,Cu2+,SC:406,Cytidine-5'-(tetrahydrogentriphosphate) (CTP),C9H16N3O14P3,K(M+HL),3.80,25,0.1,source_unspecified,,,140106,no
+NIST:140849,NIST,Cu,Cu2+,SC:2154,9-(beta-D-Ribofuranosyl)adenine (Adenosine),C10H13N5O4,K1,0.84,20,0.1,source_unspecified,,,140849,no
+NIST:140850,NIST,Cu,Cu2+,SC:2154,9-(beta-D-Ribofuranosyl)adenine (Adenosine),C10H13N5O4,K1,0.78,25,1.0,source_unspecified,,,140850,no
+NIST:140851,NIST,Cu,Cu2+,SC:2154,9-(beta-D-Ribofuranosyl)adenine (Adenosine),C10H13N5O4,K1,0.71,20,1.0,source_unspecified,,,140851,no
+NIST:141039,NIST,Cu,Cu2+,SC:2437,Adenosine-2'-(dihydrogenphosphate) (AMP-2),C10H14N5O7P1,K1,3.01,25,0.1,source_unspecified,,,141039,no
+NIST:141040,NIST,Cu,Cu2+,SC:2437,Adenosine-2'-(dihydrogenphosphate) (AMP-2),C10H14N5O7P1,K1,3.16,25,0.1,source_unspecified,,,141040,no
+NIST:141041,NIST,Cu,Cu2+,SC:2437,Adenosine-2'-(dihydrogenphosphate) (AMP-2),C10H14N5O7P1,K1,3.20,25,0.1,source_unspecified,,,141041,no
+NIST:141083,NIST,Cu,Cu2+,SC:2438,Adenosine-3'-(dihydrogenphosphate) (AMP-3),C10H14N5O7P1,K1,2.75,25,0.1,source_unspecified,,,141083,no
+NIST:141084,NIST,Cu,Cu2+,SC:2438,Adenosine-3'-(dihydrogenphosphate) (AMP-3),C10H14N5O7P1,K1,2.96,25,0.1,source_unspecified,,,141084,no
+NIST:141085,NIST,Cu,Cu2+,SC:2438,Adenosine-3'-(dihydrogenphosphate) (AMP-3),C10H14N5O7P1,K1,2.97,25,0.1,source_unspecified,,,141085,no
+NIST:141178,NIST,Cu,Cu2+,SC:842,Adenosine-5'-(dihydrogenphosphate) (AMP-5),C10H14N5O7P1,K1,3.14,25,0.1,source_unspecified,,,141178,no
+NIST:141179,NIST,Cu,Cu2+,SC:842,Adenosine-5'-(dihydrogenphosphate) (AMP-5),C10H14N5O7P1,K1,3.18,25,0.1,source_unspecified,,,141179,no
+NIST:141180,NIST,Cu,Cu2+,SC:842,Adenosine-5'-(dihydrogenphosphate) (AMP-5),C10H14N5O7P1,K1,3.22,25,0.1,source_unspecified,,,141180,no
+NIST:141359,NIST,Cu,Cu2+,SC:2181,Adenosine-5'-(trihydrogendiphosphate) (ADP),C10H15N5O10P2,K1,6.03,25,0.1,source_unspecified,,,141359,no
+NIST:141360,NIST,Cu,Cu2+,SC:2181,Adenosine-5'-(trihydrogendiphosphate) (ADP),C10H15N5O10P2,K(M+HL),2.62,25,0.1,source_unspecified,,,141360,no
+NIST:141597,NIST,Cu,Cu2+,SC:403,Adenosine-5'-(tetrahydrogentriphosphate) (ATP),C10H16N5O13P3,K1,6.34,25,0.1,source_unspecified,,,141597,no
+NIST:141598,NIST,Cu,Cu2+,SC:403,Adenosine-5'-(tetrahydrogentriphosphate) (ATP),C10H16N5O13P3,K1,6.43,25,0.1,source_unspecified,,,141598,no
+NIST:141599,NIST,Cu,Cu2+,SC:403,Adenosine-5'-(tetrahydrogentriphosphate) (ATP),C10H16N5O13P3,K1,6.70,25,0.1,source_unspecified,,,141599,no
+NIST:141603,NIST,Cu,Cu2+,SC:403,Adenosine-5'-(tetrahydrogentriphosphate) (ATP),C10H16N5O13P3,K(M+HL),3.60,25,0.1,source_unspecified,,,141603,no
+NIST:142131,NIST,Cu,Cu2+,SC:4470,Amino(phenyl)methylenediphosphonic acid,C7H11N1O6P2,K1,15.63,25,0.1,source_unspecified,,,142131,no
+NIST:142133,NIST,Cu,Cu2+,SC:4470,Amino(phenyl)methylenediphosphonic acid,C7H11N1O6P2,B(M2L),19.04,25,0.1,source_unspecified,,,142133,no
+NIST:145170,NIST,Ni,Ni2+,SC:35,Propanoic acid (Propionic acid),C3H6O2,K1,0.78,25,1.0,source_unspecified,NaClO4,,145170,yes
+NIST:145338,NIST,Cu,Cu2+,SC:3027,Pentanoic acid (Valeric acid),C5H10O2,K1,2.12,25,0.0,source_unspecified,,,145338,yes
+NIST:145575,NIST,Zn,Zn2+,SC:573,2-Methylpropanoic acid (Isobutyric acid),C4H8O2,K1,1.01,25,0.1,source_unspecified,,,145575,yes
+NIST:145700,NIST,Cu,Cu2+,SC:3026,"2,2-Dimethylpropanoic acid (Pivalic acid)",C5H10O2,K1,2.19,25,0.0,source_unspecified,,,145700,yes
+NIST:145971,NIST,Cu,Cu2+,SC:462,Benzenecarboxylic acid (Benzoic acid),C7H6O2,K1,1.6,25,0.1,source_unspecified,,,145971,no
+NIST:145972,NIST,Cu,Cu2+,SC:462,Benzenecarboxylic acid (Benzoic acid),C7H6O2,K1,1.51,30,0.5,source_unspecified,,,145972,no
+NIST:146120,NIST,Cu,Cu2+,SC:1362,3-Phenylpropanoic acid (Hydrocinnamic acid),C9H10O2,K1,1.87,25,0.1,source_unspecified,,,146120,no
+NIST:146121,NIST,Zn,Zn2+,SC:1362,3-Phenylpropanoic acid (Hydrocinnamic acid),C9H10O2,K1,1.14,25,0.1,source_unspecified,,,146121,yes
+NIST:149971,NIST,Cu,Cu2+,SC:1184,N-Benzoylglycine (Hippuric acid),C9H9N1O3,K1,2.03,25,0.1,source_unspecified,,,149971,no
+NIST:150373,NIST,Ni,Ni2+,SC:2337,2-Methoxybenzoic acid,C8H8O3,K1,0.8,25,0.1,source_unspecified,,,150373,no
+NIST:150374,NIST,Cu,Cu2+,SC:2337,2-Methoxybenzoic acid,C8H8O3,K1,1.6,25,0.1,source_unspecified,,,150374,no
+NIST:150375,NIST,Zn,Zn2+,SC:2337,2-Methoxybenzoic acid,C8H8O3,K1,0.9,25,0.1,source_unspecified,,,150375,no
+NIST:152668,NIST,Cu,Cu2+,SC:480,"Pentane-1,1-dicarboxylic acid (Butylmalonic acid)",C7H12O4,K1,4.96,25,0.1,source_unspecified,,,152668,no
+NIST:152671,NIST,Cu,Cu2+,SC:480,"Pentane-1,1-dicarboxylic acid (Butylmalonic acid)",C7H12O4,B2,8.23,25,0.1,source_unspecified,,,152671,no
+NIST:152674,NIST,Cu,Cu2+,SC:480,"Pentane-1,1-dicarboxylic acid (Butylmalonic acid)",C7H12O4,K(M+HL),1.6,25,0.1,source_unspecified,,,152674,no
+NIST:152717,NIST,Ni,Ni2+,SC:3070,"2-Methylpropane-1,1-dicarboxylic acid (Isopropylmalonic acid)",C6H10O4,K1,2.60,25,0.1,source_unspecified,,,152717,no
+NIST:152803,NIST,Cu,Cu2+,SC:4700,"2-Phenylethane-1,1-dicarboxylic acid (Benzylmalonic acid)",C10H10O4,K1,5.43,25,0.0,source_unspecified,,,152803,no
+NIST:152807,NIST,Zn,Zn2+,SC:4700,"2-Phenylethane-1,1-dicarboxylic acid (Benzylmalonic acid)",C10H10O4,K1,3.50,25,0.0,source_unspecified,,,152807,yes
+NIST:152810,NIST,Zn,Zn2+,SC:4700,"2-Phenylethane-1,1-dicarboxylic acid (Benzylmalonic acid)",C10H10O4,B2,8.95,25,0.0,source_unspecified,,,152810,yes
+NIST:152821,NIST,Ni,Ni2+,SC:1145,Phenylmethanedicarboxylic acid (Phenylmalonic acid),C9H8O4,K1,2.35,25,0.1,source_unspecified,,,152821,no
+NIST:152822,NIST,Cu,Cu2+,SC:1145,Phenylmethanedicarboxylic acid (Phenylmalonic acid),C9H8O4,K1,4.54,25,0.1,source_unspecified,,,152822,no
+NIST:152823,NIST,Cu,Cu2+,SC:1145,Phenylmethanedicarboxylic acid (Phenylmalonic acid),C9H8O4,B2,7.28,25,0.1,source_unspecified,,,152823,no
+NIST:152824,NIST,Cu,Cu2+,SC:1145,Phenylmethanedicarboxylic acid (Phenylmalonic acid),C9H8O4,K(M+HL),1.8,25,0.1,source_unspecified,,,152824,no
+NIST:152825,NIST,Zn,Zn2+,SC:1145,Phenylmethanedicarboxylic acid (Phenylmalonic acid),C9H8O4,K1,2.37,25,0.1,source_unspecified,,,152825,no
+NIST:152974,NIST,Cu,Cu2+,SC:482,"Pentane-3,3-dicarboxylic acid (Diethylmalonic acid)",C7H12O4,K1,4.96,25,0.1,source_unspecified,,,152974,no
+NIST:152975,NIST,Cu,Cu2+,SC:482,"Pentane-3,3-dicarboxylic acid (Diethylmalonic acid)",C7H12O4,B2,7.72,25,0.1,source_unspecified,,,152975,no
+NIST:153046,NIST,Cu,Cu2+,SC:485,"Heptane-4,4-dicarboxylic acid (Dipropylmalonic acid)",C9H16O4,K1,5.16,25,0.1,source_unspecified,,,153046,no
+NIST:153049,NIST,Cu,Cu2+,SC:485,"Heptane-4,4-dicarboxylic acid (Dipropylmalonic acid)",C9H16O4,B2,8.30,25,0.1,source_unspecified,,,153049,no
+NIST:153225,NIST,Cu,Cu2+,SC:71,"Cyclopentane-1,1-dicarboxylic acid",C7H10O4,K1,4.89,25,0.1,source_unspecified,,,153225,no
+NIST:153228,NIST,Cu,Cu2+,SC:71,"Cyclopentane-1,1-dicarboxylic acid",C7H10O4,B2,7.69,25,0.1,source_unspecified,,,153228,no
+NIST:153231,NIST,Cu,Cu2+,SC:71,"Cyclopentane-1,1-dicarboxylic acid",C7H10O4,K(M+HL),1.30,25,0.1,source_unspecified,,,153231,no
+NIST:153242,NIST,Cu,Cu2+,SC:72,"Cyclohexane-1,1-dicarboxylic acid",C8H12O4,K1,4.62,25,0.1,source_unspecified,,,153242,no
+NIST:153245,NIST,Cu,Cu2+,SC:72,"Cyclohexane-1,1-dicarboxylic acid",C8H12O4,B2,7.24,25,0.1,source_unspecified,,,153245,no
+NIST:153248,NIST,Cu,Cu2+,SC:72,"Cyclohexane-1,1-dicarboxylic acid",C8H12O4,K(M+HL),1.57,25,0.1,source_unspecified,,,153248,no
+NIST:153965,NIST,Ni,Ni2+,SC:398,"Propene-2,3-dicarboxylic acid (Itaconic acid)",C5H6O4,K1,1.8,25,0.1,source_unspecified,,,153965,yes
+NIST:153966,NIST,Ni,Ni2+,SC:398,"Propene-2,3-dicarboxylic acid (Itaconic acid)",C5H6O4,K1,1.39,25,1.0,source_unspecified,,,153966,yes
+NIST:153967,NIST,Ni,Ni2+,SC:398,"Propene-2,3-dicarboxylic acid (Itaconic acid)",C5H6O4,K(M+HL),0.40,25,1.0,source_unspecified,,,153967,yes
+NIST:153974,NIST,Zn,Zn2+,SC:398,"Propene-2,3-dicarboxylic acid (Itaconic acid)",C5H6O4,K1,1.9,25,0.1,source_unspecified,,,153974,yes
+NIST:153975,NIST,Zn,Zn2+,SC:398,"Propene-2,3-dicarboxylic acid (Itaconic acid)",C5H6O4,K1,1.35,25,1.0,source_unspecified,,,153975,yes
+NIST:153976,NIST,Zn,Zn2+,SC:398,"Propene-2,3-dicarboxylic acid (Itaconic acid)",C5H6O4,K(M+HL),0.25,25,1.0,source_unspecified,,,153976,yes
+NIST:154256,NIST,Cu,Cu2+,SC:985,Heptanedioic acid (Pimelic acid),C7H12O4,K1,2.2,25,0.1,source_unspecified,,,154256,no
+NIST:154465,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,K1,3.22,25,0.1,source_unspecified,,,154465,no
+NIST:154466,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,K1,2.81,25,0.5,source_unspecified,NaClO4,,154466,no
+NIST:154467,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,K1,2.69,25,1.0,source_unspecified,NaClO4,,154467,no
+NIST:154469,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,K1,4.02,25,0.0,source_unspecified,,,154469,no
+NIST:154474,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,B2,5.5,25,0.1,source_unspecified,,,154474,no
+NIST:154475,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,B2,3.7,25,1.0,source_unspecified,NaClO4,,154475,no
+NIST:154477,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,B2,5.3,25,0.0,source_unspecified,,,154477,no
+NIST:154480,NIST,Cu,Cu2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,K(M+HL),1.3,25,0.1,source_unspecified,,,154480,no
+NIST:154491,NIST,Zn,Zn2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,K1,2.2,25,0.1,source_unspecified,,,154491,yes
+NIST:154492,NIST,Zn,Zn2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,K1,2.91,25,0.0,source_unspecified,,,154492,yes
+NIST:154495,NIST,Zn,Zn2+,SC:113,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",C8H6O4,B2,4.2,25,0.0,source_unspecified,,,154495,yes
+NIST:154604,NIST,Cu,Cu2+,SC:4593,"4-Methylbenzene-1,2-dicarboxylic acid (4-Methylphthalic acid)",C9H8O4,K1,3.56,30,0.1,source_unspecified,,,154604,no
+NIST:154605,NIST,Cu,Cu2+,SC:4593,"4-Methylbenzene-1,2-dicarboxylic acid (4-Methylphthalic acid)",C9H8O4,B2,5.47,30,0.1,source_unspecified,,,154605,no
+NIST:154606,NIST,Zn,Zn2+,SC:4593,"4-Methylbenzene-1,2-dicarboxylic acid (4-Methylphthalic acid)",C9H8O4,K1,3.05,25,0.0,source_unspecified,,,154606,yes
+NIST:154623,NIST,Cu,Cu2+,SC:3216,"4-Bromobenzene-1,2-dicarboxylic acid (4-Bromophthalic acid)",C8H5Br1O4,K1,2.84,25,0.1,source_unspecified,,,154623,no
+NIST:157352,NIST,Ni,Ni2+,SC:1621,"Benzene-1,2,3-tricarboxylic acid (Hemimellitic acid)",C9H6O6,K1,2.86,25,0.1,source_unspecified,KNO3,,157352,yes
+NIST:157353,NIST,Ni,Ni2+,SC:1621,"Benzene-1,2,3-tricarboxylic acid (Hemimellitic acid)",C9H6O6,K1,4.18,25,0.0,source_unspecified,,,157353,yes
+NIST:157354,NIST,Cu,Cu2+,SC:1621,"Benzene-1,2,3-tricarboxylic acid (Hemimellitic acid)",C9H6O6,K1,4.38,25,0.1,source_unspecified,,,157354,no
+NIST:157355,NIST,Cu,Cu2+,SC:1621,"Benzene-1,2,3-tricarboxylic acid (Hemimellitic acid)",C9H6O6,K1,5.72,25,0.0,source_unspecified,,,157355,no
+NIST:157356,NIST,Cu,Cu2+,SC:1621,"Benzene-1,2,3-tricarboxylic acid (Hemimellitic acid)",C9H6O6,K(M+HL),2.79,25,0.1,source_unspecified,,,157356,no
+NIST:157357,NIST,Cu,Cu2+,SC:1621,"Benzene-1,2,3-tricarboxylic acid (Hemimellitic acid)",C9H6O6,K(M+HL),3.6,25,0.0,source_unspecified,,,157357,no
+NIST:158154,NIST,Cu,Cu2+,SC:519,"Benzene-1,2,4,5-tetracarboxylic acid (Pyromellitic acid)",C10H6O8,K1,3.75,25,0.1,source_unspecified,,,158154,no
+NIST:158155,NIST,Cu,Cu2+,SC:519,"Benzene-1,2,4,5-tetracarboxylic acid (Pyromellitic acid)",C10H6O8,K(M+HL),3.30,25,0.1,source_unspecified,,,158155,no
+NIST:158558,NIST,Cu,Cu2+,SC:7400,Benzenehexacarboxylic acid (Mellitic acid),C12H6O12,K1,6.48,25,0.1,source_unspecified,,,158558,no
+NIST:158559,NIST,Cu,Cu2+,SC:7400,Benzenehexacarboxylic acid (Mellitic acid),C12H6O12,K(M+HL),5.10,25,0.1,source_unspecified,,,158559,no
+NIST:160186,NIST,Zn,Zn2+,SC:3686,4-Hydroxybenzenesulfonic acid (4-Sulfophenol),C6H6O4S1,K1,2.86,37,0.1,source_unspecified,,,160186,no
+NIST:160382,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(M+HL=ML+H),-2.78,25,0.1,source_unspecified,,,160382,no
+NIST:160383,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(M+HL=ML+H),-2.91,37,0.15,source_unspecified,,,160383,no
+NIST:160384,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(M+HL=ML+H),-3.05,25,0.5,source_unspecified,,,160384,no
+NIST:160385,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(M+HL=ML+H),-3.11,25,1.0,source_unspecified,,,160385,no
+NIST:160388,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(ML+HL=ML2+H),-5.0,25,0.1,source_unspecified,,,160388,no
+NIST:160389,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(ML+HL=ML2+H),-4.9,37,0.15,source_unspecified,,,160389,no
+NIST:160390,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(ML+HL=ML2+H),-4.9,30,0.5,source_unspecified,,,160390,no
+NIST:160391,NIST,Cu,Cu2+,SC:14,2-Hydroxybenzoic acid (Salicylic acid),C7H6O3,K(ML+HL=ML2+H),-5.2,25,1.0,source_unspecified,,,160391,no
+NIST:160644,NIST,Cu,Cu2+,SC:1113,5-Chloro-2-hydroxybenzoic acid (5-Chlorosalicylic acid),C7H5Cl1O3,K(M+HL=ML+H),-2.55,25,0.1,source_unspecified,,,160644,no
+NIST:160645,NIST,Cu,Cu2+,SC:1113,5-Chloro-2-hydroxybenzoic acid (5-Chlorosalicylic acid),C7H5Cl1O3,K(ML+HL=ML2+H),-4.32,25,0.1,source_unspecified,,,160645,no
+NIST:160692,NIST,Cu,Cu2+,SC:1416,2-Hydroxy-3-nitrobenzoic acid (3-Nitrosalicylic acid),C7H5N1O5,K(M+HL=ML+H),-1.8,30,0.1,source_unspecified,,,160692,no
+NIST:160731,NIST,Cu,Cu2+,SC:148,2-Hydroxy-5-nitrobenzoic acid (5-Nitrosalicylic acid),C7H5N1O5,K(M+HL=ML+H),-1.46,25,0.1,source_unspecified,,,160731,no
+NIST:160732,NIST,Cu,Cu2+,SC:148,2-Hydroxy-5-nitrobenzoic acid (5-Nitrosalicylic acid),C7H5N1O5,K(M+HL=ML+H),-1.5,30,0.1,source_unspecified,,,160732,no
+NIST:160733,NIST,Cu,Cu2+,SC:148,2-Hydroxy-5-nitrobenzoic acid (5-Nitrosalicylic acid),C7H5N1O5,K(ML+HL=ML2+H),-3.47,25,0.1,source_unspecified,,,160733,no
+NIST:160897,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(M+HL=ML+H),-2.25,25,0.1,source_unspecified,,,160897,no
+NIST:160898,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(M+HL=ML+H),-2.50,25,0.5,source_unspecified,,,160898,no
+NIST:160899,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(M+HL=ML+H),-2.53,25,1.0,source_unspecified,NaClO4,,160899,no
+NIST:160901,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(M+HL=ML+H),-1.77,25,0.0,source_unspecified,,,160901,no
+NIST:160904,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(ML+HL=ML2+H),-4.98,25,0.1,source_unspecified,,,160904,no
+NIST:160905,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(ML+HL=ML2+H),-5.15,20,0.1,source_unspecified,,,160905,no
+NIST:160906,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(ML+HL=ML2+H),-4.87,30,0.1,source_unspecified,,,160906,no
+NIST:160907,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(ML+HL=ML2+H),-4.57,25,0.5,source_unspecified,,,160907,no
+NIST:160908,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(ML+HL=ML2+H),-4.44,25,1.0,source_unspecified,NaClO4,,160908,no
+NIST:160910,NIST,Cu,Cu2+,SC:399,2-Hydroxy-5-sulfobenzoic acid (5-Sulfosalicylic acid),C7H6O6S1,K(ML+HL=ML2+H),-6.09,25,0.0,source_unspecified,,,160910,no
+NIST:163003,NIST,Ni,Ni2+,SC:5478,"1,6-Bis(2,3-dihydroxy-5-sulfobenzoyl)-1,6-diazahexane (4-LICAMS)",C18H20N2O12S2,K(M+H2L=ML+2H),-9.0,25,0.1,source_unspecified,,,163003,no
+NIST:163004,NIST,Cu,Cu2+,SC:5478,"1,6-Bis(2,3-dihydroxy-5-sulfobenzoyl)-1,6-diazahexane (4-LICAMS)",C18H20N2O12S2,K(M+H2L=ML+2H),-1.8,25,0.1,source_unspecified,,,163004,no
+NIST:163009,NIST,Zn,Zn2+,SC:5478,"1,6-Bis(2,3-dihydroxy-5-sulfobenzoyl)-1,6-diazahexane (4-LICAMS)",C18H20N2O12S2,K(M+H2L=ML+2H),-7.37,25,0.1,source_unspecified,,,163009,no
+NIST:163812,NIST,Cu,Cu2+,SC:1811,"1-Nitroso-2-naphthol-3,6-disulfonic acid (Nitroso-R acid)",C10H7N1O8S2,K1,9.9,25,0.0,source_unspecified,,,163812,no
+NIST:163813,NIST,Cu,Cu2+,SC:1811,"1-Nitroso-2-naphthol-3,6-disulfonic acid (Nitroso-R acid)",C10H7N1O8S2,B2,15.6,25,0.0,source_unspecified,,,163813,no
+NIST:163814,NIST,Cu,Cu2+,SC:1811,"1-Nitroso-2-naphthol-3,6-disulfonic acid (Nitroso-R acid)",C10H7N1O8S2,K2,6.3,25,0.1,source_unspecified,,,163814,no
+NIST:164233,NIST,Cu,Cu2+,SC:1875,"1,8-Dihydroxynaphthalene-3,6-disulfonic acid (Chromotropic acid)",C10H8O8S2,K(M+H2L=ML+2H),-7.48,25,0.1,source_unspecified,,,164233,no
+NIST:164234,NIST,Cu,Cu2+,SC:1875,"1,8-Dihydroxynaphthalene-3,6-disulfonic acid (Chromotropic acid)",C10H8O8S2,K(M+H2L=ML+2H),-7.64,25,0.5,source_unspecified,,,164234,no
+NIST:164235,NIST,Cu,Cu2+,SC:1875,"1,8-Dihydroxynaphthalene-3,6-disulfonic acid (Chromotropic acid)",C10H8O8S2,K(ML+H2L=ML2+2H),-11.0,25,0.1,source_unspecified,,,164235,no
+NIST:164236,NIST,Cu,Cu2+,SC:1875,"1,8-Dihydroxynaphthalene-3,6-disulfonic acid (Chromotropic acid)",C10H8O8S2,K(ML+H2L=ML2+2H),-10.8,25,0.5,source_unspecified,,,164236,no
+NIST:164288,NIST,Ni,Ni2+,SC:2604,"2-(Phenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid (Chromotrope 2R)",C16H12N2O8S2,K(M+H2L=ML+2H),-11.94,20,0.1,source_unspecified,,,164288,no
+NIST:164289,NIST,Cu,Cu2+,SC:2604,"2-(Phenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid (Chromotrope 2R)",C16H12N2O8S2,K(M+H2L=ML+2H),-6.70,20,0.1,source_unspecified,,,164289,no
+NIST:164302,NIST,Cu,Cu2+,SC:896,"2-(4-Nitrophenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid (Chromotrope 2B)",C16H11N3O10S2,K(M+H2L=ML+2H),-7.3,25,0.1,source_unspecified,,,164302,no
+NIST:164303,NIST,Cu,Cu2+,SC:896,"2-(4-Nitrophenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid (Chromotrope 2B)",C16H11N3O10S2,K(M+HL),6.8,25,0.1,source_unspecified,,,164303,no
+NIST:164452,NIST,Cu,Cu2+,SC:877,"2,3-Dihydroxynaphthalene-6-sulfonic acid",C10H8O5S1,K(M+H2L=ML+2H),-6.75,25,0.1,source_unspecified,,,164452,no
+NIST:164453,NIST,Cu,Cu2+,SC:877,"2,3-Dihydroxynaphthalene-6-sulfonic acid",C10H8O5S1,K(M+H2L=ML+2H),-6.95,25,0.5,source_unspecified,,,164453,no
+NIST:164454,NIST,Cu,Cu2+,SC:877,"2,3-Dihydroxynaphthalene-6-sulfonic acid",C10H8O5S1,K(ML+H2L=ML2+2H),-9.60,25,0.1,source_unspecified,,,164454,no
+NIST:164455,NIST,Cu,Cu2+,SC:877,"2,3-Dihydroxynaphthalene-6-sulfonic acid",C10H8O5S1,K(ML+H2L=ML2+2H),-9.27,25,0.5,source_unspecified,,,164455,no
+NIST:164816,NIST,Ni,Ni2+,SC:2201,Tetracycline,C22H24N2O8,K1,9.00,25,0.1,source_unspecified,,,164816,no
+NIST:164817,NIST,Ni,Ni2+,SC:2201,Tetracycline,C22H24N2O8,K(M+HL),5.81,25,0.1,source_unspecified,,,164817,no
+NIST:164818,NIST,Cu,Cu2+,SC:2201,Tetracycline,C22H24N2O8,K1,12.23,25,0.1,source_unspecified,,,164818,no
+NIST:164819,NIST,Cu,Cu2+,SC:2201,Tetracycline,C22H24N2O8,K(M+HL),7.58,25,0.1,source_unspecified,,,164819,no
+NIST:164820,NIST,Cu,Cu2+,SC:2201,Tetracycline,C22H24N2O8,K(M+HL),8.93,37,0.15,source_unspecified,,,164820,no
+NIST:164821,NIST,Cu,Cu2+,SC:2201,Tetracycline,C22H24N2O8,B(M(HL)2),13.18,37,0.15,source_unspecified,,,164821,no
+NIST:164822,NIST,Cu,Cu2+,SC:2201,Tetracycline,C22H24N2O8,K(M+H2L),4.65,37,0.15,source_unspecified,,,164822,no
+NIST:164823,NIST,Cu,Cu2+,SC:2201,Tetracycline,C22H24N2O8,B(M(H2L)2),8.02,37,0.15,source_unspecified,,,164823,no
+NIST:164824,NIST,Zn,Zn2+,SC:2201,Tetracycline,C22H24N2O8,K1,7.15,25,0.1,source_unspecified,,,164824,no
+NIST:164825,NIST,Zn,Zn2+,SC:2201,Tetracycline,C22H24N2O8,K(M+HL),4.55,25,0.1,source_unspecified,,,164825,no
+NIST:164826,NIST,Zn,Zn2+,SC:2201,Tetracycline,C22H24N2O8,K(M+HL),4.47,37,0.15,source_unspecified,,,164826,no
+NIST:164827,NIST,Zn,Zn2+,SC:2201,Tetracycline,C22H24N2O8,B(M(HL)2),9.1,37,0.15,source_unspecified,,,164827,no
+NIST:164829,NIST,Zn,Zn2+,SC:2201,Tetracycline,C22H24N2O8,K(M+H2L),1.93,37,0.15,source_unspecified,,,164829,no
+NIST:165563,NIST,Cu,Cu2+,SC:197,"4-Phenylbutane-2,4-dione (Benzoylacetone)",C10H10O2,K1,7.7,25,1.0,source_unspecified,,,165563,no
+NIST:165564,NIST,Cu,Cu2+,SC:197,"4-Phenylbutane-2,4-dione (Benzoylacetone)",C10H10O2,B2,13.6,25,1.0,source_unspecified,,,165564,no
+NIST:166074,NIST,Cu,Cu2+,SC:3129,"1-Hydroxycyclohepta-3,5,7-trien-2-one (Tropolone)",C7H6O2,K1,8.34,25,0.1,source_unspecified,,,166074,no
+NIST:167845,NIST,Cu,Cu2+,SC:2256,"2,5,9,12-Tetrathiatridecane",C9H20S4,K1,1.97,25,0.1,source_unspecified,,,167845,no
+NIST:167849,NIST,Cu,Cu2+,SC:1748,"3,6,10,13-Tetrathiapentadecane",C11H24S4,K1,2.18,25,0.1,source_unspecified,,,167849,no
+NIST:167860,NIST,Cu,Cu2+,SC:1746,"1,4,7,10-Tetrathiacyclotridecane",C9H18S4,K1,3.41,25,0.1,source_unspecified,,,167860,no
+NIST:167861,NIST,Cu,Cu2+,SC:1746,"1,4,7,10-Tetrathiacyclotridecane",C9H18S4,K1,3.85,25,0.5,source_unspecified,,,167861,no
+NIST:167862,NIST,Cu,Cu2+,SC:1746,"1,4,7,10-Tetrathiacyclotridecane",C9H18S4,K1,4.25,25,1.0,source_unspecified,,,167862,no
+NIST:167863,NIST,Cu,Cu2+,SC:1746,"1,4,7,10-Tetrathiacyclotridecane",C9H18S4,K1,3.15,25,0.0,source_unspecified,,,167863,no
+NIST:167867,NIST,Cu,Cu2+,SC:175,"1,4,8,11-Tetrathiacyclotetradecane",C10H20S4,K1,4.34,25,0.1,source_unspecified,,,167867,no
+NIST:167868,NIST,Cu,Cu2+,SC:175,"1,4,8,11-Tetrathiacyclotetradecane",C10H20S4,K1,4.02,25,0.0,source_unspecified,,,167868,no
+NIST:167879,NIST,Cu,Cu2+,SC:1745,"1,4,8,12-Tetrathiacyclopentadecane",C11H22S4,K1,3.17,25,0.1,source_unspecified,,,167879,no
+NIST:167883,NIST,Cu,Cu2+,SC:1744,"1,5,9,13-Tetrathiacyclohexadecane",C12H24S4,K1,2.20,25,0.1,source_unspecified,,,167883,no
+NIST:167884,NIST,Cu,Cu2+,SC:1744,"1,5,9,13-Tetrathiacyclohexadecane",C12H24S4,K1,1.95,25,0.0,source_unspecified,,,167884,no
+NIST:167888,NIST,Cu,Cu2+,SC:2257,"1,4,7,10,13-Pentathiacyclopentadecane",C10H20S5,K1,4.18,25,0.1,source_unspecified,,,167888,no
+NIST:167889,NIST,Cu,Cu2+,SC:2257,"1,4,7,10,13-Pentathiacyclopentadecane",C10H20S5,K1,4.01,25,0.0,source_unspecified,,,167889,no
+NIST:168884,NIST,Ni,Ni2+,SC:5915,"N,N'N''-Tris[2-(N-hydroxycarbamoyl)ethyl]-1,3,5-benzenetricarboxamide (BAMTPH)",C18H24N6O9,K1,10.55,25,0.1,source_unspecified,,,168884,no
+NIST:168887,NIST,Cu,Cu2+,SC:5915,"N,N'N''-Tris[2-(N-hydroxycarbamoyl)ethyl]-1,3,5-benzenetricarboxamide (BAMTPH)",C18H24N6O9,K(M+HL),23.48,25,0.1,source_unspecified,,,168887,no
+NIST:168890,NIST,Zn,Zn2+,SC:5915,"N,N'N''-Tris[2-(N-hydroxycarbamoyl)ethyl]-1,3,5-benzenetricarboxamide (BAMTPH)",C18H24N6O9,K1,10.40,25,0.1,source_unspecified,,,168890,no
+NIST:169806,NIST,Zn,Zn2+,SC:373,Semicarbazide,C1H5N3O1,K1,2.3,30,0.1,source_unspecified,,,169806,yes
+NIST:169807,NIST,Zn,Zn2+,SC:373,Semicarbazide,C1H5N3O1,B2,3.7,30,0.1,source_unspecified,,,169807,yes
+NIST:172871,NIST,Ni,Ni2+,SC:268,Hydrogen carbonate (Carbonic acid),C1H2O3,K1,3.57,25,0.7,source_unspecified,,,172871,yes
+NIST:172872,NIST,Ni,Ni2+,SC:268,Hydrogen carbonate (Carbonic acid),C1H2O3,K(M+HL),1.59,25,0.7,source_unspecified,,,172872,yes
+NIST:175570,NIST,Cu,Cu2+,SC:801,Hydrogen sulfite (Sulfurous acid),H2O3S1,K1,4.26,20,0.5,source_unspecified,,,175570,yes

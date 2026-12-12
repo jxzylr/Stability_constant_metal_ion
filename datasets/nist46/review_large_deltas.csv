@@ -1,0 +1,147 @@
+﻿nist_uid,sc_uid,metal_ion,ligand_key,sc_ligand_name,nist_ligand_name,constant_label,temperature_C,ionic_strength,medium_check,nist_electrolyte,sc_electrolyte,nist_logk,sc_logk,delta_nist_minus_sc,abs_delta,sc_reference
+NIST:171933,SC:Fe:1:1242:1,Fe3+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B6,25,0.0,same_medium,,none,43.6,31,12.6,12.6,1956SMa
+NIST:171914,SC:Fe:1:50:1,Fe2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B6,25,0.0,same_medium,,none,35.4,24,11.4,11.4,1956SMa
+NIST:171118,SC:Al:1:122:1,Al3+,SC:57,Hydroxide,Hydroxide ion,B3,25,0.0,same_medium,,none,25.2,33.96,-8.76,8.76,1977VLa
+NIST:171924,SC:Ni:1:59:1,Ni2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B4,25,0.0,same_medium,,none,30.2,22,8.2,8.2,1952LAb
+NIST:139324,SC:Fe:1:2799:1,Fe3+,SC:144,Phenanthroline,"1,10-Phenanthroline (Dipyridino[a,c]benzene)",B3,25,0.0,same_medium,,none,13.8,21.1,-7.3,7.3,1951CLa
+NIST:174396,SC:Ce:1:83:1,Ce3+,SC:176,Phosphate,Hydrogen phosphate (Phosphoric acid),K1,25,0.0,same_medium,,none,11.73,18.53,-6.80,6.80,1950MSa
+NIST:167479,SC:Na:1:650:1,Na+,SC:577,18-Crown-6,"1,4,7,10,13,16-Hexaoxacyclooctadecane (18-Crown-6)",K1,25,0.0,same_medium,,none,0.80,6.23,-5.43,5.43,1993GEb
+NIST:172687,SC:Ca:1:50:1,Ca2+,SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),K1,25,0.0,same_medium,,none,3.20,8.49,-5.29,5.29,1974PMa
+NIST:167415,SC:Na:1:556:1,Na+,SC:576,15-Crown-5,"1,4,7,10,13-Pentaoxacyclopentadecane (15-Crown-5)",K1,25,0.0,same_medium,,none,0.73,5.81,-5.08,5.08,1993GEb
+NIST:176949,SC:Mn:1:100:1,Mn2+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,1.6,5.52,-3.92,3.92,1969GSf
+NIST:172836,SC:Np:1:307:1,NpO2(2+),SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),B2,25,0.0,same_medium,,none,17.9,14.0,3.9,3.9,1984LEa
+NIST:151571,SC:Be:1:108:2,Be2+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),B2,25,0.5,same_medium,NaClO4,NaClO4,5.4,9.09,-3.69,3.69,1977DBb
+NIST:145978,SC:Ag:1:1984:2,Ag+,SC:462,Benzoic Acid,Benzenecarboxylic acid (Benzoic acid),B2,30,1.0,same_medium,NaClO4,NaClO4,0.62,4.2,-3.58,3.58,1967VSb
+NIST:176140,SC:Cd:1:641:1,Cd2+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,2.37,-0.82,3.19,3.19,1994RIa
+NIST:172003,SC:Zn:1:82:1,Zn2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B4,25,0.0,same_medium,,none,19.62,16.72,2.90,2.90,1959BGb
+NIST:145975,SC:Ag:1:1984:1,Ag+,SC:462,Benzoic Acid,Benzenecarboxylic acid (Benzoic acid),K1,30,1.0,same_medium,NaClO4,NaClO4,0.53,3.4,-2.87,2.87,1967VSb
+NIST:172003,SC:Zn:1:83:1,Zn2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B4,25,0.0,same_medium,,none,19.62,16.76,2.86,2.86,1953SUb
+NIST:145209,SC:Zn:1:1015:2,Zn2+,SC:35,Propionic acid,Propanoic acid (Propionic acid),B2,25,1.0,same_medium,NaClO4,NaClO4,1.22,3.98,-2.76,2.76,1995KDa
+NIST:144928,SC:Pb:1:617:3,Pb2+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),B3,20,1.0,same_medium,NaClO4,NaClO4,3.37,6.00,-2.63,2.63,1970PTd
+NIST:176887,SC:U:1:41:3,U4+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),B3,25,0.0,same_medium,,none,21.6,19,2.6,2.6,1980LTb
+NIST:177772,SC:Bi:1:60:1,Bi3+,SC:50,Chloride,Chloride ion,B4,25,0.0,same_medium,,none,8.1,5.54,2.56,2.56,1935VHa
+NIST:172075,SC:Hg:1:101:2,Hg2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B3,25,0.0,same_medium,,none,36.31,38.85,-2.54,2.54,1961MUa
+NIST:172084,SC:Hg:1:107:1,Hg2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B4,25,0.0,same_medium,,none,38.97,41.51,-2.54,2.54,1957TMb
+NIST:172066,SC:Hg:1:108:1,Hg2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B2,25,0.0,same_medium,,none,32.75,35.25,-2.50,2.50,1957TMb
+NIST:172084,SC:Hg:1:101:3,Hg2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B4,25,0.0,same_medium,,none,38.97,41.47,-2.50,2.50,1961MUa
+NIST:174695,SC:Yb:1:73:1,Yb3+,SC:198,Pyrophosphate,Hydrogen diphosphate (Pyrophosphoric acid),B2,25,0.0,same_medium,,none,19.4,21.88,-2.48,2.48,1967SSo
+NIST:172066,SC:Hg:1:101:1,Hg2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B2,25,0.0,same_medium,,none,32.75,35.21,-2.46,2.46,1961MUa
+NIST:176882,SC:U:1:41:2,U4+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),B2,25,0.0,same_medium,,none,16.4,14,2.4,2.4,1980LTb
+NIST:167497,SC:Cs:1:213:1,Cs+,SC:577,18-Crown-6,"1,4,7,10,13,16-Hexaoxacyclooctadecane (18-Crown-6)",K1,25,0.0,same_medium,,none,0.95,3.2,-2.25,2.25,1976LFa
+NIST:176158,SC:Al:1:213:1,Al3+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,3.89,1.72,2.17,2.17,1989JJb
+NIST:173375,SC:Ag:1:759:1,Ag+,SC:414,Ammonia,Ammonia,B2,25,0.0,same_medium,,none,7.22,5.09,2.13,2.13,1954LPa
+NIST:158157,SC:Cd:1:2870:2,Cd2+,SC:519,Pyromellitic Ac,"Benzene-1,2,4,5-tetracarboxylic acid (Pyromellitic acid)",B2,25,1.0,same_medium,NaClO4,NaClO4,5.28,3.16,2.12,2.12,1979GOa
+NIST:171954,SC:Ag:1:379:1,Ag+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B2,25,0.0,same_medium,,none,20.48,18.42,2.06,2.06,1930RHa
+NIST:172046,SC:Cd:1:134:1,Cd2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B4,25,0.0,same_medium,,none,17.92,16.04,1.88,1.88,1953SUb
+NIST:167491,SC:Rb:1:151:1,Rb+,SC:577,18-Crown-6,"1,4,7,10,13,16-Hexaoxacyclooctadecane (18-Crown-6)",K1,25,0.0,same_medium,,none,1.56,3.4,-1.84,1.84,1991BMb
+NIST:172661,SC:Na:1:47:1,Na+,SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),K1,25,0.0,same_medium,,none,1.27,-0.55,1.82,1.82,1970NAc
+NIST:177335,SC:U:1:215:1,UO2(2+),SC:50,Chloride,Chloride ion,K1,25,0.0,same_medium,,none,0.21,2,-1.79,1.79,1980LTb
+NIST:145207,SC:Zn:1:1015:1,Zn2+,SC:35,Propionic acid,Propanoic acid (Propionic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,0.85,2.58,-1.73,1.73,1995KDa
+NIST:167517,SC:Ca:1:1857:1,Ca2+,SC:577,18-Crown-6,"1,4,7,10,13,16-Hexaoxacyclooctadecane (18-Crown-6)",K1,25,0.0,same_medium,,none,0.4,2.1,-1.7,1.7,1991BMb
+NIST:172840,SC:Np:1:307:2,NpO2(2+),SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),B3,25,0.0,same_medium,,none,22.1,20.4,1.7,1.7,1984LEa
+NIST:108710,SC:Zn:1:4026:1,Zn2+,SC:120,EDTA,Ethylenedinitrilotetraacetic acid (EDTA),K1,25,0.0,same_medium,,none,18.0,16.4,1.6,1.6,1977MFb
+NIST:175945,SC:U:1:95:1,U4+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,6.6,5,1.6,1.6,1980LTb
+NIST:173605,SC:Cu:2:365:1,Cu2+,SC:441,Azide,Hydrogen azide (Hydrazoic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,2.21,0.66,1.55,1.55,1977GAa
+NIST:176306,SC:Cd:1:676:2,Cd2+,SC:177,Thiosulfate,Hydrogen thiosulfate (Thiosulfuric acid),B2,25,0.0,same_medium,,none,6.3,4.78,1.52,1.52,1986CRb
+NIST:170721,SC:Cu:2:430:2,Cu2+,SC:57,Hydroxide,Hydroxide ion,B2,25,0.0,same_medium,,none,11.8,13.3,-1.5,1.5,1967MSb
+NIST:175732,SC:La:1:168:2,La3+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),B2,25,1.0,same_medium,NaClO4,NaClO4,2.5,1.00,1.50,1.50,1987SMa
+NIST:171072,SC:Pb:1:409:1,Pb2+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,6.4,7.82,-1.42,1.42,1939GVa
+NIST:151620,SC:Sc:1:69:2,Sc3+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),B2,20,1.0,same_medium,NaClO4,NaClO4,11.31,12.69,-1.38,1.38,1971GAa
+NIST:170721,SC:Cu:2:428:2,Cu2+,SC:57,Hydroxide,Hydroxide ion,B2,25,0.0,same_medium,,none,11.8,13.18,-1.38,1.38,1968SMd
+NIST:151621,SC:Sc:1:69:3,Sc3+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),B3,20,1.0,same_medium,NaClO4,NaClO4,14.32,15.68,-1.36,1.36,1971GAa
+NIST:151718,SC:U:1:488:1,UO2(2+),SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),K1,20,1.0,same_medium,NaClO4,NaClO4,5.99,4.63,1.36,1.36,1967MNd
+NIST:167485,SC:K:1:570:1,K+,SC:577,18-Crown-6,"1,4,7,10,13,16-Hexaoxacyclooctadecane (18-Crown-6)",K1,25,0.0,same_medium,,none,2.06,3.4,-1.34,1.34,1976LFa
+NIST:171017,SC:Sn:1:69:1,Sn2+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,10.6,11.93,-1.33,1.33,1942GLa
+NIST:176806,SC:Tm:1:20:1,Tm3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.57,3.25,1.32,1.32,1989MJa
+NIST:177322,SC:U:1:26:1,U4+,SC:50,Chloride,Chloride ion,K1,25,0.0,same_medium,,none,1.7,3,-1.3,1.3,1980LTb
+NIST:178123,SC:Cd:1:110:2,Cd2+,SC:19,Bromide,Bromide ion,B2,25,0.0,same_medium,,none,3.0,1.70,1.30,1.30,1953FRb
+NIST:176820,SC:Lu:1:21:1,Lu3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.62,3.33,1.29,1.29,1989MJa
+NIST:172687,SC:Ca:1:71:1,Ca2+,SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),K1,25,0.0,same_medium,,none,3.20,4.48,-1.28,1.28,1968NAa
+NIST:176813,SC:Yb:1:30:1,Yb3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.59,3.31,1.28,1.28,1989MJa
+NIST:151862,SC:Al:1:262:1,Al3+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,6.1,4.85,1.25,1.25,1970GMi
+NIST:172687,SC:Ca:1:31:1,Ca2+,SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),K1,25,0.0,same_medium,,none,3.20,4.44,-1.24,1.24,1983LDa
+NIST:176791,SC:Ho:1:25:1,Ho3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.53,3.31,1.22,1.22,1989MJa
+NIST:176777,SC:Tb:1:24:1,Tb3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.45,3.24,1.21,1.21,1989MJa
+NIST:151862,SC:Al:1:261:1,Al3+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,6.1,4.90,1.20,1.20,1970GMi
+NIST:157598,SC:Np:1:231:1,NpO2(1+),SC:95,Citric acid,"2-Hydroxypropane-1,2,3-tricarboxylic acid (Citric acid)",K1,25,1.0,same_medium,NaClO4,NaClO4,2.74,3.94,-1.20,1.20,1982ITa
+NIST:174673,SC:Ca:1:266:1,Ca2+,SC:198,Pyrophosphate,Hydrogen diphosphate (Pyrophosphoric acid),K1,25,0.0,same_medium,,none,6.8,5.60,1.20,1.20,1960ICa
+NIST:178015,SC:Ag:1:224:1,Ag+,SC:19,Bromide,Bromide ion,K1,25,0.0,same_medium,,none,4.6,5.80,-1.20,1.20,1975CAa
+NIST:176759,SC:Eu:1:87:1,Eu3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.24,3.07,1.17,1.17,1989MJa
+NIST:176798,SC:Er:1:31:1,Er3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.55,3.39,1.16,1.16,1989MJa
+NIST:154498,SC:Cd:1:2536:2,Cd2+,SC:113,Phthalic acid,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",B2,25,1.0,same_medium,NaClO4,NaClO4,2.88,4.01,-1.13,1.13,1978OSa
+NIST:170674,SC:Fe:1:148:1,Fe2+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,4.6,5.7,-1.1,1.1,1953LKa
+NIST:176770,SC:Gd:1:25:1,Gd3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.31,3.21,1.10,1.10,1989MJa
+NIST:176784,SC:Dy:1:19:1,Dy3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.48,3.38,1.10,1.10,1989MJa
+NIST:177245,SC:Na:1:63:1,Na+,SC:50,Chloride,Chloride ion,K1,25,0.0,same_medium,,none,-0.5,-1.60,1.10,1.10,1971HPa
+NIST:176735,SC:Pr:1:28:1,Pr3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.05,2.96,1.09,1.09,1989MJa
+NIST:178123,SC:Cd:1:69:2,Cd2+,SC:19,Bromide,Bromide ion,B2,25,0.0,same_medium,,none,3.0,1.95,1.05,1.05,1973SPb
+NIST:176729,SC:Ce:1:30:1,Ce3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,3.94,2.90,1.04,1.04,1989MJa
+NIST:176155,SC:Al:1:216:1,Al3+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,1.0,same_medium,NaClO4,NaClO4,1.48,0.45,1.03,1.03,1982LMb
+NIST:176752,SC:Sm:1:28:1,Sm3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,4.18,3.15,1.03,1.03,1989MJa
+NIST:153484,SC:Cd:1:1393:1,Cd2+,SC:112,Succinic acid,Butanedioic acid (Succinic acid),K1,25,0.0,same_medium,,none,2.62,1.60,1.02,1.02,1976GUa
+NIST:113126,SC:Am:1:238:1,Am3+,SC:694,TTHA,Triethylenetetranitrilohexaacetic acid (TTHA),K1,25,0.1,same_medium,NH4ClO4,NH4ClO4,26.6,27.61,-1.01,1.01,1969DBa
+NIST:145165,SC:Np:1:353:3,NpO2(2+),SC:35,Propionic acid,Propanoic acid (Propionic acid),B3,20,1.0,same_medium,NaClO4,NaClO4,5.49,6.49,-1.00,1.00,1969CMa
+NIST:158064,SC:Ca:1:1429:1,Ca2+,SC:519,Pyromellitic Ac,"Benzene-1,2,4,5-tetracarboxylic acid (Pyromellitic acid)",K1,25,0.0,same_medium,,none,4.39,5.38,-0.99,0.99,1990CDc
+NIST:177402,SC:Fe:1:1258:2,Fe3+,SC:50,Chloride,Chloride ion,B2,25,0.0,same_medium,,none,2.13,1.16,0.97,0.97,1995MYa
+NIST:135088,SC:Ca:1:448:1,Ca2+,SC:381,"1,2,4-Triazole","1,2,4-Triazole",K(M+HL),25,0.0,same_medium,,none,-0.2,0.76,-0.96,0.96,1991ASa
+NIST:152339,SC:Fe:1:1820:1,Fe3+,SC:79,Malonic acid,Propanedioic acid (Malonic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,7.50,6.54,0.96,0.96,1971GMc
+NIST:173896,SC:Eu:1:117:1,Eu3+,SC:288,Nitrate,Nitrate ion,K1,25,0.0,same_medium,,none,1.22,2.17,-0.95,0.95,1992MSb
+NIST:176721,SC:La:1:55:1,La3+,SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),K1,25,0.0,same_medium,,none,3.60,2.66,0.94,0.94,1989MJa
+NIST:154497,SC:Cd:1:2536:1,Cd2+,SC:113,Phthalic acid,"Benzene-1,2-dicarboxylic acid (Phthalic acid)",K1,25,1.0,same_medium,NaClO4,NaClO4,1.86,2.78,-0.92,0.92,1978OSa
+NIST:170988,SC:Hg:1:341:1,Hg2+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,10.60,11.51,-0.91,0.91,1939GHa
+NIST:177665,SC:Pb:1:154:3,Pb2+,SC:50,Chloride,Chloride ion,B3,25,0.0,same_medium,,none,1.8,2.7,-0.9,0.9,1972SFa
+NIST:176158,SC:Al:1:224:1,Al3+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,3.89,3.01,0.88,0.88,1969IEa
+NIST:177396,SC:Fe:1:1330:1,Fe3+,SC:50,Chloride,Chloride ion,K1,25,0.0,same_medium,,none,1.48,0.61,0.87,0.87,1937MOb
+NIST:170998,SC:Hg:1:341:2,Hg2+,SC:57,Hydroxide,Hydroxide ion,B2,25,0.0,same_medium,,none,21.8,22.66,-0.86,0.86,1939GHa
+NIST:152330,SC:Cu:2:1425:3,Cu2+,SC:79,Malonic acid,Propanedioic acid (Malonic acid),K(M+HL),25,1.0,same_medium,NaClO4,NaClO4,1.93,1.08,0.85,0.85,1994FGa
+NIST:176299,SC:Cd:1:676:1,Cd2+,SC:177,Thiosulfate,Hydrogen thiosulfate (Thiosulfuric acid),K1,25,0.0,same_medium,,none,3.92,3.10,0.82,0.82,1986CRb
+NIST:170323,SC:Na:1:185:1,Na+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,0.1,-0.70,0.80,0.80,1949BPb
+NIST:171924,SC:Ni:1:57:1,Ni2+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B4,25,0.0,same_medium,,none,30.2,31.0,-0.8,0.8,1959FSa
+NIST:144287,SC:Ba:1:144:1,Ba2+,SC:37,Formic acid,Methanoic acid (Formic acid),K1,25,0.0,same_medium,,none,1.38,0.60,0.78,0.78,1952CMf
+NIST:153146,SC:Be:1:276:2,Be2+,SC:69,"Cyclobutane-1,1-dicarboxylic acid","Cyclobutane-1,1-dicarboxylic acid",B2,25,0.5,same_medium,NaClO4,NaClO4,8.11,8.89,-0.78,0.78,1999ACa
+NIST:144284,SC:Sr:1:138:1,Sr2+,SC:37,Formic acid,Methanoic acid (Formic acid),K1,25,0.0,same_medium,,none,1.39,0.66,0.73,0.73,1952CMf
+NIST:151718,SC:U:1:493:1,UO2(2+),SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),K1,20,1.0,same_medium,NaClO4,NaClO4,5.99,6.72,-0.73,0.73,1959MZa
+NIST:172661,SC:Na:1:45:1,Na+,SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),K1,25,0.0,same_medium,,none,1.27,0.55,0.72,0.72,1971NAb
+NIST:170927,SC:Pd:1:110:2,Pd2+,SC:57,Hydroxide,Hydroxide ion,B2,25,0.0,same_medium,,none,25.8,26.5,-0.7,0.7,1967IEa
+NIST:170939,SC:Zn:1:337:4,Zn2+,SC:57,Hydroxide,Hydroxide ion,B4,25,0.0,same_medium,,none,15.5,14.8,0.7,0.7,1983RCa
+NIST:172908,SC:Zn:1:99:1,Zn2+,SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),K(M+HL),25,0.0,same_medium,,none,1.5,0.8,0.7,0.7,1985FGa
+NIST:176924,SC:U:1:242:4,UO2(2+),SC:201,Fluoride,Hydrogen fluoride (Hydrofluoric acid),B4,25,0.0,same_medium,,none,11.9,12.6,-0.7,0.7,1980LTb
+NIST:177538,SC:Zn:1:156:1,Zn2+,SC:50,Chloride,Chloride ion,B2,25,0.0,same_medium,,none,0.6,-0.10,0.70,0.70,1975LTa
+NIST:178216,SC:Pb:1:38:2,Pb2+,SC:19,Bromide,Bromide ion,B2,25,0.0,same_medium,,none,2.6,1.9,0.7,0.7,1972SFa
+NIST:178633,SC:Ca:1:163:1,Ca2+,SC:1257,Iodate,Hydrogen iodate (Iodic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,0.52,1.22,-0.70,0.70,1985KSb
+NIST:177420,SC:Cu:1:102:1,Cu+,SC:50,Chloride,Chloride ion,B2,25,0.0,same_medium,,none,5.42,4.73,0.69,0.69,1933CTa
+NIST:144460,SC:Ba:1:156:1,Ba2+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),K1,25,0.0,same_medium,,none,1.07,1.75,-0.68,0.68,1994SHd
+NIST:145166,SC:Co:2:735:1,Co2+,SC:35,Propionic acid,Propanoic acid (Propionic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,0.72,0.04,0.68,0.68,1971TRd
+NIST:170323,SC:Na:1:184:1,Na+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,0.1,-0.57,0.67,0.67,1954GMb
+NIST:178314,SC:Bi:1:13:5,Bi3+,SC:19,Bromide,Bromide ion,B5,25,0.0,same_medium,,none,9.9,9.23,0.67,0.67,1971FKb
+NIST:144687,SC:U:1:502:2,UO2(2+),SC:36,Acetic acid,Ethanoic acid (Acetic acid),B2,25,1.0,same_medium,NaClO4,NaClO4,4.43,3.77,0.66,0.66,1999ASa
+NIST:144759,SC:Cu:2:898:2,Cu2+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),B2,25,1.0,same_medium,NaClO4,NaClO4,2.69,2.04,0.65,0.65,1965TSb
+NIST:153494,SC:Pb:1:832:3,Pb2+,SC:112,Succinic acid,Butanedioic acid (Succinic acid),B3,25,1.0,same_medium,NaClO4,NaClO4,3.89,4.54,-0.65,0.65,1984RPa
+NIST:158064,SC:Ca:1:1430:1,Ca2+,SC:519,Pyromellitic Ac,"Benzene-1,2,4,5-tetracarboxylic acid (Pyromellitic acid)",K1,25,0.0,same_medium,,none,4.39,3.74,0.65,0.65,1984TWa
+NIST:170931,SC:Zn:1:398:1,Zn2+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,5.0,4.36,0.64,0.64,1931KKa
+NIST:176038,SC:Cu:2:594:1,Cu2+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,2.36,3.00,-0.64,0.64,1984PGb
+NIST:144281,SC:Ca:1:388:1,Ca2+,SC:37,Formic acid,Methanoic acid (Formic acid),K1,25,0.0,same_medium,,none,1.43,0.80,0.63,0.63,1952CMf
+NIST:171954,SC:Ag:1:375:1,Ag+,SC:230,Cyanide,Hydrogen cyanide (Hydrocyanic acid),B2,25,0.0,same_medium,,none,20.48,19.85,0.63,0.63,1947RIa
+NIST:175724,SC:La:1:168:1,La3+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,1.0,same_medium,NaClO4,NaClO4,1.43,0.80,0.63,0.63,1987SMa
+NIST:175652,SC:Mg:1:207:1,Mg2+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,2.26,2.88,-0.62,0.62,1983PGa
+NIST:178020,SC:Ag:1:311:1,Ag+,SC:19,Bromide,Bromide ion,B3,25,0.0,same_medium,,none,8.1,8.72,-0.62,0.62,1952CPa
+NIST:106667,SC:Am:1:170:1,Am3+,SC:192,HIMDA,N-(2-Hydroxyethyl)iminodiacetic acid (HIDA),K1,25,0.1,same_medium,NH4ClO4,NH4ClO4,9.14,9.75,-0.61,0.61,1969DBa
+NIST:144458,SC:Sr:1:157:1,Sr2+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),K1,25,0.0,same_medium,,none,1.12,1.73,-0.61,0.61,1994SHd
+NIST:174631,SC:Li:1:160:1,Li+,SC:198,Pyrophosphate,Hydrogen diphosphate (Pyrophosphoric acid),K1,25,0.0,same_medium,,none,3.71,3.1,0.61,0.61,1959WOa
+NIST:176006,SC:Mn:1:206:1,Mn2+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,2.25,2.86,-0.61,0.61,1969IEa
+NIST:144759,SC:Cu:2:856:2,Cu2+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),B2,25,1.0,same_medium,NaClO4,NaClO4,2.69,2.09,0.60,0.60,1994FGa
+NIST:151759,SC:Co:2:481:2,Co2+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),B2,25,1.0,same_medium,NaClO4,NaClO4,6.20,5.60,0.60,0.60,1970CGa
+NIST:151850,SC:Pb:1:584:1,Pb2+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,4.20,3.60,0.60,0.60,1982BJa
+NIST:170925,SC:Pd:1:110:1,Pd2+,SC:57,Hydroxide,Hydroxide ion,K1,25,0.0,same_medium,,none,13.0,12.4,0.6,0.6,1967IEa
+NIST:152048,SC:La:1:263:2,La3+,SC:79,Malonic acid,Propanedioic acid (Malonic acid),B2,25,1.0,same_medium,NaClO4,NaClO4,5.1,4.51,0.59,0.59,1985AMa
+NIST:178524,SC:Cd:1:397:4,Cd2+,SC:20,Iodide,Iodide ion,B4,25,0.0,same_medium,,none,6.0,5.41,0.59,0.59,1958KKb
+NIST:137420,SC:Co:2:1642:2,Co2+,SC:502,2-Picolylamine,2-(Aminomethyl)pyridine (2-Picolylamine),B2,25,0.0,same_medium,,none,10.07,10.64,-0.57,0.57,1979SSd
+NIST:176006,SC:Mn:1:192:1,Mn2+,SC:15,Sulfate,Hydrogen sulfate ion (Sulfuric acid),K1,25,0.0,same_medium,,none,2.25,2.80,-0.55,0.55,1977STd
+NIST:171120,SC:Al:1:107:1,Al3+,SC:57,Hydroxide,Hydroxide ion,B4,25,0.0,same_medium,,none,33.3,32.76,0.54,0.54,1988HHc
+NIST:172722,SC:Ba:1:10:1,Ba2+,SC:268,Carbonate,Hydrogen carbonate (Carbonic acid),K(M+HL),25,0.0,same_medium,,none,0.98,1.52,-0.54,0.54,1969NRa
+NIST:144454,SC:Ca:1:455:1,Ca2+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),K1,25,0.0,same_medium,,none,1.18,1.71,-0.53,0.53,1994SHd
+NIST:144836,SC:Zn:1:695:1,Zn2+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),K1,25,1.0,same_medium,NaClO4,NaClO4,0.87,1.4,-0.53,0.53,1978YOa
+NIST:151837,SC:Cd:1:825:1,Cd2+,SC:24,Oxalic acid,Ethanedioic acid (Oxalic acid),K1,25,1.0,same_medium,KNO3,KNO3,2.68,3.20,-0.52,0.52,1967KWa
+NIST:144670,SC:Th:1:133:5,Th4+,SC:36,Acetic acid,Ethanoic acid (Acetic acid),B5,25,1.0,same_medium,NaClO4,NaClO4,11.0,11.51,-0.51,0.51,2004RZa
+NIST:173412,SC:Zn:1:278:1,Zn2+,SC:414,Ammonia,Ammonia,B4,25,0.0,same_medium,,none,8.89,9.40,-0.51,0.51,1959POb
+NIST:178514,SC:Cd:1:397:3,Cd2+,SC:20,Iodide,Iodide ion,B3,25,0.0,same_medium,,none,5.0,4.49,0.51,0.51,1958KKb

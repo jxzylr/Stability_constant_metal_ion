@@ -1,0 +1,5 @@
+﻿source,record_id,category,element,metal_ion,metal_id,ligand_id,ligand_name,chemical_formula,parent,logk,constant_label,constant_type,ligand_state,quotient,definition_id,temperature_C,ionic_strength,ionic_strength_unit,solvent,electrolyte,footnote_id,footnote,source_error,source_value,status
+NIST SRD 46 v8.0,170564,metal,Pa,Pa4+,123,10076,Hydroxide ion,H1O1/-,L/-,14.8,K1,stepwise,L,[ML]/[M][L],812,25,0.0,source_unspecified,H2O,,,,0,14.8,selected
+NIST SRD 46 v8.0,170566,metal,Pa,Pa4+,123,10076,Hydroxide ion,H1O1/-,L/-,28.0,B2,cumulative,L,[ML2]/[M][L]^2,840,25,0.0,source_unspecified,H2O,,,,0,28.0,selected
+NIST SRD 46 v8.0,170594,metal,Pa,Pa5+,124,10076,Hydroxide ion,H1O1/-,L/-,14.5,K4,stepwise,L,[ML4]/[ML3][L],902,25,0.0,source_unspecified,H2O,,,,0,14.5,selected
+NIST SRD 46 v8.0,170596,metal,Pa,Pa5+,124,10076,Hydroxide ion,H1O1/-,L/-,9.5,K5,stepwise,L,[ML5]/[ML4][L],905,25,0.0,source_unspecified,H2O,,,,0,9.5,selected
