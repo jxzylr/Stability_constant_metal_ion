@@ -32,6 +32,8 @@ def check(db):
             assert r['category']=='metal' and r['element'] not in ('','H','N','B','As','Sb','Si','Te','Ge')
             assert r['solvent']==plain(row['name_solvent'])=='H2O'
             assert 0<=Decimal(r['ionic_strength'])<=1
+            assert r['ligand_id'] not in {'6361','6362','6363','6364'}
+            assert not any(c in r['ligand_name'] for c in '\t\r\n')
             assert r['ligand_name'] and r['constant_label'] and r['logk']==row['constant']
             assert Decimal(r['logk']).is_finite()
             assert '[M' in r['quotient'] and '(s)' not in r['quotient']
@@ -46,7 +48,8 @@ def check(db):
     for mid in (41,112,208):
         expected={str(t[0]) for t in db.execute("""
           SELECT verkn_ligand_metalID FROM verkn_ligand_metal
-          WHERE metalNr=? AND beta_definitionNr=812 AND constanttypNr=3
+          JOIN liganden ON ligandenID=ligandenNr
+          WHERE instr(name_ligand,char(9))=0 AND metalNr=? AND beta_definitionNr=812 AND constanttypNr=3
           AND CAST(ionicstrength AS REAL) BETWEEN 0 AND 1 AND constant NOT LIKE '(%'""",(mid,))}
         assert expected=={r['record_id'] for r in nist if r['metal_id']==str(mid) and r['constant_label']=='K1'}
     for ion,value in [('Cu2+','18.78'),('Ni2+','18.4'),('Zn2+','16.5')]:

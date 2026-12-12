@@ -4,9 +4,9 @@
   "K_rows_checked": 60540,
   "comparison_pairs_checked": 11126,
   "element_tables_checked": 70,
-  "merged_values": 88264,
-  "selected_checked": 28465,
+  "merged_values": 88252,
+  "selected_checked": 28453,
   "sqlite_integrity": "ok",
   "status": "PASS",
-  "unique_source_ids_in_merge": 90602
+  "unique_source_ids_in_merge": 90590
 }

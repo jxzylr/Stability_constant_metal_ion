@@ -143,6 +143,8 @@ def parse(r):
     reason = ''
     if category=='nonmetal':
         reason = 'nonmetal_or_proton'
+    elif r['ligand'] and re.search(r'[\t\r\n]', r['ligand']):
+        reason = 'corrupt_ligand_field'
     elif not r['ligand'] or not quotient:
         reason = 'missing_ligand_or_definition'
     elif solvent!='H2O':

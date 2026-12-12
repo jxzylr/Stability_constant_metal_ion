@@ -18,6 +18,6 @@ Stability constant of some important metal ion in separation technology
 
 [数据说明、来源和验证](datasets/nist46/) · [NIST 主表](datasets/nist46/metals_aqueous_I_le_1.csv) · [Cu²⁺、Ni²⁺、Zn²⁺ 补充候选](datasets/nist46/Cu_Ni_Zn_candidates.csv)
 
-- [合并去重表](datasets/nist46/combined_unique_values.csv)覆盖 76 种金属、88,264 条数值，其中 [K₁ 子表](datasets/nist46/combined_K1.csv)有 46,243 条。
+- [合并去重表](datasets/nist46/combined_unique_values.csv)覆盖 76 种金属、88,252 条数值，其中 [K₁ 子表](datasets/nist46/combined_K1.csv)有 46,231 条。
 - [跨库对照](datasets/nist46/comparison.csv)保留两库数值与配对条件。[大差异复核表](datasets/nist46/review_large_deltas.csv)列出名义条件可比且 log K 绝对差大于 0.5 的记录。
 - NIST 来源为 [National Institute of Standards and Technology, SRD 46 v8.0](https://doi.org/10.18434/M32154)。本仓库于 2026-12-12 筛选并合并数据。补充候选无法直接换算成 SC 缺失实验数。

@@ -1,24 +1,25 @@
 {
-  "K1": 16771,
-  "bibliography_rows": 43164,
-  "ligand_ids": 2955,
+  "K1": 16759,
+  "bibliography_rows": 43148,
+  "ligand_ids": 2953,
   "reaction_types": {
     "cumulative": 6873,
     "cumulative_polynuclear": 669,
     "cumulative_protonated_ligand": 447,
     "explicit_ligand_addition": 2565,
     "proton_coupled_formation": 1091,
-    "stepwise": 16820
+    "stepwise": 16808
   },
   "selected_elements": 70,
   "selected_species": 115,
   "selection": {
+    "corrupt_ligand_field": 20,
     "ionic_strength_above_1": 3239,
     "missing_ligand_or_definition": 12,
     "nonmetal_or_proton": 15006,
-    "other_or_unresolved_reaction": 11302,
+    "other_or_unresolved_reaction": 11294,
     "qualified_value": 2509,
-    "selected": 28465,
+    "selected": 28453,
     "separate_metalloid": 7
   },
   "sha256": "0a7c3cfe00e99b338b77076ed26c40882f7ac687bd33f1c2b7a16a3173486ec9",
