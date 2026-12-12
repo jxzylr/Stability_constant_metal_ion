@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "sha256_verified_pdfs": 86,
+  "pages": 10273,
+  "sections": 90,
+  "experiment_rows_checked": 78392,
+  "parsed_constants_checked": 143797,
+  "selected_metals_and_metalloids_checked": 62272,
+  "deferred_checked": 81525,
+  "known_value_checks": 12,
+  "excluded_value_checks": 2,
+  "split_and_K1_tables_match": true,
+  "unique_selected_keys": true,
+  "nonblank_CAS_checksums_pass": true
+}
