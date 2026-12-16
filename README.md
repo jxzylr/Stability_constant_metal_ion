@@ -1,5 +1,17 @@
-# Stability_constant_metal_ion
-Stability constant of some important metal ion in separation technology
+# 金属配位稳定常数数据库
+
+**[在本地打开或迁移项目](LOCAL_MIGRATION.md)** · [V2 离线查询页](StabilityAtlas_v2/atlas.html) · [V2 数据与复现说明](StabilityAtlas_v2/) · [SQLite 压缩包](StabilityAtlas_v2/stability.sqlite.zip)
+
+当前版本整合 SC-Database、NIST SRD 46 与 JESS v8.9。按配体组织数据，支持金属反查、双金属对照及游离配体质子化查询。查询页下载后可离线打开。
+
+| 当前版本 | 内容 |
+|---|---|
+| [配体目录](StabilityAtlas_v2/01_ligands.csv) · [金属目录](StabilityAtlas_v2/03_metals.csv) | 6,736 个配体编号，179 个金属物种标记，77 种元素 |
+| [配体检索表](StabilityAtlas_v2/02_by_ligand.csv) · [金属反查](StabilityAtlas_v2/04_by_metal.csv) | 同一批 133,496 个归组值，包含 K₁、后续逐级常数、累积常数及其他定义 |
+| [保留原行版](StabilityAtlas_v2/19_all_values_by_identity.csv) · [来源编号](StabilityAtlas_v2/07_sources.csv) | 135,171 行，关联 151,627 个来源编号。1,670 个新增归组值的单位需进一步核对 |
+| [游离配体质子化](StabilityAtlas_v2/06_protonation.csv) · [双金属对照](StabilityAtlas_v2/11_comparison_index.csv) | 23,847 条质子化数据，双金属差值仅供名义条件下对照 |
+| [归并明细](StabilityAtlas_v2/13_merged_ligands.csv) · [待复核清单](StabilityAtlas_v2/20_review_by_identity.csv) | 将 780 个旧配体编号归入 348 组，保留异构体和身份不明候选的区分 |
+| [V1 快照](StabilityAtlas/) · [JESS 结果、来源与许可](JESS/results/) | 配体归并前的三库基线、提取脚本和审计表 |
 
 ## SC-Database 水溶液稳定常数
 
