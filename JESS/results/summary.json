@@ -1,0 +1,54 @@
+{
+  "pdf_files": 262,
+  "table_occurrences": {
+    "rx": 169794,
+    "lgK": 435814
+  },
+  "unique_reactions": 81597,
+  "unique_logK": 231755,
+  "elements": 74,
+  "ions": 134,
+  "ligands": 1775,
+  "selected": 61037,
+  "K1": 28281,
+  "K1_referenced_W5plus": 14533,
+  "reasons": {
+    "no_single_metal_center_type": 45492,
+    "mixed_or_unresolved_components": 27897,
+    "selected": 61037,
+    "weight_zero": 8407,
+    "medium_not_selected": 33202,
+    "I_above_1": 9952,
+    "phase_or_redox": 21584,
+    "unknown_or_variable_I": 5370,
+    "other_binary_definition": 12492,
+    "other_reaction": 5185,
+    "check_value_suffix": 636,
+    "check_dilution": 15,
+    "metal_containing_or_unclear_ligand": 372,
+    "check_notes": 18,
+    "unresolved_species": 89,
+    "balance_or_definition_review": 7
+  },
+  "weights": {
+    "3": 7113,
+    "4": 14375,
+    "5": 17313,
+    "2": 3050,
+    "1": 6758,
+    "6": 11914,
+    "7": 486,
+    "8": 27,
+    "9": 1
+  },
+  "types": {
+    "stepwise": 36451,
+    "cumulative": 13969,
+    "explicit_ligand_addition": 3866,
+    "proton_coupled_formation": 1557,
+    "cumulative_polynuclear": 926,
+    "cumulative_protonated_complex": 4268
+  },
+  "no_ref": 5481,
+  "ref_unresolved": 0
+}

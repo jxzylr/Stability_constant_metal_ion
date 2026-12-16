@@ -1,0 +1,8 @@
+# Preserve the bytes referenced in the SHA-256 manifests on Windows as well.
+StabilityAtlas/** -text
+StabilityAtlas_v2/** -text
+JESS/results/** -text
+datasets/**/*.csv -text
+*.zip binary
+*.gz binary
+*.pdf binary

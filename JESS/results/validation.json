@@ -1,0 +1,14 @@
+{
+  "pdf_sha256": 262,
+  "verified_occurrences": 435814,
+  "verified_source_pages_and_lines": 231755,
+  "selection": 61037,
+  "elements": 74,
+  "K1": 28281,
+  "K1_referenced_W5plus": 14533,
+  "verified_source_ids": 151627,
+  "combined": 135171,
+  "combined_K1": 66434,
+  "baseline_sha256": "b1c2b7dcd0b90e6511e5f4c951b1689cadb8e1e0a746b0a9e5352244c67a0bc8",
+  "result": "PASS"
+}

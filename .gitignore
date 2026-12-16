@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+/StabilityAtlas/stability.sqlite
+/StabilityAtlas/stability.sqlite-*
+/StabilityAtlas_v2/stability.sqlite
+/StabilityAtlas_v2/stability.sqlite-*
+/JESS/JESS-v8.9-mirror.zip
+/JESS/cache/
+/local-build/

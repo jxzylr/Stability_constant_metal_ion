@@ -1,0 +1,1776 @@
+﻿ligand_symbol,parent_formula,parent_cas,ligand_key,decision,candidates,candidate_name,candidate_formula,candidate_parent,candidate_cas
+OH-1,,,SC:57,checked_binding_species,SC:57,Hydroxide,OH-,HL,
+NH3,H3N,,SC:414,checked_binding_species,SC:414,Ammonia,NH3,L,7664-41-7
+SO4-2,H2O4S,,SC:15,checked_binding_species,SC:15,Sulfate,SO4--,H2L,7664-93-9
+Phthalic-2,C8H6O4,88-99-3,SC:113,formula_parent_CAS,SC:113,Phthalic acid,C8H6O4,H2L,88-99-3
+Salicylic-2,C7H6O3,,SC:14,checked_synonym,SC:14,Salicylic acid,C7H6O3,H2L,69-72-7
+Citric-3,C6H8O7,,SC:95,checked_synonym,SC:95,Citric acid,C6H8O7,H3L,77-92-9
+EDTA-4,C10H16N2O8,60-00-4,SC:120,formula_parent_CAS,SC:120,EDTA,C10H16N2O8,H4L,60-00-4
+DTPA-5,C14H23N3O10,67-43-6,SC:238,formula_parent_CAS,SC:238,DTPA,C14H23N3O10,H5L,67-43-6
+CN-1,CHN,,SC:230,checked_binding_species,SC:230,Cyanide,CN-,HL,74-90-8
+EtDiAm,C2H8N2,107-15-3,SC:23,formula_parent_name,SC:23,Ethylenediamine,C2H8N2,L,
+PicolinCHO,C6H5NO,1121-60-4,SC:1186,formula_parent_CAS,SC:1186,Picolinaldehyde,C6H5NO,L,1121-60-4
+12PrDiAm,C3H10N2,78-90-0,SC:2905,formula_parent_CAS,SC:2905,"1,2-Diaminopropane",C3H10N2,L,78-90-0
+Histamine,C5H9N3,51-45-6,SC:103,formula_parent_CAS,SC:103,Histamine,C5H9N3,L,51-45-6
+Gly-1,C2H5NO2,,SC:85,formula_parent_name,SC:85,Glycine,C2H5NO2,HL,56-40-6
+Val-1,C5H11NO2,,SC:43,formula_parent_name,SC:43,Valine,C5H11NO2,HL,72-18-4
+2AmButan-1,C4H9NO2,2835-81-6,SC:571,formula_parent_CAS,SC:571,2-Aminobutyric,C4H9NO2,HL,2835-81-6
+Arg-1,C6H14N4O2,,SC:40,formula_parent_name,SC:40,Arginine,C6H14N4O2,HL,74-79-3
+Asn-1,C4H8N2O3,,SC:17,formula_parent_name,SC:17,Asparagine,C4H8N2O3,HL,70-47-3
+Asp-2,C4H7NO4,,SC:21,formula_parent_name,SC:21,Aspartic acid,C4H7NO4,H2L,56-84-8
+Citrul-1,C6H13N3O3,372-75-8,,unresolved,,,,,
+Cys-2,C3H7NO2S,52-90-4,SC:96,formula_parent_CAS,SC:96,Cysteine,C3H7NO2S,H2L,52-90-4
+Cis-2,C6H12N2O4S2,,,unresolved,,,,,
+Glu-2,C5H9NO4,,SC:22,formula_parent_name,SC:22,Glutamic acid,C5H9NO4,H2L,56-86-0
+Gln-1,C5H10N2O3,,SC:18,formula_parent_name,SC:18,Glutamine,C5H10N2O3,HL,56-85-9
+His-1,C6H9N3O2,,SC:1,formula_parent_name,SC:1,Histidine,C6H9N3O2,HL,71-00-1
+Hyp-1,C5H9NO3,51-35-4,SC:416,formula_parent_CAS,SC:416,Hydroxyproline,C5H9NO3,HL,51-35-4
+Ile-1,C6H13NO2,,SC:424,formula_parent_name,SC:424,Isoleucine,C6H13NO2,HL,73-32-5
+Leu-1,C6H13NO2,,SC:47,formula_parent_name,SC:47,Leucine,C6H13NO2,HL,61-90-5
+Lys-1,C6H14N2O2,,SC:41,formula_parent_name,SC:41,Lysine,C6H14N2O2,HL,56-87-1
+Met-1,C5H11NO2S,,SC:42,formula_parent_name,SC:42,Methionine,C5H11NO2S,HL,63-68-3
+Orn-1,C5H12N2O2,70-26-8,,CAS_conflict,SC:46,Ornithine,C5H12N2O2,HL,1069-31-4
+Phe-1,C9H11NO2,,SC:2,formula_parent_name,SC:2,Phenylalanine,C9H11NO2,HL,63-91-2
+Pro-1,C5H9NO2,,SC:44,formula_parent_name,SC:44,Proline,C5H9NO2,HL,147-85-3
+Ser-1,C3H7NO3,,SC:49,formula_parent_name,SC:49,Serine,C3H7NO3,HL,56-45-1
+Thr-1,C4H9NO3,,SC:48,formula_parent_name,SC:48,Threonine,C4H9NO3,HL,72-19-5
+Trp-1,C11H12N2O2,,SC:3,formula_parent_name,SC:3,Tryptophan,C11H12N2O2,HL,73-22-3
+Tyr-2,C9H11NO3,,SC:4,formula_parent_name,SC:4,Tyrosine,C9H11NO3,H2L,60-18-4
+ClO4-1,ClHO4,,,unresolved,,,,,
+Ala-1,C3H7NO2,,SC:86,formula_parent_name,SC:86,Alanine,C3H7NO2,HL,56-41-7
+CO3-2,CH2O3,,SC:268,checked_binding_species,SC:268,Carbonate,CO3--,H2L,
+PO4-3,H3O4P,,SC:176,checked_binding_species,SC:176,Phosphate,PO4---,H3L,7664-38-2
+[15]N2O2:NN'MeDiBenz,C21H28N2O2,,,unresolved,,,,,
+SiH2O4-2,H4O4Si,1343-98-2,,unresolved,,,,,
+SCN-1,CHNS,463-56-9,SC:106,checked_binding_species,SC:106,Thiocyanate,SCN-,HL,463-56-9
+Ascorbic-2,C6H8O6,50-81-7,SC:285,formula_parent_CAS,SC:285,Ascorbic acid,C6H8O6,H2L,50-81-7
+Lactic-1,C3H6O3,,,unresolved,,,,,
+Malic-2,C4H6O5,97-67-6,,CAS_conflict,SC:393,Malic acid,C4H6O5,H2L,617-48-1
+Oxalic-2,C2H2O4,144-62-7,SC:24,formula_parent_CAS,SC:24,Oxalic acid,C2H2O4,H2L,144-62-7
+Pyruvic-1,C3H4O3,127-17-3,SC:1152,formula_parent_CAS,SC:1152,Pyruvic acid,C3H4O3,HL,127-17-3
+Succinic-2,C4H6O4,,SC:112,checked_synonym,SC:112,Succinic acid,C4H6O4,H2L,110-15-6
+Tartaric-2,C4H6O6,87-69-4,SC:92,formula_parent_CAS,SC:92,L-Tartaric acid,C4H6O6,H2L,87-69-4
+Pen-2,C5H11NO2S,52-67-5,,ambiguous,SC:1323|SC:350,,,,
+OxPen-2,C10H20N2O4S2,20902-45-8,SC:5411,formula_parent_CAS,SC:5411,"Penicillamine disulfide, 3,3'-Dithiobis(2-amino-3-methylbutanoic acid)",C10H20N2O4S2,H2L,20902-45-8
+GSH-3,C10H17N3O6S,70-18-8,SC:333,formula_parent_CAS,SC:333,Glutathione,C10H17N3O6S,H3L,70-18-8
+GSSG-4,C20H32N6O12S2,27025-41-8,SC:1241,formula_parent_CAS,SC:1241,GSSG,C20H32N6O12S2,H4L,27025-41-8
+Trien,C6H18N4,112-24-3,SC:11,formula_parent_CAS,SC:11,Trien-tetramine,C6H18N4,L,112-24-3
+GlyHis-1,C8H12N4O3,2489-13-6,,unresolved,,,,,
+GlyGlyHis-1,C10H15N5O4,93404-95-6,,ambiguous,NIST:6575|SC:74,,,,
+BAL-2,C3H8OS2,6220-25-3,,CAS_conflict,SC:379,BAL,C3H8OS2,H2L,59-52-9
+Desfer-2,C25H48N6O8,70-51-9,,unresolved,,,,,
+CDTA-4,C14H22N2O8,13291-61-7,,CAS_conflict,SC:200,CDTA,C14H22N2O8,H4L,482-54-2
+EDDA-2,C6H12N2O4,5657-17-0,SC:119,formula_parent_CAS,SC:119,EDDA,C6H12N2O4,H2L,5657-17-0
+EGTA-4,C14H24N2O10,67-42-5,,unresolved,,,,,
+EHPG-4,C18H20N2O6,1170-02-1,,CAS_conflict,SC:429,EHPG,C18H20N2O6,H4L,10328-28-6
+EEDTA-4,C12H20N2O9,923-73-9,SC:2112,formula_parent_CAS,SC:2112,EEDTA,C12H20N2O9,H4L,923-73-9
+NTA-3,C6H9NO6,139-13-9,SC:191,formula_parent_CAS,SC:191,NTA,C6H9NO6,H3L,139-13-9
+Acetic-1,C2H4O2,64-19-7,SC:36,formula_parent_CAS,SC:36,Acetic acid,C2H4O2,HL,64-19-7
+2AmBenz-1,C7H7NO2,1492-24-6,,unresolved,,,,,
+AcSal-1,C9H8O4,,,unresolved,,,,,
+DiAmPropan-1,C3H8N2O2,6018-54-8,,CAS_conflict,SC:356,"2,3-Diaminopropanoic acid",C3H8N2O2,HL,71292-18-7
+DHEGly-1,C6H13NO4,150-25-4,SC:2124,formula_parent_CAS,SC:2124,Bicine,C6H13NO4,HL,150-25-4
+DiAmButan-1,C4H10N2O2,1883-09-6,SC:45,formula_parent_CAS,SC:45,"2,4-Diaminobutanoic acid",C4H10N2O2,HL,1883-09-6
+HEEN,C4H12N2O,111-41-1,SC:648,formula_parent_CAS,SC:648,"N-(2-Hydroxyethyl)diaminoethane, 1,4-Diaza-7-oxaheptane",C4H12N2O,L,111-41-1
+EDMA-1,C3H10N2O2,,,unresolved,,,,,
+DMPS-3,C3H8O3S3,74-61-3,SC:1271,formula_parent_CAS,SC:1271,Unithiol,C3H8O3S3,H3L,74-61-3
+DMSA-4,C4H6O4S2,304-55-2,SC:3002,formula_parent_CAS,SC:3002,"meso-2,3-Dimercaptobutanedioic acid (meso-dithiotartaric acid)",C4H6O4S2,H4L,304-55-2
+23DHB-3,C7H6O4,303-38-8,SC:1398,formula_parent_CAS,SC:1398,"2,3-Dihydroxybenzoic acid",C7H6O4,H3L,303-38-8
+Malonic-2,C3H4O4,,SC:79,checked_synonym,SC:79,Malonic acid,C3H4O4,H2L,141-82-2
+Cat-2,C6H6O2,120-80-9,SC:534,formula_parent_CAS,SC:534,Catechol,C6H6O2,H2L,120-80-9
+Tiron-4,C6H6O8S2,149-45-1,SC:104,formula_parent_CAS,SC:104,Tiron,C6H6O8S2,H4L,149-45-1
+SulfCat-3,,,,unresolved,,,,,
+4MePyridine,C6H7N,108-89-4,SC:325,formula_parent_CAS,SC:325,gamma-Picoline,C6H7N,L,108-89-4
+F-1,FH,,SC:201,checked_binding_species,SC:201,Fluoride,F-,HL,
+P2O7-4,H4O7P2,,SC:198,checked_binding_species,SC:198,Pyrophosphate,P2O7----,H4L,2466-09-3
+P3O10-5,H5O10P3,,SC:1001,checked_binding_species,SC:1001,Tripolyphosphate,P3O10-----,H5L,10380-08-2
+Nocardamin-3,C27H48N6O9,,,unresolved,,,,,
+HPO3-2,H3O3P,13598-36-2,,unresolved,,,,,
+H2PO2-1,H3O2P,,,unresolved,,,,,
+Cl-1,ClH,,SC:50,checked_binding_species,SC:50,Chloride,Cl-,HL,7647-01-0
+NO3-1,HNO3,,SC:288,checked_binding_species,SC:288,Nitrate,NO3-,HL,7697-37-2
+P4O12-4,,,,unresolved,,,,,
+P4O13-6,,,,unresolved,,,,,
+2AmOx4MePentan-1,C6H13NO3,,,unresolved,,,,,
+Norval-1,C5H11NO2,6600-40-4,,CAS_conflict,SC:689,Nor-Valine,C5H11NO2,HL,760-78-1
+6PhenHexan-1,C6H16O2,5581-75-9,,unresolved,,,,,
+2AmOxHexan-1,C6H13NO3,,,unresolved,,,,,
+Levulinic-1,C5H8O3,123-76-2,SC:941,formula_parent_CAS,SC:941,Laevulinic acid,C5H8O3,HL,123-76-2
+dBiocytinSulfox-1,C16H28N4O5S,,SC:6302,formula_parent_name,SC:6302,d-Biocytin sulfoxide,C16H28N4O5S,HL,2663-93-6
+dBiocytin-1,C16H28N4O4S,,SC:5195,formula_parent_name,SC:5195,d-Biocytin,C16H28N4O4S,HL,576-19-2
+NO2-1,HNO2,,SC:635,checked_binding_species,SC:635,Nitrite,NO2-,HL,7782-77-6
+IGorgoic-2,C9H9I2NO3,300-39-0,,unresolved,,,,,
+MeThymolBlue-6,C37H44N2O13S,,SC:428,checked_synonym,SC:428,MeThymol Blue,C37H44N2O13S,H6L,
+TTHA-6,C18H30N4O12,869-52-3,,ambiguous,SC:3504|SC:694,,,,
+HOEDTA-3,C10H18N2O7,150-39-0,SC:392,formula_parent_CAS,SC:392,HEDTA,C10H18N2O7,H3L,150-39-0
+EtOlAm,C2H7NO,141-43-5,SC:1057,formula_parent_CAS,SC:1057,Ethanolamine,C2H7NO,L,141-43-5
+DiAmPropanol,C3H10N2O,52794-75-9,,unresolved,,,,,
+TriAmPr,C3H11N3,21291-99-6,,ambiguous,NIST:7092|SC:2975,,,,
+Tris,C4H11NO3,77-86-1,SC:550,formula_parent_CAS,SC:550,Tris buffer,C4H11NO3,L,77-86-1
+Dien,C4H13N3,111-40-0,SC:584,formula_parent_CAS,SC:584,Dien,C4H13N3,L,111-40-0
+Pyridine,C5H5N,110-86-1,SC:31,formula_parent_CAS,SC:31,Pyridine,C5H5N,L,110-86-1
+TriEtOlAm,C6H15NO3,102-71-6,,unresolved,,,,,
+Tetren,C8H23N5,112-57-2,SC:715,formula_parent_CAS,SC:715,Tetren,C8H23N5,L,112-57-2
+Ferron-2,C9H6INO4S,547-91-1,SC:275,formula_parent_CAS,SC:275,Ferron,C9H6NO4IS,H2L,547-91-1
+Oxine-1,C9H7NO,148-24-3,SC:504,formula_parent_CAS,SC:504,Oxine,C9H7NO,HL,148-24-3
+Sulfox-2,C9H7NO4S,84-88-8,SC:448,formula_parent_CAS,SC:448,Sulfoxine,C9H7NO4S,H2L,84-88-8
+Bipy,C10H8N2,366-18-7,SC:25,formula_parent_CAS,SC:25,"2,2'-Bipyridyl",C10H8N2,L,366-18-7
+13PrDiAm,C3H10N2,109-76-2,SC:123,formula_parent_CAS,SC:123,Propanediamine,C3H10N2,L,109-76-2
+Tren,C6H18N4,4097-89-6,SC:817,formula_parent_CAS,SC:817,Tren,C6H18N4,L,4097-89-6
+Phenanth,C12H8N2,66-71-7,SC:144,formula_parent_CAS,SC:144,Phenanthroline,C12H8N2,L,66-71-7
+5MePhenanth,C13H10N2,3002-78-6,SC:2752,formula_parent_name,SC:2752,"5-Methyl-1,10-phenanthroline",C13H10N2,L,
+29DiMePhenanth,C14H12N2,,SC:450,formula_parent_name,SC:450,"2,9-Dimethyl-1,10-phenanthroline",C14H12N2,L,484-11-7
+47DiMePhenanth,C14H12N2,,SC:3427,formula_parent_name,SC:3427,"4,7-Dimethyl-1,10-phenanthroline",C14H12N2,L,3248-05-3
+56DiMePhenanth,C14H12N2,,SC:451,formula_parent_name,SC:451,"5,6-Dimethyl-1,10-phenanthroline",C14H12N2,L,3002-81-1
+Formic-1,CH2O2,64-18-6,SC:37,formula_parent_CAS,SC:37,Formic acid,CH2O2,HL,64-18-6
+ClAcet-1,C2H3ClO2,79-11-8,SC:34,formula_parent_CAS,SC:34,Chloroacetic,C2H3O2Cl,HL,79-11-8
+Glycolic-1,C2H4O3,,SC:33,checked_synonym,SC:33,Glycolic acid,C2H4O3,HL,79-14-1
+Maleic-2,C4H4O4,110-16-7,SC:111,formula_parent_CAS,SC:111,Maleic acid,C4H4O4,H2L,110-16-7
+TyrNH2-1,C9H12N2O2,4985-46-0,,unresolved,,,,,
+Benzoic-1,C7H6O2,65-85-0,SC:462,formula_parent_CAS,SC:462,Benzoic Acid,C7H6O2,HL,65-85-0
+SulfSal-3,C7H6O6S,51021-40-0,,unresolved,,,,,
+PhenThioAcet-1,C8H8O2S,103-04-8,,ambiguous,NIST:8798|SC:3223,,,,
+Mandelic-1,C8H8O3,,,unresolved,,,,,
+GlyGly-1,C4H8N2O3,556-50-3,SC:54,formula_parent_CAS,SC:54,Gly-Gly,C4H8N2O3,HL,556-50-3
+MIDA-2,C5H9NO4,4408-64-4,SC:190,formula_parent_CAS,SC:190,MIDA,C5H9NO4,H2L,4408-64-4
+Picolinic-1,C6H5NO2,98-98-6,SC:391,formula_parent_CAS,SC:391,Picolinic acid,C6H5NO2,HL,98-98-6
+2ClPhenanth,C12H7ClN2,,SC:3965,formula_parent_name,SC:3965,"2-Chloro-1,10-phenanthroline",C12H7N2Cl,L,7089-68-1
+5ClPhenanth,C12H7ClN2,,SC:2751,formula_parent_name,SC:2751,"5-Chloro-1,10-phenanthroline",C12H7N2Cl,L,4199-89-7
+5NitrPhenanth,C12H7N3O2,4199-88-6,SC:449,formula_parent_CAS,SC:449,"5-Nitro-1,10-phenanthroline",C12H7N3O2,L,4199-88-6
+Thiourea,CH4N2S,62-56-6,SC:51,formula_parent_CAS,SC:51,Thiourea,CH4N2S,L,62-56-6
+Acac-1,C5H8O2,123-54-6,SC:164,formula_parent_CAS,SC:164,Acetylacetone,C5H8O2,HL,123-54-6
+Kojic-1,C6H6O4,501-30-4,SC:1800,formula_parent_CAS,SC:1800,Kojic acid,C6H6O4,HL,501-30-4
+SalAld-1,C7H6O2,,,unresolved,,,,,
+Tropolone-1,C7H6O2,533-75-5,SC:3129,formula_parent_CAS,SC:3129,Tropolone,C7H6O2,HL,533-75-5
+dBiocytinSulfon-1,C16H28N4O6S,,NIST:5851,formula_parent_name,NIST:5851,d-Biocytin sulfone,C16H28N4O6S1,HL,
+IDA-2,C4H7NO4,142-73-4,SC:118,formula_parent_CAS,SC:118,IDA,C4H7NO4,H2L,142-73-4
+AcHydroxam-1,C2H5NO2,546-88-3,SC:2766,formula_parent_CAS,SC:2766,Acetohydroxamic,C2H5NO2,HL,546-88-3
+2SHEtol-1,C2H6OS,60-24-2,SC:841,formula_parent_CAS,SC:841,2-Mercaptoethanol,C2H6OS,HL,60-24-2
+2Thiobarb-2,C4H4N2O2S,504-17-6,SC:4279,formula_parent_CAS,SC:4279,Thiobarbituric,C4H4N2O2S,H2L,504-17-6
+Semicarb,CH5N3O,57-56-7,,CAS_conflict,SC:373,Semicarbazide,CH5N3O,L,563-41-7
+ThioSemicarb,CH5N3S,79-19-6,SC:372,formula_parent_CAS,SC:372,Thiosemicarbazide,CH5N3S,L,79-19-6
+ISaccharinic-1,C6H12O6,,,unresolved,,,,,
+bAla-1,C3H7NO2,107-95-9,SC:575,formula_parent_CAS,SC:575,B-Alanine,C3H7NO2,HL,107-95-9
+Valproic-1,C8H16O2,,SC:6022,formula_parent_name,SC:6022,Valproic acid,C8H16O2,HL,99-66-1
+Tiopronin-2,C5H9NO3S,1953-02-2,SC:2162,formula_parent_CAS,SC:2162,Thiopronin,C5H9NO3S,H2L,1953-02-2
+Purpur-3,C8H5N5O6,,,unresolved,,,,,
+Iminobis(Acox),C4H11N5O2,,NIST:7158,formula_parent_name,NIST:7158,Iminobis(acetamidoxime),C4H11N5O2,L,
+2PyridAldox-1,C6H6N2O,873-69-8,,ambiguous,NIST:8047|SC:1258,,,,
+NAcPen-2,C7H13NO3S,15537-71-0,,unresolved,,,,,
+NAcCys-2,C5H10NO3S,616-91-1,,unresolved,,,,,
+MeDiAmPr-1,C4H10N2O2,,,unresolved,,,,,
+AmTyr-2,C9H12N2O3,,,unresolved,,,,,
+Phenol-1,C6H6O,108-95-2,SC:457,formula_parent_CAS,SC:457,Phenol,C6H6O,HL,108-95-2
+4NitrPhenol-1,C6H5NO3,100-02-7,SC:454,formula_parent_CAS,SC:454,4-Nitrophenol,C6H5NO3,HL,100-02-7
+24DHB-3,C7H6O4,89-86-1,SC:876,formula_parent_CAS,SC:876,Resorcylic acid,C7H6O4,H3L,89-86-1
+25DHB-3,C7H6O4,490-79-9,SC:1115,formula_parent_name,SC:1115,"2,5-Dihydroxybenzoic acid",C7H6O4,H3L,
+26DHB-3,C7H6O4,303-07-1,SC:1624,formula_parent_CAS,SC:1624,g-Resorcylic ac,C7H6O4,H3L,303-07-1
+34DHB-3,C7H6O4,99-50-3,SC:875,formula_parent_CAS,SC:875,Protocatechuic,C7H6O4,H3L,99-50-3
+AmMalon-2,C3H5NO4,,,unresolved,,,,,
+3AmPrMalon-2,C6H11NO4,,SC:1553,formula_parent_name,SC:1553,(3-Aminopropyl)malonic acid,C6H11NO4,H2L,
+AmMeOHoPhosLeu-2,C8H19N2O4P,,,unresolved,,,,,
+AmMeOHoPhosPyroGlu-2,C7H13N2O5P,,,unresolved,,,,,
+COOGlu-3,C6H9NO6,53861-57-7,,unresolved,,,,,
+5ATP-4,C10H16N5O13P3,56-65-5,SC:403,formula_parent_CAS,SC:403,ATP,C10H16N5O13P3,H4L,56-65-5
+Enalapril-1,C20H28N2O5,75847-73-3,,unresolved,,,,,
+Lisinopril-2,C21H31N3O5,83915-83-7,,unresolved,,,,,
+SarHydroxam-1,C3H8NO2,,,unresolved,,,,,
+AmMeoxEtPhos-2,C3H10NO4P,,,unresolved,,,,,
+Imidazole,C3H4N2,288-32-4,SC:90,formula_parent_CAS,SC:90,Imidazole,C3H4N2,L,288-32-4
+PheLeu-1,C15H22N2O3,,,unresolved,,,,,
+LeuPhe-1,C15H22N2O3,,,unresolved,,,,,
+GlyPhe-1,C11H14N2O3,3321-03-7,,ambiguous,NIST:6385|SC:829,,,,
+PheGly-1,C11H14N2O3,,,unresolved,,,,,
+PheMet-1,C14H20N2O3S,,,unresolved,,,,,
+MetPhe-1,C14H20N2O3S,14492-14-9,SC:6368,formula_parent_CAS,SC:6368,Met-Phe,C14H20N2O3S,HL,14492-14-9
+LeuLeu-1,C12H24N2O3,3303-31-9,,unresolved,,,,,
+Gallic-4,C7H6O5,149-91-7,SC:446,formula_parent_CAS,SC:446,Gallic acid,C7H6O5,H4L,149-91-7
+12DiOH4SulfNaphthoic-3,,,,unresolved,,,,,
+IPrMe12PrAm,C7H18N2,,,unresolved,,,,,
+2AmAcAmidoxime,C2H7N3O,67015-05-8,SC:2702,formula_parent_CAS,SC:2702,2-Aminoacetamidoxime,C2H7N3O,L,67015-05-8
+2MeAmAcAmidoxime,C3H9N3O,19728-65-5,SC:2703,formula_parent_CAS,SC:2703,2-(Methylamino)acetamidoxime,C3H9N3O,L,19728-65-5
+2DiMeAmAcAmidoxime,C4H11N3O,,SC:2704,formula_parent_name,SC:2704,2-(Dimethylamino)acetamidoxime,C4H11N3O,L,
+EtAm,C2H7N,75-04-7,SC:156,formula_parent_CAS,SC:156,Ethylamine,C2H7N,L,75-04-7
+OxCysGly-2,C10H18N4O6S2,,,unresolved,,,,,
+CysGly-2,C5H10N2O3S,,,unresolved,,,,,
+GlyGlyCys-2,C7H13N3O4S,,,unresolved,,,,,
+Vasotocin:AVT-2,,,,unresolved,,,,,
+GlyGlyGlyGly-1,C8H14N4O5,637-84-3,SC:1849,formula_parent_CAS,SC:1849,Tetraglycine,C8H14N4O5,HL,637-84-3
+Vasopressin:AVP-2,C46H65N15O12S2,,,unresolved,,,,,
+Vasopressin:VAVP-2,C46H66N14O11S2,,,unresolved,,,,,
+Vasopressin:TMeAVP-1,C47H68N14O11S2,,,unresolved,,,,,
+Vasotocin:VAVT-2,C43H68N14O11S2,,,unresolved,,,,,
+AlaLeu-1,C9H18N2O3,,,unresolved,,,,,
+PhosMalLeuPhos-4,C7H17NO7P2,,,unresolved,,,,,
+PhosMalcpGlyPhos-4,,,,unresolved,,,,,
+AlaLeuPhos-2,C8H19N2O4P,,,unresolved,,,,,
+LeuLeuPhos-2,C11H25N2O4P,,,unresolved,,,,,
+LeuAlaPhos-2,C8H19N2O4P,,,unresolved,,,,,
+Pyrazole,C3H4N2,288-13-1,SC:367,formula_parent_CAS,SC:367,Pyrazole,C3H4N2,L,288-13-1
+GlyGlyNH2,C4H9N3O2,,NIST:6963,formula_parent_name,NIST:6963,Glycylglycinamide,C4H9N3O2,L,
+AlacpGlyPhos-2,C7H15N2O4P,,,unresolved,,,,,
+GlyNH2,C2H6N2O,598-41-4,SC:60,formula_parent_CAS,SC:60,Glycinamide,C2H6N2O,L,598-41-4
+GlyGlyGly-1,C6H11N3O4,556-33-2,SC:415,formula_parent_CAS,SC:415,Gly-Gly-Gly,C6H11N3O4,HL,556-33-2
+Enterobactin-6,C30H27N3O15,28384-96-5,SC:2259,formula_parent_CAS,SC:2259,Enterobactin,C30H27N3O15,H6L,28384-96-5
+Propanoic-1,C3H6O2,79-09-4,SC:35,formula_parent_CAS,SC:35,Propionic acid,C3H6O2,HL,79-09-4
+3OHPropan-1,C3H6O3,503-66-2,,CAS_conflict,SC:2521,3-Hydroxypropanoic acid,C3H6O3,HL,81598-26-7
+OHEtDiPhos-4,C2H8O7P2,2809-21-4,SC:436,formula_parent_CAS,SC:436,HEDPA,C2H8O7P2,H4L,2809-21-4
+2SHAcet-2,C2H4O2S,68-11-1,SC:596,formula_parent_CAS,SC:596,Thioglycolic,C2H4O2S,H2L,68-11-1
+DTPMP-9,C9H28N3O15P5,,,unresolved,,,,,
+EDTMP-8,C6H20N2O12P4,1429-50-1,SC:434,formula_parent_CAS,SC:434,EDTPA,C6H20N2O12P4,H8L,1429-50-1
+5UTP-4,,,,unresolved,,,,,
+NMeEtDiAm,C3H10N2,109-81-9,,ambiguous,NIST:7161|SC:1308,,,,
+232Tet,C7H20N4,4741-99-5,SC:12,formula_parent_CAS,SC:12,"1,4,8,11-Tetraazaundecane",C7H20N4,L,4741-99-5
+2SHPropan-2,C3H6O2S,79-42-5,SC:366,formula_parent_CAS,SC:366,Thiolactic acid,C3H6O2S,H2L,79-42-5
+34DHPG-3,C8H9NO4,,,unresolved,,,,,
+SalHydroxam-2,C7H7NO3,89-73-6,SC:204,formula_parent_CAS,SC:204,2-Hydroxybenzohydroxamic acid (salicylhydroxamic acid),C7H7NO3,H2L,89-73-6
+DTTAP-5,C15H25N3O10,,,unresolved,,,,,
+25TDDS-4,C15H18N2O8,,,unresolved,,,,,
+Glutaric-2,C5H8O4,,SC:420,checked_synonym,SC:420,Glutaric acid,C5H8O4,H2L,110-94-1
+Adipic-2,C6H10O4,124-04-9,SC:401,formula_parent_CAS,SC:401,Adipic acid,C6H10O4,H2L,124-04-9
+SerHydroxam-1,C3H8N2O3,4370-83-6,,unresolved,,,,,
+GlyHydroxam-1,C2H6N2O2,5349-80-4,,unresolved,,,,,
+MetHydroxam-1,C5H12N2O2S,4475-94-9,,unresolved,,,,,
+3AmButan-1,C4H9NO2,541-48-0,,CAS_conflict,SC:2894,3-Aminobutyric,C4H9NO2,HL,2835-82-7
+MeAm,CH5N,74-89-5,SC:155,formula_parent_CAS,SC:155,Methylamine,CH5N,L,74-89-5
+HisGly-1,C8H12N4O3,2578-58-7,SC:274,formula_parent_CAS,SC:274,His-Gly,C8H12N4O3,HL,2578-58-7
+Carnosine-1,C9H14N4O3,305-84-0,SC:272,formula_parent_CAS,SC:272,Carnosine,C9H14N4O3,HL,305-84-0
+ValVal-1,C10H20N2O3,,,unresolved,,,,,
+GlyMet-1,C7H14N2O3S,554-94-9,SC:726,formula_parent_CAS,SC:726,Gly-Met,C7H14N2O3S,HL,554-94-9
+MetGly-1,C7H14N2O3S,14486-03-4,SC:727,formula_parent_CAS,SC:727,Met-Gly,C7H14N2O3S,HL,14486-03-4
+MetMet-1,C10H20N2O3S2,7349-78-2,NIST:6523,formula_parent_name,NIST:6523,L-Methionyl-L-methionine,C10H20N2O3S2,HL,
+MetSmc-1,C9H18N2O3S2,,,unresolved,,,,,
+SmcMet-1,C9H18N2O3S2,,,unresolved,,,,,
+SmcSmc-1,C8H16N2O3S2,,,unresolved,,,,,
+GlyHisGly-1,C10H15N5O4,7758-33-0,SC:716,formula_parent_CAS,SC:716,Gly-His-Gly,C10H15N5O4,HL,7758-33-0
+GlpHisOMe,C12H16N4O4,,,unresolved,,,,,
+ProGlyGlyGly-1,C11H18N4O5,,,unresolved,,,,,
+GlyProGlyGly-1,C11H18N4O5,,,unresolved,,,,,
+GlyGlyProGly-1,C11H18N4O5,,,unresolved,,,,,
+GlyGlyGlyPro-1,C11H18N4O5,,,unresolved,,,,,
+ProGly-1,C7H12N2O3,2578-57-6,,unresolved,,,,,
+GlyPro-1,C7H12N2O3,704-15-4,SC:257,formula_parent_CAS,SC:257,Gly-Pro,C7H12N2O3,HL,704-15-4
+SarGlyGlyGly-1,C9H16N4O5,,,unresolved,,,,,
+GlySarGlyGly-1,C9H16N4O5,,,unresolved,,,,,
+GlyGlySarGly-1,C9H16N4O5,,,unresolved,,,,,
+GlyGlyGlySar-1,C9H16N4O5,,,unresolved,,,,,
+SarGly-1,C5H10N2O3,,NIST:6408,formula_parent_name,NIST:6408,Sarcosylglycine,C5H10N2O3,HL,
+GlySar-1,C5H10N2O3,29816-01-1,,ambiguous,NIST:6387|SC:2331,,,,
+GlySarGly-1,C7H13N3O4,,,unresolved,,,,,
+GlyGlySar-1,C7H13N3O4,38937-80-3,,unresolved,,,,,
+TyrProGlyTyr-3,C25H30N4O7,,,unresolved,,,,,
+TyrGlyProTyr-3,C25H30N4O7,,,unresolved,,,,,
+Tartronic-2,C3H4O5,80-69-3,SC:839,formula_parent_CAS,SC:839,Tartronic acid,C3H4O5,H2L,80-69-3
+Uridine-1,C9H12N2O6,58-96-8,SC:828,formula_parent_CAS,SC:828,Uridine,C9H12N2O6,HL,58-96-8
+TyrHydroxam-2,C9H12N2O3,4985-42-6,,unresolved,,,,,
+TrpHydroxam-1,C11H13N3O2,14954-40-6,,unresolved,,,,,
+LDopaHydroxam-2,C9H12N2O4,,,unresolved,,,,,
+NorleuHydroxam-1,C6H14N2O2,69749-17-3,SC:1546,formula_parent_CAS,SC:1546,2-Amino-N-hydroxyhexanamide,C6H14N2O2,HL,69749-17-3
+TyrLeu-2,C15H22N2O4,17355-10-1,,unresolved,,,,,
+LeuTyr-2,C15H22N2O4,968-21-8,,unresolved,,,,,
+3MePyrazole,C4H6N2,1453-58-3,,ambiguous,NIST:7773|SC:368,,,,
+35DiMePyrazole,C5H8N2,67-51-6,,ambiguous,NIST:7775|SC:369,,,,
+124Triazole,C2H3N3,288-88-0,,unresolved,,,,,
+4Am124Triazole,C2H4N4,584-13-4,,unresolved,,,,,
+Thiazole,C3H3NS,288-47-1,,ambiguous,NIST:7764|SC:382,,,,
+4MeThiazole,C4H5NS,693-95-8,SC:820,formula_parent_name,SC:820,4-Methiazole,C4H5NS,L,
+2AmThiazole,C3H4N2S,96-50-4,SC:821,formula_parent_name,SC:821,2-Aminothiazole,C3H4N2S,L,
+1MeImidazole,C4H6N2,616-47-7,,ambiguous,NIST:7796|SC:354,,,,
+2MeImidazole,C4H6N2,693-98-1,,ambiguous,NIST:7800|SC:122,,,,
+Isr-1,C3H7NO3,632-12-2,SC:351,formula_parent_CAS,SC:351,iso-Serine,C3H7NO3,HL,632-12-2
+BCMCHDiAm,C12H24N4O2,,,unresolved,,,,,
+LArabinosylThiaproline-1,C8H15NO6S,,,unresolved,,,,,
+DXylosylThiaproline-1,C8H15NO6S,,,unresolved,,,,,
+DGalactosylThiaproline-1,C9H17NO7S,,,unresolved,,,,,
+DGlucosylThiaproline-1,C9H17NO7S,,,unresolved,,,,,
+DRibosylThiaproline-1,C8H15NO6S,,,unresolved,,,,,
+LRhamnosylThiaproline-1,C9H17NO6S,,,unresolved,,,,,
+DArabinosylThiaproline-1,C8H15NO6S,,SC:6380,formula_parent_name,SC:6380,2-(D-Arabinosyl)thiazolidine-4-carboxylic acid,C8H15NO6S,HL,
+DLyxosylThiaproline-1,C8H15NO6S,,SC:6378,formula_parent_name,SC:6378,2-(D-Lyxosyl)thiazolidine-4-carboxylic acid,C8H15NO6S,HL,
+DMannosylThiaproline-1,C9H17NO7S,,,unresolved,,,,,
+DDeOxGlucosylThiaproline-1,C9H17NO6S,,SC:6381,formula_parent_name,SC:6381,2-(D-Deoxyglucosyl)thiazolidine-4-carboxylic acid,C9H17NO6S,HL,
+2PrThiaproline-1,C7H13NO2S,,SC:6377,formula_parent_name,SC:6377,2-Propylthiazolidine-4-carboxylic acid,C7H13NO2S,HL,
+PheProGlyGly-1,C18H24N4O5,,,unresolved,,,,,
+GlyProPheGly-1,C18H24N4O5,,,unresolved,,,,,
+GlyProDPheGly-1,C18H24N4O5,,,unresolved,,,,,
+GlyProGlyPhe-1,C18H24N4O5,,,unresolved,,,,,
+SCOOMeCys-2,C5H9NO4S,638-23-3,NIST:5865,formula_parent_name,NIST:5865,L-2-Amino-3-(carboxymethylthio)propanoic acid,C5H9N1O4S1,H2L,
+Meacycline-2,C22H22N2O8,914-00-1,,unresolved,,,,,
+GlyGlyProGly*2-1,C22H34N8O9,,,unresolved,,,,,
+GlyGlyProLys-1,C15H27N5O5,,,unresolved,,,,,
+GlyGlyProLys*2-1,C30H52N10O9,,,unresolved,,,,,
+ProLeuHydroxam-1,C11H21N3O3,,,unresolved,,,,,
+ProLeuGlyHydroxam-1,C13H24N4O4,,,unresolved,,,,,
+34ADEP-4,C8H12NO5P,,,unresolved,,,,,
+34ADMP-4,C7H10NO5P,,,unresolved,,,,,
+LDopa-3,C9H11NO4,59-92-7,SC:5,formula_parent_CAS,SC:5,DOPA,C9H11NO4,H3L,59-92-7
+23ADMP-3,C7H10NO5P,,,unresolved,,,,,
+AlaAlaCys-2,C9H17N3O4S,,,unresolved,,,,,
+AlaCys-2,C6H12N2O3S,,,unresolved,,,,,
+PheCys-2,C12H16N2O3S,,,unresolved,,,,,
+TyrGly-2,C11H14N2O4,673-08-5,,unresolved,,,,,
+TyrAla-2,C12H16N2O4,730-08-5,,unresolved,,,,,
+TyrArg-2,C15H23N5O4,,,unresolved,,,,,
+TyrGlu-3,C14H18N2O6,2545-89-3,,unresolved,,,,,
+TyrHis-2,C15H18N4O4,,,unresolved,,,,,
+TyrTyr-3,C18H20N2O5,1050-28-8,,unresolved,,,,,
+TyrTrp-2,C20H21N3O4,,,unresolved,,,,,
+TyrPhe-2,C18H20N2O4,17355-11-2,,unresolved,,,,,
+GlyTyr-2,C11H14N2O4,658-79-7,,unresolved,,,,,
+PheTyr-2,C18H20N2O4,,,unresolved,,,,,
+AlaArg-1,C9H19N5O3,,,unresolved,,,,,
+LysTyr-2,C15H23N3O4,,,unresolved,,,,,
+TyrLys-2,C15H23N3O4,,,unresolved,,,,,
+ValHydroxam-1,C5H13N2O2,,,unresolved,,,,,
+bAlaHydroxam-1,C3H8N2O2,,SC:6666,formula_parent_name,SC:6666,beta-Alaninehydroxamic acid,C3H8N2O2,HL,
+Terpy,C15H11N3,1148-79-4,SC:488,formula_parent_CAS,SC:488,"2,2':6'2""-Terpyridine",C15H11N3,L,1148-79-4
+GlyCys-2,C5H10N2O3S,,NIST:6397,formula_parent_name,NIST:6397,Glycyl-L-cysteine,C5H10N2O3S1,H2L,
+DiEtOlAm,C4H11NO2,111-42-2,SC:89,formula_parent_CAS,SC:89,Diethanolamine,C4H11NO2,L,111-42-2
+MeoxEtAm,C3H9NO,109-85-3,SC:1575,formula_parent_CAS,SC:1575,2-Methoxyethylamine,C3H9NO,L,109-85-3
+AspHydroxam-2,C4H8N2O4,,,unresolved,,,,,
+AlaHydroxam-1,C3H8N2O2,16707-85-0,SC:1582,formula_parent_CAS,SC:1582,Ala-hydroxamic,C3H8N2O2,HL,16707-85-0
+AspArgValTyr-3,C24H37N7O8,,,unresolved,,,,,
+MeCOTyrIleHis-2,C23H31N5O6,,,unresolved,,,,,
+MeCOGlyGlyHis-1,C12H17N5O5,,,unresolved,,,,,
+HisProPhe-1,C20H25N5O4,,,unresolved,,,,,
+Angio5Ile-3,C50H71N13O12,1407-47-2,,unresolved,,,,,
+AlaAspSerGly-2,C12H20N4O8,,,unresolved,,,,,
+AlaAspOt-BuSerGly-1,C16H28N4O8,,,unresolved,,,,,
+AlaAspSerOCH2PhGly-2,C19H26N4O8,,,unresolved,,,,,
+ArgLysAspValTyr-2,C30H49N9O9,,,unresolved,,,,,
+AlaAlaAlaAla-1,C12H22N4O5,,,unresolved,,,,,
+OBenzSer-1,C10H13NO3,,,unresolved,,,,,
+MetNHMe,C6H14N2OS,,SC:6583,formula_parent_name,SC:6583,Methionine-N-methylamide,C6H14N2OS,L,
+ThioMetNHMe,C6H14N2S2,,,unresolved,,,,,
+LeuNHMe,C7H16N2O,,,unresolved,,,,,
+ThioLeuNHMe,C7H16N2S,,,unresolved,,,,,
+PheMetNHMe,C15H23N3O2S,,,unresolved,,,,,
+Smc-1,C4H9NO2S,1187-84-4,,ambiguous,SC:84,Methylcysteine,C4H9NO2S,HL,1187-84-4
+MetHis-1,C11H18N4O3S,,,unresolved,,,,,
+HisMet-1,C11H18N4O3S,,,unresolved,,,,,
+PheGlyProPhe-1,C25H30N4O5,,,unresolved,,,,,
+TyrGlyProPhe-2,C25H30N4O6,,,unresolved,,,,,
+PheGlyProTyr-2,C25H30N4O6,,,unresolved,,,,,
+GlyLeuTyr-2,C17H25N3O5,4306-24-5,,unresolved,,,,,
+GlyTyrGly-2,C13H17N3O5,,,unresolved,,,,,
+TyrGlyGly-2,C13H17N3O5,,,unresolved,,,,,
+DiBenzEn,C16H20N2,140-28-3,,unresolved,,,,,
+MetDMet-1,C10H20N2O3S2,,,unresolved,,,,,
+SmcDMet-1,C9H18N2O3S2,,,unresolved,,,,,
+DMetSmc-1,C9H18N2O3S2,,,unresolved,,,,,
+HisHis-1,C12H16N6O3,,,unresolved,,,,,
+DHisHis-1,C12H16N6O3,,,unresolved,,,,,
+ProHis-1,C11H16N4O3,,,unresolved,,,,,
+DProHis-1,C11H16N4O3,,,unresolved,,,,,
+CysOMe-1,C4H9NO2S,,,ambiguous,SC:84,Methylcysteine,C4H9NO2S,HL,1187-84-4
+2SHSuccin-3,C4H6O4S,70-49-5,SC:109,formula_parent_CAS,SC:109,Thiomalic acid,C4H6O4S,H3L,70-49-5
+ThioAlaAlaOMe,C7H14N2O2S,,,unresolved,,,,,
+NAcHis-1,C8H11N3O3,,NIST:5967,formula_parent_name,NIST:5967,N-Acetyl-L-histidine,C8H11N3O3,HL,
+NAcHistamine,C7H11N3O,673-49-4,,ambiguous,NIST:7856|SC:7412,,,,
+26PyridineDiCOO-2,C7H5NO4,499-83-2,,CAS_conflict,SC:418,Dipicolinic aci,C7H5NO4,H2L,449-83-2
+OHLys-1,C6H14N2O3,13204-98-3,SC:1585,formula_parent_CAS,SC:1585,5-Hydroxylysine,C6H14N2O3,HL,13204-98-3
+HisHydroxam-1,C6H10N4O2,25486-00-4,SC:2554,formula_parent_CAS,SC:2554,"2-Amino-3-(4'-imidazolyl)propanehydroxamic acid, Histidine-hydroxamic acid",C6H10N4O2,HL,25486-00-4
+Catechin-4,C15H14O6,154-23-4,SC:2737,formula_parent_CAS,SC:2737,Catechin,C15H14O6,H4L,154-23-4
+Captopril-2,C9H15NO3S,62571-86-2,SC:5773,formula_parent_CAS,SC:5773,Captopril,C9H15NO3S,H2L,62571-86-2
+Diglycol-2,C4H6O5,110-99-6,SC:243,formula_parent_CAS,SC:243,Diglycolic acid,C4H6O5,H2L,110-99-6
+GlySer-1,C5H10N2O4,7361-43-5,SC:281,formula_parent_CAS,SC:281,Gly-Ser,C5H10N2O4,HL,7361-43-5
+GlyAsn-1,C6H11N3O4,1999-33-3,SC:283,formula_parent_CAS,SC:283,Gly-Asn,C6H11N3O4,HL,1999-33-3
+GlyAsp-2,C6H10N2O5,4685-12-5,SC:282,formula_parent_CAS,SC:282,Gly-Asp,C6H10N2O5,H2L,4685-12-5
+GlyGlu-2,C7H12N2O5,7412-78-4,,ambiguous,NIST:6390|SC:280,,,,
+GlyAla-1,C5H10N2O3,3695-73-6,,ambiguous,NIST:6375|SC:56|SC:972,,,,
+oTyr-2,C9H11NO3,,SC:735,formula_parent_name,SC:735,o-Tyrosine,C9H11NO3,H2L,
+mTyr-2,C9H11NO3,587-33-7,SC:736,formula_parent_CAS,SC:736,m-Tyrosine,C9H11NO3,H2L,587-33-7
+HIMDA-2,C6H11NO5,93-62-9,SC:192,formula_parent_CAS,SC:192,HIMDA,C6H11NO5,H2L,93-62-9
+Gluconic-1,C6H12O7,526-95-4,SC:904,formula_parent_CAS,SC:904,Gluconic acid,C6H12O7,HL,526-95-4
+ArgLysAspVal-2,C21H40N8O7,,,unresolved,,,,,
+ArgLysAsp-2,C16H31N7O6,,,unresolved,,,,,
+ArgLys(Arg)Asp-2,C22H43N11O7,,,unresolved,,,,,
+Maltol-1,C6H6O3,118-71-8,SC:2442,formula_parent_CAS,SC:2442,Maltol,C6H6O3,HL,118-71-8
+Chromotropic-4,,,,unresolved,,,,,
+MeDiPhos-4,CH6O6P2,1984-15-2,,ambiguous,NIST:9126|SC:2384,,,,
+DiClMeDiPhos-4,CH4Cl2O6P2,,,unresolved,,,,,
+pClPhenMeDiPhos-4,,,,unresolved,,,,,
+23DiCOOPrDiPhos-6,,,,unresolved,,,,,
+Pyrr55DiPhos-5,,,,unresolved,,,,,
+DeDiMeAmTetracycline-2,C20H19NO8,,,unresolved,,,,,
+DeOxDeMeTetracycline-2,C21H22N2O8,,,unresolved,,,,,
+Spermine,C10H26N4,71-44-3,SC:291,formula_parent_CAS,SC:291,Spermine,C10H26N4,L,71-44-3
+DiPhosGlyceric-5,,,,unresolved,,,,,
+5AMP-2,C10H14N5O7P,61-19-8,,CAS_conflict,SC:842,AMP-5,C10H14N5O7P,H2L,18422-05-4
+Magneson1-2,C12H9N3O4,,,unresolved,,,,,
+4Am3OHBu-2,C4H9NO3,924-49-2,,unresolved,,,,,
+N3-1,HN3,,SC:441,checked_binding_species,SC:441,Azide,N3-,HL,7782-79-8
+PhenPhos-2,C6H7O3P,,,unresolved,,,,,
+[HexPhos]-2,C6H13O3P,,,unresolved,,,,,
+tBuPhos-2,C4H11O3P,,,unresolved,,,,,
+DiMeAmMeEtPhos-2,C5H14NO3P,,,unresolved,,,,,
+EtThioMePhos-2,C3H9O3PS,,,unresolved,,,,,
+3PhosPropan-3,C3H7O5P,5962-42-5,SC:522,formula_parent_CAS,SC:522,3-Phosphonopropanoic acid,C3H7O5P,H3L,5962-42-5
+Djenkolic-2,C7H14N2O4S2,498-59-9,,unresolved,,,,,
+HomoCis-2,C8H16N2O4S2,462-10-2,SC:527,formula_parent_CAS,SC:527,"DL-4,4'-Dithiobis(2-aminobutanoic acid)",C8H16N2O4S2,H2L,462-10-2
+3ClPropan-1,C3H5ClO2,107-94-8,SC:1436,formula_parent_CAS,SC:1436,3-Chloropropanoic acid,C3H5O2Cl,HL,107-94-8
+3SHPropan-2,C3H6O2S,107-96-0,SC:437,formula_parent_CAS,SC:437,3-Mercaptopropanoic acid,C3H6O2S,H2L,107-96-0
+MeThioAcet-1,C3H6O2S,,NIST:8785,formula_parent_name,NIST:8785,(Methylthio)acetic acid,C3H6O2S1,HL,
+TriMeDiazaNonOMeOxime,C11H25N3O,,,unresolved,,,,,
+TriMeDiazaNonOxime,C10H23O,,,unresolved,,,,,
+NNDiMeEtDiAm,C4H12N2,108-00-9,,ambiguous,NIST:7296|SC:2661,,,,
+Ethambutol,C10H24N2O2,74-55-5,,CAS_conflict,SC:1403,Ethambutol,C10H24N2O2,L,36697-71-9
+EDBA-2,C10H20N2O4,498-17-9,,CAS_conflict,SC:8368,EDBA,C10H20N2O4,H2L,312538-62-8
+Sar-1,C3H7NO2,107-97-1,SC:87,formula_parent_CAS,SC:87,Sarcosine,C3H7NO2,HL,107-97-1
+Thioglycerol-1,C3H8O2S,96-27-5,SC:1848,formula_parent_CAS,SC:1848,1-Thioglycerol,C3H8O2S,HL,96-27-5
+1AmPr2ol,C3H9NO,2799-16-8,SC:905,formula_parent_CAS,SC:905,1-Aminopropan-2-ol,C3H9NO,L,2799-16-8
+3AmPropan12Diol,C3H9NO2,616-30-8,SC:4237,formula_parent_CAS,SC:4237,"3-Aminopropan-1,2-diol",C3H9NO2,L,616-30-8
+PO4Ser-3,C3H8NO6P,407-41-0,,CAS_conflict,SC:1865,Phosphoserine,C3H8NO6P,H3L,17885-08-4
+Squaric-2,C4H2O4,2892-51-5,SC:439,formula_parent_CAS,SC:439,Squaric acid,C4H2O4,H2L,2892-51-5
+Fumaric-2,C4H4O4,,,unresolved,,,,,
+OxAcet-2,C4H4O5,328-42-7,SC:1733,formula_parent_CAS,SC:1733,Oxobutanedioic,C4H4O5,H2L,328-42-7
+MeMalon-2,C4H6O4,,,unresolved,,,,,
+Butanoic-1,C4H8O2,107-92-6,SC:1118,formula_parent_CAS,SC:1118,n-Butanoic acid,C4H8O2,HL,107-92-6
+IButanoic-1,C4H8O2,79-31-2,SC:573,formula_parent_CAS,SC:573,Isobutyric acid,C4H8O2,HL,79-31-2
+EtoxAcet-1,C4H8O3,,SC:2996,formula_parent_name,SC:2996,Ethoxyacetic ac,C4H8O3,HL,627-03-2
+2OHButan-1,C4H8O3,,SC:423,formula_parent_name,SC:423,2-Hydroxybutanoic acid,C4H8O3,HL,965-70-8
+3OHButan-1,C4H8O3,300-85-6,SC:30,formula_parent_CAS,SC:30,3-Hydroxybutanoic acid,C4H8O3,HL,300-85-6
+4OHButan-1,C4H8O3,,SC:39,formula_parent_name,SC:39,4-Hydroxybutanoic acid,C4H8O3,HL,591-81-1
+2OH2MePropan-1,C4H8O3,,SC:81,formula_parent_name,SC:81,2-Hydroxy-2-methylpropanoic acid,C4H8O3,HL,594-61-6
+ThioDiAcet-2,C4H6O4S,123-93-3,SC:140,formula_parent_CAS,SC:140,Thiodiacetic,C4H6O4S,H2L,123-93-3
+NAcGly-1,C4H7NO3,543-24-8,SC:3586,formula_parent_CAS,SC:3586,N-Acetylglycine,C4H7NO3,HL,543-24-8
+MeEDTA-4,C11H18N2O8,4408-81-5,,ambiguous,SC:1655|SC:923,,,,
+EtThioAcet-1,C4H8O2S,,,unresolved,,,,,
+4AmButan-1,C4H9NO2,56-12-2,SC:574,formula_parent_CAS,SC:574,4-Aminobutyric,C4H9NO2,HL,56-12-2
+DMG-1,C4H9NO2,1118-68-9,,ambiguous,NIST:6015|SC:88,,,,
+HomoSer-1,C4H9NO3,672-15-1,,CAS_conflict,SC:578,Homoserine,C4H9NO3,HL,1927-25-9
+Etbis(ImMePhos)-4,C4H14N2O6P2,1733-49-9,,unresolved,,,,,
+2Furoic-1,C5H4O3,88-14-2,SC:2492,formula_parent_CAS,SC:2492,2-Furoic acid,C5H4O3,HL,88-14-2
+DiMeMalon-2,C5H8O4,595-46-0,SC:1144,formula_parent_CAS,SC:1144,Dimethylmalonic acid,C5H8O4,H2L,595-46-0
+EtMalon-2,C5H8O4,601-75-2,SC:479,formula_parent_CAS,SC:479,Ethylpropanedioic acid,C5H8O4,H2L,601-75-2
+[Pr]11DiCOO-2,C5H6O4,598-10-7,SC:70,formula_parent_CAS,SC:70,"Cyclopropane-1,1-dicarboxylic acid",C5H6O4,H2L,598-10-7
+Itaconic-2,C5H6O4,97-65-4,SC:398,formula_parent_CAS,SC:398,Itaconic acid,C5H6O4,H2L,97-65-4
+2AmPyridine,C5H6N2,504-29-0,SC:1478,formula_parent_CAS,SC:1478,2-Aminopyridine,C5H6N2,L,504-29-0
+3AmPyridine,C5H6N2,462-08-8,SC:1477,formula_parent_CAS,SC:1477,3-Aminopyridine,C5H6N2,L,462-08-8
+4AmPyridine,C5H6N2,504-24-5,SC:1356,formula_parent_CAS,SC:1356,4-Aminopyridine,C5H6N2,L,504-24-5
+Pivalic-1,C5H10O2,75-98-9,SC:3026,formula_parent_CAS,SC:3026,Pivalic acid,C5H10O2,HL,75-98-9
+Piperid,C5H11N,110-89-4,SC:105,formula_parent_CAS,SC:105,Piperidine,C5H11N,L,110-89-4
+13DiAm2AmMe2MePr,C5H15N3,,,unresolved,,,,,
+147Triazaoct,C5H15N3,,SC:1066,formula_parent_name,SC:1066,"1,4,7-Triazaoctane",C5H15N3,L,34066-95-0
+Citraconic-2,C5H6O4,498-23-7,SC:3021,formula_parent_CAS,SC:3021,Citraconic acid,C5H6O4,H2L,498-23-7
+AlaGly-1,C5H10N2O3,687-69-4,,ambiguous,NIST:6403|SC:55,,,,
+GlyGlyOMe,C5H10N2O3,,SC:4324,formula_parent_name,SC:4324,Glycylglycine methyl ester,C5H10N2O3,L,5619-16-9
+5AmPentan-1,C5H11NO2,660-88-8,SC:1845,formula_parent_CAS,SC:1845,5-Aminopentanoic acid,C5H11NO2,HL,660-88-8
+bAlaGlyNH2-2,C5H11N3O2,,,unresolved,,,,,
+Ethionine-1,C6H13NO2S,103364-66-5,,CAS_conflict,SC:1909,Ethionine,C6H13NO2S,HL,67-21-0
+Tau-1,C2H7NO3S,107-35-7,SC:2214,formula_parent_CAS,SC:2214,Taurine,C2H7NO3S,HL,107-35-7
+Resorcinol-2,C6H6O2,108-46-3,SC:3645,formula_parent_CAS,SC:3645,Resorcinol,C6H6O2,H2L,108-46-3
+Pyrogallol-3,C6H6O3,87-66-1,SC:696,formula_parent_CAS,SC:696,Pyrogallol,C6H6O3,H3L,87-66-1
+2MePyridine,C6H7N,109-06-8,SC:320,formula_parent_CAS,SC:320,Picoline,C6H7N,L,109-06-8
+3MePyridine,C6H7N,108-99-6,SC:324,formula_parent_CAS,SC:324,beta-Picoline,C6H7N,L,108-99-6
+NorEpinephrine-2,C8H11NO3,138-65-8,SC:253,formula_parent_CAS,SC:253,Noradrenaline,C8H11NO3,H2L,138-65-8
+Epinephrine-2,C9H13NO3,51-43-4,,ambiguous,SC:252|SC:3879,,,,
+ProLeuGlyNH2,C13H24N4O3,2002-44-0,,unresolved,,,,,
+GlybAlaNH2-2,C5H11N3O2,,,unresolved,,,,,
+NCOOMeSer-2,C5H9NO5,,,unresolved,,,,,
+1AmPentPhos-2,C5H14NO3P,,,unresolved,,,,,
+BHAMP-2,C5H14NO5P,,,unresolved,,,,,
+Tricarballylic-3,C6H8O6,99-14-9,SC:1620,formula_parent_CAS,SC:1620,Tricarballylic,C6H8O6,H3L,99-14-9
+Bctn,C9H20N4O2,,,unresolved,,,,,
+Bcen,C8H18N4O2,,,unresolved,,,,,
+2Am2Thiazoline,C3H6N2S,1779-81-3,SC:1400,formula_parent_CAS,SC:1400,2-Amino-2-thiazoline,C3H6N2S,L,1779-81-3
+Thiaproline-1,C4H7NO2S,44-27-9,,CAS_conflict,SC:1183,Thioproline,C4H7NO2S,HL,444-27-9
+Isocitric-3,C6H8O7,,SC:2527,formula_parent_name,SC:2527,Isocitric acid,C6H8O7,H3L,1637-73-6
+2AmMePyridine,C6H8N2,3731-51-9,,ambiguous,SC:502|SC:6095,,,,
+MeHistamine,C6H11N3,,SC:4350,formula_parent_name,SC:4350,4-(2-Methylaminoethyl)imidazole,C6H11N3,L,34392-54-6
+159Triazanon,C6H17N3,56-18-8,SC:968,formula_parent_CAS,SC:968,"1,5,9-Triazanonane, 4-azaheptane-1,7-diamine",C6H17N3,L,56-18-8
+4Me147Triazaoct,C6H17N3,,SC:4355,formula_parent_name,SC:4355,"4-Methyl-1,4,7-triazaoctane",C6H17N3,L,
+Nicotinic-1,C6H5NO2,59-67-6,SC:419,formula_parent_CAS,SC:419,Nicotinic acid,C6H5NO2,HL,59-67-6
+4ClCat-2,C6H5ClO2,,,unresolved,,,,,
+Cupferron-1,C6H6N2O2,135-20-6,SC:637,formula_parent_CAS,SC:637,Cupferron,C6H6N2O2,HL,135-20-6
+12BisCOOMeThioEthan-2,C6H10O4S2,,SC:438,formula_parent_name,SC:438,"1,2-Bis(carboxymethylthio)ethane",C6H10O4S2,H2L,7244-02-2
+33'ThioDiPr-2,C6H10O4S,111-17-1,SC:139,formula_parent_CAS,SC:139,"3,3'-Thiodipropanoic acid",C6H10O4S,H2L,111-17-1
+AlaAla-1,C6H12N2O3,1948-31-8,,ambiguous,NIST:6424|SC:53,,,,
+bAlabAla-1,C6H12N2O3,,,unresolved,,,,,
+Norleu-1,C6H13NO2,327-57-1,,CAS_conflict,SC:602,Norleucine,C6H13NO2,HL,616-06-8
+6AmHexan-1,C6H13NO2,60-32-2,SC:1846,formula_parent_CAS,SC:1846,6-Aminohexanoic acid,C6H13NO2,HL,60-32-2
+5ADP-3,C10H15N5O10P2,58-64-0,,CAS_conflict,SC:2181,ADP,C10H15N5O10P2,H3L,20398-34-9
+DGEN,C6H14N4O2,,,unresolved,,,,,
+BenzImidazole,C7H6N2,51-17-2,SC:52,formula_parent_CAS,SC:52,Benzimidazole,C7H6N2,L,51-17-2
+[Pent]11DiCOO-2,C7H10O4,,,unresolved,,,,,
+2(2AmEt)pyridine,C7H10N2,2706-56-1,,ambiguous,NIST:8085|SC:2748,,,,
+2DiMeAmPyrid,C7H10N2,5683-33-0,NIST:8112,formula_parent_name,NIST:8112,2-(Methylaminomethyl)pyridine,C7H10N2,L,
+DiEtMalon-2,C7H12O4,510-20-3,SC:482,formula_parent_CAS,SC:482,Diethylpropanedioic acid (Diethylmalonic acid),C7H12O4,H2L,510-20-3
+BuMalon-2,C7H12O4,534-59-8,SC:480,formula_parent_CAS,SC:480,Butylpropanedioic acid (Butylmalonic acid),C7H12O4,H2L,534-59-8
+Pimelic-2,C7H12O4,,,unresolved,,,,,
+DiMeHistamine,C7H13N3,,SC:4424,formula_parent_name,SC:4424,4-(2-Dimethylaminoethyl)imidazole,C7H13N3,L,673-46-1
+35DiNitrSal-2,C7H4N2O7,609-99-4,SC:400,formula_parent_CAS,SC:400,"3,5-Dinitrosalicylic acid",C7H4N2O7,H2L,609-99-4
+23PyridineDiCOO-2,C7H5NO4,89-00-9,SC:567,formula_parent_CAS,SC:567,Quinolinic acid,C7H5NO4,H2L,89-00-9
+24PyridineDiCOO-2,C7H5NO4,,SC:566,formula_parent_name,SC:566,"2,4-Pyridinedicarboxylic acid",C7H5NO4,H2L,499-80-9
+25PyridineDiCOO-2,C7H5NO4,100-26-5,SC:2528,formula_parent_CAS,SC:2528,"2,5-Pyridinedicarboxylic acid, Isocinchomeronic acid",C7H5NO4,H2L,100-26-5
+3NitrSal-2,C7H5NO5,85-38-1,SC:1416,formula_parent_CAS,SC:1416,Nitrosalicylic,C7H5NO5,H2L,85-38-1
+5NitrSal-2,C7H5NO5,96-97-9,SC:148,formula_parent_CAS,SC:148,Nitrosalicylic,C7H5NO5,H2L,96-97-9
+SulfSalAld-2,C7H6O5S,25149-61-5,,CAS_conflict,SC:3151,Salicylaldehyde-5-sulfonic acid,C7H6O5S,H2L,29848-93-9
+BenzHydroxam-1,C7H7NO2,495-18-1,SC:184,formula_parent_CAS,SC:184,Benzohydroxamic acid,C7H7NO2,HL,495-18-1
+4AmSal-2,C7H7NO3,65-49-6,SC:1112,formula_parent_name,SC:1112,4-Aminosalicylic acid,C7H7NO3,H2L,
+Spinacine-1,C7H9N3O2,,SC:4441,formula_parent_name,SC:4441,Spinacine,C7H9N3O2,HL,
+GlybAlaGly-1,C7H13N3O4,,,unresolved,,,,,
+GlyGlybAla-1,C7H13N3O4,,,unresolved,,,,,
+GlyVal-1,C7H14N2O3,1963-21-9,NIST:6380,formula_parent_name,NIST:6380,Glycyl-L-valine,C7H14N2O3,HL,
+323Tet,C8H22N4,10563-26-5,,CAS_conflict,SC:4494,"1,5,8,12-Tetraazadodecane",C8H22N4,L,41240-14-6
+EDDM-4,C8H12N2O8,,,unresolved,,,,,
+ThioBisEtThioAcet-2,C8H14O4S3,,,unresolved,,,,,
+GlyLeu-1,C8H16N2O3,869-19-2,,ambiguous,NIST:6382|SC:255,,,,
+NAcLys-1,C8H16N2O3,,SC:3838,formula_parent_name,SC:3838,6-Acetylamino-2-aminohexanoic acid,C8H16N2O3,HL,83874-82-2
+LeuGly-1,C8H16N2O3,686-50-0,SC:1248,formula_parent_CAS,SC:1248,Leu-Gly,C8H16N2O3,HL,686-50-0
+2ThenTriFAcone-1,C8H5F3O2S,,,unresolved,,,,,
+333Tet,C9H24N4,4605-14-5,SC:1797,formula_parent_CAS,SC:1797,"1,5,9,13-Tetraazatridecane",C9H24N4,L,4605-14-5
+Tris3AmPrAm,C9H24N4,,,unresolved,,,,,
+Penten,C10H28N6,,,unresolved,,,,,
+2QuinCOO-1,C10H7NO2,93-10-7,SC:2209,formula_parent_CAS,SC:2209,Quinaldic acid,C10H7NO2,HL,93-10-7
+8QuinCOO-1,C10H7NO2,86-59-9,SC:873,formula_parent_CAS,SC:873,Quinoline-8-carboxylic acid,C10H7NO2,HL,86-59-9
+EDDS-4,C10H16N2O8,,SC:1100,formula_parent_name,SC:1100,EDDS,C10H16N2O8,H4L,52759-67-8
+LeuGlyGly-1,C10H19N3O4,1187-50-4,SC:1230,formula_parent_CAS,SC:1230,Leu-Gly-Gly,C10H19N3O4,HL,1187-50-4
+2Thenoic-1,C5H4O2S,527-72-0,SC:2312,formula_parent_CAS,SC:2312,2-Thenoic acid,C5H4O2S,HL,527-72-0
+bAlaGly-1,C5H10N2O3,,,unresolved,,,,,
+GlybAla-1,C5H10N2O3,7536-21-2,SC:9057,formula_parent_CAS,SC:9057,Gly-b-Ala,C5H10N2O3,HL,7536-21-2
+PAR-2,C11H9N3O2,1141-59-9,SC:636,formula_parent_CAS,SC:636,PAR,C11H9N3O2,H2L,1141-59-9
+N6Me2PyridMeAsp-2,C11H14N2O4,,,unresolved,,,,,
+TriMDTA-4,C11H18N2O8,1939-36-2,,unresolved,,,,,
+2OHTriMDTA-4,C11H18N2O9,3148-72-9,SC:431,formula_parent_CAS,SC:431,HDPTA,C11H18N2O9,H4L,3148-72-9
+AlaGlyGlyGlyGly-1,C11H19N5O6,,,unresolved,,,,,
+GlyGlyGlyGlyAla-1,C11H19N5O6,,,unresolved,,,,,
+dlBDTA-4,C12H20N2O8,,,ambiguous,SC:1742,BDTA,C12H20N2O8,H4L,868-43-9
+mBDTA-4,C12H20N2O8,,SC:3992,formula_parent_name,SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",C12H20N2O8,H4L,22968-57-6
+EDDG-4,C12H20N2O8,,,unresolved,,,,,
+Pyrid2Azo4DiMeAniline,C13H14N4,13103-75-8,SC:473,formula_parent_CAS,SC:473,"4-(2-Pyridylazo)-N,N-dimethylaniline",C13H14N4,L,13103-75-8
+DGEDTA-4,C14H22N4O10,,SC:2371,formula_parent_name,SC:2371,DGENTA,C14H22N4O10,H4L,29725-86-8
+Caffeic-2,C9H8O4,331-39-5,,unresolved,,,,,
+4NitrPhenOPO3-2,,,,unresolved,,,,,
+NapthOPO3-2,,,,unresolved,,,,,
+PhenOPO3-2,,,,unresolved,,,,,
+1GlucoseOPO3-2,,,,unresolved,,,,,
+2GlycerolOPO3-2,C3H9O6P,,,unresolved,,,,,
+MeOPO3-2,,,,unresolved,,,,,
+12BenzDiAm,C6H8N2,95-54-5,SC:2899,formula_parent_CAS,SC:2899,"1,2-Diaminobenzene, 1,2-Phenylenediamine",C6H8N2,L,95-54-5
+HexMDTA-4,C14H24N2O8,1633-00-7,,ambiguous,NIST:6315|SC:5076|SC:920,,,,
+Cimetidine,C10H16N6S,51481-61-9,SC:5716,formula_parent_CAS,SC:5716,Cimetidine,C10H16N6S,L,51481-61-9
+MECAMS-9,,,,unresolved,,,,,
+343LICAMS-12,,,,unresolved,,,,,
+4LICAMS-6,,,,unresolved,,,,,
+Inositol126TriPhos-6,,,,unresolved,,,,,
+AibAib-1,C8H16N2O3,39692-70-1,SC:5505,formula_parent_CAS,SC:5505,2-Methylalanyl-2-methylalanine,C8H16N2O3,HL,39692-70-1
+[33]N11,C22H55N11,60464-68-8,SC:5836,formula_parent_CAS,SC:5836,"1,4,7,10,13,16,19,22,25,28,31-Undecaazacyclotritriacontane",C22H55N11,L,60464-68-8
+[36]N12,C24H60N12,24904-24-3,SC:5837,formula_parent_CAS,SC:5837,"1,4,7,10,13,16,19,22,25,28,31,34-Dodecaazacyclohexatriacontane",C24H60N12,L,24904-24-3
+IPr2EDTA:DiHydroxam-4,C16H10N4O8,,,unresolved,,,,,
+IPr2DTPA:DiHydroxam-5,C20H37N5O10,,,unresolved,,,,,
+NTMP-6,C3H12NO9P3,6419-19-8,SC:2920,formula_parent_CAS,SC:2920,NTPA,C3H12NO9P3,H6L,6419-19-8
+8QuinOPO3-2,C9H8NO4P,,,unresolved,,,,,
+8QuinMeOPO3-1,C10H10NO4P,,,unresolved,,,,,
+[18]N2O4:MeCOO*2-2,C16H30N2O8,,NIST:6071,formula_parent_name,NIST:6071,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane-N,N'-diacetic acid",C16H30N2O8,H2L,
+[18]N2O4:MeCOO-1,C14H28N2O6,,,unresolved,,,,,
+[18]N2O4:EtCOO*2-2,C18H34N2O8,,,unresolved,,,,,
+[18]N2O4:EtCOO-1,C15H30N2O6,,,unresolved,,,,,
+SHBED-6,C20H26N2O12S2,,,unresolved,,,,,
+5Sulf23DiOHDiMeBenzAm-3,,,,unresolved,,,,,
+[22]Pyrid2N4,C22H34N6,,,unresolved,,,,,
+GlutarBisIPrDiHydroxam-2,C11H22N2O4,90149-53-4,,unresolved,,,,,
+AdipBisIPrDiHydroxam-2,C12H24N2O4,73586-25-1,,unresolved,,,,,
+PimelBisIPrDiHydroxam-2,C13H26N2O4,90149-54-5,,unresolved,,,,,
+SuberBisIPrDiHydroxam-2,C14H28N2O4,73586-26-2,,unresolved,,,,,
+Rhodotorulic-2,C14H24N4O6,18928-00-2,NIST:9906,formula_parent_name,NIST:9906,Rhodotorulic acid,C14H24N4O6,H2L,
+[9]N2O,C6H14N2O,,SC:2357,formula_parent_name,SC:2357,"1-Oxa-4,7-diazacyclononane",C6H14N2O,L,
+[9]N2S,C6H14N2S,,SC:5635,formula_parent_name,SC:5635,"1-Thia-4,7-diazacyclononane",C6H14N2S,L,
+[10]N3,C7H17N3,,SC:101,formula_parent_name,SC:101,"1,4,7-Triazacyclodecane",C7H17N3,L,
+[11]N3,C8H19N3,,SC:2403,formula_parent_name,SC:2403,"1,4,8-Triazacycloundecane",C8H19N3,L,36532-31-7
+[12]N3,C9H21N3,294-80-4,SC:1531,formula_parent_CAS,SC:1531,"1,5,9-Triazacyclododecane",C9H21N3,L,294-80-4
+[9]N3,C6H15N3,,SC:26,formula_parent_name,SC:26,"1,4,7-Triazacyclononane",C6H15N3,L,4730-54-5
+[9]N3:Acet*3-3,C12H21N3O6,56491-86-2,SC:5589,formula_parent_name,SC:5589,NOTA,C12H21N3O6,H3L,
+1OH2Pyridinone-1,C5H5NO2,822-89-9,,unresolved,,,,,
+1OH2Pyridinone6DMC-1,C8H10N2O3,94781-90-5,,unresolved,,,,,
+3OH2Pyridinone-1,C5H5NO2,16867-04-2,SC:2316,formula_parent_CAS,SC:2316,"2,3-Dihydroxypyridine, 3-Hydroxypyridin-2(1H)-one",C5H5NO2,HL,16867-04-2
+3OH4Pyridinone-1,C5H5NO2,1121-23-9,SC:2315,formula_parent_CAS,SC:2315,3-Hydroxypyridin-4(1H)-one,C5H5NO2,HL,1121-23-9
+Tetracycline-2,C22H24N2O8,60-54-8,SC:2201,formula_parent_CAS,SC:2201,Tetracycline,C22H24N2O8,H2L,60-54-8
+OxTetracycline-2,C22H24N2O9,79-57-2,SC:2202,formula_parent_CAS,SC:2202,Oxotetracycline,C22H24N2O9,H2L,79-57-2
+Doxycycline-2,C22H24N2O8,17086-28-1,,unresolved,,,,,
+ClTetracycline-2,C22H23ClN2O8,57-62-5,,CAS_conflict,SC:3515,Aureomycin,C22H23N2O8Cl,H2L,56235-18-8
+HBEDPO-6,C18H26N2O8P2,,,unresolved,,,,,
+COOMeTartronic-3,C5H6O7,,SC:8107,formula_parent_name,SC:8107,Carboxymethyltartronic acid,C5H6O7,H3L,
+DiTartronic-4,C6H6O9,,,unresolved,,,,,
+[24]N6O2,C16H38N6O2,,,unresolved,,,,,
+TyrTyrTyr-4,C27H29N3O7,7390-78-5,,unresolved,,,,,
+2AmPhen13PrDiol,C9H13NO2,28143-91-1,,unresolved,,,,,
+HBEDPOMe-4,C20H30N2O8P2,,,unresolved,,,,,
+HBEDPOEt-4,C22H34N2O8P2,,,unresolved,,,,,
+HBED-4,C20H24N2O6,35998-29-9,,CAS_conflict,SC:2208,HBED,C20H24N2O6,H4L,3625-89-6
+PheNH2,C9H12N2O,5241-58-7,,ambiguous,NIST:6958|SC:5974,,,,
+MePheNH2,C10H14N2O,,,unresolved,,,,,
+ValNH2,C5H12N2O,,,ambiguous,NIST:6956|SC:5977,,,,
+ProNH2,C5H10N2O,7531-52-4,SC:5978,formula_parent_CAS,SC:5978,Prolinamide,C5H10N2O,L,7531-52-4
+AlaNH2,C3H8N2O,,,ambiguous,NIST:6954|SC:5392,,,,
+GlyGlyTyrNHMe-1,C14H20N4O4,,,unresolved,,,,,
+LHRH-1,C55H75N17O13,9034-40-6,,unresolved,,,,,
+TDS-6,C12H14O14,,SC:5895,formula_parent_name,SC:5895,"3,6-Dioxaoctane-1,2,4,5,7,8-hexacarboxylic acid",C12H14O14,H6L,111451-17-3
+TMS-4,C8H10O10,,SC:5894,formula_parent_name,SC:5894,"1-Hydroxy-3-oxapentane-1,2,4,5-tetracarboxylic acid",C8H10O10,H4L,
+Galacturonic-1,C6H10O7,685-73-4,SC:290,formula_parent_CAS,SC:290,Galacturonic,C6H10O7,HL,685-73-4
+Glucosaminic-1,C6H13NO6,3646-68-2,,CAS_conflict,SC:4387,2-Amino-2-deoxy-D-gluconic acid,C6H13NO6,HL,84518-56-9
+1245BenzTetrCOO-4,C10H6O8,89-05-4,SC:519,formula_parent_CAS,SC:519,Pyromellitic Ac,C10H6O8,H4L,89-05-4
+ICRF198-2,C11H20N4O6,,,unresolved,,,,,
+ICRF226-2,C12H22N4O6,,,unresolved,,,,,
+TyrGlyGlyPheMet-2,C27H35N5O7S,58569-55-4,,unresolved,,,,,
+TyrGlyGlyPheMetCONHCH3-1,C28H38N6O6S,,,unresolved,,,,,
+TyrDAlaGlyPheMetCONHCH2CH2NH2-1,C30H43N7O6S,,,unresolved,,,,,
+TyrDAlaGlyPheNHCH(CH2CHMe2)OH-2,C28H38N4O7,,,unresolved,,,,,
+GlyGlyGlyGlyGly-1,C10H17N5O6,7093-67-6,,unresolved,,,,,
+TyrDAlaGlyPheMetCONMe2-1,C30H42N6O6S,,,unresolved,,,,,
+BIM,C7H8N4,,,ambiguous,SC:1928|SC:2641,,,,
+LeuHydroxam-1,C6H14N2O2,31982-78-2,,unresolved,,,,,
+Dopamine-2,C8H11NO2,51-61-6,,CAS_conflict,SC:251,Dopamine,C8H11NO2,H2L,579-59-9
+HBED:TetraMe-4,C24H32N2O6,,,unresolved,,,,,
+PLED-4,C22H30N4O8,,,unresolved,,,,,
+HBPLED-4,C21H27N3O7,,,unresolved,,,,,
+HBPLED:Me*4-3,C24H33N3O6,,,unresolved,,,,,
+2Am1PrPhos-2,C3H10NO3P,,SC:4243,formula_parent_name,SC:4243,2-Aminopropane-1-phosphonic acid,C3H10NO3P,H2L,28660-33-5
+2AmEtPhos-2,C2H8NO3P,2041-14-7,SC:1863,formula_parent_CAS,SC:1863,2-Aminoethanephosphonic acid,C2H8NO3P,H2L,2041-14-7
+Di2AmPyrid,C10H9N3,1202-34-2,SC:2428,formula_parent_CAS,SC:2428,Dipyridylamine,C10H9N3,L,1202-34-2
+Dec110DiPhos-4,C10H24O6P2,,,unresolved,,,,,
+CimetSulfox,C10H16N6OS,,SC:5996,formula_parent_name,SC:5996,Cimetidine sulfoxide,C10H16N6OS,L,54237-72-8
+Adenine-1,C5H5N5,73-24-5,,unresolved,,,,,
+3Am3PhosPr-3,C3H8NO5P,,,unresolved,,,,,
+5'DeOxPyridox-1,C8H9NO2,,,unresolved,,,,,
+Schiff:3APP&DPL-4,C11H17N2O7P,,,unresolved,,,,,
+[14]N4:5Oxo,C10H22N4O,85828-26-8,SC:5498,formula_parent_CAS,SC:5498,"1,4,8,11-Tetraazacyclotetradecane-5-one",C10H22N4O,L,85828-26-8
+[14]N4:5Oxo7Pyrid,C15H25N5O,108643-56-7,,unresolved,,,,,
+[16]N5:14Oxo,C11H25N5O,91328-02-8,SC:1605,formula_parent_CAS,SC:1605,"1,5,8,11,14-Pentaazacyclohexadecane-2-one",C11H25N5O,L,91328-02-8
+[14]N4:5Oxo7Phen,C26H26N4O2,129620-89-9,,unresolved,,,,,
+[14]N4:5Oxo7PhenNO2,C26H25N5O3,129620-90-2,,unresolved,,,,,
+PLED:Me*4-2,C24H34N4O8,,,unresolved,,,,,
+HBED:tBu-4,C30H44N2O6,,,unresolved,,,,,
+HBMA-4,C24H34N2O5,,,unresolved,,,,,
+[12]N3:Acet*3-3,C15H27N3O6,106415-34-3,,unresolved,,,,,
+[18]14S2O4,C12H24O4S2,,,unresolved,,,,,
+[18]110S2O4,C12H24O4S2,,,unresolved,,,,,
+[18]O6,C12H24O6,17455-13-9,SC:577,formula_parent_CAS,SC:577,18-Crown-6,C12H24O6,L,17455-13-9
+HBEDNH2-4,C20H26N4O4,,,unresolved,,,,,
+ThrHydroxam-1,C4H10N2O3,36207-45-1,,unresolved,,,,,
+PheHydroxam-1,C9H12N2O2,36207-44-0,,unresolved,,,,,
+Sen,C11H30N6,,SC:6595,formula_parent_name,SC:6595,"5-(4'-Amino-2'-azabutane)-5-methyl-3,7-diazanonane-1,9-diamine",C11H30N6,L,
+EtSen,C12H32N6,,,unresolved,,,,,
+[18]N6,C12H30N6,296-35-5,SC:143,formula_parent_CAS,SC:143,"1,4,7,10,13,16-Hexaazacyclooctadecane",C12H30N6,L,296-35-5
+[10]N3:Acet*3-3,C13H23N3O6,,,unresolved,,,,,
+[10]N3:9Me:Acet*3-3,C14H25N3O6,,,unresolved,,,,,
+[10]N3:99DiMe:Acet*3-3,C15H27N3O6,,,unresolved,,,,,
+3Am124Triazole,C2H4N4,61-82-5,,unresolved,,,,,
+AlaAlaAspAla-2,C13H22N4O7,,,unresolved,,,,,
+Glucosamine,C6H13NO5,3416-24-8,SC:565,formula_parent_CAS,SC:565,D-Glucosamine,C6H13NO5,L,3416-24-8
+Minocycline-2,C23H27N3O7,10118-90-8,,unresolved,,,,,
+Demeclocycline-2,C21H22ClN2O8,127-33-3,,unresolved,,,,,
+PhenEDTA-4,C16H20N2O8,,,unresolved,,,,,
+mDiPhenEDTA-4,C22H24N2O8,,,unresolved,,,,,
+DiPhenEDTA-4,C22H24N2O8,,,unresolved,,,,,
+5GTP-4,,,,unresolved,,,,,
+5ITP-4,,,,unresolved,,,,,
+5CTP-4,,,,unresolved,,,,,
+5TTP-4,,,,unresolved,,,,,
+5CDP-3,,,,unresolved,,,,,
+5UDP-3,,,,unresolved,,,,,
+3AMP-2,C10H14N5O7P,84-21-9,SC:2438,formula_parent_CAS,SC:2438,AMP-3,C10H14N5O7P,H2L,84-21-9
+2AMP-2,C10H14N5O7P,,SC:2437,formula_parent_name,SC:2437,AMP-2,C10H14N5O7P,H2L,81012-86-4
+5GMP-2,C10H14N5O8P,85-32-5,,unresolved,,,,,
+[HisHis],C12H14N6O2,,,unresolved,,,,,
+5CMP-2,C9H14N3O8P,63-37-6,SC:1243,formula_parent_CAS,SC:1243,CMP-5,C9H14N3O8P,H2L,63-37-6
+5UMP-2,C9H13N2O9P,58-97-9,,unresolved,,,,,
+5TMP-2,C10H15N2O8P,365-07-1,SC:2949,formula_parent_CAS,SC:2949,TMP-5,C10H15N2O8P,H2L,365-07-1
+5GDP-3,,,,unresolved,,,,,
+mEHPG-4,C18H20N2O6,,,unresolved,,,,,
+Glyceric-1,C3H6O4,,SC:2520,formula_parent_name,SC:2520,Glyceric acid,C3H6O4,HL,473-81-4
+12PhenDTA-4,C14H16N2O8,40774-59-2,,ambiguous,NIST:6751|SC:1901,,,,
+Di2MeanePyrid,C11H10N2,,,unresolved,,,,,
+Di2KetPyrid,C11H8N2O,19437-26-4,SC:1151,formula_parent_CAS,SC:1151,Dipyridylketone,C11H8N2O,L,19437-26-4
+EDTP-4,C14H24N2O8,,,unresolved,,,,,
+mpp-1,C6H7NO2,17184-19-9,SC:5888,formula_parent_CAS,SC:5888,3-Hydroxy-2-methylpyridin-4(1H)-one,C6H7NO2,HL,17184-19-9
+dpp-1,C7H9NO2,30652-11-0,SC:2458,formula_parent_CAS,SC:2458,"3-Hydroxy-1,2-dimethylpyridin-4(1H)-one",C7H9NO2,HL,30652-11-0
+mepp-1,C8H11NO2,30652-12-1,SC:5889,formula_parent_CAS,SC:5889,3-Hydroxy-2-methyl-1-ethylpyridin-4-one,C8H11NO2,HL,30652-12-1
+PO4EtAm-2,C2H8NO4P,1071-23-4,SC:1864,formula_parent_CAS,SC:1864,2-Aminoethyl-dihydrogenphosphoric acid,C2H8NO4P,H2L,1071-23-4
+PO4MeSer-3,C4H10NO6P,,,unresolved,,,,,
+PO4Thr-3,C4H10NO6P,1114-81-4,,unresolved,,,,,
+22MeNSN,C5H14N2S,,SC:1299,formula_parent_name,SC:1299,2-Aza-5-thia-7-amino-heptane,C5H14N2S,L,
+23MeNSN,C6H16N2S,,SC:1298,formula_parent_name,SC:1298,2-Aza-5-thia-8-amino-octane,C6H16N2S,L,
+22Me*2NSN,C6H16N2S,,SC:1297,formula_parent_name,SC:1297,2-Aza-2'-methyl-5-thia-7-amino-heptane,C6H16N2S,L,
+23NSNMe*2,C7H18N2S,,,unresolved,,,,,
+23Me*2NSN,C7H18N2S,,SC:1300,formula_parent_name,SC:1300,2-Aza-2'-methyl-5-thia-8-amino-octane,C7H18N2S,L,
+5AQP-5,,,,unresolved,,,,,
+Cytidine,C9H13N3O5,65-46-3,SC:2152,formula_parent_CAS,SC:2152,Cytidine,C9H13N3O5,L,65-46-3
+LeuIle-1,C12H24N2O3,,,unresolved,,,,,
+MetVal-1,C10H20N2O3S,14486-13-6,,unresolved,,,,,
+BisTren,C24H54N8O3,64819-97-2,SC:5473,formula_parent_CAS,SC:5473,O-BisTren,C24H54N8O3,L,64819-97-2
+TRENCAM-6,C27H30N4O9,,,unresolved,,,,,
+nBuOPO3-2,,,,unresolved,,,,,
+RibosePO3-2,C5H11O8P,,,unresolved,,,,,
+Uracil-1,C4H4N2O2,66-22-8,SC:412,formula_parent_CAS,SC:412,Uracil,C4H4N2O2,HL,66-22-8
+Hypoxanthine-1,C5H4N4O,68-94-0,SC:1174,formula_parent_CAS,SC:1174,Hypoxanthine,C5H4N4O,HL,68-94-0
+Inosine-1,C10H12N4O5,58-63-9,SC:2344,formula_parent_CAS,SC:2344,Inosine,C10H12N4O5,HL,58-63-9
+BrAcet-1,C2H3BrO2,79-08-3,,ambiguous,NIST:8568|SC:1309,,,,
+IValeric-1,C5H10O2,503-74-2,SC:1311,formula_parent_CAS,SC:1311,IsoValeric acid,C5H10O2,HL,503-74-2
+tame,C5H15N3,,SC:153,formula_parent_name,SC:153,"1,1,1-Tris(aminomethyl)ethane",C5H15N3,L,15995-42-3
+NBenzSulfPhe-1,C15H15NO4S,,,unresolved,,,,,
+IPhth-2,C8H6O4,121-91-5,,unresolved,,,,,
+14BuDiAm,C4H12N2,110-60-1,SC:360,formula_parent_CAS,SC:360,Putrescine,C4H12N2,L,110-60-1
+Glyphosate-3,C3H8NO5P,1071-83-6,SC:1617,formula_parent_CAS,SC:1617,Glyphosate,C3H8NO5P,H3L,1071-83-6
+12BisCOOMeOxEthan-2,C6H10O6,,SC:242,formula_parent_name,SC:242,"1,2-Bis(carboxymethoxy)ethane",C6H10O6,H2L,23243-68-7
+Tapen,C14H36N6,4879-98-5,SC:5715,formula_parent_CAS,SC:5715,TAPEN,C14H36N6,L,4879-98-5
+AlaPhe-1,C12H16N2O3,3061-90-3,,ambiguous,NIST:6429|SC:6981,,,,
+ValPhe-1,C14H22N2O3,,,unresolved,,,,,
+NMeEDTA-3,C9H16N2O6,40423-02-7,SC:5717,formula_parent_CAS,SC:5717,MEDTA,C9H16N2O6,H3L,40423-02-7
+[Hex]14DiCOO-2,C8H12O4,619-82-9,,unresolved,,,,,
+[12]N4:Acet*4-4,C16H28N4O8,60239-18-1,SC:1017,formula_parent_CAS,SC:1017,DOTA,C16H28N4O8,H4L,60239-18-1
+GlyGlyHydroxam-1,C4H9N3O3,,,unresolved,,,,,
+GlyGlyGlyHydroxam-1,C6H12N4O4,,,unresolved,,,,,
+GlpHisProNH2,C16H22N6O4,,,unresolved,,,,,
+[14]N4,C10H24N4,295-37-4,SC:8,formula_parent_CAS,SC:8,Cyclam,C10H24N4,L,295-37-4
+[13]N4,C9H22N4,,SC:9,formula_parent_name,SC:9,"1,4,7,10-Tetraazacyclotridecane",C9H22N4,L,295-14-7
+[15]N4,C11H26N4,15439-16-4,SC:7,formula_parent_CAS,SC:7,"1,4,8,12-Tetraazacyclopentadecane",C11H26N4,L,15439-16-4
+[16]N4,C12H28N4,24772-41-6,SC:145,formula_parent_CAS,SC:145,"1,5,9,13-Tetraazacyclohexadecane",C12H28N4,L,24772-41-6
+[12]N3O:Acet*3-3,C14H25N3O7,,,unresolved,,,,,
+THEDACH,C14H30N2O4,,,unresolved,,,,,
+[18]N2O4:2OH[Hex]*2,C24H46N2O6,,,unresolved,,,,,
+BHEAC,C10H20NO3,,,unresolved,,,,,
+THEEN,C10H24N2O4,,,unresolved,,,,,
+[18]N2O4,C12H26N2O4,23978-55-4,SC:925,formula_parent_CAS,SC:925,"Cryptand 2,2",C12H26N2O4,L,23978-55-4
+Guanosine-1,C10H13N5O5,118-00-3,SC:1402,formula_parent_CAS,SC:1402,Guanosine,C10H13N5O5,HL,118-00-3
+PhenAcet-1,C8H8O2,103-82-2,,ambiguous,NIST:8521|SC:1361,,,,
+Hydrocinnam-1,C9H10O2,501-52-0,SC:1362,formula_parent_CAS,SC:1362,Benzylacetic,C9H10O2,HL,501-52-0
+4PhenBu-1,C10H12O2,1821-12-1,NIST:8524,formula_parent_name,NIST:8524,4-Phenylbutanoic acid,C10H12O2,HL,
+5PhenValer-1,C11H14O2,2270-20-4,,unresolved,,,,,
+[18]N2O4:2OHEt*2,C16H34N2O6,,,unresolved,,,,,
+Xanthine-1,C5H4N4O2,,,unresolved,,,,,
+Xanthosine-1,C10H12N4O6,5968-90-1,,unresolved,,,,,
+TriMDDA-2,,,,unresolved,,,,,
+EDD2P-2,C8H16N2O4,,SC:267,formula_parent_name,SC:267,"1,2-Diaminoethane-N,N'-di(2-propanoic acid)",C8H16N2O4,H2L,
+DiMeEDDA-2,C8H16N2O4,,,unresolved,,,,,
+6BrKoj-1,C6H5BrO4,,,unresolved,,,,,
+6IKoj-1,C6H5IO4,,,unresolved,,,,,
+GlutarDiHydroxam-2,C5H10N2O4,7068-55-5,,unresolved,,,,,
+N2COOEtIDA-3,C7H11NO6,,,unresolved,,,,,
+EtPhosphinDiAcet-2,C6H11O4P,,,unresolved,,,,,
+4MeImidazole,C4H6N2,822-36-6,,ambiguous,NIST:7803|SC:353,,,,
+12DiMeImidazole,C5H8N2,1739-84-0,SC:173,formula_parent_name,SC:173,"1,2-Dimethylimidazole",C5H8N2,L,
+NBenzPro-1,C12H15NO2,,,unresolved,,,,,
+2OHMePyridine,C6H7NO,586-98-1,,ambiguous,NIST:7984|SC:3094,,,,
+BAMTPH-3,C18H24N6O9,,,unresolved,,,,,
+IPrAm,C3H9N,75-31-0,SC:157,formula_parent_CAS,SC:157,iso-Propylamine,C3H9N,L,75-31-0
+sBuAm,C4H11N,513-49-5,,unresolved,,,,,
+tamp,C6H17N3,,SC:171,formula_parent_name,SC:171,"1,1,1-Tris(aminomethyl)propane",C6H17N3,L,54473-27-7
+tach,C6H15N3,,,ambiguous,NIST:7096|SC:149,,,,
+[12]N4,C8H20N4,294-90-6,SC:10,formula_parent_CAS,SC:10,Cyclen,C8H20N4,L,294-90-6
+[15]N5,C10H25N5,,SC:99,formula_parent_name,SC:99,15-Ane-N5,C10H25N5,L,295-64-7
+[16]N5,C11H27N5,,SC:98,formula_parent_name,SC:98,"1,4,7,10,13-Pentaazacyclohexadecane",C11H27N5,L,29783-72-0
+[17]N5,C12H29N5,,SC:97,formula_parent_name,SC:97,"1,4,7,11,14-Pentaazacycloheptadecane",C12H29N5,L,
+ODEN,C4H12N2O,,,unresolved,,,,,
+[13]N3O,C9H21N3O,,SC:2479,formula_parent_name,SC:2479,"1-Oxa-4,7,11-triazacyclotridecane",C9H21N3O,L,
+[13]N2O2,C9H20N2O2,,SC:5662,formula_parent_name,SC:5662,13-AneN2O2,C9H20N2O2,L,60350-15-4
+[12]N3O,C8H19N3O,,SC:4430,formula_parent_name,SC:4430,"1-Oxa-4,7,10-triazacyclododecane",C8H19N3O,L,
+[12]17N2O2,C8H18N2O2,,,unresolved,,,,,
+DHEEN,C6H16N2O2,,,unresolved,,,,,
+BAEDOE,C6H16N2O2,,SC:915,formula_parent_name,SC:915,"3,6-Dioxaoctane-1,8-diamine",C6H16N2O2,L,
+"Gly""d""Ala-1",C5H8N2O3,,,unresolved,,,,,
+"Val""d""Ala-1",C8H14N2O3,,,unresolved,,,,,
+"Phe""d""Ala-1",C12H14N2O3,,,unresolved,,,,,
+"Gly""d""Leu-1",C8H14N2O3,,,unresolved,,,,,
+"Gly""d""Val-1",C7H12N2O3,,,unresolved,,,,,
+"Gly""d""Phe-1",C11H12N2O3,,,unresolved,,,,,
+FibrinoA-5,C63H97N19O26,25422-31-5,,unresolved,,,,,
+dl23BuDiAm,C4H12N2,,SC:59,formula_parent_name,SC:59,"DL-2,3-Diaminobutane",C4H12N2,L,563-86-0
+m23BuDiAm,C4H12N2,,SC:58,formula_parent_name,SC:58,Butanediamine,C4H12N2,L,20759-15-3
+mODS-4,C8H10O9,84852-72-2,SC:6611,formula_parent_CAS,SC:6611,meso-Oxydisuccinic acid,C8H10O9,H4L,84852-72-2
+racODS-4,C8H10O9,137172-86-2,SC:6612,formula_parent_CAS,SC:6612,SS-Oxydisuccinic acid,C8H10O9,H4L,137172-86-2
+imBenzHis-1,C13H15N3O2,16832-24-9,SC:6,formula_parent_CAS,SC:6,N3-Benzyl-L-histidine,C13H15N3O2,HL,16832-24-9
+AmImDiBenzHis-1,C20H21N3O2,57101-60-7,,unresolved,,,,,
+Aspartame-1,C14H18N2O5,22839-47-0,SC:417,formula_parent_CAS,SC:417,Aspartame,C14H18N2O5,HL,22839-47-0
+149Triazanon,C6H17N3,,,unresolved,,,,,
+148Triazaoct,C5H15N3,13531-52-7,SC:738,formula_parent_CAS,SC:738,"1,4,8-triazaoctane, N-(2-Aminoethyl)propane-1,3-diamine",C5H15N3,L,13531-52-7
+[12]N3O:Me*3,C11H25N3O,,SC:6392,formula_parent_name,SC:6392,"4,7,10-Trimethyl-1-oxa-4,7,10-triazacyclododecane",C11H25N3O,L,
+[14]2233N3O,C10H23N3O,,SC:6453,formula_parent_name,SC:6453,"1-Oxa-4,8,12-triazacyclotetradecane",C10H23N3O,L,
+[14]2233N3O:Me*3,C13H29N3O,,SC:6454,formula_parent_name,SC:6454,"4,8,12-Trimethyl-1-oxa-4,8,12-triazacyclotetradecane",C13H29N3O,L,
+[14]N4:Me*4,C14H32N4,41203-22-9,SC:935,formula_parent_CAS,SC:935,4-Mecyclam-14,C14H32N4,L,41203-22-9
+GlyGlyHisOMe,C11H17N5O4,,NIST:7858,formula_parent_name,NIST:7858,Glycylglycyl-L-histidine methyl ester,C11H17N5O4,L,
+PhCH2OCOGlyGlyHisOMe,C19H23N5O6,,,unresolved,,,,,
+GlyGlyHisGlyGly-1,C14H21N7O6,,,unresolved,,,,,
+GlyGlyHisGlyGlyOEt,C16H25N7O6,,,unresolved,,,,,
+PhCH2OCOGlyGlyHisGlyGlyOEt,C24H31N7O8,,,unresolved,,,,,
+GlyLeuGly-1,C10H19N3O4,,,unresolved,,,,,
+GlyGlyLeu-1,C10H19N3O4,14857-82-0,SC:1229,formula_parent_CAS,SC:1229,Gly-Gly-Leu,C10H19N3O4,HL,14857-82-0
+GlyThr-1,C6H12N2O4,7093-70-1,SC:2387,formula_parent_name,SC:2387,Gly-Thr,C6H12N2O4,HL,
+ThrGly-1,C6H12N2O4,,,unresolved,,,,,
+SerGly-1,C5H10N2O4,,,unresolved,,,,,
+Cytosine,C4H5N3O,71-30-7,,unresolved,,,,,
+Thymidine-1,C10H14N2O5,50-89-5,,unresolved,,,,,
+DiMeGlyox-2,C4H8N2O2,95-45-4,SC:2032,formula_parent_CAS,SC:2032,Dimethylglyoxim,C4H8N2O2,H2L,95-45-4
+5IMP-2,C10H13N4O8P,,,unresolved,,,,,
+tBuAm,C4H11N,75-64-9,SC:158,formula_parent_CAS,SC:158,t-Butylamine,C4H11N,L,75-64-9
+[Pent]Am,C5H11N,1003-03-8,SC:304,formula_parent_CAS,SC:304,Cyclopentylamine,C5H11N,L,1003-03-8
+DiEtAm,C4H11N,109-89-7,SC:1331,formula_parent_CAS,SC:1331,Diethylamine,C4H11N,L,109-89-7
+AladAla-1,C6H12N2O3,,NIST:6425,formula_parent_name,NIST:6425,L-Alanyl-D-alanine,C6H12N2O3,HL,
+17DiOH4Sulf2Napth-4,,,,unresolved,,,,,
+amMeHis-1,C7H11N3O2,332-80-9,,unresolved,,,,,
+amamDiMeHis-1,C8H13N3O2,24940-57-6,,unresolved,,,,,
+AmBenzHis-1,C13H15N3O2,,,unresolved,,,,,
+[18]N2O4:DiMe,C14H30N2O4,,NIST:7584,formula_parent_name,NIST:7584,"7,16-Dimethyl-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",C14H30N2O4,L,
+[18]N2O4:DiIsoPr,C18H38N2O4,,,unresolved,,,,,
+HisOMe,C7H11N3O2,,SC:3162,formula_parent_name,SC:3162,Histidine methyl ester,C7H11N3O2,L,7389-87-9
+PDDADP-4,C13H22N2O8,,,unresolved,,,,,
+[9]N3:MePhos*3-6,C9H24N3O9P3,,,unresolved,,,,,
+TetMDTA-4,C12H20N2O8,,,ambiguous,SC:1742,BDTA,C12H20N2O8,H4L,868-43-9
+GluconylGly-1,C8H15NO8,,,unresolved,,,,,
+PrAm,C3H9N,107-10-8,,ambiguous,NIST:6799|SC:2356,,,,
+13BuDiAm,C4H12N2,,SC:3580,formula_parent_name,SC:3580,"1,3-Diaminobutane",C4H12N2,L,590-88-5
+NN'DiMeEtDiAm,C4H12N2,110-70-3,,ambiguous,NIST:7172|SC:125,,,,
+NEtEtDiAm,C4H12N2,110-72-5,,ambiguous,NIST:7162|SC:1307,,,,
+HMTA,C6H12N4,100-97-0,SC:619,formula_parent_CAS,SC:619,Methenamine,C6H12N4,L,100-97-0
+ClMePhos-2,CH4ClO3P,,SC:1973,formula_parent_name,SC:1973,Chloromethylphosphonic acid,CH4O3ClP,H2L,2565-58-4
+AmMePhos-2,CH6NO3P,1066-51-9,SC:1981,formula_parent_name,SC:1981,AMPA,CH6NO3P,H2L,
+[Hex]11DiCOO-2,C8H12O4,,,unresolved,,,,,
+1MePiperidine,C6H13N,626-67-5,SC:1254,formula_parent_CAS,SC:1254,MePiperidine,C6H13N,L,626-67-5
+2MePiperidine,C6H13N,109-05-7,SC:1651,formula_parent_CAS,SC:1651,2-Pipecoline,C6H13N,L,109-05-7
+3MePiperidine,C6H13N,626-56-2,SC:1650,formula_parent_CAS,SC:1650,3-Pipecoline,C6H13N,L,626-56-2
+4MePiperidine,C6H13N,626-58-4,SC:1649,formula_parent_CAS,SC:1649,4-Pipecoline,C6H13N,L,626-58-4
+12PrDiol,C3H8O2,57-55-6,,unresolved,,,,,
+Glycerol,C3H8O3,56-81-5,SC:2707,formula_parent_CAS,SC:2707,Glycerol,C3H8O3,L,56-81-5
+Cysam-1,C2H7NS,60-23-1,SC:588,formula_parent_CAS,SC:588,2-Aminoethanethiol,C2H7NS,HL,60-23-1
+Et11DiPhos-4,C2H8O6P2,,,unresolved,,,,,
+Et12DiPhos-4,C2H8O6P2,,,unresolved,,,,,
+NNDiEtEtDiAm,C6H16N2,100-36-7,,ambiguous,NIST:7297|SC:3081,,,,
+NN'DiEtEtDiAm,C6H16N2,111-74-0,,ambiguous,NIST:7173|SC:970,,,,
+Glyoxylic-1,C2H2O3,563-96-2,,unresolved,,,,,
+1AmEtPhos-2,C2H8NO3P,6323-97-3,SC:1862,formula_parent_CAS,SC:1862,1-Aminoethanephosphonic acid,C2H8NO3P,H2L,6323-97-3
+CisDiHydroxam-2,C6H14N4O4S2,102601-57-0,,unresolved,,,,,
+Arsenazo3-8,C22H18As2N4O14S2,1668-00-4,SC:1148,formula_parent_CAS,SC:1148,Arsenazo III,C22H18N4O14As2S2,H8L,1668-00-4
+Calcon-3,C20H14N2O5S,,,unresolved,,,,,
+[2.2.2]crypt,C18H36N2O6,23978-09-8,SC:514,formula_parent_CAS,SC:514,"Cryptand 2,2,2",C18H36N2O6,L,23978-09-8
+4COO3Me3AzaBu*3N-3,C15H30N4O6,,,unresolved,,,,,
+3AmPrSulf-1,C3H9NO3S,3687-18-1,SC:4242,formula_parent_CAS,SC:4242,3-Aminopropanesulfonic acid,C3H9NO3S,HL,3687-18-1
+2Am2PrPhos-2,C3H10NO3P,,NIST:8341,formula_parent_name,NIST:8341,2-Amino-2-propylphosphonic acid,C3H10N1O3P1,H2L,
+3AmPrPhos-2,C3H10NO3P,13138-33-5,SC:1982,formula_parent_CAS,SC:1982,3-Aminopropylphosphonic acid,C3H10NO3P,H2L,13138-33-5
+PentMDTA-4,C13H22N2O8,,SC:921,formula_parent_name,SC:921,(Pentamethylenedinitrilo)tetraethanoic acid,C13H22N2O8,H4L,1798-14-7
+Di2PicAm,C12H13N3,,,unresolved,,,,,
+Tri2PicAm,C18H18N4,,,unresolved,,,,,
+Tet2PicEtDiAm,C26H28N6,,,unresolved,,,,,
+DHAP-2,,,,unresolved,,,,,
+1GlycerolOPO3-2,C3H9O6P,,,unresolved,,,,,
+HPEDDA-4,C18H20N2O6,,,unresolved,,,,,
+BleoMimic1,C14H20N6O,,,unresolved,,,,,
+BleoMimic2,C15H21N7O2,,,unresolved,,,,,
+[18]N4O2,C12H28N4O2,,,unresolved,,,,,
+1BuAm,C4H11N,109-73-9,SC:159,formula_parent_CAS,SC:159,Butylamine,C4H11N,L,109-73-9
+tamm,C4H13N3,,,unresolved,,,,,
+Aib-1,C4H9NO2,62-57-7,,unresolved,,,,,
+GlyOEt,C4H9NO2,,SC:3011,formula_parent_name,SC:3011,Glycine ethyl ester,C4H9NO2,L,623-33-6
+1Am2MePrPhos-2,C4H12NO3P,,SC:222,formula_parent_name,SC:222,AMPPH,C4H12NO3P,H2L,18108-24-2
+Croconic-2,C2H2O5,488-86-8,,unresolved,,,,,
+24DiMeImidazole,C5H8N2,,SC:3023,formula_parent_name,SC:3023,"2,4-Dimethylimidazole",C5H8N2,L,930-62-1
+2EtImidazole,C5H8N2,1072-62-4,SC:929,formula_parent_CAS,SC:929,2-Ethylimidazole,C5H8N2,L,1072-62-4
+Valeric-1,C5H10O2,109-52-4,SC:3027,formula_parent_CAS,SC:3027,n-Valeric acid,C5H10O2,HL,109-52-4
+DMPA-1,C5H10O4,4767-03-7,SC:4297,formula_parent_CAS,SC:4297,"2,2-Bis(hydroxymethyl)propanoic acid",C5H10O4,HL,4767-03-7
+1PentAm,C5H13N,110-58-7,,ambiguous,NIST:6801|SC:3613,,,,
+F*6Acac-1,C5H2F6O2,1522-22-1,SC:195,formula_parent_CAS,SC:195,HFA,C5H2O2F6,HL,1522-22-1
+Thymine-1,C5H6N2O2,65-71-4,SC:413,formula_parent_CAS,SC:413,Thymine,C5H6N2O2,HL,65-71-4
+5AmPentol,C5H13NO,2508-29-4,,ambiguous,NIST:6891|SC:3627,,,,
+Bis2AmEtDisulf,C4H12N2S2,,SC:3593,formula_parent_name,SC:3593,"2,2'-Dithiobis(ethylamine)",C4H12N2S2,L,51-85-4
+Aniline,C6H7N,62-53-3,SC:583,formula_parent_CAS,SC:583,Aniline,C6H7N,L,62-53-3
+Glyphosine-5,C4H11NO8P2,2439-99-8,,ambiguous,NIST:6019|SC:2129,,,,
+ThioBis2EtAm,C4H12N2S,,,unresolved,,,,,
+IBuAm,C4H11N,78-81-9,SC:2355,formula_parent_CAS,SC:2355,iso-Butylamine,C4H11N,L,78-81-9
+Tri2PicAm6Me,C21H24N4,,,unresolved,,,,,
+1Am3ThiaBu,C3H9NS,,,ambiguous,NIST:7010|SC:1215,,,,
+Hexanoic-1,C6H12O2,142-62-1,SC:964,formula_parent_CAS,SC:964,Hexanoic acid,C6H12O2,HL,142-62-1
+DABCO,C6H12N2,280-57-9,SC:3076,formula_parent_CAS,SC:3076,TED / DABCO,C6H12N2,L,280-57-9
+TriEtAm,C6H15N,121-44-8,SC:1340,formula_parent_CAS,SC:1340,Triethylamine,C6H15N,L,121-44-8
+TMEDA,C6H16N2,110-18-9,,ambiguous,NIST:7306|SC:124,,,,
+2NitrPhenol-1,C6H5NO3,88-75-5,SC:510,formula_parent_CAS,SC:510,2-Nitrophenol,C6H5NO3,HL,88-75-5
+3NitrPhenol-1,C6H5NO3,554-84-7,SC:739,formula_parent_CAS,SC:739,3-Nitrophenol,C6H5NO3,HL,554-84-7
+IHistamine,C5H9N3,,SC:4294,formula_parent_name,SC:4294,Isohistamine,C5H9N3,L,19225-96-8
+PhEt-1,,,,unresolved,,,,,
+4AmMe2MeImidazole,C5H9N3,,,unresolved,,,,,
+VTE:DCSA-4,C10H16N2O8S2,,,unresolved,,,,,
+VTE:DETS-2,C8H14O6S2,,,unresolved,,,,,
+VTE:DMES-2,C8H14O6S2,,,unresolved,,,,,
+EBDP-4,C14H24N2O8,,,unresolved,,,,,
+22DiMe13DiAmPr,C5H14N2,7328-91-8,SC:3029,formula_parent_CAS,SC:3029,"2,2-Dimethyl-1,3-diaminopropane",C5H14N2,L,7328-91-8
+mCresol-1,C7H8O,108-39-4,,unresolved,,,,,
+pCresol-1,C7H8O,106-44-5,SC:471,formula_parent_CAS,SC:471,p-Cresol,C7H8O,HL,106-44-5
+Quinic-1,C7H12O6,77-95-2,SC:2578,formula_parent_CAS,SC:2578,Quinic acid,C7H12O6,HL,77-95-2
+ValGly-1,C7H14N2O3,686-43-1,SC:3174,formula_parent_CAS,SC:3174,Val-Gly,C7H14N2O3,HL,686-43-1
+PhenoxAcet-1,C8H8O3,122-59-8,,ambiguous,NIST:8725|SC:1153,,,,
+AlaGlyGly-1,C7H13N3O4,3146-40-5,,unresolved,,,,,
+bAlaGlyGly-1,C7H13N3O4,,,unresolved,,,,,
+5AmSal-2,C7H7NO3,89-57-6,SC:2675,formula_parent_CAS,SC:2675,"2-Hydroxy-5-aminobenzoic acid, 5-Aminosalicylic acid",C7H7NO3,H2L,89-57-6
+GlyNorval-1,C7H14N2O3,,,unresolved,,,,,
+Pyridoxal-1,C8H9NO3,66-72-8,,CAS_conflict,SC:110,Pyridoxal,C8H9NO3,HL,65-22-5
+PMDT,C9H23N3,,,unresolved,,,,,
+Ephedrine,C10H15NO,90-81-3,,CAS_conflict,SC:1836,Ephedrine,C10H15NO,L,299-42-3
+Ptetraen,C11H30N6,,,unresolved,,,,,
+Di2EtPyrid,C12H12N2,,,unresolved,,,,,
+TEDTA-4,C12H20N2O8S,923-74-0,SC:3394,formula_parent_CAS,SC:3394,TEDTA,C12H20N2O8S,H4L,923-74-0
+GlyGlyAla-1,C7H13N3O4,19729-30-7,SC:3775,formula_parent_CAS,SC:3775,Gly-Gly-Ala,C7H13N3O4,HL,19729-30-7
+S2O3-2,H2O3S2,,SC:177,checked_binding_species,SC:177,Thiosulfate,S2O3--,H2L,
+EtDiAm:2OHPr*4,C14H32N2O4,102-60-3,SC:2678,formula_parent_CAS,SC:2678,"Tetra(2-hydroxypropyl)-N,N,N',N'-diaminoethane",C14H32N2O4,L,102-60-3
+OctaMDTA-4,C16H28N2O8,,,unresolved,,,,,
+Chelidam-3,C7H5NO5,138-60-3,,CAS_conflict,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid",C7H5NO5,H3L,499-51-4
+HexMe323Tet,C14H34N4,,,unresolved,,,,,
+AspAlaHisNHMe-1,C14H22N6O5,,,unresolved,,,,,
+GlyGlyHisNHMe-1,C11H19N6O3,,,unresolved,,,,,
+Nalidixic-1,C12H12N2O3,389-08-2,SC:1401,formula_parent_CAS,SC:1401,Nalidixic acid,C12H12N2O3,HL,389-08-2
+AEDA-1,C5H12N2O2S2,,,unresolved,,,,,
+CPTA-4,C9H10O8,,,unresolved,,,,,
+[Hex]Am,C6H13N,108-91-8,SC:314,formula_parent_CAS,SC:314,Cyclohexylamine,C6H13N,L,108-91-8
+Folic-3,C19H19N7O6,75708-92-8,SC:194,formula_parent_CAS,SC:194,Folic acid,C19H19N7O6,H3L,75708-92-8
+AcoxAcet-1,C4H6O4,13831-30-6,,ambiguous,NIST:8702|SC:4249,,,,
+PhenylSer-1,C9H11NO3,2584-75-0,,unresolved,,,,,
+EDDAbisMePhos-6,C8H18N2O10P2,2310-83-0,,ambiguous,SC:2436|SC:5667,,,,
+4MePhenDTA-4,C15H18N2O8,,NIST:6752,formula_parent_name,NIST:6752,"4-Methyl-1,2-phenylenedinitrilotetraacetic acid",C15H18N2O8,H4L,
+4ClPhenDTA-4,C14H15ClN2O8,,,unresolved,,,,,
+GlyHistamine,C7H12N4O,,NIST:7857,formula_parent_name,NIST:7857,Glycylhistamine,C7H12N4O1,L,
+SarHistamine,C8H14N4O,,SC:6726,formula_parent_name,SC:6726,Sarcosyl-histamine,C8H14N4O,L,
+Carcinine,C8H14N4O,,SC:260,formula_parent_name,SC:260,Carcinine,C8H14N4O,L,
+N2PyridMeAsp-2,C10H12N2O4,,SC:967,formula_parent_name,SC:967,2-Pyridylmethyliminodiethanoic acid,C10H12N2O4,H2L,16598-05-3
+HydrazineNNDiAcet-2,C4H8N2O4,,SC:1025,formula_parent_name,SC:1025,HDA,C4H8N2O4,H2L,19247-05-3
+Allopurinol-1,C5H4N4O,315-30-0,SC:1207,formula_parent_CAS,SC:1207,Allopurinol,C5H4N4O,HL,315-30-0
+ICRF236-2,C12H22N4O6,,,unresolved,,,,,
+ICRF243-2,C12H22N4O6,,,unresolved,,,,,
+[2.2.1]crypt,C16H32N2O5,31364-42-8,SC:837,formula_parent_CAS,SC:837,"Cryptand 2,2,1",C16H32N2O5,L,31364-42-8
+[2.1.1]crypt,C14H28N2O4,31250-06-3,SC:836,formula_parent_CAS,SC:836,"Cryptand 2,1,1",C14H28N2O4,L,31250-06-3
+mhpp-1,C12H19NO2,30652-18-7,,unresolved,,,,,
+[10]N2S:Acet*2-2,C11H20N2O4S,,NIST:6066,formula_parent_name,NIST:6066,"1-Thia-4,8-diazacyclodecane-N,N'-diacetic acid",C11H20N2O4S1,H2L,
+[9]N2S:Acet*2-2,C10H18N2O4S,,NIST:6065,formula_parent_name,NIST:6065,"1-Thia-4,7-diazacyclononane-N,N'-diacetic acid",C10H18N2O4S1,H2L,
+MeTyr-2,C10H13NO3,672-87-7,,unresolved,,,,,
+UramilIDA-3,C8H9N3O7,,,unresolved,,,,,
+1BuImidazole,C7H12N2,,NIST:7799,formula_parent_name,NIST:7799,1-Butylimidazole,C7H12N2,L,
+1Bu2MeImidazole,C8H14N2,,SC:6727,formula_parent_name,SC:6727,1-Butyl-2-methylimidazole,C8H14N2,L,
+1Bu2OHMeImidazole,C8H14N2O,,SC:6728,formula_parent_name,SC:6728,1-Butyl-2-hydroxymethylimidazole,C8H14N2O,L,
+Adriamycin-2,C27H29NO11,23214-92-8,,unresolved,,,,,
+Aerobactin-3,C22H36N4O13,,,unresolved,,,,,
+2MeNTA-3,C7H11NO6,,,ambiguous,NIST:6172|SC:1026,,,,
+N2COOPhenIDA-3,C11H11NO6,,NIST:6736,formula_parent_name,NIST:6736,N-(2-Carboxyphenyl)iminodiacetic acid,C11H11N1O6,H3L,
+EDD2IB-2,C10H20N2O4,,,unresolved,,,,,
+UDTMA-1,C6H15N3O2,55682-22-9,NIST:5958,formula_parent_name,NIST:5958,Diethylenetriamine-N(1)-acetic acid,C6H15N3O2,HL,
+Pyrrole2COO-1,C5H5NO2,634-97-9,SC:2877,formula_parent_CAS,SC:2877,Pyrrole-2-carboxylic acid,C5H5NO2,HL,634-97-9
+2EtNTA-3,C8H13NO6,,,unresolved,,,,,
+2PrNTA-3,C9H15NO6,,NIST:6174,formula_parent_name,NIST:6174,DL-2-Propylnitrilotriacetic acid,C9H15N1O6,H3L,
+22PrNTA-3,C9H15NO6,,,unresolved,,,,,
+[15]N3O2:Acet*3-3,C16H29N3O8,,,unresolved,,,,,
+[18]N3O3:Acet*3-3,C18H33N3O9,,,unresolved,,,,,
+N23DiOHPrIDA-2,C7H13NO6,,,unresolved,,,,,
+AcHydrazide,C2H6N2O,1068-57-1,SC:2566,formula_parent_CAS,SC:2566,Acethydrazide,C2H6N2O,L,1068-57-1
+MeUrea,C2H6N2O,598-50-5,SC:2019,formula_parent_CAS,SC:2019,Methylurea,C2H6N2O,L,598-50-5
+MeThiourea,C2H6N2S,598-52-7,SC:1077,formula_parent_CAS,SC:1077,Methyl-Thiourea,C2H6N2S,L,598-52-7
+24Thiazolidinedione-1,C3H3NO2S,,SC:388,formula_parent_name,SC:388,"2,4-Thiazolidinedione",C3H3NO2S,HL,2295-31-0
+Thiohydantoin,C3H4N2OS,503-87-7,SC:387,formula_parent_CAS,SC:387,Thiohydantoin,C3H4N2OS,L,503-87-7
+[21]N7,C14H35N7,296-85-5,SC:9052,formula_parent_CAS,SC:9052,"1,4,7,10,13,16,19-Heptaazacycloheneicosane",C14H35N7,L,296-85-5
+Thiazolidine,C3H7NS,,SC:385,formula_parent_name,SC:385,Thiazolidine,C3H7NS,L,504-78-9
+DiMeUrea,C3H8N2O,96-31-1,SC:2021,formula_parent_CAS,SC:2021,Dimethylurea,C3H8N2O,L,96-31-1
+EtUrea,C3H8N2O,625-52-5,SC:2020,formula_parent_CAS,SC:2020,Ethylurea,C3H8N2O,L,625-52-5
+EtThioUrea,C3H8N2S,625-53-6,SC:1079,formula_parent_CAS,SC:1079,Ethyl-thiourea,C3H8N2S,L,625-53-6
+2AmPr2ol,C3H9NO,,SC:945,formula_parent_name,SC:945,i-Propanolamine,C3H9NO,L,14008-30-1
+2AmPrThiol-1,C3H9NS,,SC:2596,formula_parent_name,SC:2596,2-Aminopropanethiol,C3H9NS,HL,10229-29-5
+NMe2AmEtThiol-1,C3H9NS,,SC:2593,formula_parent_name,SC:2593,N-Methyl-2-aminoethanethiol,C3H9NS,HL,10061-40-2
+bAlaNH2,C3H8N2O,,,unresolved,,,,,
+NPhosMeIDA-4,C5H10NO7P,5994-61-6,,ambiguous,NIST:6193|SC:2433,,,,
+[13]N4:Acet*4-4,C17H30N4O8,,,unresolved,,,,,
+[14]N4:Acet*4-4,C18H32N4O8,,SC:1019,checked_synonym,SC:1019,TETA,C18H32N4O8,H4L,60239-22-7
+12BisCOOMeAmEthan-2,C6H12N2O4,,,unresolved,,,,,
+GlyHisLys-1,C14H24N6O4,72957-37-0,,unresolved,,,,,
+TAR-2,C9H7N3O2S,2246-46-0,SC:707,formula_parent_CAS,SC:707,TAR,C9H7N3O2S,H2L,2246-46-0
+ArgAla-1,C9H19N5O3,,,unresolved,,,,,
+TetrThiaTridec,C9H20S4,,SC:2256,formula_parent_name,SC:2256,TTT,C9H20S4,L,25676-65-7
+TriIPropanolAm,C9H21NO3,122-20-3,SC:946,formula_parent_CAS,SC:946,Tri-isopropanolamine,C9H21NO3,L,122-20-3
+Bis2OHEtEDDA-2,C10H20N2O6,,,unresolved,,,,,
+[14]S4,C10H20S4,,SC:175,formula_parent_name,SC:175,14-Ane-S4,C10H20S4,L,24194-61-4
+[15]S5,C10H20S5,,SC:2257,formula_parent_name,SC:2257,"1,4,7,10,13-Pentathiacyclopentadecane",C10H20S5,L,
+[27]N9,C18H45N9,57970-53-3,,unresolved,,,,,
+AlaPro-1,C8H14N2O3,13485-59-1,SC:256,formula_parent_CAS,SC:256,Ala-Pro,C8H14N2O3,HL,13485-59-1
+ProAla-1,C8H14N2O3,6422-36-2,SC:263,formula_parent_CAS,SC:263,Pro-Ala,C8H14N2O3,HL,6422-36-2
+ProLeu-1,C11H20N2O3,52899-07-7,SC:258,formula_parent_CAS,SC:258,Pro-Leu,C11H20N2O3,HL,52899-07-7
+Arsenazo1-6,C16H13AsN2O11S2,,,unresolved,,,,,
+[14]2224N4,C10H24N4,,SC:286,formula_parent_name,SC:286,"1,4,7,10-Tetraazacyclotetradecane",C10H24N4,L,70072-63-8
+[12]N4:17Me*2,C10H24N4,,NIST:7426,formula_parent_name,NIST:7426,"1,7-Dimethyl-1,4,7,10-tetraazacyclododecane",C10H24N4,L,
+[Bu]11DiCOO-2,C6H8O4,5445-51-2,SC:69,formula_parent_CAS,SC:69,"Cyclobutane-1,1-dicarboxylic acid",C6H8O4,H2L,5445-51-2
+Spermidine,C7H19N3,124-20-9,SC:13,formula_parent_CAS,SC:13,Spermidine,C7H19N3,L,124-20-9
+PyroCatV-4,C19H14O7S,115-41-3,,unresolved,,,,,
+AmPhenMeDiPhos-4,C7H11NO6P2,,SC:4470,formula_parent_name,SC:4470,Amino(phenyl)methylenediphosphonic acid,C7H11NO6P2,H4L,4712-06-5
+SolochromeVR-3,,,,unresolved,,,,,
+3OH2Naphthoic-2,C11H8O3,92-70-6,SC:1130,formula_parent_CAS,SC:1130,2-Hydroxy-3-naphthoic acid (3-Hydroxy-2-naphthoic acid),C11H8O3,H2L,92-70-6
+Quercetin-5,,,,unresolved,,,,,
+mTartaric-2,C4H6O6,147-73-9,SC:91,formula_parent_CAS,SC:91,meso-Tartaric,C4H6O6,H2L,147-73-9
+MX3Tren2,C36H54N8,,,unresolved,,,,,
+[16]N4O,C11H26N4O,,SC:7856,formula_parent_name,SC:7856,"1-Oxa-4,7,11,14-tetraazacyclohexadecane",C11H26N4O,L,73396-34-6
+CPDTA-4,C13H20N2O8,,NIST:6298,formula_parent_name,NIST:6298,"trans-1,2-Cyclopentylenedinitrilotetraacetic acid",C13H20N2O8,H4L,
+1BuEDTA-4,C14H24N2O8,,NIST:6282,formula_parent_name,NIST:6282,DL-(Butylethylene)dinitrilotetraacetic acid,C14H24N2O8,H4L,
+4AmPyrid26DiCOO-2,C7H6N2O4,,NIST:6780,formula_parent_name,NIST:6780,"4-Aminopyridine-2,6-dicarboxylic acid",C7H6N2O4,H2L,
+4DiMeAmPyrid,C7H10N2,1122-58-3,SC:492,formula_parent_CAS,SC:492,"4-(N,N-Dimethylamino)pyridine",C7H10N2,L,1122-58-3
+[Pent]11OHCOO-1,C6H10O3,,SC:3649,formula_parent_name,SC:3649,1-Hydroxycyclopentanecarboxylic acid,C6H10O3,HL,16841-19-3
+123BenzTriCOO-3,C9H6O6,36362-97-7,,CAS_conflict,SC:1621,Hemimellitic ac,C9H6O6,H3L,569-51-7
+124BenzTriCOO-3,C9H6O6,528-44-9,SC:1622,formula_parent_CAS,SC:1622,Trimellitic aci,C9H6O6,H3L,528-44-9
+135BenzTriCOO-3,C9H6O6,554-95-0,SC:1623,formula_parent_CAS,SC:1623,"1,3,5-Benzenetricarboxylic acid",C9H6O6,H3L,554-95-0
+PhosAcet-3,C2H5O5P,4408-78-0,,ambiguous,NIST:8630|SC:4225,,,,
+Suberic-2,C8H14O4,,,unresolved,,,,,
+TPhth-2,C8H6O4,100-21-0,,unresolved,,,,,
+DDC-1,C5H11NS2,,SC:2126,formula_parent_name,SC:2126,Diethyldithiocarbamic acid,C5H11NS2,HL,147-84-2
+TriClMePhos-2,CH2Cl3O3P,,SC:1970,formula_parent_name,SC:1970,Trichloromethylphosphonic acid,CH2O3Cl3P,H2L,5994-41-2
+DiClMePhos-2,CH3Cl2O3P,,SC:1972,formula_parent_name,SC:1972,Dichloromethylphosphonic acid,CH3O3Cl2P,H2L,13113-88-7
+BrMePhos-2,CH4BrO3P,,SC:1974,formula_parent_name,SC:1974,Bromomethylphosphonic acid,CH4O3BrP,H2L,7582-40-3
+IMePhos-2,CH4IO3P,,SC:1976,formula_parent_name,SC:1976,Iodomethylphosphonic acid,CH4O3IP,H2L,13298-02-7
+OHMePhos-2,CH5O4P,,SC:1977,formula_parent_name,SC:1977,Hydroxymethylphosphonic acid,CH5O4P,H2L,2617-47-2
+MePhos-2,CH5O3P,,SC:1752,formula_parent_name,SC:1752,Methylphosphonic acid,CH5O3P,H2L,13590-71-1
+EtPhos-2,C2H7O3P,,SC:1978,formula_parent_name,SC:1978,Ethylphosphonic acid,C2H7O3P,H2L,71778-99-9
+NMeAmMePhos-2,C2H8NO3P,,,unresolved,,,,,
+NEtAmMePhos-2,C3H10NO3P,,NIST:8379,formula_parent_name,NIST:8379,N-Ethylaminomethylphosphonic acid,C3H10N1O3P1,H2L,
+NNDiMeAmMePhos-2,C3H10NO3P,,NIST:8393,formula_parent_name,NIST:8393,"N,N-Dimethylaminomethylphosphonic acid",C3H10N1O3P1,H2L,
+NNDiEtAmMePhos-2,C5H14NO3P,,NIST:8394,formula_parent_name,NIST:8394,"N,N-Diethylaminomethylphosphonic acid",C5H14N1O3P1,H2L,
+2Am3AmMe4MeoxMe6MePyrid,C9H15N3O,,SC:6150,formula_parent_name,SC:6150,2-Amino-3-aminomethyl-4-methoxymethyl-6-methylpyridine,C9H15N3O,L,96551-18-7
+2Am3AmMe4Me6MeoxMePyrid,C9H15N3O,,NIST:8109,formula_parent_name,NIST:8109,2-Amino-3-aminomethyl-4-methyl-6-methoxymethylpyridine,C9H15N3O1,L,
+2Am3AmMe4Me6MePyrid,C8H13N3,,NIST:8107,formula_parent_name,NIST:8107,"2-Amino-3-aminomethyl-4,6-dimethylpyridine",C8H13N3,L,
+NEtIDA-2,C6H11NO4,,NIST:6141,formula_parent_name,NIST:6141,N-Ethyliminodiacetic acid,C6H11N1O4,H2L,
+NPrIDA-2,C7H13NO4,,NIST:6142,formula_parent_name,NIST:6142,N-Propyliminodiacetic acid,C7H13N1O4,H2L,
+2MeBuDioic-2,C5H8O4,498-21-5,SC:2234,formula_parent_CAS,SC:2234,Methylsuccinic acid,C5H8O4,H2L,498-21-5
+Pyridoxamine-1,C8H12N2O2,,SC:1175,formula_parent_name,SC:1175,Pyridoxamine,C8H12N2O2,HL,85-87-0
+33'DiThioDiPr-2,C6H10O4S2,,,unresolved,,,,,
+HisNH2,C6H10N4O,,NIST:7855,formula_parent_name,NIST:7855,L-Histidinamide,C6H10N4O1,L,
+Pyridoxine-1,C8H11NO3,,SC:254,formula_parent_name,SC:254,Vitamin B6,C8H11NO3,HL,65-23-6
+TriMeAmMePhos-1,C4H13NO3,,,unresolved,,,,,
+Glp-1,C5H7NO3,98-79-3,,unresolved,,,,,
+2PrThioAcet-1,C5H10O2S,,,unresolved,,,,,
+5OHTrp-2,C11H12N2O3,56-69-9,,CAS_conflict,SC:4839,5-Hydroxytryptophan,C11H12N2O3,H2L,114-03-4
+TyrOMe-1,C10H13NO3,1080-06-4,,unresolved,,,,,
+AlaHis-1,C9H14N4O3,3253-17-6,SC:5767,formula_parent_CAS,SC:5767,Ala-His,C9H14N4O3,HL,3253-17-6
+LeuHis-1,C12H20N4O3,,,unresolved,,,,,
+GlyLys-1,C8H17N3O3,,,unresolved,,,,,
+ValLys-1,C11H23N3O3,,,unresolved,,,,,
+HisLys-1,C12H21N5O3,,,unresolved,,,,,
+EDDPrDA-4,C12H20N2O8,,SC:3388,checked_synonym,SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",C12H20N2O8,H4L,40623-42-5
+242Tet,C8H22N4,,SC:1545,formula_parent_name,SC:1545,"1,4,9,12-Tetraazadodecane",C8H22N4,L,35513-90-7
+Me222TetMe,C8H22N4,25077-85-4,NIST:7236,formula_parent_name,NIST:7236,"2,5,8,11-Tetraazadodecane",C8H22N4,L,
+3Pyridinol,C5H5NO,109-00-2,SC:1475,formula_parent_CAS,SC:1475,3-Pyridinol,C5H5NO,L,109-00-2
+EDDPI-2,C4H14N2O4P2,,,unresolved,,,,,
+EtGlycol,C2H6O2,107-21-1,SC:924,formula_parent_CAS,SC:924,Ethyleneglycol,C2H6O2,L,107-21-1
+EDTPI-4,C6H20N2O8P4,,,unresolved,,,,,
+1OH4Sulf2Napthoic-3,C11H8O6S,,SC:1996,formula_parent_name,SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,C11H8O6S,H3L,66695-90-7
+1OH47DiSulf2Naphthoic-4,,,,unresolved,,,,,
+3OH57DiSulf2Naphthoic-4,,,,unresolved,,,,,
+124TriOH345TriMeoxCCPD,C11H12O9,,,unresolved,,,,,
+NAcAconylidOrth-2,C11H13NO4S,,,unresolved,,,,,
+Ampyrone,C11H13N3O,83-07-8,SC:2027,formula_parent_CAS,SC:2027,Ampyrone,C11H13N3O,L,83-07-8
+N4COOBuIDA-3,C9H15NO6,,NIST:6169,formula_parent_name,NIST:6169,N-(4-Carboxybutyl)iminodiacetic acid,C9H15N1O6,H3L,
+Glyoxal,C2H2O2,107-22-2,SC:2017,formula_parent_CAS,SC:2017,Glyoxal,C2H2O2,L,107-22-2
+DiClAcet-1,C2H2Cl2O2,79-43-6,,ambiguous,NIST:8559|SC:1282,,,,
+N3COOPrIDA-3,C8H13NO6,,NIST:6168,formula_parent_name,NIST:6168,N-(3-Carboxypropyl)iminodiacetic acid,C8H13N1O6,H3L,
+2AmPr13DioicN2Bu14Dioic-4,C7H9NO8,,SC:5702,formula_parent_name,SC:5702,"2-Aminopropane-1,3-dioic-N-2-butane-1,4-dioic acid",C7H9NO8,H4L,4379-32-2
+26DiAzaHept,C5H14N2,111-33-1,SC:938,formula_parent_CAS,SC:938,"2,6-Diazaheptane, N,N'-Dimethyl-1,3-diaminopropane",C5H14N2,L,111-33-1
+3OHPicol-1,C6H5NO3,874-24-8,,unresolved,,,,,
+PyridCHNHNHPyrid,C11H11N4,,,unresolved,,,,,
+GlyGlyOEt,C6H12N2O3,,NIST:6977,formula_parent_name,NIST:6977,Glycylglycine ethyl ester,C6H12N2O3,L,
+Di(2MeAc)EDDA-4,C12H20N2O8,32701-19-2,,unresolved,,,,,
+Di(2EtAc)EDDA-4,C13H22N2O8,,,unresolved,,,,,
+Di(2PrAc)EDDA-4,C14H24N2O8,,,unresolved,,,,,
+Di(2IPrAc)EDDA-4,C14H24N2O8,,,unresolved,,,,,
+8OH76Sulf2NapthQuin5Sulf-3,,,,unresolved,,,,,
+[24]N8,C16H40N8,297-11-0,SC:5588,formula_parent_CAS,SC:5588,"1,4,7,10,13,16,19,22-Octaazacyclotetracosane",C16H40N8,L,297-11-0
+[30]N10,C20H50N10,862-28-2,SC:5839,formula_parent_CAS,SC:5839,"1,4,7,10,13,16,19,22,25,28-Decaazacyclotriacontane",C20H50N10,L,862-28-2
+N2OHBenzIDA-3,C11H13NO5,7372-13-6,SC:1603,formula_parent_CAS,SC:1603,HBIDA,C11H13NO5,H3L,7372-13-6
+Bu3ene11DiCOO-2,C6H8O4,,,unresolved,,,,,
+Pent4ene11DiCOO-2,C7H10O4,,,unresolved,,,,,
+Hex5ene11DiCOO-2,C8H12O4,,,unresolved,,,,,
+Pent4eneCOO-1,C5H8O2,,,unresolved,,,,,
+Hex5eneCOO-1,C6H10O2,,NIST:8514,formula_parent_name,NIST:8514,Hex-5-enoic acid,C6H10O2,HL,
+Hept6eneCOO-1,C7H12O2,,NIST:8515,formula_parent_name,NIST:8515,Hept-6-enoic acid,C7H12O2,HL,
+NAllylIDA-2,C7H11NO4,,NIST:6153,formula_parent_name,NIST:6153,N-Allyliminodiacetic acid,C7H11N1O4,H2L,
+NBuIDA-2,C8H15NO4,,NIST:6144,formula_parent_name,NIST:6144,N-Butyliminodiacetic acid,C8H15N1O4,H2L,
+SmcGly-1,C6H12N2O3S,,SC:2390,formula_parent_name,SC:2390,S-Me-Cys-Gly,C6H12N2O3S,HL,61587-05-1
+5Am34DiMe12Oxazole,C5H8N2O,,NIST:7762,formula_parent_name,NIST:7762,"5-Amino-3,4-dimethyl-1,2-oxazole",C5H8N2O1,L,
+24DiMeThiazole,C5H7NS,,NIST:7766,formula_parent_name,NIST:7766,"2,4-Dimethyl-1,3-thiazole",C5H7N1S1,L,
+2Am4MeThiazole,C4H6N2S,1603-91-4,NIST:7769,formula_parent_name,NIST:7769,"2-Amino-4-methyl-1,3-thiazole",C4H6N2S1,L,
+4MePyrazole,C4H6N2,,,ambiguous,NIST:7774|SC:2052,,,,
+2EtAm134Thiadiazole,C4H7N3S,,SC:1427,formula_parent_name,SC:1427,"2-Ethylamino-1,3,4-thiadiazole",C4H7N3S,L,13275-68-8
+2Am134Thiadiazole,C2H3N3S,4005-51-0,SC:1426,formula_parent_CAS,SC:1426,"2-Amino-1,3,4-thiadiazole",C2H3N3S,L,4005-51-0
+2Am5Me134Thiadiazole,C3H5N3S,,SC:1428,formula_parent_name,SC:1428,"2-Amino-5-methyl-1,3,4-thiadiazole",C3H5N3S,L,108-33-8
+5Am3Me124Thiadiazole,C3H5N3S,,SC:1425,formula_parent_name,SC:1425,"5-Amino-3-methyl-1,2,4-thiadiazole",C3H5N3S,L,17467-35-5
+25DiMe134Thiadiazole,C4H6N2S,,SC:1457,formula_parent_name,SC:1457,"2,5-Dimethyl-1,3,4-thiadiazole",C4H6N2S,L,27464-82-0
+2Am5Et134Thiadiazole,C4H7N3S,,SC:1456,formula_parent_name,SC:1456,"2-Amino-5-ethyl-1,3,4-thiadiazole",C4H7N3S,L,14068-53-2
+NBenzIDA-2,C11H13NO4,3987-53-9,SC:966,formula_parent_CAS,SC:966,N-Benzyliminodiethanoic acid,C11H13NO4,H2L,3987-53-9
+BisTris,C8H19NO5,6976-37-0,SC:2827,formula_parent_CAS,SC:2827,Bis-tris,C8H19NO5,L,6976-37-0
+[14]N4:2OHEt*4,C18H40N4O4,,SC:867,formula_parent_name,SC:867,"N,N',N"",N""'-Tetrakis(2-hydroxyethyl)-1,4,8,11-tetraazacyclotetradecane",C18H40N4O4,L,
+2NO1Napthol-1,C10H7NO2,132-53-6,SC:2524,formula_parent_CAS,SC:2524,2-Nitroso-1-naphthol,C10H7NO2,HL,132-53-6
+NONWAcid-2,C10H7NO5S,,,unresolved,,,,,
+1NO2Naphthol-1,,,,unresolved,,,,,
+Glycocyamine-1,C3H7N3O2,352-97-6,SC:2909,formula_parent_CAS,SC:2909,Glycocyamine,C3H7N3O2,HL,352-97-6
+2Am3SulfPropan-2,C3H7NO5S,,,unresolved,,,,,
+MeDiCarbam,C3H8N4O2,,SC:5677,formula_parent_name,SC:5677,Methylenedicarbamide,C3H8N4O2,L,13547-17-6
+Orotic-2,C5H4N2O4,65-86-1,SC:624,formula_parent_CAS,SC:624,Orotic acid,C5H4N2O4,H2L,65-86-1
+2MeAmEtOl,C3H9NO,109-83-1,SC:899,formula_parent_CAS,SC:899,2-(Methylamino)ethanol,C3H9NO,L,109-83-1
+3AmPropan1ol,C3H9NO,156-87-6,SC:906,formula_parent_CAS,SC:906,3-Aminopropan-1-ol,C3H9NO,L,156-87-6
+3AmPr1Thiol-1,C3H10NS,,,unresolved,,,,,
+3Am1OHPr11DiPhos-4,C3H11NO7P2,,,unresolved,,,,,
+33ImbisPrAmidox,C3H11N5O2,,,unresolved,,,,,
+ClPyrazine,C4H3ClN2,14508-49-7,SC:2530,formula_parent_CAS,SC:2530,Chloropyrazine,C4H3N2Cl,L,14508-49-7
+Pyridazine,C4H4N2,289-80-5,,ambiguous,SC:1484|SC:4247,,,,
+Pyrazine,C4H4N2,290-37-9,SC:620,formula_parent_CAS,SC:620,Pyrazine,C4H4N2,L,290-37-9
+[Pent]11AmCOO-1,C6H11NO2,,SC:3105,formula_parent_name,SC:3105,1-Aminocyclopentanecarboxylic acid,C6H11NO2,HL,52-52-8
+[Hex]11AmCOO-1,C7H13NO2,,SC:3170,formula_parent_name,SC:3170,1-Aminocyclohexanecarboxylic acid,C7H13NO2,HL,
+[Hept]11AmCOO-1,C8H15NO2,,SC:3235,formula_parent_name,SC:3235,1-Aminocycloheptanecarboxylic acid,C8H15NO2,HL,6949-77-5
+DiThioDiCOO-2,C4H6O4S2,505-73-7,,ambiguous,NIST:9010|SC:3585,,,,
+1OH7Sulf2Naphthoic-3,C11H8O6S,,SC:1994,formula_parent_name,SC:1994,1-Hydroxy-7-sulfo-2-naphthoic acid,C11H8O6S,H3L,6407-91-6
+HisSer-1,C9H14N4O4,,,unresolved,,,,,
+SerAla-1,C6H12N2O4,,,unresolved,,,,,
+AlaSer-1,C6H12N2O4,,,unresolved,,,,,
+MetSer-1,C8H16N2O4S,,,unresolved,,,,,
+PheSer-1,C12H16N2O4,,,unresolved,,,,,
+MetAlaSer-1,C11H21N3O5S,,,unresolved,,,,,
+EDDAGDA-4,C14H22N4O10,,,unresolved,,,,,
+Antazoline-1,C17H20N3,91-75-8,,unresolved,,,,,
+Diphenhydramine,C17H21NO,58-73-1,SC:3492,formula_parent_CAS,SC:3492,Benadryl,C17H21NO,L,58-73-1
+Pyribenzamine,C16H21N3,91-81-6,SC:3460,formula_parent_name,SC:3460,Pyribenzamine,C16H21N3,L,
+EtEDTA-4,C12H20N2O8,,,unresolved,,,,,
+11DiMeEDTA-4,C12H20N2O8,,,unresolved,,,,,
+HexEDTA-4,C16H28N2O8,,,unresolved,,,,,
+SeSemiCarbaz,CH5N3Se,,SC:371,formula_parent_name,SC:371,Selenosemicarbazide,CH5N3Se,L,21198-79-8
+DiMeAm,C2H7N,124-40-3,SC:802,formula_parent_CAS,SC:802,Dimethylamine,C2H7N,L,124-40-3
+SerNH2,C3H8N2O2,,,unresolved,,,,,
+ValAla-1,C8H16N2O3,27493-61-4,,unresolved,,,,,
+12Thiazole,C3H3NS,,SC:383,formula_parent_name,SC:383,Isothiazole,C3H3NS,L,288-16-4
+Decanoic-1,C10H21O2,334-48-5,,unresolved,,,,,
+2SHPyrimidine-1,C4H4N2S,1450-85-7,SC:1521,formula_parent_CAS,SC:1521,"2-Mercapto-1,3-diazine, 2-Mercaptopyrimidine",C4H4N2S,HL,1450-85-7
+5MeIxAzole,C4H5NO,5765-44-6,SC:2045,formula_parent_CAS,SC:2045,Methylisoxazole,C4H5NO,L,5765-44-6
+2AmPyrimidine,C4H5N3,109-12-6,SC:1480,formula_parent_CAS,SC:1480,"2-Amino-1,3-diazine",C4H5N3,L,109-12-6
+AmPyrazine,C4H5N3,5049-61-6,SC:2529,formula_parent_CAS,SC:2529,Aminopyrazine,C4H5N3,L,5049-61-6
+2Am3OxButan-1,C4H7NO3,,,unresolved,,,,,
+2Am4Penten-1,C5H9NO2,7685-44-1,NIST:5770,formula_parent_name,NIST:5770,DL-2-Amino-4-pentenoic acid,C5H9N1O2,HL,
+2Am5Hexen-1,C6H11NO2,,NIST:5771,formula_parent_name,NIST:5771,DL-2-Amino-5-hexenoic acid,C6H11N1O2,HL,
+2Am6Hepten-1,C7H13NO2,,NIST:5772,formula_parent_name,NIST:5772,DL-2-Amino-6-heptenoic acid,C7H13N1O2,HL,
+DTE-2,C4H10O2S2,6892-68-8,,unresolved,,,,,
+3MeAsp-2,C5H9NO4,6667-60-3,,unresolved,,,,,
+3456H*4PyrimThiol-1,C4H8N2S,2055-46-1,SC:1522,formula_parent_CAS,SC:1522,"3,4,5,6-Tetrahydro-pyrimidine-2-thiol",C4H8N2S,HL,2055-46-1
+NMeAla-1,C4H9NO2,3913-67-5,SC:5666,formula_parent_name,SC:5666,N-Methylalanine,C4H9NO2,HL,
+EtAcHydroxam-1,C4H9NO2,10576-12-2,,unresolved,,,,,
+2Am2Me3OHPropan-1,C4H9NO3,,SC:2545,formula_parent_name,SC:2545,2-Amino-2-methyl-3-hydroxypropanoic acid,C4H9NO3,HL,76412-53-8
+NEtIm(MePhos)*2-4,C4H13NO6P2,,NIST:8408,formula_parent_name,NIST:8408,N-Ethyliminobis(methylenephosphonic acid),C4H13N1O6P2,H4L,
+2SHEtAmNN(MePhos)*2-5,C4H13NO6P2S,,,unresolved,,,,,
+4Am1OHBu11DiPhos-4,C4H13NO7P2,,NIST:8362,formula_parent_name,NIST:8362,"4-Amino-1-hydroxybutane-1,1-diphosphonic acid",C4H13N1O7P2,H4L,
+SHOrotic-2,C5H4N2O3S,,SC:4335,formula_parent_name,SC:4335,Thioorotic acid,C5H4N2O3S,H2L,
+F*3Acac-1,C5H5F3O2,367-57-7,SC:163,formula_parent_CAS,SC:163,"1,1,1-Trifluoropentane-2,4-dione",C5H5O2F3,HL,367-57-7
+Thiocarbohydrazide,CH6N4S,2231-57-4,SC:4209,formula_parent_CAS,SC:4209,Thiocarbohydrazide,CH6N4S,L,2231-57-4
+2AmAdipic-2,C6H11NO4,1118-90-7,,CAS_conflict,SC:1259,Aminoadipic,C6H11NO4,H2L,542-32-5
+Me323TetMe,C10H26N4,77500-19-7,NIST:7238,formula_parent_name,NIST:7238,"2,6,9,13-Tetraazatetradecane",C10H26N4,L,
+Me333TetMe,C11H28N4,,NIST:7239,formula_parent_name,NIST:7239,"2,6,10,14-Tetraazapentadecane",C11H28N4,L,
+2SHHis-2,C6H9N3O2S,13552-61-9,SC:5659,formula_parent_CAS,SC:5659,Thiolhistidine,C6H9N3O2S,H2L,13552-61-9
+2SHHistamine-1,C5H9N3S,,SC:1822,formula_parent_name,SC:1822,2-Mercaptohistamine,C5H9N3S,HL,
+2OHPentan-1,C5H10O3,,SC:474,formula_parent_name,SC:474,2-Hydroxypentanoic acid,C5H10O3,HL,617-31-2
+2Am4MePyrimidine,C5H7N3,108-52-1,SC:1482,formula_parent_name,SC:1482,"2-Amino-4-methyl-1,3-diazine",C5H7N3,L,
+1EtImidazole,C5H8N2,,SC:2053,formula_parent_name,SC:2053,1-Ethylimidazole,C5H8N2,L,7098-07-9
+ThioSemicarbDiEthan-2,C5H9N3O4S,,,unresolved,,,,,
+BuXanthate-1,C5H10OS2,,,unresolved,,,,,
+2NNDiMeAmProp-1,C5H11NO2,,SC:6128,formula_parent_name,SC:6128,"N,N-DiMeAlanine",C5H11NO2,HL,19036-43-2
+13DiEtUrea,C5H12N2O,623-76-7,SC:2022,formula_parent_CAS,SC:2022,Diethylurea,C5H12N2O,L,623-76-7
+NBuThiourea,C5H12N2S,,SC:1518,formula_parent_name,SC:1518,N-Butylthiourea,C5H12N2S,L,
+AMOK-4,C5H15NO7P2,,SC:1350,formula_parent_name,SC:1350,AMOK,C5H15NO7P2,H4L,63132-39-8
+1OH3NEtAmPrDiPhos-4,C5H15NO7P2,,SC:1348,formula_parent_name,SC:1348,1-Hydroxy-3-N-ethylaminopropylydenediphosphonic acid,C5H15NO7P2,H4L,
+ADOPPH-5,C5H17NO13P4,,,unresolved,,,,,
+24DiNitrphenol-1,C6H4N2O5,51-28-5,SC:505,formula_parent_name,SC:505,"2,4-Dinitrophenol",C6H4N2O5,HL,
+26DiNitrphenol-1,C6H4N2O5,573-56-8,,CAS_conflict,SC:1941,"2,6-Dinitrophenol",C6H4N2O5,HL,329-71-5
+Comenic-2,C6H4O5,,SC:2544,formula_parent_name,SC:2544,Comenic acid,C6H4O5,H2L,499-78-5
+4AzBenzImid,C6H5N3,273-21-2,SC:2033,formula_parent_CAS,SC:2033,Azabenzimidazol,C6H5N3,L,273-21-2
+INicotNH2,C6H6N2O,1453-82-3,SC:1949,formula_parent_CAS,SC:1949,Isonicotinamide,C6H6N2O,L,1453-82-3
+PicolNH2,C6H6N2O,,SC:2047,formula_parent_name,SC:2047,Acetamidopyrid.,C6H6N2O,L,1452-77-3
+NicotNH2,C6H6N2O,98-92-0,SC:1473,formula_parent_CAS,SC:1473,Nicotinamide,C6H6N2O,L,98-92-0
+INicotHydroxam-1,C6H6N2O2,,SC:2051,formula_parent_name,SC:2051,Isonicotinoylhydroxamic acid,C6H6N2O2,HL,31888-72-9
+NicotHydroxam-1,C6H6N2O2,,,unresolved,,,,,
+2Amphenol-1,C6H7NO,95-55-6,SC:2868,formula_parent_CAS,SC:2868,2-Aminophenol,C6H7NO,HL,95-55-6
+3OHMePyridine,C6H7NO,100-55-0,,ambiguous,NIST:7993|SC:2036,,,,
+4OHMePyridine,C6H7NO,586-95-8,SC:1476,formula_parent_CAS,SC:1476,4-(Hydroxymethyl)pyridine,C6H7NO,L,586-95-8
+25DiMePyrazine,C6H8N2,123-32-0,SC:2532,formula_parent_CAS,SC:2532,"2,5-Dimethylpyrazine, 2,5-Dimethyl-1,4-diazine",C6H8N2,L,123-32-0
+26DiMePyrazine,C6H8N2,108-50-9,SC:2531,formula_parent_CAS,SC:2531,"2,6-Dimethylpyrazine, 2,6-Dimethyl-1,4-diazine",C6H8N2,L,108-50-9
+2Am4Picoline,C6H8N2,695-34-1,SC:1501,formula_parent_CAS,SC:1501,2-Amino-4-methylpyridine,C6H8N2,L,695-34-1
+2Am5Picoline,C6H8N2,1603-41-4,SC:1500,formula_parent_CAS,SC:1500,2-Amino-5-methylpyridine,C6H8N2,L,1603-41-4
+2Am46DiMePyrimidine,C6H9N3,767-15-7,SC:1483,formula_parent_name,SC:1483,"2-Amino-4,6-dimethyl-1,3-diazine",C6H9N3,L,
+2Am3PhosPr-3,C3H8NO5P,20263-06-3,SC:1509,formula_parent_CAS,SC:1509,3-Phosphono-Ala,C3H8NO5P,H3L,20263-06-3
+Metronidazole,C6H9N3O3,443-48-1,SC:1432,formula_parent_CAS,SC:1432,Metronidazole,C6H9N3O3,L,443-48-1
+1PrImidazole,C6H10N2,,SC:2054,formula_parent_name,SC:2054,1-Propylimidazole,C6H10N2,L,35203-44-2
+2Et4MeImidazole,C6H10N2,,,ambiguous,NIST:7806|SC:1419,,,,
+15PentMeTetrazole,C6H10N4,54-95-5,SC:2046,formula_parent_CAS,SC:2046,Metrazole,C6H10N4,L,54-95-5
+Calmagite-2,C17H14N2O5S,3147-14-6,,unresolved,,,,,
+N25DiCOOPhenIDA-4,,,,unresolved,,,,,
+3OHAcPhenone-1,C8H8O2,121-71-1,,unresolved,,,,,
+4OHAcPhenone-1,C8H8O2,99-93-4,,unresolved,,,,,
+2DiEtAmEtOl,C6H15NO,100-37-8,SC:3117,formula_parent_CAS,SC:3117,"N,N-Diethyl-2-aminoethanol",C6H15NO,L,100-37-8
+Im2Thione,C3H6N2S,96-45-7,SC:386,formula_parent_CAS,SC:386,2-Imidazolidinethione,C3H6N2S,L,96-45-7
+Hydantoin-1,C3H4N2O2,461-72-3,SC:389,formula_parent_CAS,SC:389,Hydantoin,C3H4N2O2,HL,461-72-3
+Succinimide-1,C4H5NO2,123-56-8,SC:390,formula_parent_CAS,SC:390,Succinimide,C4H5NO2,HL,123-56-8
+Me232TetMe,C9H24N4,6809-77-4,,unresolved,,,,,
+GlySmc-1,C6H12N2O3S,,SC:2389,formula_parent_name,SC:2389,Gly-S-Me-Cys,C6H12N2O3S,HL,61587-01-7
+TyrOEt-1,C11H15NO3,,NIST:6875,formula_parent_name,NIST:6875,L-Tyrosine ethyl ester,C11H15N1O3,HL,
+NFormTyr-2,C10H11NO4,13200-86-7,,unresolved,,,,,
+1MeTrp-1,C12H14N2O2,,,unresolved,,,,,
+NAcTrp-1,C13H14N2O3,1218-34-4,,unresolved,,,,,
+TrpOMe,C12H14N2O2,,,unresolved,,,,,
+AmOxAcet-1,C2H5NO3,,SC:1892,formula_parent_name,SC:1892,Aminooxyethanoic acid,C2H5NO3,HL,2921-14-4
+2AmOxPropan-1,C3H7NO3,,SC:1893,formula_parent_name,SC:1893,2-Aminooxypropanoic acid,C3H7NO3,HL,2786-22-3
+2AmOxButan-1,C4H9NO3,,SC:1894,formula_parent_name,SC:1894,2-Aminooxybutanoic acid,C4H9NO3,HL,4385-95-9
+2AmOx3PhenPropan-1,C9H11NO3,,,unresolved,,,,,
+Hippuric-1,C9H9NO3,495-69-2,SC:1184,formula_parent_CAS,SC:1184,Hippuric acid,C9H9NO3,HL,495-69-2
+Isoxazole,C3H3NO,288-14-2,SC:384,formula_parent_CAS,SC:384,Isoxazole,C3H3NO,L,288-14-2
+MSHBEDPO-6,,,,unresolved,,,,,
+TPHA-7,C22H37N5O14,3234-59-1,SC:2425,formula_parent_CAS,SC:2425,Tetraethylenepentamineheptaethanoic acid,C22H37N5O14,H7L,3234-59-1
+HBIDPO-5,C9H15NO7P2,73199-04-9,NIST:8414,formula_parent_name,NIST:8414,N-(2-Hydroxybenzyl)iminobis(methylenephosphonic acid),C9H15N1O7P2,H5L,
+NNBis2OHEtAla-1,C7H15NO4,,SC:4459,formula_parent_name,SC:4459,"N,N-Bis(2'-hydroxyethyl)alanine",C7H15NO4,HL,41244-51-3
+N2OHEt2MeIDA-2,C7H13NO5,,SC:4451,formula_parent_name,SC:4451,N-(Carboxymethyl)-N-(2'-hydroxyethyl)alanine,C7H13NO5,H2L,41433-03-8
+3344TetrOHDiPhenSulfone-4,,,,unresolved,,,,,
+4NitrCat-2,C6H5NO4,3316-09-4,SC:890,formula_parent_CAS,SC:890,4-Nitrocatechol,C6H5NO4,H2L,3316-09-4
+Quinoline,C9H7N,91-22-5,SC:1538,formula_parent_CAS,SC:1538,Quinoline,C9H7N,L,91-22-5
+Pyridox5OPO3-3,C8H10NO6P,54-47-7,,ambiguous,NIST:7977|SC:2555,,,,
+Cephalexin-1,C16H17N3O4S,15686-71-2,SC:7748,formula_parent_CAS,SC:7748,Cephalexin,C16H17N3O4S,HL,15686-71-2
+DHAA-1,C7H9NO3,,,unresolved,,,,,
+[14]N2O3:MeCOO*2-2,C14H26N2O7,,NIST:6070,formula_parent_name,NIST:6070,"1,4,10-Trioxa-7,13-diazacyclopentadecane-N,N'-diacetic acid",C14H26N2O7,H2L,
+[18]N2O4:DiMalon-4,,,,unresolved,,,,,
+[5.5.5]N5:4Benz1015DiMe,C21H37N5,,,unresolved,,,,,
+[26]N6BDHT:DiAcet-6,C28H34N6O12,105103-80-8,SC:5712,formula_parent_CAS,SC:5712,DA-BDHT(26)N6,C28H34N6O12,H6L,105103-80-8
+[30]N6BDHT:DiAcet-6,C32H42N6O12,,,unresolved,,,,,
+2PrEDTA-4,C13H22N2O8,,,unresolved,,,,,
+2MePrEDTA-4,C14H24N2O8,,,unresolved,,,,,
+CNMeAm,C2H4N2,,NIST:6816,formula_parent_name,NIST:6816,Cyanomethylamine,C2H4N2,L,
+BenzAm,C7H9N,100-46-9,SC:3132,formula_parent_CAS,SC:3132,Benzylamine,C7H9N,L,100-46-9
+3PentAm,C5H13N,,NIST:6806,formula_parent_name,NIST:6806,3-Pentylamine,C5H13N1,L,
+2PhenNTA-3,C12H13NO6,,,unresolved,,,,,
+4ClPhen2NTA-3,C12H12ClNO6,,,unresolved,,,,,
+24MePhenNTA-3,C13H15NO6,,,unresolved,,,,,
+24MeoxPhenNTA-3,C13H15NO7,,,unresolved,,,,,
+Hex24Dione-1,C6H10O2,,,unresolved,,,,,
+6MeHept24Dione-1,C8H14O2,,SC:4485,formula_parent_name,SC:4485,"6-Methylheptane-2,4-dione",C8H14O2,HL,3002-23-1
+Hept35Dione-1,C7H12O2,,SC:4421,formula_parent_name,SC:4421,"Heptane-3,5-dione",C7H12O2,HL,7424-54-6
+2266TetrMeHept35Dione-1,C11H20O2,,,unresolved,,,,,
+[Hexanone]2CH3CO-1,C8H12O2,,SC:3203,formula_parent_name,SC:3203,2-Acetylcyclohexanone,C8H12O2,HL,874-23-7
+[Pentanone]2CH3CO-1,C7H10O2,,,unresolved,,,,,
+23DiOHTerePhth-2,C8H6O6,,,unresolved,,,,,
+3FBenz-1,C7H5FO2,455-38-9,,CAS_conflict,SC:5711,3-Fluorobenzoic acid,C7H5O2F,HL,445-29-4
+3BrPyrid,C5H4BrN,626-55-1,SC:3617,formula_parent_CAS,SC:3617,3-Bromopyridine,C5H4NBr,L,626-55-1
+TyrPro-2,C14H18N2O4,,NIST:6489,formula_parent_name,NIST:6489,L-Tyrosyl-L-proline,C14H18N2O4,H2L,
+TyrProPhe-2,C23H27N3O5,,NIST:6573,formula_parent_name,NIST:6573,L-Tyrosyl-L-prolyl-L-phenylalanine,C23H27N3O5,H2L,
+TyrProPheProGly-2,C30H37N5O7,72122-63-5,,unresolved,,,,,
+IAcet-1,C2H3IO2,64-69-7,SC:1312,formula_parent_CAS,SC:1312,Iodoacetic acid,C2H3O2I,HL,64-69-7
+Acrylic-1,C3H4O2,,SC:2044,formula_parent_name,SC:2044,Acrylic acid,C3H4O2,HL,79-10-7
+2ClPropan-1,C3H5ClO2,,SC:1951,formula_parent_name,SC:1951,2-Chloropropanoic acid,C3H5O2Cl,HL,598-78-7
+3BrPropan-1,C3H5BrO2,590-92-1,SC:1314,formula_parent_CAS,SC:1314,3-Br-propionic,C3H5O2Br,HL,590-92-1
+2BrPropan-1,C3H5BrO2,598-72-1,SC:1313,formula_parent_CAS,SC:1313,2-Br-propionic,C3H5O2Br,HL,598-72-1
+NGly4AmButan-1,C6H12N2O3,,,unresolved,,,,,
+2BrButan-1,C4H7BrO2,80-58-0,,unresolved,,,,,
+Cinnamic:trans-1,C9H8O2,140-10-3,SC:3245,formula_parent_CAS,SC:3245,trans-Cinnamic acid,C9H8O2,HL,140-10-3
+23DiOH6SulfNaphthoic-3,,,,unresolved,,,,,
+ProProGly-1,C12H19N3O4,,,unresolved,,,,,
+2*(ProProGly)-1,C24H36N6O7,,,unresolved,,,,,
+3*(ProProGly)-1,C36H53N9O10,,,unresolved,,,,,
+ProAlaAlaAla-1,C14H24N4O5,,,unresolved,,,,,
+AlaProAlaAla-1,C14H24N4O5,,,unresolved,,,,,
+AlaAlaProAla-1,C14H24N4O5,,,unresolved,,,,,
+AlaAlaAlaPro-1,C14H24N4O5,,,unresolved,,,,,
+AlaAlaAla-1,C9H15N3O3,,,unresolved,,,,,
+11DiMeEtDiAm,C4H12N2,,NIST:7033,formula_parent_name,NIST:7033,"1,1-Dimethylethylenediamine",C4H12N2,L,
+GlyGlyGlyNH2,C6H12N4O3,,NIST:6969,formula_parent_name,NIST:6969,Glycylglycylglycinamide,C6H12N4O3,L,
+CarbMeIDA-2,C6H10N2O5,26239-55-4,SC:2747,formula_parent_CAS,SC:2747,ADA,C6H10N2O5,H2L,26239-55-4
+2PhenGly-1,C8H9NO2,69-91-0,,CAS_conflict,SC:6511,C-Phenylglycine,C8H9NO2,HL,2835-06-5
+34DiOHPhenAcet-3,C8H8O4,102-32-9,SC:1826,formula_parent_CAS,SC:1826,"3,4-Dihydroxyphenylethanoic acid",C8H8O4,H3L,102-32-9
+Azolidine,C4H9N,123-75-1,SC:2997,formula_parent_CAS,SC:2997,Pyrrolidine,C4H9N,L,123-75-1
+Dithizone-1,C13H12N4S,60-10-6,,unresolved,,,,,
+3ClSalAld-1,C7H5ClO2,,SC:3143,formula_parent_name,SC:3143,3-Chlorosalicylaldehyde,C7H5O2Cl,HL,1927-94-2
+4ClSalAld-1,C7H5ClO2,,SC:3144,formula_parent_name,SC:3144,4-Chlorosalicylaldehyde,C7H5O2Cl,HL,2420-26-0
+5ClSalAld-1,C7H5ClO2,635-93-8,SC:3145,formula_parent_CAS,SC:3145,5-Chlorosalicylaldehyde,C7H5O2Cl,HL,635-93-8
+6ClSalAld-1,C7H5ClO2,,,unresolved,,,,,
+2MeSMePyrid,C7H9NS,,SC:3768,formula_parent_name,SC:3768,2-(Methylthiomethyl)pyridine,C7H9NS,L,3145-77-5
+EriochromeBT-3,C20H13N3O7S,1787-61-7,SC:997,formula_parent_CAS,SC:997,Eriochrome Bl T,C20H13N3O7S,H3L,1787-61-7
+Rhodanine-1,C3H3NOS2,141-84-4,SC:3557,formula_parent_CAS,SC:3557,Rhodanine,C3H3NOS2,HL,141-84-4
+5Me159Triazanon,C7H19N3,105-83-9,,ambiguous,NIST:7329|SC:969,,,,
+NN'DiPrEtDiAm,C8H20N2,,SC:3213,formula_parent_name,SC:3213,"N,N'-Di-n-propylethylenediamine",C8H20N2,L,14165-22-1
+DEG-1,C6H13NO2,,NIST:6016,formula_parent_name,NIST:6016,"N,N-Diethylglycine",C6H13N1O2,HL,
+12BisCOOMeThioMethan-2,C5H8O4S2,,,unresolved,,,,,
+MeoxAcet-1,C3H6O3,625-45-6,,ambiguous,NIST:8721|SC:29,,,,
+PyrogallMe-2,C7H8O3,,,unresolved,,,,,
+[18]N4,C14H32N4,,SC:5390,formula_parent_name,SC:5390,"1,5,10,14-Tetraazacyclooctadecane",C14H32N4,L,68966-28-9
+[20]N4,C16H36N4,,SC:5391,formula_parent_name,SC:5391,"1,6,11,16-Tetraazacycloeicosane",C16H36N4,L,3713-77-7
+PAN-1,C15H11N3O,85-85-8,SC:572,formula_parent_CAS,SC:572,PAN,C15H11N3O,HL,85-85-8
+2DiMeAmEtOl,C4H11NO,108-01-0,SC:3590,formula_parent_CAS,SC:3590,"N,N-Dimethyl-2-aminoethanol",C4H11NO,L,108-01-0
+2'DeoxGuanosine,C10H13N5O4,,,unresolved,,,,,
+1HexAm,C6H15N,111-26-2,SC:4352,formula_parent_CAS,SC:4352,Hexylamine,C6H15N,L,111-26-2
+Crotonic-1,C4H6O2,107-93-7,SC:2990,formula_parent_CAS,SC:2990,Crotonic acid,C4H6O2,HL,107-93-7
+DiPrMalon-2,C9H16O4,,,unresolved,,,,,
+DiBuMalon-2,C11H20O4,,,unresolved,,,,,
+2MePhenanth,C13H10N2,,SC:3400,formula_parent_name,SC:3400,"2-Methyl-1,10-phenanthroline",C13H10N2,L,3002-77-5
+COOMeAmAcetHydroxam-2,C4H8N2O4,,,unresolved,,,,,
+XylenolOrange-6,C31H32N2O13S,,,unresolved,,,,,
+Phloroglucinol-3,C6H6O3,108-73-6,,CAS_conflict,SC:2525,Phloroglucinol,C6H6O3,H3L,6099-90-7
+2EtAmEtOl,C4H11NO,110-73-6,SC:900,formula_parent_CAS,SC:900,2-(Ethylamino)ethanol,C4H11NO,L,110-73-6
+Riboflavin-1,C17H20N4O6,83-88-5,SC:1438,formula_parent_CAS,SC:1438,Riboflavin,C17H20N4O6,HL,83-88-5
+12EtDiThiol-2,C2H6S2,540-63-6,SC:2966,formula_parent_CAS,SC:2966,"Ethane-1,2-dithiol",C2H6S2,H2L,540-63-6
+Nitroacetic-1,C2H3NO4,,NIST:8611,formula_parent_name,NIST:8611,Nitroacetic acid,C2H3N1O4,HL,
+Pr1en3ol,C3H6O,107-18-6,,unresolved,,,,,
+333TriClLact-1,C3H3Cl3O3,,,unresolved,,,,,
+CNAcet-1,C3H3NO2,372-09-8,NIST:8621,formula_parent_name,NIST:8621,Cyanoacetic acid,C3H3N1O2,HL,
+Piperazine,C4H10N2,110-85-0,SC:2826,formula_parent_CAS,SC:2826,Piperazine,C4H10N2,L,110-85-0
+Morpholine,C4H9NO,110-91-8,SC:318,formula_parent_CAS,SC:318,Morpholine,C4H9NO,L,110-91-8
+Cadaverine,C5H14N2,462-94-2,SC:359,formula_parent_CAS,SC:359,"1,5-Diaminopentane",C5H14N2,L,462-94-2
+Furfurylamine,C5H7NO,617-89-0,SC:3036,formula_parent_CAS,SC:3036,Furfurylamine,C5H7NO,L,617-89-0
+2AmMeThiophene,C5H7NS,,,unresolved,,,,,
+NPrGly-1,C5H11NO2,,,ambiguous,NIST:5927|SC:3043,,,,
+NIPrGly-1,C5H11NO2,,,ambiguous,NIST:5929|SC:3044,,,,
+Biguanide,C2H7N5,,SC:2967,formula_parent_name,SC:2967,Biguanide,C2H7N5,L,56-03-1
+PrMalon-2,C6H10O4,,SC:3069,formula_parent_name,SC:3069,n-Propylmalonic acid,C6H10O4,H2L,616-62-6
+IPrMalon-2,C6H10O4,,SC:3070,formula_parent_name,SC:3070,Isopropylmalonic acid,C6H10O4,H2L,
+[8.2.2]N4,C10H22N4,,,unresolved,,,,,
+[17]22224N5,C12H29N5,,SC:5485,formula_parent_name,SC:5485,"1,4,7,10,13-Pentaazacycloheptadecane",C12H29N5,L,79569-23-6
+[18]22225N5,C13H31N5,,SC:5486,formula_parent_name,SC:5486,"1,4,7,10,13-Pentaazacyclooctadecane",C13H31N5,L,85828-17-7
+[11.2.2]N5,C12H27N5,,,unresolved,,,,,
+[11.11.11]252N8,C27H60N8,,,unresolved,,,,,
+ArgHydroxam-1,C6H15N5O2,,,unresolved,,,,,
+[15]2225N4,C11H26N4,,SC:868,formula_parent_name,SC:868,"1,4,7,10-Tetraazacyclopentadecane",C11H26N4,L,83616-30-2
+13FDDS-4,C14H16N2O8,,SC:6108,formula_parent_name,SC:6108,"1,3-Phenylenediamine-N,N'-disuccinic acid",C14H16N2O8,H4L,
+[7.5.5]N5:51217Me*3,C17H37N5,,NIST:7498,formula_parent_name,NIST:7498,"5,12,17-Trimethyl-1,5,9,12,17-pentaazabicyclo[7.5.5]nonadecane",C17H37N5,L,
+AcDesfer-3,C27H50N6O9,,,unresolved,,,,,
+[5.5.5]N5:410Me*2,C14H31N5,,NIST:7495,formula_parent_name,NIST:7495,"4,10-Dimethyl-1,4,7,10,15-pentaazabicyclo[5.5.5]heptadecane",C14H31N5,L,
+[12]N3:22'4Me*3,C12H27N3,69881-53-4,,unresolved,,,,,
+[15]O5,C10H20O5,,SC:576,formula_parent_name,SC:576,15-Crown-5,C10H20O5,L,33100-27-5
+[18]O6:DiBenzo,C20H24O6,14187-32-7,SC:604,formula_parent_CAS,SC:604,DiBz-18-Crown-6,C20H24O6,L,14187-32-7
+222Dpa,C14H18N4,,,unresolved,,,,,
+1PrEDTA-4,C13H22N2O6,,,unresolved,,,,,
+Benzylpenicilloic-2,C16H20N2O5S,,,unresolved,,,,,
+SHPentErythritol-1,C5H12O3S,,SC:4330,formula_parent_name,SC:4330,Monothiopentaerythritol,C5H12O3S,HL,
+NOHIDA-2,C4H7NO5,,NIST:6159,formula_parent_name,NIST:6159,N-Hydroxyiminodiacetic acid,C4H7N1O5,H2L,
+IDP-2,C6H11NO4,,SC:1232,formula_parent_name,SC:1232,"2,2'-Iminodipropanoic acid",C6H11NO4,H2L,
+oAnisic-1,C8H8O3,579-75-9,SC:2337,formula_parent_CAS,SC:2337,o-Anisic acid,C8H8O3,HL,579-75-9
+mAnisic-1,C8H8O3,586-38-9,SC:2804,formula_parent_CAS,SC:2804,m-Anisic acid,C8H8O3,HL,586-38-9
+pAnisic-1,C8H8O3,100-09-4,SC:1373,formula_parent_CAS,SC:1373,p-Anisic acid,C8H8O3,HL,100-09-4
+HIDP-2,C6H11NO5,50825-12-2,SC:5806,formula_parent_CAS,SC:5806,N-(1-Carboxyethyl)-N-hydroxy-alanine,C6H11NO5,H2L,50825-12-2
+Enalaprilat-2,C18H24N2O5,76420-72-9,,unresolved,,,,,
+DiMeNHTart-2,C6H12N2O4,,,unresolved,,,,,
+3OHBenz-2,C7H6O3,99-06-9,SC:1370,formula_parent_CAS,SC:1370,3-Hydroxybenzoic acid,C7H6O3,H2L,99-06-9
+4OHBenz-2,C7H6O3,99-96-7,SC:1371,formula_parent_CAS,SC:1371,4-Hydroxybenzoic acid,C7H6O3,H2L,99-96-7
+Thiosinamine,C4H8N2S,109-57-9,SC:2377,formula_parent_CAS,SC:2377,Thiosinamine,C4H8N2S,L,109-57-9
+6SHPurine-1,C5H4N4S,50-44-2,,CAS_conflict,SC:115,6-Purinethiol,C5H4N4S,HL,6112-76-1
+2BrPhenol-1,C6H5BrO,95-56-7,SC:3673,formula_parent_CAS,SC:3673,2-Bromophenol,C6H5OBr,HL,95-56-7
+3BrPhenol-1,C6H5BrO,591-20-8,SC:3674,formula_parent_CAS,SC:3674,3-Bromophenol,C6H5OBr,HL,591-20-8
+4BrPhenol-1,C6H5BrO,106-41-2,SC:456,formula_parent_CAS,SC:456,4-Bromophenol,C6H5OBr,HL,106-41-2
+2ClPhenol-1,C6H5ClO,95-57-8,SC:3671,formula_parent_CAS,SC:3671,2-Chlorophenol,C6H5OCl,HL,95-57-8
+3ClPhenol-1,C6H5ClO,108-43-0,SC:3672,formula_parent_CAS,SC:3672,3-Chlorophenol,C6H5OCl,HL,108-43-0
+4ClPhenol-1,C6H5ClO,106-48-9,SC:1631,formula_parent_CAS,SC:1631,4-Chlorophenol,C6H5OCl,HL,106-48-9
+2IPhenol-1,C6H5IO,,,unresolved,,,,,
+3IPhenol-1,C6H5IO,626-02-8,SC:3676,formula_parent_CAS,SC:3676,3-Iodophenol,C6H5OI,HL,626-02-8
+4IPhenol-1,C6H5IO,540-38-5,,unresolved,,,,,
+2FPhenol-1,C6H5FO,367-12-4,SC:3678,formula_parent_CAS,SC:3678,2-Fluorophenol,C6H5OF,HL,367-12-4
+3FPhenol-1,C6H5FO,372-20-3,SC:3679,formula_parent_CAS,SC:3679,3-Fluorophenol,C6H5OF,HL,372-20-3
+4FPhenol-1,C6H5FO,371-41-5,SC:3680,formula_parent_CAS,SC:3680,4-Fluorophenol,C6H5OF,HL,371-41-5
+Pipecolic-1,C6H11NO2,3105-95-1,SC:1125,formula_parent_CAS,SC:1125,Pipecolinic acd,C6H11NO2,HL,3105-95-1
+NNPentMeGly-1,C7H13NO2,,,unresolved,,,,,
+1EtPiperidine,C7H15N,766-09-6,SC:4425,formula_parent_CAS,SC:4425,N-Ethylpiperidine,C7H15N,L,766-09-6
+2EtPiperidine,C7H15N,1484-80-6,SC:1647,formula_parent_CAS,SC:1647,2-Ethylpiperidine,C7H15N,L,1484-80-6
+26DiMePiperidine,C7H15N,766-17-6,,CAS_conflict,SC:1648,"2,6-Dimethylpiperidine",C7H15N,L,108-49-6
+N2AmEtPiperidine,C7H16N2,27578-60-5,NIST:7371,formula_parent_name,NIST:7371,N-(2-Aminoethyl)piperidine,C7H16N2,L,
+Procaine,C13H20N2O2,59-46-1,SC:4029,formula_parent_CAS,SC:4029,Procaine,C13H20N2O2,L,59-46-1
+3MeSal-2,C8H8O3,83-40-9,SC:2338,formula_parent_CAS,SC:2338,o-Cresotic acid,C8H8O3,H2L,83-40-9
+4MeSal-2,C8H8O3,50-85-1,SC:1244,formula_parent_CAS,SC:1244,m-Cresotic acid,C8H8O3,H2L,50-85-1
+5MeSal-2,C8H8O3,89-56-5,SC:3797,formula_parent_CAS,SC:3797,p-Cresotic acid,C8H8O3,H2L,89-56-5
+DiBenzoylmethane-1,C15H12O2,120-46-7,SC:362,formula_parent_CAS,SC:362,Diphenylacac,C15H12O2,HL,120-46-7
+Aluminon-5,C22H14O9,4431-00-9,SC:3513,formula_parent_CAS,SC:3513,Aurintricarboxylic acid,C22H14O9,H5L,4431-00-9
+ClKojic-1,C6H5ClO4,,SC:3086,formula_parent_name,SC:3086,Chlorokojic aci,C6H5O4Cl,HL,
+Salicylaldoxime-2,C7H7NO2,94-67-7,SC:1486,formula_parent_CAS,SC:1486,Salicylaldoxime,C7H7NO2,H2L,94-67-7
+6MePicol-1,C7H7NO2,,SC:3154,formula_parent_name,SC:3154,6-Methylpyridine-2-carboxylic acid,C7H7NO2,HL,3222-47-7
+Benzoylacetone-1,C10H10O2,93-91-4,SC:197,formula_parent_CAS,SC:197,Benzoylacetone,C10H10O2,HL,93-91-4
+OPhosSerLys-3,C9H20N3O7P,,SC:3887,formula_parent_name,SC:3887,O-Phosphoryl-L-seryl-L-lysine,C9H20N3O7P,H3L,88794-71-2
+12PhenDioxDiacet-2,C10H10O6,5411-14-3,,ambiguous,NIST:8985|SC:2394,,,,
+CNMeIDA-2,C6H8N2O4,,NIST:6164,formula_parent_name,NIST:6164,N-(Cyanomethyl)iminodiacetic acid,C6H8N2O4,H2L,
+Nioxime-1,C6H10N2O2,492-99-9,SC:1098,formula_parent_CAS,SC:1098,Nioxime,C6H10N2O2,HL,492-99-9
+Piperazine23DiCOO-2,C6H10N2O4,,SC:3102,formula_parent_name,SC:3102,"trans-Piperazine-2,3-dicarboxylic acid",C6H10N2O4,H2L,89601-09-2
+Piperazine26DiCOO-2,C6H10N2O4,,SC:3104,formula_parent_name,SC:3104,"Piperazine-2,6-dicarboxylic acid",C6H10N2O4,H2L,
+Piperazine25DiCOO-2,C6H10N2O4,,SC:3103,formula_parent_name,SC:3103,"Piperazine-2,5-dicarboxylic acid",C6H10N2O4,H2L,96705-91-8
+DiMeThiourea,C3H8N2S,534-13-4,NIST:10008,formula_parent_name,NIST:10008,"N,N'-Dimethylthiourea",C3H8N2S1,L,
+DiEtThiourea,C5H12N2S,105-55-5,,ambiguous,NIST:10009|SC:2379,,,,
+4MeIm2Thione,C4H8N2S,,,unresolved,,,,,
+44DiMeIm2Thione,C5H10N2S,,,unresolved,,,,,
+OHEtIm2Thione,C5H10N2OS,,,unresolved,,,,,
+DiAllylThiourea,C7H12N2S,,NIST:10018,formula_parent_name,NIST:10018,"N,N'-Diallylthiourea",C7H12N2S1,L,
+AcThiourea,C3H6N2OS,591-08-2,SC:1423,formula_parent_CAS,SC:1423,N-Acetylthiourea,C3H6N2OS,L,591-08-2
+25Lutidine,C7H9N,589-93-5,SC:3728,formula_parent_CAS,SC:3728,"2,5-Lutidine",C7H9N,L,589-93-5
+26Lutidine,C7H9N,108-48-5,,CAS_conflict,SC:723,"2,6-Lutidine",C7H9N,L,108-44-1
+24Lutidine,C7H9N,108-47-4,SC:319,formula_parent_name,SC:319,"2,4-Lutidine",C7H9N,L,
+34Lutidine,C7H9N,583-58-4,SC:2056,formula_parent_CAS,SC:2056,"3,4-Lutidine",C7H9N,L,583-58-4
+35Lutidine,C7H9N,591-22-0,SC:323,formula_parent_name,SC:323,"3,5-Lutidine",C7H9N,L,
+Br-1,BrH,,SC:19,checked_binding_species,SC:19,Bromide,Br-,HL,10035-10-6
+I-1,HI,,SC:20,checked_binding_species,SC:20,Iodide,I-,HL,10034-85-2
+Colchiceine-1,C21H23NO6,477-27-0,,unresolved,,,,,
+[18]N2O4:Meox*2,C18H38N2O6,,,unresolved,,,,,
+[15]N2O3,C10H22N2O3,31249-95-3,SC:835,formula_parent_CAS,SC:835,"Cryptand 2,1",C10H22N2O3,L,31249-95-3
+Me*3tame,C8H21N3,,SC:2496,formula_parent_name,SC:2496,"1,1,1-Tris(N-methylaminomethyl)ethane",C8H21N3,L,
+[12]N4:2OHPr*4,C20H44N4O4,,,unresolved,,,,,
+[12]N3O:2OHPr*3,C17H37N3O4,,SC:6042,formula_parent_name,SC:6042,"4,7,10-Tri-(2-hydroxypropyl)-1-oxa-4,7,10-triazacyclododecane",C17H37N3O4,L,119167-07-6
+N33DiMeBuIDA-2,C10H19NO4,,NIST:6149,formula_parent_name,NIST:6149,"N-(3,3-Dimethylbutyl)iminodiacetic acid",C10H19N1O4,H2L,
+NPhenIDA-2,C10H11NO4,,NIST:6731,formula_parent_name,NIST:6731,N-Phenyliminodiacetic acid,C10H11N1O4,H2L,
+N2MeoxEtIDA-2,C7H13NO5,,,unresolved,,,,,
+N2SHEtIDA-2,C6H11NO4S,,,unresolved,,,,,
+N2MeSEtIDA-2,C7H13NO4S,,,unresolved,,,,,
+UEDDA-2,C6H12N2O4,5835-29-0,SC:2333,formula_parent_CAS,SC:2333,"N,N-EDDA",C6H12N2O4,H2L,5835-29-0
+2BisCarboxMeAmEtTriMeAm-1,C9H19N2O4,,,unresolved,,,,,
+N2EtoxFormAmEtIDA-2,C9H16N2O6,,NIST:6246,formula_parent_name,NIST:6246,N-[2-(Ethoxyformylamino)ethyl]iminodiacetic acid,C9H16N2O6,H2L,
+[2.2.2]crypt:56Benz,C22H36N2O6,,,unresolved,,,,,
+[2.2.2]crypt:DiBenz,C26H36N2O6,,,unresolved,,,,,
+[18]NONO3,C12H26N2O11,,,unresolved,,,,,
+[15]NNO3,C10H22N2O3,,,unresolved,,,,,
+Sec-1,C5H11NO2S,2629-59-6,SC:2461,formula_parent_CAS,SC:2461,S-Ethyl-L-cysteine,C5H11NO2S,HL,2629-59-6
+MECAM-6,C30H27N3O9,69146-59-4,,unresolved,,,,,
+34LICAMS-9,,,,unresolved,,,,,
+334CYCAMS-9,,,,unresolved,,,,,
+4AmMeImidazole,C4H7N3,,,unresolved,,,,,
+NNitrIDA-2,C4H6N2O6,,NIST:6163,formula_parent_name,NIST:6163,N-Nitroiminodiacetic acid,C4H6N2O6,H2L,
+NNitrosIDA-2,C4H6N2O5,,NIST:6162,formula_parent_name,NIST:6162,N-Nitrosoiminodiacetic acid,C4H6N2O5,H2L,
+N2AmEtMorpholine,C6H14N2O,2038-03-1,,ambiguous,NIST:7556|SC:3115,,,,
+Xylitol,C5H12O5,87-99-0,SC:2139,formula_parent_CAS,SC:2139,Xylitol,C5H12O5,L,87-99-0
+Isoquinoline,C9H7N,119-65-3,SC:487,formula_parent_CAS,SC:487,Isoquinoline,C9H7N,L,119-65-3
+[2.1.C5]crypt,C15H30N2O3,,,unresolved,,,,,
+DGalactCOOThiaproline-2,C10H18NO8S,,,unresolved,,,,,
+TsAla-1,C10H13NO4S,,,unresolved,,,,,
+TsbAla-1,C10H13NO4S,,,unresolved,,,,,
+Mimosine-2,C8H10N2O4,500-44-7,,unresolved,,,,,
+IMimosine-2,C8H10N2O4,,SC:2314,formula_parent_name,SC:2314,Isomimosine,C8H10N2O4,H2L,60384-61-4
+Tricine-1,C6H13NO5,5704-04-1,SC:1239,formula_parent_CAS,SC:1239,Tricine,C6H13NO5,HL,5704-04-1
+MES-1,C6H13NO4S,,SC:7807,formula_parent_name,SC:7807,MES,C6H13NO4S,HL,4432-31-9
+[13]710N4:One*2,C9H18N4O2,,SC:540,formula_parent_name,SC:540,"1,4,7,10-Tetraazacyclotridecane-11,13-dione",C9H18N4O2,L,71248-02-7
+PhePhe-1,C18H20N2O3,2577-40-4,,unresolved,,,,,
+[12]N4:MePhos*4-8,,,,unresolved,,,,,
+PhePhePhe-1,C27H29N3O4,2578-81-6,,unresolved,,,,,
+Benzylpenicillin-1,C16H17N2O4S,,,unresolved,,,,,
+6Me2MeAmMePyridine,C8H12N2,,NIST:8113,formula_parent_name,NIST:8113,6-Methyl-2-(methylaminomethyl)pyridine,C8H12N2,L,
+2Am3Picoline,C6H8N2,1603-40-3,,ambiguous,NIST:8075|SC:3648,,,,
+27DiAmOctDioic-2,C8H16N2O4,,,unresolved,,,,,
+GlyNorleu-1,C8H16N2O3,1504-41-2,SC:3837,formula_parent_CAS,SC:3837,Gly-norLeu,C8H16N2O3,HL,1504-41-2
+NN'DiGly14BuDiAm,C8H18N4O2,,,unresolved,,,,,
+Atrolactic-1,C9H10O3,515-30-0,,CAS_conflict,SC:3859,Atrolactic acid,C9H10O3,HL,940-31-8
+Carbohydrazide,CH6N4O,497-18-7,SC:3537,formula_parent_CAS,SC:3537,Carbohydrazide,CH6N4O,L,497-18-7
+MeP3O10-4,,,,unresolved,,,,,
+Pr12DiPhos-4,C3H10O6P2,,SC:3554,formula_parent_name,SC:3554,"Propane-1,2-diphosphonic acid",C3H10O6P2,H4L,29712-42-3
+Pr13DiPhos-4,C3H10O6P2,,,ambiguous,NIST:9131|SC:3555,,,,
+Pr22DiPhos-4,C3H10O6P2,,SC:3556,formula_parent_name,SC:3556,"Propane-2,2-diphosphonic acid",C3H10O6P2,H4L,
+NOxNTMP-6,C3H12NO10P3,,,unresolved,,,,,
+SelenDiAcet-2,C4H6O4Se,,NIST:9026,formula_parent_name,NIST:9026,Selenodiacetic acid,C4H6O4Se1,H2L,
+Methane:AmMe*4,C5H16N4,,SC:3614,formula_parent_name,SC:3614,Tetrakis(aminomethyl)methane,C5H16N4,L,
+5NitrOrotic-2,C5H3N3O6,,,unresolved,,,,,
+IOrotic-2,C5H4N2O4,,SC:3616,formula_parent_name,SC:3616,Isoorotic acid,C5H4N2O4,H2L,23945-44-0
+4ImidAcet-1,C5H6N2O2,,,unresolved,,,,,
+5AmOrotic-2,C5H5N3O4,,,unresolved,,,,,
+5BrOrotic-2,C5H3BrN2O4,,,unresolved,,,,,
+5IOrotic-2,C5H3IN2O4,,,unresolved,,,,,
+GlyOPhosSer-3,C5H11N2O7P,,SC:3635,formula_parent_name,SC:3635,"Glycyl-O-phosphoryl-D,L-serine",C5H11N2O7P,H3L,
+OPhosSerGly-3,C5H11N2O7P,,SC:3636,formula_parent_name,SC:3636,O-Phosphorylserylglycine,C5H11N2O7P,H3L,6665-42-5
+S2AmEtCys-1,C5H12N2O2S,,,unresolved,,,,,
+N2OxPrIDA-2,C7H11NO5,,NIST:6227,formula_parent_name,NIST:6227,N-(2-Oxopropyl)iminodiacetic acid,C7H11N1O5,H2L,
+GlyAlaGly-1,C7H13N3O4,,,unresolved,,,,,
+BAM,C7H16N4O2,,,unresolved,,,,,
+4ClPyrid26DiCOO-2,C7H4ClNO4,,SC:3780,formula_parent_name,SC:3780,"4-Chloropyridine-2,6-dicarboxylic acid",C7H4NO4Cl,H2L,4722-94-5
+2EtThioIOrotic-2,C7H8N2O3S,,SC:3783,formula_parent_name,SC:3783,"2-Ethylthio-1H-1,3-diazin-4-one-5-carboxylic acid",C7H8N2O3S,H2L,
+26DiCOOPiperNAcet-3,C9H13NO6,,NIST:6187,formula_parent_name,NIST:6187,"cis(CO2H)-2,6-Dicarboxypiperidine-N-acetic acid",C9H13N1O6,H3L,
+NAcGlyGlyHis-1,C12H17N5O5,,,unresolved,,,,,
+NBenzAlaGly-1,C12H16N2O3,,,unresolved,,,,,
+N1COO[Hept]IDA-3,C12H19NO6,,NIST:6186,formula_parent_name,NIST:6186,N-(1-Carboxycycloheptyl)iminodiacetic acid,C12H19N1O6,H3L,
+NN'DiGly18OctDiAm,C12H26N4O2,,NIST:7076,formula_parent_name,NIST:7076,"N,N'-Diglycyloctamethylenediamine",C12H26N4O2,L,
+BAEO,C6H14N4O2,,SC:3704,formula_parent_name,SC:3704,"N,N'-Bis(2-aminoethyl)oxamide",C6H14N4O2,L,
+IBuMeGlycollic-1,C7H14O3,,SC:3738,formula_parent_name,SC:3738,"2-Hydroxy-2,4-dimethylpentanoic acid",C7H14O3,HL,
+[Hex]IDA-2,C10H17NO4,,NIST:6152,formula_parent_name,NIST:6152,N-(Cyclohexyl)iminodiacetic acid,C10H17N1O4,H2L,
+[2OHHex]IDA-2,C10H17NO5,,,unresolved,,,,,
+NTetrHyPyran2MeIDA-2,C10H17NO5,,,unresolved,,,,,
+SuccinDiHydraz,C4H10N4O2,4146-43-4,SC:2564,formula_parent_CAS,SC:2564,"1,4-Butanedioic acid dihydrazide",C4H10N4O2,L,4146-43-4
+4AmBuOl,C4H11NO,13325-10-5,,ambiguous,NIST:6890|SC:3589,,,,
+234TriOHPentDioic-2,C5H8O7,,,unresolved,,,,,
+2OH3MeButan-1,C5H10O3,17407-55-5,,unresolved,,,,,
+N2OHEt13DiAmPr,C5H14N2O,,SC:3628,formula_parent_name,SC:3628,"N-(2'-Hydroxyethyl)-1,3-diaminopropane",C5H14N2O,L,
+N1COO[Hex]IDA-3,C11H17NO6,,NIST:6185,formula_parent_name,NIST:6185,N-(1-Carboxycyclohexyl)iminodiacetic acid,C11H17N1O6,H3L,
+ValLeu-1,C11H22N2O3,3989-97-7,SC:2119,formula_parent_CAS,SC:2119,Val-Leu,C11H22N2O3,HL,3989-97-7
+Guanidine,CH5N3,113-00-8,SC:3535,formula_parent_name,SC:3535,Guanidine,CH5N3,L,
+Urazole,C2H3N3O2,3232-84-6,,unresolved,,,,,
+Urazine,C2H4N4O2,,,unresolved,,,,,
+MeBiguanide,C3H9N5,,SC:2974,formula_parent_name,SC:2974,Methylbiguanide,C3H9N5,L,
+23DiOH2OHMePropan-1,C4H8O5,,SC:2365,formula_parent_name,SC:2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",C4H8O5,HL,56309-80-9
+Mucic-2,C6H10O8,526-99-8,SC:3650,formula_parent_CAS,SC:3650,Mucic acid,C6H10O8,H2L,526-99-8
+aMeGlu-2,C6H11NO4,,SC:3699,formula_parent_name,SC:3699,2-Amino-2-methylpentanedioic acid,C6H11NO4,H2L,59472-26-3
+N2NitrBenzIDA-2,C11H12N2O6,,,unresolved,,,,,
+2PhenPyridine,C11H9N,1008-89-5,NIST:7914,formula_parent_name,NIST:7914,2-Phenylpyridine,C11H9N1,L,
+NN'DiGly16HexDiAm,C10H22N4O2,,,unresolved,,,,,
+NN'Bis2DiMeAmEtOxamide,C10H22N4O2,,,unresolved,,,,,
+N1COO[Pent]IDA-3,C10H15NO6,,NIST:6184,formula_parent_name,NIST:6184,N-(1-Carboxycyclopentyl)iminodiacetic acid,C10H15N1O6,H3L,
+57DiCl8OHQuin-1,C9H5Cl2NO,,SC:3278,formula_parent_name,SC:3278,"5,7-Dichloro-8-hydroxyquinoline",C9H5NOCl2,HL,773-76-2
+Smg-2,,,,unresolved,,,,,
+222NSSN,C6H16N2S2,,SC:3120,formula_parent_name,SC:3120,"3,6-Dithiaoctane-1,8-diamine",C6H16N2S2,L,
+MeoxMimosine-1,C9H12N2O4,,,unresolved,,,,,
+32PyridAla-1,C8H10N2O2,,,unresolved,,,,,
+36Me2PyridAla-1,C9H12N2O2,,SC:2762,formula_parent_name,SC:2762,beta-(6-Methyl-2-pyridyl)-alpha-alanine,C9H12N2O2,HL,80028-35-9
+NEtGly-1,C4H9NO2,,SC:3010,formula_parent_name,SC:3010,N-Ethylglycine,C4H9NO2,HL,627-01-0
+NBuGly-1,C6H13NO2,,SC:3112,formula_parent_name,SC:3112,N-Butylglycine,C6H13NO2,HL,3182-81-8
+NBenzAsp-2,C11H13NO4,,,unresolved,,,,,
+NFormImGlu-2,C6H10N2O4,,SC:3695,formula_parent_name,SC:3695,N-(Iminomethyl)-2-aminopentanedioic acid,C6H10N2O4,H2L,
+NBenzAla-1,C10H13NO2,,,unresolved,,,,,
+NOHEtbAla-1,C5H11NO3,,,ambiguous,NIST:5940|SC:3626,,,,
+TetMeDiazaDoD..DioximeOMe-1,C15H32N4O2,,,unresolved,,,,,
+TetMeDiazaDoD..DioximeDiOMe,C16H34N4O2,,,unresolved,,,,,
+DTPABMA-3,C16H29N5O8,,,unresolved,,,,,
+BAEMeO:Me*4,C11H24N4O2,,,unresolved,,,,,
+3PhenPrenHydroxam-1,C9H9NO2,,,unresolved,,,,,
+2OH3Naphthoic-2,C11H8O3,,,unresolved,,,,,
+1OH2Naphthoic-2,C11H8O3,86-48-6,SC:1129,formula_parent_CAS,SC:1129,1-Hydroxy-2-naphthoic acid,C11H8O3,H2L,86-48-6
+[12]N4:Acet*3-3,C14H26N4O6,,SC:6701,formula_parent_name,SC:6701,DOTRA,C14H26N4O6,H3L,
+[12]N4:2OHPrAcet*3-3,C17H32N4O7,,,unresolved,,,,,
+[12]O4,C8H16O4,294-93-9,,unresolved,,,,,
+159Triazadec,C7H19N3,,NIST:7218,formula_parent_name,NIST:7218,"1,5,9-Triazadecane",C7H19N3,L,
+Olsalazine-4,,,,unresolved,,,,,
+TrpNH2,C11H13N3O,,,unresolved,,,,,
+[18]O6:[Hex]*2,C20H36O6,,,unresolved,,,,,
+Piperazine14DiAcet-2,C8H14N2O4,,,unresolved,,,,,
+2OH2PrPropan-1,C8H16O3,,SC:3807,formula_parent_name,SC:3807,2-Hydroxy-2-propylpentanoic acid,C8H16O3,HL,58888-84-9
+NAcGlyGlyHisGly-1,C14H20N6O6,,NIST:5974,formula_parent_name,NIST:5974,N-Acetylglycylglycyl-L-histidylglycine,C14H20N6O6,HL,
+4OHBenzSulf-2,,,,unresolved,,,,,
+EDD3P-2,C8H16N2O4,,,unresolved,,,,,
+NCOOMeIDP-3,C8H13NO6,,NIST:6170,formula_parent_name,NIST:6170,N-(Carboxymethyl)iminodi-3-propanoic acid,C8H13N1O6,H3L,
+N2OHEtIDP-2,C8H15NO5,,NIST:6215,formula_parent_name,NIST:6215,N-(2-Hydroxyethyl)iminodi-3-propanoic acid,C8H15N1O5,H2L,
+NPrEtDiAm,C5H14N2,,,ambiguous,NIST:7163|SC:3030,,,,
+NIPrEtDiAm,C5H14N2,,SC:3031,formula_parent_name,SC:3031,N-Isopropylethylenediamine,C5H14N2,L,
+6ClPurine,C5H3ClN4,87-42-3,SC:3032,formula_parent_CAS,SC:3032,6-Chloropurine,C5H3N4Cl,L,87-42-3
+EtMeGlyoxime-1,C5H10N2O2,,,unresolved,,,,,
+Piperazine2COO-1,C5H10N2O2,,SC:3041,formula_parent_name,SC:3041,Piperazine-2-carboxylic acid,C5H10N2O2,HL,2762-32-5
+N2AmEtPyrrolidine,C6H14N2,,NIST:7357,formula_parent_name,NIST:7357,N-(2-Aminoethyl)pyrrolidine,C6H14N2,L,
+[Hex]trans12DiAm,C6H14N2,,,unresolved,,,,,
+[Hex]cis12DiAm,C6H14N2,,,unresolved,,,,,
+NMeDTTA-4,C13H23N3O8,,NIST:6352,formula_parent_name,NIST:6352,N-Methyliminobis(ethylenenitrilo)tetraacetic acid,C13H23N3O8,H4L,
+N3COOPhenIDA-3,C11H11NO6,,NIST:6737,formula_parent_name,NIST:6737,N-(3-Carboxyphenyl)iminodiacetic acid,C11H11N1O6,H3L,
+N4COOPhenIDA-3,C11H11NO6,,NIST:6738,formula_parent_name,NIST:6738,N-(4-Carboxyphenyl)iminodiacetic acid,C11H11N1O6,H3L,
+BAEO:Me*4,C10H22N4O2,,,unresolved,,,,,
+BAPO:Me*4,C12H26N4O2,,,unresolved,,,,,
+AlizarinRedS-3,C14H8O7S,130-22-3,,unresolved,,,,,
+TriMeAm,C3H9N,75-50-3,SC:803,formula_parent_CAS,SC:803,Trimethylamine,C3H9N,L,75-50-3
+252Tet,C9H24N4,,SC:1533,formula_parent_name,SC:1533,"1,4,10,13-Tetraazatridecane",C9H24N4,L,129880-56-4
+262Tet,C10H26N4,,,unresolved,,,,,
+232Dpa,C15H20N4,,,unresolved,,,,,
+242Dpa,C16H22N4,,,unresolved,,,,,
+252Dpa,C17H24N4,,,unresolved,,,,,
+262Dpa,C18H26N4,,,unresolved,,,,,
+Urea,CH4N2O,57-13-6,SC:2018,formula_parent_CAS,SC:2018,Urea,CH4N2O,L,57-13-6
+MeCN,C2H3N,75-05-8,SC:1399,formula_parent_CAS,SC:1399,Cyanomethane,C2H3N,L,75-05-8
+TriClAcet-1,C2HCl3O2,76-03-9,,ambiguous,NIST:8560|SC:1205,,,,
+13DiSHPrSulf-3,,,,unresolved,,,,,
+8AzaAdenine,C4H4N6,1123-54-2,SC:1884,formula_parent_CAS,SC:1884,8-Azaadenine,C4H4N6,L,1123-54-2
+3DeoxGluconic-1,C6H12O6,,,unresolved,,,,,
+25DiOHPentan-1,C5H10O4,,SC:7178,formula_parent_name,SC:7178,"2,5-Dihydroxypentanoic acid",C5H10O4,HL,
+12BuDiAm,C4H12N2,,SC:4260,formula_parent_name,SC:4260,"1,2-Diaminobutane",C4H12N2,L,
+dlDMSA-4,C4H6O4S2,,,unresolved,,,,,
+EtThioGlycol-1,C4H8O2S,623-51-8,SC:4265,formula_parent_CAS,SC:4265,Ethyl-2-mercaptoacetate,C4H8O2S,HL,623-51-8
+2AmBuOl,C4H11NO,5856-62-2,,CAS_conflict,SC:2665,2-Amino-1-butanol,C4H11NO,L,13054-87-0
+Purine,C5H4N4,120-73-0,,unresolved,,,,,
+26DiAmPurine-1,C5H6N6,1904-98-9,SC:4290,formula_parent_CAS,SC:4290,Diaminopurine,C5H6N6,HL,1904-98-9
+NNN'TriMeEtDiAm,C5H14N2,142-25-6,,unresolved,,,,,
+9MeAdenine-1,C6H7N5,,SC:4347,formula_parent_name,SC:4347,9-Methyladenine,C6H7N5,HL,700-00-5
+SDTMA-1,C6H15N3O2,55682-20-7,SC:2334,formula_parent_CAS,SC:2334,DTMA,C6H15N3O2,HL,55682-20-7
+2OHHexan-1,C6H12O3,636-36-2,,CAS_conflict,SC:475,2-Hydroxyhexanoic acid,C6H12O3,HL,6064-63-7
+Picric-1,C6H3N3O7,88-89-1,SC:593,formula_parent_CAS,SC:593,Picric acid,C6H3N3O7,HL,88-89-1
+INicHydraz-1,C6H7N3O,54-85-3,,unresolved,,,,,
+35DiNitrCat-2,C6H4N2O6,,SC:2694,formula_parent_name,SC:2694,"1,2-Dihydroxy-3,5-dinitrobenzene",C6H4N2O6,H2L,7659-29-2
+35DHB-3,C7H6O4,99-10-5,SC:4409,formula_parent_CAS,SC:4409,"3,5-Dihydroxybenzoic acid",C7H6O4,H3L,99-10-5
+23Lutidine,C7H9N,583-61-9,SC:4415,formula_parent_CAS,SC:4415,"2,3-Lutidine",C7H9N,L,583-61-9
+4EtPyridine,C7H9N,536-75-4,SC:2055,formula_parent_CAS,SC:2055,4-Ethylpyridine,C7H9N,L,536-75-4
+2SHBenz-2,C7H6O2S,147-93-3,SC:236,formula_parent_CAS,SC:236,Thiosalicylic,C7H6O2S,H2L,147-93-3
+DANA,C7H16N4O2,,SC:4461,formula_parent_name,SC:4461,"3,7-Diazanonanediamide",C7H16N4O2,L,
+NNN'TriEtEtDiAm,C8H20N2,105-04-4,SC:4492,formula_parent_CAS,SC:4492,"N,N,N'-Triethylethylenediamine",C8H20N2,L,105-04-4
+8AmQuin,C9H8N2,578-66-5,SC:503,formula_parent_CAS,SC:503,8-Aminoquinoline,C9H8N2,L,578-66-5
+2IndolCOO-1,C9H7NO2,1477-50-5,NIST:5932,formula_parent_name,NIST:5932,2-Indolecarboxylic acid,C9H7N1O2,HL,
+F*3Benzoylacetone-1,C10H7F3O2,,,unresolved,,,,,
+8OH2MeQuin-1,C10H9NO,,SC:998,formula_parent_name,SC:998,8-OH-Quinaldine,C10H9NO,HL,826-81-3
+EtDiAmDiAcDiHydroxam-4,C10H18N4O8,,,unresolved,,,,,
+N25DiClPhenNHCOAcAc-1,C10H9Cl2NO2,,,unresolved,,,,,
+N2ClPhenNHCOAcAc-1,C10H10ClNO2,,,unresolved,,,,,
+2OH1Naphthoic-2,C11H8O3,2283-08-1,,CAS_conflict,SC:1131,2-Hydroxy-1-naphthoic acid,C11H8O3,H2L,2083-08-1
+N2TolylNHCOAcAc-1,C11H13NO2,93-68-5,,unresolved,,,,,
+NAcGlyHisGly-1,C12H17N5O5,,,unresolved,,,,,
+22DiMeNTA-3,C8H13NO6,,NIST:6177,formula_parent_name,NIST:6177,"2,2-Dimethylnitrilotriacetic acid",C8H13N1O6,H3L,
+2Me2PhenNTA-3,C13H15NO6,,,unresolved,,,,,
+IBuIDA-2,C8H15NO4,,NIST:6145,formula_parent_name,NIST:6145,N-(2-Methylpropyl)iminodiacetic acid,C8H15N1O4,H2L,
+NPentIDA-2,C9H17NO4,,NIST:6147,formula_parent_name,NIST:6147,N-Pentyliminodiacetic acid,C9H17N1O4,H2L,
+22COOEtIDA-3,C7H11NO6,,,unresolved,,,,,
+22BuIDA-2,C8H15NO4,,,unresolved,,,,,
+tBuIDA-2,C8H15NO4,,NIST:6146,formula_parent_name,NIST:6146,N-(2-Methyl-2-propyl)iminodiacetic acid,C8H15N1O4,H2L,
+22PrIDA-2,C7H13NO4,,,unresolved,,,,,
+NBenz22MePrIDA-2,C15H21NO4,,,unresolved,,,,,
+CEDTA-5,C15H25N3O10,,,unresolved,,,,,
+N2PrIDA-2,C7H13NO4,,NIST:6143,formula_parent_name,NIST:6143,N-2-Propyliminodiacetic acid,C7H13N1O4,H2L,
+tPentIDA-2,,,,unresolved,,,,,
+N3OHPrIDA-2,C7H13NO5,,NIST:6206,formula_parent_name,NIST:6206,N-(3-Hydroxypropyl)iminodiacetic acid,C7H13N1O5,H2L,
+N4OHBuIDA-2,C8H15NO5,,,unresolved,,,,,
+N5OHPentIDA-2,C7H17NO5,,,unresolved,,,,,
+N2OHPrIDA-2,C7H13NO5,,,unresolved,,,,,
+N2OH2MePrIDA-2,C8H15NO5,,,unresolved,,,,,
+N1Me2OHEtIDA-2,,,,unresolved,,,,,
+N2OHMe2PrIDA-2,C8H15NO5,,SC:332,formula_parent_name,SC:332,"N-(2-Hydroxy-1,1-dimethylethyl)iminodiethanoic acid",C8H15NO5,H2L,5344-77-4
+EDD3Me2BuDA-4,C16H28N2O8,,,unresolved,,,,,
+EDDPentDA-4,C16H28N2O8,,,unresolved,,,,,
+PhenOxMePenicillinic-1,C16H18N2O5S,,SC:943,formula_parent_name,SC:943,Penicillin V,C16H18N2O5S,HL,87-08-1
+NN'DiGly12PrDiAm,C7H16N4O2,,,unresolved,,,,,
+NN'DiAlaEtDiAm,C8H18N4O2,,,unresolved,,,,,
+NN'DiAla12PrDiAm,C9H20N4O2,,,unresolved,,,,,
+PropanHydroxam-1,C3H7NO2,,SC:7502,formula_parent_name,SC:7502,Propanohydroxamic acid,C3H7NO2,HL,
+Di2PrMalon-2,C9H16O4,,,unresolved,,,,,
+Bu14DiPhos-4,C4H12O6P2,,,ambiguous,NIST:9132|SC:3592,,,,
+Mc:hexaazatricycle,C28H46N6,,,unresolved,,,,,
+PyoverdinPaA-4,C55H82N15O22,,,unresolved,,,,,
+ChromeAzurolS-4,,,,unresolved,,,,,
+DTPABBA-3,C22H41N5O8,,,unresolved,,,,,
+Metanilic-1,C6H7NO3S,121-47-1,SC:3121,formula_parent_name,SC:3121,Metanilic acid,C6H7NO3S,HL,
+Sulfanilic-1,C6H7NO3S,121-57-3,SC:2865,formula_parent_CAS,SC:2865,Sulfanilic,C6H7NO3S,HL,121-57-3
+DiGalactosamine,C12H24N2O9,,,unresolved,,,,,
+DiGalacturonic-2,C12H18O13,5894-59-7,,unresolved,,,,,
+Trigalacturonic-3,C18H26O19,6037-45-2,,unresolved,,,,,
+45DiAm6OHPyrimidine-1,C4H6N4O,1672-50-0,,unresolved,,,,,
+24DiAm6OHPyrimidine-1,C4H6N4O,56-06-4,,unresolved,,,,,
+222NOSN,C6H16N2OS,,,unresolved,,,,,
+22AmEtThioEtOl,C4H11NOS,,NIST:7016,formula_parent_name,NIST:7016,2-(2-Aminoethylthio)ethanol,C4H11N1O1S1,L,
+PhosForm-3,CH4O5P,,,unresolved,,,,,
+DANEA,C11H24N4O2,,,unresolved,,,,,
+[16]N2O2:DiBenz,C20H26N2O2,65639-49-8,NIST:7578,formula_parent_name,NIST:7578,"1,5-Dioxa-9,13-diazadibenzo[6,7-15,16]cyclohexadecane",C20H26N2O2,L,
+[15]N2O2:DiBenz,C19H24N2O2,65639-43-2,NIST:7576,formula_parent_name,NIST:7576,"1,4-Dioxa-8,12-diazadibenzo[5,6-14,15]cyclopentadecane",C19H24N2O2,L,
+23DiOH2MeButan-1,C5H10O4,,SC:2327,formula_parent_name,SC:2327,"2,3-Dihydroxy-2-methylbutanoic acid",C5H10O4,HL,19860-56-1
+N2DiMeAEO,C6H13N3O2,,SC:3702,formula_parent_name,SC:3702,N-(2-Dimethylaminoethyl)oxamide,C6H13N3O2,L,
+IO3-1,HIO3,,SC:1257,checked_binding_species,SC:1257,Iodate,IO3-,HL,7782-68-5
+BrO3-1,BrHO3,,SC:6017,checked_binding_species,SC:6017,Bromate,BrO3-,HL,
+ClO3-1,ClHO3,,,unresolved,,,,,
+SeO4-2,H2O4Se,,SC:459,checked_binding_species,SC:459,Selenate,SeO4--,H2L,7783-08-6
+SO3-2,H2O3S,,SC:801,checked_binding_species,SC:801,Sulfite,SO3--,H2L,7782-99-2
+P3O9-3,,,,unresolved,,,,,
+HO2-1,,,,unresolved,,,,,
+H2O2,H2O2,,,unresolved,,,,,
+N2H4,H4N2,302-01-2,SC:2117,formula_parent_CAS,SC:2117,Hydrazine,N2H4,L,302-01-2
+NH2OH,H3NO,,SC:1808,formula_parent_name,SC:1808,Hydroxylamine;,NH3O,L,5470-11-1
+[14]N4:57One*2,C10H20N4O2,63972-19-0,SC:137,formula_parent_CAS,SC:137,"1,4,8,11-Tetraazacyclotetradecane-5,7-dione",C10H20N4O2,L,63972-19-0
+Lactobionic-1,C12H22O12,96-82-2,SC:2487,formula_parent_CAS,SC:2487,Lactobionic acd,C12H22O12,HL,96-82-2
+O2-2,,,,unresolved,,,,,
+SeO3-2,H2O3Se,,,unresolved,,,,,
+ClO2-1,ClHO2,,,unresolved,,,,,
+DiAmGlyoxime,C2H6N4O2,,,unresolved,,,,,
+B(OH)4-1,,,SC:991,checked_binding_species,SC:991,Borate,BO4H4-,HL,10043-35-3
+S-2,H2S,,,unresolved,,,,,
+S2O8-2,H2O8S2,,,unresolved,,,,,
+P6O18-6,,,,unresolved,,,,,
+P8O24-8,,,,unresolved,,,,,
+SeCN-1,CHNSe,,,unresolved,,,,,
+PhosCreatine-3,,,,unresolved,,,,,
+Hex16DiPhos-4,C6H16O6P2,,SC:3708,formula_parent_name,SC:3708,"Hexane-1,6-diphosphonic acid",C6H16O6P2,H4L,4721-22-6
+1OH12'PyridMeSulf-2,C6H7NO4S,,SC:3711,formula_parent_name,SC:3711,1-Hydroxy-1-(2'-pyridyl)methanesulfonic acid,C6H7NO4S,H2L,3343-41-7
+2OxButan-1,C4H6O3,600-18-0,,ambiguous,NIST:8694|SC:5474,,,,
+aKetoglutaric-2,C5H6O5,328-50-7,SC:1146,formula_parent_CAS,SC:1146,Ketoglutaric,C5H6O5,H2L,328-50-7
+3OxButan-1,C4H6O3,541-50-4,SC:5475,formula_parent_CAS,SC:5475,Acetoacetic aci,C4H6O3,HL,541-50-4
+35DiSulfSal-4,,,,unresolved,,,,,
+1Am2PhenEtPhos-2,C8H12NO3P,6324-00-1,SC:6008,formula_parent_CAS,SC:6008,Phosphono-Phe,C8H12NO3P,H2L,6324-00-1
+1Am24OHPhenEtPhos-3,C8H12NO4P,16802-71-4,SC:6009,formula_parent_CAS,SC:6009,Phosphono-Tyr,C8H12NO4P,H3L,16802-71-4
+12345OH*5PentThiaproline-1,,,,unresolved,,,,,
+[11]223N3,C8H19N3,,SC:5967,formula_parent_name,SC:5967,"1,4,7-Triazacycloundecane",C8H19N3,L,
+[12]225N3,C9H21N3,,,unresolved,,,,,
+[13]226N3,C10H23N3,,,unresolved,,,,,
+[13]N3,C10H23N3,54365-83-2,,unresolved,,,,,
+oTol-1,C8H8O2,,SC:7862,formula_parent_name,SC:7862,o-Toluic acid,C8H8O2,HL,118-90-1
+2ClBenz-1,C7H5ClO2,118-91-2,SC:2519,formula_parent_CAS,SC:2519,2-Chlorobenzoic acid,C7H5O2Cl,HL,118-91-2
+2OH5ClBenz-2,C7H5ClO3,,SC:1113,formula_parent_name,SC:1113,5-Chlorosalicylic acid,C7H5O3Cl,H2L,321-14-2
+2OH5BrBenz-2,C7H5BrO3,,,unresolved,,,,,
+5MeoxSal-2,C8H8O4,,SC:1245,formula_parent_name,SC:1245,5-Methoxysalicylic acid,C8H8O4,H2L,2612-02-4
+2OH5IBenz-2,C7H5IO3,,,unresolved,,,,,
+2OH5FBenz-2,C7H5FO3,345-16-4,,unresolved,,,,,
+2OH35DiClBenz-2,C7H4Cl2O3,,SC:1117,formula_parent_name,SC:1117,"3,5-Dichlorosalicylic acid",C7H4O3Cl2,H2L,320-72-9
+2OH3BrBenz-2,C7H5BrO3,,SC:1111,formula_parent_name,SC:1111,3-Bromosalicylic acid,C7H5O3Br,H2L,3883-95-2
+2OH4BrBenz-2,C7H5BrO3,,,unresolved,,,,,
+2OH35DiBrBenz-2,C7H4Br2O3,,SC:1116,formula_parent_name,SC:1116,"3,5-Dibromosalicylic acid",C7H4O3Br2,H2L,3147-55-5
+2OH35DiIBenz-2,C7H4I2O3,,,unresolved,,,,,
+3MeoxSal-2,C8H8O4,,,unresolved,,,,,
+3Br5SulfSal-3,C7H5BrO6S,,,unresolved,,,,,
+3Sulf5MeSal-3,,,,unresolved,,,,,
+4Me5SulfSal-3,,,,unresolved,,,,,
+3Me5SulfSal-3,,,,unresolved,,,,,
+5CNSal-2,C8H5NO3,,,unresolved,,,,,
+3OH4Sulf2Naphthoic-3,,,,unresolved,,,,,
+3OH5Sulf2Naphthoic-3,,,,unresolved,,,,,
+3OH7Sulf2Naphthoic-3,,,,unresolved,,,,,
+35DiOH7Sulf2Naphthoic-4,,,,unresolved,,,,,
+GlyIle-1,C8H16N2O3,19461-38-2,,unresolved,,,,,
+[14]2233N4,C10H24N4,,SC:142,formula_parent_name,SC:142,iso-Cyclam,C10H24N4,L,52877-36-8
+2Am3ClPr-1,C3H6ClNO2,,,unresolved,,,,,
+2Am3ClBu-1,C4H8ClNO2,,,unresolved,,,,,
+23DiOHNNDiMeBenzam,C9H11NO3,,,unresolved,,,,,
+Mimosinic-2,C8H9NO4,,SC:2309,formula_parent_name,SC:2309,Mimosinic acid,C8H9NO4,H2L,
+IDS-4,C8H11NO8,,,unresolved,,,,,
+2HexNTA-3,C12H21NO6,,,unresolved,,,,,
+B(OH)3,BH3O3,,,unresolved,,,,,
+NCO-1,CHNO,,,unresolved,,,,,
+NO,NO,10102-43-9,SC:850,formula_parent_CAS,SC:850,Nitric oxide,NO,L,10102-43-9
+NHSO3H-1,H3NO3S,5329-14-6,,unresolved,,,,,
+DETAP-4,C13H22N2O9,,NIST:6339,formula_parent_name,NIST:6339,Oxybis(ethylenenitrilo)(propanoic)triacetic acid,C13H22N2O9,H4L,
+23DiOH2MePropan-1,,,,unresolved,,,,,
+6NitrSal-2,C7H5NO5,,SC:2682,formula_parent_name,SC:2682,Nitrosalicylic,C7H5NO5,H2L,601-99-0
+3NitrCat-2,C6H5NO4,,SC:2685,formula_parent_name,SC:2685,3-Nitrocatechol,C6H5NO4,H2L,6665-98-1
+2MePiperazine,C5H12N2,109-07-9,NIST:7380,formula_parent_name,NIST:7380,2-Methylpiperazine,C5H12N2,L,
+1MePiperazine,C5H12N2,109-01-3,NIST:7378,formula_parent_name,NIST:7378,N-Methylpiperazine,C5H12N2,L,
+1PhenPiperazine,C10H14N2,92-54-6,NIST:7387,formula_parent_name,NIST:7387,N-Phenylpiperazine,C10H14N2,L,
+MeLDOPA-3,C10H13NO4,555-30-6,,unresolved,,,,,
+Tropic-1,C9H10O3,529-64-6,SC:1601,formula_parent_CAS,SC:1601,Tropic acid,C9H10O3,HL,529-64-6
+NPhenNAcOHAm-1,C8H10NO2,,,unresolved,,,,,
+NClAcOHAm-1,C2H4ClNO2,,SC:2588,formula_parent_name,SC:2588,N-(Chloroacetyl)hydroxylamine,C2H4NO2Cl,HL,10335-72-5
+[9]N3:2OHEt*3,C12H27N3O3,,,unresolved,,,,,
+1MeHis-1,C7H11N3O2,15507-76-3,,unresolved,,,,,
+3MeHis-1,C7H11N3O2,,,unresolved,,,,,
+Canavanine-1,C5H12N4O3,543-38-4,SC:5565,formula_parent_CAS,SC:5565,Canavanine,C5H12N4O3,HL,543-38-4
+TetMeDiazaDoDecadione,C14H28N2O2,,,unresolved,,,,,
+Theophylline-1,C7H8N4O2,58-55-9,,unresolved,,,,,
+Caffeine,C8H10N4O2,58-08-2,,unresolved,,,,,
+Galactosamine,C6H13NO3,1772-03-8,,unresolved,,,,,
+1DiIPr3ThiaBu,C9H21NS,,,unresolved,,,,,
+AmMeSulf-1,CH5NO3S,13881-91-9,,unresolved,,,,,
+DTT-2,C4H10O2S2,27565-41-9,,unresolved,,,,,
+1Am3Aza6ThiaHept,C5H14N2S,,SC:1853,formula_parent_name,SC:1853,1-Amino-3-aza-6-thiaheptane,C5H14N2S,L,53204-43-6
+2AmPr1ol,C3H9NO,35320-23-1,,unresolved,,,,,
+2Am1MeOxPr,C4H11NO,37143-54-7,,unresolved,,,,,
+2Am1PentOl,C5H13NO,4146-04-7,,unresolved,,,,,
+2Am13PrDiOl,C3H9NO2,534-03-2,SC:3624,formula_parent_CAS,SC:3624,Serinol,C3H9NO2,L,534-03-2
+2Am2MePr1Ol,C4H11NO,124-68-5,SC:948,formula_parent_CAS,SC:948,2-Amino-2-methylpropan-1-ol,C4H11NO,L,124-68-5
+2Am1HexOl,C6H15NO,5665-74-7,,unresolved,,,,,
+2Am13HexDiOl,C6H15NO2,,,unresolved,,,,,
+2Am2Me13PrDiOl,C4H11NO2,115-69-5,SC:949,formula_parent_CAS,SC:949,"2-Amino-2-methyl-1,3-propanediol",C4H11NO2,L,115-69-5
+2OH2MeButan-1,C5H10O3,,,unresolved,,,,,
+2OH2EtButan-1,C6H12O3,,,ambiguous,NIST:8653|SC:421,,,,
+2OH2Et3MeButan-1,C7H14O3,,,unresolved,,,,,
+Benzilic-1,C14H12O3,,SC:710,formula_parent_name,SC:710,Benzilic acid,C14H12O3,HL,76-93-7
+[15]N2O3:Meox*2,C16H34N2O5,,SC:6953,formula_parent_name,SC:6953,"7,13-Bis(2-methoxyethyl)-1,4,10-trioxa-7,13-diazacyclopentadecane",C16H34N2O5,L,
+2MeGlutar-2,C6H10O4,,,unresolved,,,,,
+3MeGlutar-2,C6H10O4,,,unresolved,,,,,
+33DiMeGlutar-2,C7H12O4,4839-46-7,,unresolved,,,,,
+Ampicillin-1,C16H19N3O4S,,,unresolved,,,,,
+HomoCys-2,C4H9NO2S,6027-13-0,,unresolved,,,,,
+oCresol-1,C7H8O,95-48-7,,unresolved,,,,,
+Homocysteic-1,C4H9NO5S,14857-77-3,,unresolved,,,,,
+Se-2,H2Se,,,unresolved,,,,,
+IO4-1,HIO4,13444-71-8,,unresolved,,,,,
+4MePentan-1,C6H12O2,646-07-1,,unresolved,,,,,
+Bu1234TetrCOO-4,C8H10O8,,,unresolved,,,,,
+[15]ONSSN,C10H22N2OS2,,SC:2343,formula_parent_name,SC:2343,"1-Oxa-4,13-diaza-7,10-dithiacyclopentadecane",C10H22N2OS2,L,40236-04-2
+[15]OSNNS,C10H22N2OS2,,SC:5395,formula_parent_name,SC:5395,"1-Oxa-4,13-dithia-7,10-diazacyclopentadecane",C10H22N2OS2,L,40236-30-4
+Adenosine-1,C10H13N5O4,58-61-7,,unresolved,,,,,
+[24]N6,C18H42N6,,SC:5989,formula_parent_name,SC:5989,24-Ane-N6,C18H42N6,L,42128-17-6
+BIDPAP,C21H37N5O2,,,unresolved,,,,,
+PrAO,C13H28N4O2,,,unresolved,,,,,
+PAP-2,C9H16N4O4,,,unresolved,,,,,
+S4-2,H2S4,,,unresolved,,,,,
+Ampenicillanic-1,C8H12N2O3S,551-16-6,SC:6858,formula_parent_CAS,SC:6858,6-Aminopenicillanic acid,C8H12N2O3S,HL,551-16-6
+Abeta1-16PEG-5,C84H121N28O27,,,unresolved,,,,,
+GluLys-2,C11H21N3O5,17105-15-6,,unresolved,,,,,
+NBenzGlyHisLeu-1,C21H27N5O5,31373-65-6,,unresolved,,,,,
+IValer-1,,,,unresolved,,,,,
+DSorbitol,C6H14O6,50-70-4,SC:2878,formula_parent_CAS,SC:2878,Glucitol,C6H14O6,L,50-70-4
+DMannitol,C6H14O6,,SC:3664,formula_parent_name,SC:3664,D-Mannitol,C6H14O6,L,69-65-8
+pTol-1,C8H8O2,,SC:1372,formula_parent_name,SC:1372,p-Toluic acid,C8H8O2,HL,99-94-5
+AsO4-3,AsH3O4,7778-39-4,SC:1557,checked_binding_species,SC:1557,Arsenate,AsO4---,H3L,7778-39-4
+CF3SO3-1,,,,unresolved,,,,,
+ClO-1,ClHO,,,unresolved,,,,,
+I2Cl-1,,,,unresolved,,,,,
+AsO3-3,AsH3O3,,,unresolved,,,,,
+BenzHexCOO-6,C12H6O12,,,unresolved,,,,,
+SalNH2-1,C7H7NO2,65-45-2,,unresolved,,,,,
+Transexamic-2,C8H15NO2,,,unresolved,,,,,
+SarHisLys-1,C15H26N6O4,,,unresolved,,,,,
+SarLysHis-1,C15H26N6O4,,,unresolved,,,,,
+I3-1,,,,unresolved,,,,,
+HydroxyCitric-3,C6H8O8,6205-14-7,,unresolved,,,,,

@@ -1,0 +1,47 @@
+{
+  "baseline": 88252,
+  "links": 867,
+  "decisions": {
+    "checked_binding_species": 23,
+    "formula_parent_CAS": 451,
+    "checked_synonym": 9,
+    "formula_parent_name": 384,
+    "unresolved": 783,
+    "CAS_conflict": 43,
+    "ambiguous": 82
+  },
+  "status": {
+    "different_value": 6540,
+    "no_same_conditions": 23455,
+    "equal_value": 13164,
+    "candidate_pair": 4581,
+    "unresolved_ligand": 13297
+  },
+  "combined_values": 135171,
+  "combined_K1": 66434,
+  "combined_elements": 77,
+  "combined_sources": {
+    "SC": 48238,
+    "SC+JESS": 11562,
+    "SC+NIST+JESS": 288,
+    "SC+NIST": 184,
+    "NIST": 27387,
+    "NIST+JESS": 593,
+    "JESS": 46919
+  },
+  "candidate_rows": 4581,
+  "candidate_pairs": 1390,
+  "focus_rows": {
+    "Cu2+": 721,
+    "Zn2+": 58,
+    "Ni2+": 86
+  },
+  "focus_audit": {
+    "no": 795,
+    "yes": 47,
+    "not_linked_to_SC": 23
+  },
+  "comparisons": 31035,
+  "median_abs_delta": "0.020",
+  "delta_gt_0_5": 2237
+}
