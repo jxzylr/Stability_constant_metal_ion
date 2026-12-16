@@ -1,0 +1,13 @@
+{
+  "nist46/ligand_crosswalk.csv": "1678da6ab20268b53a312a1214b9facb63f33b272233bc62a4367dd4ac151b4b",
+  "results/ligand_crosswalk.csv": "76299348e96c4ca737ad13c2a38fdea384a0672f9990ed6546e466ed8a0a8365",
+  "results/ligands.csv": "1f85c388ed34d8a4647b0d5c8a60168bee434be3e399019101e79908386f4d42",
+  "sc_database/metals_aqueous_I_le_1.csv": "34602159c91c2ca400049d9409a9f5bc38b90c099e910aa7a76ab23908a30100",
+  "results/references.csv": "d0aa204a267f2b262aa1b0a33b95b53646864a004b35b5618e3ca52e2186719f",
+  "nist46/pair_bibliography.csv": "bc49c5c6f9ed95fd2cc7edb98e099ef692809e09812c2116f3156d675872423e",
+  "results/combined_unique_values.csv": "06cbad9da5be572ef456afb95c829743ffa1ed57a9b3ad88a55f4aa9f1bda349",
+  "nist46/metals_aqueous_I_le_1.csv": "df20da558b33b1a219fd8fe3f3997010a435cc8e6c2d8046b5c937dc3785f8eb",
+  "results/metals_aqueous_I_le_1.csv": "f1b22062e8df87811e0aa28fca9c559255e9d344eebf6b1834ac93f012211ffb",
+  "results/reactions.csv.gz": "368ae1882e6e3c2ebcfbd9ae8ea74d240c27f72b1067687550a7a608772d9415",
+  "results/logK_audit.csv.gz": "6d5aeb5fb554b3b500dc6b1aaf543919051f15dbc2ee75b3f569757a833f77fb"
+}
