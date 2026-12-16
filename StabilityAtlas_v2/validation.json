@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "source_ids": 8635,
+  "previous_ids": 7168,
+  "canonical_ids": 6736,
+  "groups": 348,
+  "group_sizes": {
+    "2": 264,
+    "3": 84
+  },
+  "old_values": 135171,
+  "grouped_values": 133496,
+  "K1_grouped": 65284,
+  "new_value_groups": 1670,
+  "new_value_groups_unit_uncertain": 1670,
+  "raw_evidence": 151627,
+  "free_protonation": 23847,
+  "ligand_metal_pairs": 34371,
+  "shared_cas": 61,
+  "held_pairs": 1205,
+  "held_canonical_pairs": 1153,
+  "held_reasons": {
+    "候选簇多重归属或登记号冲突": 8,
+    "异构体、简称或命名需核对": 26,
+    "母体分子式缺失或不符": 231,
+    "环位置待核": 3,
+    "登记号冲突": 134,
+    "登记号有多个归属": 33,
+    "短别名待核": 12,
+    "立体标记待核": 3,
+    "缺少独立名称证据": 667,
+    "配位基准或质子数不一致": 88
+  },
+  "comparison_groups": 781020,
+  "source_sha256": "5ef52d042aa63df0c335311f7ef2036b760f36cf969b102c29e102a19df9ee16"
+}

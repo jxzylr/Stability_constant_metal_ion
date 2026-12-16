@@ -1,0 +1,1154 @@
+﻿priority,ligand_a,name_a,ligand_b,name_b,reasons,parent_CAS_a,parent_CAS_b,n_values_a,n_values_b,Lu_Yb_rows,original_pairs,signals
+A,SC:1101,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",登记号有多个归属,40623-42-5,40623-42-5,160,167,32,1,cas
+A,NIST:8953,L-Hydroxybutanedioic acid (Hydroxysuccinic acid)(Malic acid),SC:393,Malic acid,登记号冲突 | 缺少独立名称证据,97-67-6,617-48-1,397,311,30,2,name | prior_CAS_conflict | profile
+A,JESS:CDTA-4,"trans-1,2-cyclohexylenedinitrilotetraacetate ion",SC:200,CDTA,登记号冲突,13291-61-7,482-54-2,261,268,17,1,name | prior_CAS_conflict | profile
+A,JESS:Atrolactic-1,Atrolactic-1,SC:3859,Atrolactic acid,登记号冲突,515-30-0,940-31-8,78,36,15,1,name | prior_CAS_conflict | profile
+A,JESS:Croconic-2,Croconate ion,SC:1643,Croconic acid,母体分子式缺失或不符,488-86-8,488-86-8,33,59,12,1,cas | name
+A,SC:1655,PDTA,SC:923,"1,3-Diaminopropane-N,N,N',N'-tetraethanoic acid",登记号有多个归属,4408-81-5,4408-81-5,112,86,11,2,cas | prior_ambiguous
+A,SC:3504,"2,2',2''-Nitrilotris(ethyliminodiethanoic acid)",SC:694,TTHA,登记号有多个归属,869-52-3,869-52-3,4,253,10,2,cas | prior_ambiguous
+A,SC:5076,"4-Methyl-1,2-diaminopentane-N,N,N',N'-tetraethanoic acid",SC:920,HMDTA,登记号有多个归属,1633-00-7,1633-00-7,24,164,10,2,cas | prior_ambiguous
+A,JESS:HBED-4,HBED-4,SC:2208,HBED,登记号冲突,35998-29-9,3625-89-6,39,76,9,1,name | prior_CAS_conflict | profile
+A,SC:1742,BDTA,SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",短别名待核,868-43-9,2458-58-4,103,88,8,1,name | prior_ambiguous
+A,JESS:26PyridineDiCOO-2,Dipicolinate ion,SC:418,Dipicolinic aci,登记号冲突,499-83-2,449-83-2,85,198,6,1,name | prior_CAS_conflict | profile
+A,JESS:Desfer-2,Desferrioxaminate ion,SC:2488,Desferrioxamine,配位基准或质子数不一致,70-51-9,70-51-9,72,57,6,1,cas | name
+A,JESS:3FBenz-1,3FBenz-1,SC:5711,3-Fluorobenzoic acid,登记号冲突,455-38-9,445-29-4,13,25,6,1,name | prior_CAS_conflict | profile
+A,SC:3501,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",SC:429,EHPG,登记号有多个归属,10328-28-6,10328-28-6,42,23,5,1,cas
+A,JESS:123BenzTriCOO-3,"1,2,3-Benzenetricarboxylate ion",SC:1621,Hemimellitic ac,登记号冲突,36362-97-7,569-51-7,15,57,4,1,name | prior_CAS_conflict | profile
+A,SC:2676,1-Nitroso-2-hydroxynaphalene-7-sulfonic acid,SC:4765,1-Nitroso-2-hydroxynaphthalene-4-sulfonic acid,登记号有多个归属,14090-74-5,14090-74-5,61,3,4,1,cas
+A,JESS:Norleu-1,Norleucinate ion,SC:602,Norleucine,登记号冲突,327-57-1,616-06-8,57,57,3,1,name | prior_CAS_conflict | profile
+A,SC:1323,D-Penicillamine,SC:350,Penicillamine,登记号冲突,52-67-5,52-66-4,222,101,2,2,name | prior_ambiguous | profile
+A,NIST:8384,Ethylenebis(iminomethylenephosphonic acid) (EDDPO),SC:2435,EDDPO,配位基准或质子数不一致,1733-49-9,1733-49-9,59,63,2,2,cas | name
+A,JESS:2MeNTA-3,MNTA anion,SC:1026,MNTA,异构体、简称或命名需核对,,,41,42,2,1,name | prior_ambiguous | profile
+A,JESS:3OHPropan-1,3-Hydroxypropanoate ion,SC:2521,3-Hydroxypropanoic acid,登记号冲突,503-66-2,81598-26-7,39,32,2,1,name | prior_CAS_conflict | profile
+A,JESS:EHPG-4,EHPG ion,SC:429,EHPG,登记号冲突,1170-02-1,10328-28-6,9,23,2,1,name | prior_CAS_conflict
+A,SC:1355,EDDIPH,SC:3850,"2,2'-(Ethylenedi-imino)bis(propylphosphonic acid)",登记号有多个归属,13516-59-1,13516-59-1,5,26,2,1,cas
+A,SC:2436,EDDADPO,SC:5667,"1,2-Diaminoethane-N,N-diethanoic-N',N'-dimethylphosphonic acid",登记号有多个归属,2310-83-0,2310-83-0,22,8,2,2,cas | prior_ambiguous
+A,JESS:5ADP-3,Adenosine-5'-(trihydrogendiphosphate) ion,SC:2181,ADP,登记号冲突,58-64-0,20398-34-9,182,168,1,1,name | prior_CAS_conflict | profile
+A,JESS:PO4Ser-3,PO4Ser-3,SC:1865,Phosphoserine,登记号冲突,407-41-0,17885-08-4,69,102,1,1,name | prior_CAS_conflict | profile
+A,SC:56,Gly-Ala,SC:972,Gly-beta-Ala,登记号有多个归属,3695-73-6,3695-73-6,109,19,1,2,cas | prior_ambiguous
+A,JESS:2MeNTA-3,MNTA anion,NIST:6172,DL-2-Methylnitrilotriacetic acid,异构体、简称或命名需核对,,,41,26,1,1,name | prior_ambiguous | profile
+A,JESS:5AMP-2,Adenosine-5'-monophosphate ion,SC:842,AMP-5,登记号冲突,61-19-8,18422-05-4,243,179,0,1,name | prior_CAS_conflict | profile
+A,NIST:5886,"L-2,5-Diaminopentanoic acid (Ornithine)",SC:46,Ornithine,登记号冲突,70-26-8,1069-31-4,181,128,0,1,name | prior_CAS_conflict | profile
+A,JESS:2AmMePyridine,2-(Aminomethyl)pyridine,SC:502,2-Picolylamine,登记号冲突,3731-51-9,29722-36-9,109,129,0,1,name | prior_ambiguous | profile
+A,JESS:DiAmPropan-1,"DL-2,3-diaminopropionate ion",SC:356,"2,3-Diaminopropanoic acid",登记号冲突,6018-54-8,71292-18-7,60,80,0,1,name | prior_CAS_conflict | profile
+A,JESS:Epinephrine-2,Methylaminoethanolcatecolate ion,SC:252,(-)Adrenaline,异构体、简称或命名需核对,51-43-4,51-43-4,59,72,0,1,cas | name | prior_ambiguous | profile
+A,JESS:Adenine-1,Adenate ion,SC:237,Adenine,配位基准或质子数不一致,73-24-5,73-24-5,41,87,0,1,cas | name
+A,JESS:2AmMePyridine,2-(Aminomethyl)pyridine,SC:6095,3-Picolylamine,异构体、简称或命名需核对,3731-51-9,3731-51-9,109,8,0,1,cas | prior_ambiguous
+A,JESS:CysOMe-1,CysOMe-1,SC:84,Methylcysteine,异构体、简称或命名需核对,,1187-84-4,25,92,0,1,name | prior_ambiguous
+A,JESS:Dopamine-2,Dopamine ion,SC:251,Dopamine,登记号冲突,51-61-6,579-59-9,27,85,0,1,name | prior_CAS_conflict
+A,JESS:Norval-1,Norvalinate ion,SC:689,Nor-Valine,登记号冲突,6600-40-4,760-78-1,56,56,0,1,name | prior_CAS_conflict | profile
+A,NIST:8229,"4-Amino-2-oxo-1,3-diazine (Cytosine)",SC:1096,Cytosine,配位基准或质子数不一致,71-30-7,71-30-7,34,58,0,2,cas | name
+A,JESS:Xanthosine-1,Xanthosine ion,SC:1176,Xanthosine,配位基准或质子数不一致,5968-90-1,5968-90-1,53,38,0,1,cas | name
+A,JESS:Glucosaminic-1,Glucosaminic-1,SC:4387,2-Amino-2-deoxy-D-gluconic acid,登记号冲突,3646-68-2,84518-56-9,25,53,0,1,name | prior_CAS_conflict | profile
+A,SC:252,(-)Adrenaline,SC:3879,(+)Adrenaline,登记号有多个归属,51-43-4,51-43-4,72,4,0,1,cas
+A,JESS:124Triazole,"1,2,4-Triazole",SC:381,"1,2,4-Triazole",配位基准或质子数不一致,288-88-0,288-88-0,17,48,0,1,cas | name
+A,JESS:Epinephrine-2,Methylaminoethanolcatecolate ion,SC:3879,(+)Adrenaline,异构体、简称或命名需核对,51-43-4,51-43-4,59,4,0,1,cas | prior_ambiguous
+A,JESS:5GMP-2,Guanosine-5'-monophosphate,SC:2947,GMP-5,配位基准或质子数不一致,85-32-5,85-32-5,14,48,0,1,cas
+A,JESS:Ethionine-1,Ethioninate ion,SC:1909,Ethionine,登记号冲突,103364-66-5,67-21-0,23,35,0,1,name | prior_CAS_conflict | profile
+A,NIST:9508,7-Chlorotetracycline (Chlorcycline),SC:3515,Aureomycin,登记号冲突,57-62-5,56235-18-8,44,12,0,1,name | prior_CAS_conflict | profile
+A,JESS:3Am124Triazole,"3-Amino-1,2,4-triazole",SC:1265,"3-Amino-1,2,4-triazole",配位基准或质子数不一致,61-82-5,61-82-5,14,37,0,1,cas | name
+A,NIST:9310,2-Hydroxy-5-sulfobenzaldehyde (5-Sulfosalicylaldehyde),SC:3151,Salicylaldehyde-5-sulfonic acid,登记号冲突,25149-61-5,29848-93-9,41,9,0,1,name | prior_CAS_conflict | profile
+A,JESS:Dithizone-1,Dithizone-1,SC:1801,Dithizone,配位基准或质子数不一致,60-10-6,60-10-6,25,24,0,1,cas | name
+A,JESS:5UMP-2,Uridine-5'-monophosphate,SC:2948,UMP-5,配位基准或质子数不一致,58-97-9,58-97-9,18,30,0,1,cas
+A,JESS:BAL-2,"2,3-Dimercapto-1-propanolate ion",SC:379,BAL,登记号冲突,6220-25-3,59-52-9,14,30,0,1,name | prior_CAS_conflict | profile
+A,JESS:Thiaproline-1,Thiaprolinate ion,SC:1183,Thioproline,登记号冲突,44-27-9,444-27-9,19,21,0,1,name | prior_CAS_conflict | profile
+A,SC:1484,Pyridazine,SC:4247,Pyrimidine,登记号冲突,289-80-5,289-95-2,34,5,0,1,name | prior_ambiguous
+A,JESS:BIM,Bis(2-imidazolyl)methane,SC:1928,Bis(imidazol-2-yl)methane,候选簇多重归属或登记号冲突,,,25,13,0,1,name | prior_ambiguous | profile
+A,JESS:BIM,Bis(2-imidazolyl)methane,SC:2641,"4,4'-(5,5')-Bisimidazolylmethane",候选簇多重归属或登记号冲突,,,25,12,0,1,name | prior_ambiguous | profile
+A,JESS:HPO3-2,Hydrogen phosphite ion,SC:6305,Phosphite,母体分子式缺失或不符,13598-36-2,13598-36-2,24,12,0,1,cas
+A,JESS:PO4Thr-3,Phosphothreonate ion,SC:2400,O-Phospho-threonine,配位基准或质子数不一致,1114-81-4,1114-81-4,18,18,0,1,cas
+A,JESS:3AmButan-1,3-Aminobutanoate ion,SC:2894,3-Aminobutyric,登记号冲突,541-48-0,2835-82-7,23,11,0,1,name | prior_CAS_conflict | profile
+A,JESS:3OHPicol-1,3OHPicol-1,SC:4356,3-Hydroxypyridine-2-carboxylic acid,配位基准或质子数不一致,874-24-8,874-24-8,10,24,0,1,cas
+A,NIST:7977,Pyridoxal-5'-(dihydrogenphosphate),SC:2555,Codecarboxylase,登记号冲突 | 缺少独立名称证据,54-47-7,41468-25-1,22,12,0,2,name | prior_ambiguous | profile
+A,JESS:Caffeic-2,Caffeate ion,SC:6037,Caffeic acid,配位基准或质子数不一致,331-39-5,331-39-5,8,25,0,1,cas | name
+A,SC:2311,3-Hydroxy-1-methylpyridin-4(1H)-one,SC:6771,1-Methyl-3-hydroxy-2-pyridinone,登记号有多个归属,19365-01-6,19365-01-6,14,19,0,1,cas
+A,JESS:Semicarb,Semicarbazide,SC:373,Semicarbazide,登记号冲突,57-56-7,563-41-7,11,19,0,1,name | prior_CAS_conflict | profile
+A,JESS:Calmagite-2,Calmagite-2,SC:2875,Calmagite,配位基准或质子数不一致,3147-14-6,3147-14-6,14,14,0,1,cas | name
+A,JESS:NAcCys-2,Acetylcysteinate ion,SC:1187,N-Acetyl-Cys,母体分子式缺失或不符,616-91-1,616-91-1,12,16,0,1,cas | name
+A,JESS:Ephedrine,Ephedrine,SC:1836,Ephedrine,登记号冲突,90-81-3,299-42-3,13,12,0,1,name | prior_CAS_conflict | profile
+A,JESS:Pyridoxal-1,Pyridoxalate ion,SC:110,Pyridoxal,登记号冲突,66-72-8,65-22-5,9,16,0,1,name | prior_CAS_conflict | profile
+A,JESS:4Am124Triazole,4Am124Triazole,SC:819,"4-Amino-1,2,4-triazole",配位基准或质子数不一致,584-13-4,584-13-4,11,13,0,1,cas
+A,JESS:Chelidam-3,Chelidamate ion,SC:3150,"4-Hydroxypyridine-2,6-dicarboxylic acid",登记号冲突,138-60-3,499-51-4,2,22,0,1,name | prior_CAS_conflict
+A,JESS:Galactosamine,Galactosamine,SC:2553,D-Galactosamine,母体分子式缺失或不符,1772-03-8,1772-03-8,5,19,0,1,cas
+A,JESS:Phloroglucinol-3,Phloroglucinol-3,SC:2525,Phloroglucinol,登记号冲突,108-73-6,6099-90-7,5,19,0,1,name | prior_CAS_conflict | profile
+A,SC:7832,"cis-1,2-Cyclopentanediamine",SC:7833,"cis-3,4-Diaminopyrrolidine",母体分子式缺失或不符,171868-16-9,171868-16-9,7,17,0,1,cas
+A,JESS:Antazoline-1,Antazoline-1,SC:3486,Antazoline,母体分子式缺失或不符,91-75-8,91-75-8,13,10,0,1,cas | name
+A,JESS:HomoSer-1,Homoserinate ion,SC:578,Homoserine,登记号冲突,672-15-1,1927-25-9,12,11,0,1,name | prior_CAS_conflict | profile
+A,JESS:323Tet,"1,5,8,12-Tetraazadodecane",SC:4494,"1,5,8,12-Tetraazadodecane",登记号冲突,10563-26-5,41240-14-6,11,11,0,1,name | prior_CAS_conflict | profile
+A,JESS:Adenosine-1,Adenosine ion,SC:2154,Adenosine,配位基准或质子数不一致,58-61-7,58-61-7,1,21,0,1,cas | name
+A,JESS:INicHydraz-1,INicHydraz-1,SC:1267,Isonicotinic hy,配位基准或质子数不一致,54-85-3,54-85-3,2,19,0,1,cas
+A,JESS:2PhenGly-1,2PhenGly-1,SC:6511,C-Phenylglycine,登记号冲突,69-91-0,2835-06-5,6,14,0,1,name | prior_CAS_conflict
+A,NIST:6954,L-Alaninamide,SC:5392,Alaninamide,异构体、简称或命名需核对,,,7,12,0,1,name | prior_ambiguous
+A,NIST:7329,"5-Methyl-1,5,9-triazanonane",SC:969,"4-Aza-4-methylheptane-1,7-diamine",登记号冲突 | 缺少独立名称证据,105-83-9,1985-81-5,14,5,0,2,name | prior_ambiguous | profile
+A,JESS:4Am3OHBu-2,4-Amino-3-hydroxybutanoate ion,SC:538,4-Amino-3-hydroxybutanoic acid,配位基准或质子数不一致,924-49-2,924-49-2,7,11,0,1,cas
+A,NIST:6956,L-Valinamide,SC:5977,Valinamide,异构体、简称或命名需核对,,,5,13,0,1,name | prior_ambiguous
+A,JESS:5OHTrp-2,5OHTrp-2,SC:4839,5-Hydroxytryptophan,登记号冲突,56-69-9,114-03-4,5,12,0,1,name | prior_CAS_conflict
+A,NIST:9802,Prop-1-en-3-ol (Allyl alcohol),SC:62,Allyl alcohol,配位基准或质子数不一致,107-18-6,107-18-6,11,6,0,2,cas | name
+A,JESS:45DiAm6OHPyrimidine-1,45DiAm6OHPyrimidine-1,SC:5993,"4,5-Diamino-6-hydroxypyrimidine",配位基准或质子数不一致,1672-50-0,1672-50-0,6,9,0,1,cas | name
+A,JESS:6SHPurine-1,6SHPurine-1,SC:115,6-Purinethiol,登记号冲突,50-44-2,6112-76-1,7,7,0,1,name | prior_CAS_conflict | profile
+A,JESS:Ethambutol,Ethambutol,SC:1403,Ethambutol,登记号冲突,74-55-5,36697-71-9,6,7,0,1,name | prior_CAS_conflict
+A,NIST:10151,Hydrogen amidosulfate (Sulfamic acid),SC:452,Sulfamate,母体分子式缺失或不符,5329-14-6,5329-14-6,8,3,0,1,cas
+A,JESS:2AmBuOl,2-Amino-1-butanol,SC:2665,2-Amino-1-butanol,登记号冲突,5856-62-2,13054-87-0,8,2,0,1,name | prior_CAS_conflict
+A,JESS:26Lutidine,"2,6-Lutidine",SC:723,"2,6-Lutidine",登记号冲突,108-48-5,108-44-1,2,7,0,1,name | prior_CAS_conflict
+A,JESS:2OH1Naphthoic-2,2OH1Naphthoic-2,SC:1131,2-Hydroxy-1-naphthoic acid,登记号冲突,2283-08-1,2083-08-1,5,4,0,1,name | prior_CAS_conflict
+A,NIST:6958,L-Phenylalaninamide,SC:5974,Phenylalaninamide,异构体、简称或命名需核对,5241-58-7,,5,4,0,1,name | prior_ambiguous
+A,SC:478,Ethylene,SC:703,Acetylene,母体分子式缺失或不符,74-85-1,74-85-1,6,3,0,1,cas
+A,SC:723,"2,6-Lutidine",SC:755,3-Methylaniline,登记号有多个归属,108-44-1,108-44-1,7,2,0,1,cas
+A,JESS:2AmAdipic-2,2AmAdipic-2,SC:1259,Aminoadipic,登记号冲突,1118-90-7,542-32-5,4,4,0,1,name | prior_CAS_conflict
+A,JESS:26DiNitrphenol-1,"2,6-Dinitrophenolate ion",SC:1941,"2,6-Dinitrophenol",登记号冲突,573-56-8,329-71-5,4,3,0,1,name | prior_CAS_conflict
+A,SC:1407,Acetoacetamide,SC:4374,"N,N-Dimethylacetoacetamide",母体分子式缺失或不符,2044-64-6,2044-64-6,5,2,0,1,cas
+A,JESS:24DiAm6OHPyrimidine-1,24DiAm6OHPyrimidine-1,SC:5994,"2,4-Diamino-6-hydroxypyrimidine",配位基准或质子数不一致,56-06-4,56-06-4,3,3,0,1,cas | name
+A,JESS:EDBA-2,Ethylendiiminodibutyrate ion,SC:8368,EDBA,登记号冲突,498-17-9,312538-62-8,3,3,0,1,name | prior_CAS_conflict
+A,JESS:Urazole,Urazole,SC:3540,Urazole,配位基准或质子数不一致,3232-84-6,3232-84-6,3,3,0,1,cas | name
+A,SC:4763,2-Nitroso-1-hydroxynaphthalene-6-sulfonic acid,SC:6111,1-Nitroso-2-hydroxynaphthalene-3-sulfonic acid,登记号有多个归属,26276-78-8,26276-78-8,5,1,0,1,cas
+A,JESS:Thymidine-1,Thymidine ion,SC:8256,Thymidine,配位基准或质子数不一致,50-89-5,50-89-5,3,2,0,1,cas
+A,SC:3187,Acetophenone,SC:3794,Phenoxyethene,配位基准或质子数不一致,98-86-2,98-86-2,2,3,0,1,cas
+A,JESS:26DiMePiperidine,"cis-2,6-Dimethylpiperidine",SC:1648,"2,6-Dimethylpiperidine",登记号冲突,766-17-6,108-49-6,2,2,0,1,name | prior_CAS_conflict
+A,JESS:AdipBisIPrDiHydroxam-2,Adipyl bis(N-isopropyl hydroxamate) ion,SC:5533,"N,N'-Dihydroxy-N,N'-diisopropylhexanediamide",配位基准或质子数不一致,73586-25-1,73586-25-1,2,2,0,1,cas | name
+A,JESS:GlutarBisIPrDiHydroxam-2,Gluteryl bis(N-isopropyl hydroxamate) ion,SC:5532,"N,N'-Dihydroxy-N,N'-diisopropylpentanediamide",配位基准或质子数不一致,90149-53-4,90149-53-4,2,2,0,1,cas | name
+A,JESS:PimelBisIPrDiHydroxam-2,Pimelyl bis(N-isopropyl hydroxamate) ion,SC:5534,"N,N'-Dihydroxy-N,N'-diisopropylheptanediamide",配位基准或质子数不一致,90149-54-5,90149-54-5,2,2,0,1,cas | name
+A,JESS:Purine,Purine,SC:2149,Purine,配位基准或质子数不一致,120-73-0,120-73-0,2,2,0,1,cas | name
+A,JESS:SuberBisIPrDiHydroxam-2,Suberyl bis(N-isopropyl hydroxamate) ion,SC:5535,"N,N'-Dihydroxy-N,N'-diisopropyloctanediamide",配位基准或质子数不一致,73586-26-2,73586-26-2,2,2,0,1,cas | name
+A,JESS:Caffeine,Caffeine,SC:1750,Caffeine,配位基准或质子数不一致,58-08-2,58-08-2,2,1,0,1,cas | name
+A,JESS:Theophylline-1,Theophylline-1,SC:1749,Theophylline,配位基准或质子数不一致,58-55-9,58-55-9,2,1,0,1,cas | name
+A,JESS:[12]N3:22'4Me*3,"2,2',4-Trimethyl-1,5,9-triazacyclododecane",SC:2424,"2,2,4-Trimethyl-1,5,9-triazacyclododecane",配位基准或质子数不一致,69881-53-4,69881-53-4,2,1,0,1,cas
+A,NIST:8414,N-(2-Hydroxybenzyl)iminobis(methylenephosphonic acid),SC:2434,HBIDPO,配位基准或质子数不一致,73199-04-9,73199-04-9,2,1,0,1,cas
+A,SC:1219,1-Amino-4-thiapentane,SC:1790,1-Amino-2-methyl-2-mercaptopropane,配位基准或质子数不一致,4104-45-4,4104-45-4,2,1,0,1,cas
+A,JESS:2OHHexan-1,2OHHexan-1,SC:475,2-Hydroxyhexanoic acid,登记号冲突,636-36-2,6064-63-7,1,1,0,1,name | prior_CAS_conflict
+A,JESS:Decanoic-1,Decanoate ion,SC:2542,Capric acid,母体分子式缺失或不符,334-48-5,334-48-5,1,1,0,1,cas | name
+A,JESS:IO4-1,Periodate ion (unhydrated),SC:6063,Periodate,母体分子式缺失或不符,13444-71-8,13444-71-8,1,1,0,1,cas
+A,SC:7505,"10-Methyl-10-amino-1,4,8,12-tetraazacyclopentadecane",SC:8660,"12-Methyl-1,4,7,10-tetraazacyclotridecan-12-amine",母体分子式缺失或不符,155115-12-1,155115-12-1,1,1,0,1,cas
+A,SC:7700,"rac-Bis(trans-2-aminocyclohexyl)amine-N,N,N',N"",N""-pentaethanoic acid",SC:7701,"meso-Bis(trans-2-aminocyclohexyl)amine-N,N,N',N"",N""-pentaethanoic acid",登记号有多个归属,158091-75-9,158091-75-9,1,1,0,1,cas
+B,SC:191,NTA,SC:415,Gly-Gly-Gly,母体分子式缺失或不符,139-13-9,556-33-2,1145,159,60,2,name
+B,JESS:SulfSal-3,5-Sulfosalicylate ion,SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",登记号冲突,51021-40-0,5965-83-3,334,317,31,1,name | profile
+B,SC:1234,N-Hydroxyiminodiethanoic acid,SC:192,HIMDA,母体分子式缺失或不符,,93-62-9,43,435,29,1,name
+B,SC:192,HIMDA,SC:6633,HIDA,母体分子式缺失或不符,93-62-9,,435,8,29,1,name
+B,SC:118,IDA,SC:54,Gly-Gly,母体分子式缺失或不符,142-73-4,556-50-3,592,434,23,1,name
+B,NIST:9458,1-Hydroxy-4-sulfo-2-naphthoic acid,SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,母体分子式缺失或不符,,66695-90-7,53,121,19,1,name
+B,NIST:6311,Trimethylenedinitrilotetraacetic acid (TMDTA),SC:1655,PDTA,登记号冲突,1939-36-2,4408-81-5,193,112,18,2,name
+B,JESS:Glyoxylic-1,Glyoxylate ion,SC:1142,Glyoxylic acid,登记号冲突,563-96-2,298-12-4,54,107,18,1,name | profile
+B,NIST:6311,Trimethylenedinitrilotetraacetic acid (TMDTA),SC:923,"1,3-Diaminopropane-N,N,N',N'-tetraethanoic acid",登记号冲突 | 登记号有多个归属,1939-36-2,4408-81-5,193,86,13,2,name | profile
+B,SC:92,L-Tartaric acid,SC:93,D-Tartaric acid,登记号冲突 | 缺少独立名称证据,87-69-4,147-71-7,459,118,12,2,name | profile
+B,SC:1655,PDTA,SC:5717,MEDTA,母体分子式缺失或不符,4408-81-5,40423-02-7,112,36,12,1,name
+B,NIST:6187,"cis(CO2H)-2,6-Dicarboxypiperidine-N-acetic acid",SC:3881,"2,6-Dicarboxypiperidyl-N-ethanoic acid",异构体、简称或命名需核对,,,84,41,12,1,name | profile
+B,JESS:23DiOH2MePropan-1,"2,3-Dihydroxy-2-methylpropanoic acid",SC:2326,"2,3-Dihydroxy-2-methylpropanoic acid",母体分子式缺失或不符,,21620-60-0,55,45,12,1,name
+B,NIST:9460,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",SC:1995,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",母体分子式缺失或不符,,67097-84-1,50,49,12,1,name
+B,SC:2936,EDTP,SC:434,EDTPA,母体分子式缺失或不符,,1429-50-1,104,191,11,1,name
+B,SC:91,meso-Tartaric,SC:92,L-Tartaric acid,登记号冲突,147-73-9,87-69-4,46,459,10,1,name | profile
+B,NIST:6278,DL-(Methylethylene)dinitrilotetraacetic acid (PDTA),SC:1655,PDTA,登记号有多个归属,,4408-81-5,36,112,10,2,name | profile
+B,NIST:8428,Ethylenedinitrilotetrakis(methylenephosphonic acid) (EDTP),SC:2936,EDTP,母体分子式缺失或不符,,,11,104,10,1,name
+B,JESS:2AmBenz-1,2AmBenz-1,SC:1589,Anthranilic,登记号冲突,1492-24-6,118-92-3,49,55,10,1,name | profile
+B,SC:1742,BDTA,SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",登记号冲突,868-43-9,22968-57-6,103,89,8,1,name
+B,SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",立体标记待核,22968-57-6,2458-58-4,89,88,8,1,name
+B,NIST:9287,"2-Hydroxy-3,5-disulfobenzoic acid (3,5-Disulfosalicylic acid)",SC:2659,"3,5-Disulfosalicylic acid",配位基准或质子数不一致,,56507-30-3,40,33,8,1,name
+B,SC:2737,Catechin,SC:534,Catechol,母体分子式缺失或不符,154-23-4,120-80-9,8,498,7,1,name
+B,SC:1019,TETA,SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",母体分子式缺失或不符,60239-22-7,2458-58-4,164,88,6,1,name
+B,NIST:6693,2-Aminobenzoic acid (Anthranilic acid),SC:1589,Anthranilic,候选簇多重归属或登记号冲突,,118-92-3,14,55,6,1,name
+B,NIST:9332,2-Nitroso-5-(N-propyl-3-sulfopropylamino)phenol,SC:1595,2-Nitroso-5-(N-propyl-3-sulfopropylamino)phenol,母体分子式缺失或不符,,80459-15-0,33,32,6,1,name
+B,NIST:8097,N-(2-Aminoethyl)pyridinium (nitrate),SC:288,Nitrate,母体分子式缺失或不符,,7697-37-2,2,721,5,1,name
+B,NIST:8098,N-(3-Aminopropyl)pyridinium (nitrate),SC:288,Nitrate,母体分子式缺失或不符,,7697-37-2,2,721,5,1,name
+B,NIST:8099,N-(4-Aminobutyl)pyridinium (nitrate),SC:288,Nitrate,母体分子式缺失或不符,,7697-37-2,2,721,5,1,name
+B,NIST:8100,N-(5-Aminopentyl)pyridinium (nitrate),SC:288,Nitrate,母体分子式缺失或不符,,7697-37-2,2,721,5,1,name
+B,NIST:9488,"2,7-Bis(2-arsonophenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid (Arsenazo III)",SC:1148,Arsenazo III,母体分子式缺失或不符,,1668-00-4,6,20,5,1,name
+B,SC:11,Trien-tetramine,SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",母体分子式缺失或不符,112-24-3,2458-58-4,223,88,4,1,name
+B,SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",SC:91,meso-Tartaric,母体分子式缺失或不符,22968-57-6,147-73-9,89,46,4,1,name
+B,SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",SC:58,Butanediamine,母体分子式缺失或不符,22968-57-6,20759-15-3,89,36,4,1,name
+B,SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",SC:6611,meso-Oxydisuccinic acid,母体分子式缺失或不符,22968-57-6,84852-72-2,89,21,4,1,name
+B,JESS:Desfer-2,Desferrioxaminate ion,NIST:9910,Desferriferrioxamin B,配位基准或质子数不一致,70-51-9,,72,17,4,1,name
+B,JESS:2AmBenz-1,2AmBenz-1,NIST:6693,2-Aminobenzoic acid (Anthranilic acid),候选簇多重归属或登记号冲突,1492-24-6,,49,14,4,1,name | profile
+B,JESS:1PrEDTA-4,DL-(1-Propylethylene)dinitrilotetraacetate,NIST:6280,DL-(Propylethylene)dinitrilotetraacetic acid,母体分子式缺失或不符,,,26,25,4,1,name
+B,NIST:7289,"2-[Bis(2-hydroxyethyl)amino]-2-hydroxymethyl-1,3-propanediol (Bis-Tris)",SC:2827,Bis-tris,短别名待核,,6976-37-0,13,36,4,1,name | profile
+B,SC:1362,Benzylacetic,SC:324,beta-Picoline,母体分子式缺失或不符,501-52-0,108-99-6,28,118,3,1,name
+B,SC:1019,TETA,SC:11,Trien-tetramine,母体分子式缺失或不符,60239-22-7,112-24-3,164,223,2,1,name
+B,NIST:6766,Pyridine-3-carboxylic acid (Nicotinic acid),SC:419,Nicotinic acid,母体分子式缺失或不符,,59-67-6,8,71,2,1,name
+B,SC:6514,"1,5,9-Triazacyclododecane-N,N',N""-triethanoic acid",SC:6701,DOTRA,母体分子式缺失或不符,106415-34-3,,10,33,2,1,name
+B,NIST:6359,Diethylenetrinitrilopentapropanoic acid (DTPP),NIST:8433,Diethylenetrinitrilopentakis(methylenephosphonic acid) (DTPP),母体分子式缺失或不符,,,14,7,2,1,name
+B,JESS:[12]N4:2OHPrAcet*3-3,[12]N4:2OHPrAcet*3-3,NIST:6100,"N'''-2-Hydroxypropyl-1,4,7,10-Tetraazacyclododecane-N,N',N''-triacetic acid (HP-DO3A)",短别名待核,,,9,7,2,1,name | profile
+B,SC:230,Cyanide,SC:414,Ammonia,母体分子式缺失或不符,74-90-8,7664-41-7,380,813,1,1,name
+B,JESS:H2O2,"Hydrogen peroxide, aqueous",SC:414,Ammonia,母体分子式缺失或不符,,7664-41-7,3,813,1,1,name
+B,NIST:10091,Hydrogen cyanate (Cyanic acid),SC:414,Ammonia,母体分子式缺失或不符,,7664-41-7,1,813,1,1,name
+B,NIST:8428,Ethylenedinitrilotetrakis(methylenephosphonic acid) (EDTP),SC:434,EDTPA,母体分子式缺失或不符,,1429-50-1,11,191,1,1,name
+B,SC:1057,Ethanolamine,SC:7322,MEA,母体分子式缺失或不符,141-43-5,129009-83-2,180,5,1,1,name
+B,NIST:9589,2-Chloromethyl-5-hydroxy-4-pyrone (Chlorokojic acid),SC:3086,Chlorokojic aci,母体分子式缺失或不符,,,13,2,1,1,name
+B,NIST:9518,4-N-Methyltetracycline (iodide),SC:20,Iodide,母体分子式缺失或不符,,10034-85-2,9,555,0,1,name
+B,NIST:8435,Trimethyl(phosphonomethyl)ammonium (iodide),SC:20,Iodide,母体分子式缺失或不符,,10034-85-2,2,555,0,1,name
+B,SC:144,Phenanthroline,SC:2905,"1,2-Diaminopropane",母体分子式缺失或不符,66-71-7,78-90-0,324,105,0,1,name
+B,JESS:H2O2,"Hydrogen peroxide, aqueous",SC:230,Cyanide,母体分子式缺失或不符,,74-90-8,3,380,0,1,name
+B,NIST:10091,Hydrogen cyanate (Cyanic acid),SC:230,Cyanide,母体分子式缺失或不符,,74-90-8,1,380,0,1,name
+B,SC:144,Phenanthroline,SC:2748,2-(2'-Aminoethyl)pyridine,母体分子式缺失或不符,66-71-7,2706-56-1,324,46,0,1,name
+B,JESS:2MeNTA-3,MNTA anion,SC:144,Phenanthroline,母体分子式缺失或不符,,66-71-7,41,324,0,1,name
+B,SC:144,Phenanthroline,SC:1850,DPEN,母体分子式缺失或不符,66-71-7,,324,36,0,1,name
+B,SC:101,"1,4,7-Triazacyclodecane",SC:144,Phenanthroline,母体分子式缺失或不符,,66-71-7,23,324,0,1,name
+B,SC:144,Phenanthroline,SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,66-71-7,295-14-7,324,20,0,1,name
+B,SC:144,Phenanthroline,SC:340,N-(1-Methylethyl)iminodiethanoic acid,母体分子式缺失或不符,66-71-7,5394-32-1,324,6,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:144,Phenanthroline,母体分子式缺失或不符,,66-71-7,2,324,0,1,name
+B,SC:324,beta-Picoline,SC:325,gamma-Picoline,登记号冲突,108-99-6,108-89-4,118,137,0,1,name | profile
+B,SC:320,Picoline,SC:325,gamma-Picoline,登记号冲突,109-06-8,108-89-4,52,137,0,1,name
+B,SC:320,Picoline,SC:324,beta-Picoline,登记号冲突,109-06-8,108-99-6,52,118,0,1,name
+B,JESS:Aib-1,Aminoisobutyrate ion,SC:1981,AMPA,母体分子式缺失或不符,62-57-7,1066-51-9,23,146,0,1,name
+B,NIST:5917,L-2-Amino-5-guanidopentanoic acid (Arginine),SC:40,Arginine,配位基准或质子数不一致,,74-79-3,21,144,0,1,name
+B,SC:2748,2-(2'-Aminoethyl)pyridine,SC:2905,"1,2-Diaminopropane",母体分子式缺失或不符,2706-56-1,78-90-0,46,105,0,1,name
+B,JESS:2MeNTA-3,MNTA anion,SC:2905,"1,2-Diaminopropane",母体分子式缺失或不符,,78-90-0,41,105,0,1,name
+B,SC:1850,DPEN,SC:2905,"1,2-Diaminopropane",母体分子式缺失或不符,,78-90-0,36,105,0,1,name
+B,SC:1416,Nitrosalicylic,SC:148,Nitrosalicylic,登记号冲突,85-38-1,96-97-9,28,112,0,1,name
+B,SC:101,"1,4,7-Triazacyclodecane",SC:2905,"1,2-Diaminopropane",母体分子式缺失或不符,,78-90-0,23,105,0,1,name
+B,SC:2905,"1,2-Diaminopropane",SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,78-90-0,295-14-7,105,20,0,1,name
+B,SC:1288,Nitrosalicylic,SC:148,Nitrosalicylic,登记号冲突,619-19-2,96-97-9,2,112,0,1,name
+B,SC:148,Nitrosalicylic,SC:2682,Nitrosalicylic,登记号冲突,96-97-9,601-99-0,112,1,0,1,name
+B,SC:2905,"1,2-Diaminopropane",SC:340,N-(1-Methylethyl)iminodiethanoic acid,母体分子式缺失或不符,78-90-0,5394-32-1,105,6,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:2905,"1,2-Diaminopropane",母体分子式缺失或不符,,78-90-0,2,105,0,1,name
+B,JESS:AlizarinRedS-3,AlizarinRedS-3,SC:950,DASA,登记号冲突,130-22-3,83-61-4,69,36,0,1,name
+B,JESS:ClO3-1,Chlorate ion,SC:971,Chlorate,母体分子式缺失或不符,,7790-93-4,53,49,0,1,name
+B,NIST:8112,2-(Methylaminomethyl)pyridine,SC:3134,2-(Methylaminomethyl)pyridine (2-Picolylmethylamine),登记号冲突,5683-33-0,42088-91-5,94,8,0,1,name | profile
+B,SC:2438,AMP-3,SC:8687,"3'-Adenylic acid, mono[(8-hydroxy-2-quinolinyl)methyl] ester",母体分子式缺失或不符,84-21-9,155933-76-9,90,1,0,1,name
+B,SC:2438,AMP-3,SC:8688,"3'-Adenylic acid, mono[2-(8-hydroxy-2-quinolinyl)ethyl] ester",母体分子式缺失或不符,84-21-9,183793-02-4,90,1,0,1,name
+B,JESS:2MeNTA-3,MNTA anion,SC:2748,2-(2'-Aminoethyl)pyridine,母体分子式缺失或不符,,2706-56-1,41,46,0,1,name
+B,JESS:GlyHydroxam-1,2-Amino-N-hydroxyacetamate ion,SC:833,"2-Amino-N-hydroxyacetamide, Glycine hydroxamic acid",登记号冲突,5349-80-4,5549-80-4,37,48,0,1,name | profile
+B,SC:1850,DPEN,SC:2748,2-(2'-Aminoethyl)pyridine,母体分子式缺失或不符,,2706-56-1,36,46,0,1,name
+B,SC:58,Butanediamine,SC:91,meso-Tartaric,母体分子式缺失或不符,20759-15-3,147-73-9,36,46,0,1,name
+B,NIST:10158,Hydrogen selenate ion (Selenic acid),SC:459,Selenate,母体分子式缺失或不符,,7783-08-6,10,71,0,1,name
+B,JESS:2MeNTA-3,MNTA anion,SC:1850,DPEN,母体分子式缺失或不符,,,41,36,0,1,name
+B,JESS:UramilIDA-3,"Uramil-N,N-diacetate ion",SC:185,Uramildiacetic,配位基准或质子数不一致,,,47,30,0,1,name
+B,NIST:9509,7-Chloro-6-demethyltetracycline (Demethylchlorocycline),SC:5759,Demeclocycline,母体分子式缺失或不符,127-33-3,64-73-3,52,25,0,2,name
+B,SC:58,Butanediamine,SC:59,"DL-2,3-Diaminobutane",登记号冲突,20759-15-3,563-86-0,36,40,0,1,name
+B,NIST:6982,Aminoacetohydroxamic acid (Glycinehydroxamic acid),SC:833,"2-Amino-N-hydroxyacetamide, Glycine hydroxamic acid",候选簇多重归属或登记号冲突,,5549-80-4,27,48,0,1,name | profile
+B,JESS:AlizarinRedS-3,AlizarinRedS-3,NIST:9506,"1,2-Dihydroxyanthraquinone-3-sulfonic acid (Alizarin Red S)",母体分子式缺失或不符,130-22-3,,69,5,0,1,name
+B,NIST:7582,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane ([18]aneN2O4)",SC:925,"Cryptand 2,2",母体分子式缺失或不符,,23978-55-4,20,53,0,1,name
+B,SC:3002,"meso-2,3-Dimercaptobutanedioic acid (meso-dithiotartaric acid)",SC:4264,"2,3-Dimercaptobutanedioic acid",登记号冲突,304-55-2,2418-14-6,53,19,0,1,name | profile
+B,JESS:Aib-1,Aminoisobutyrate ion,SC:188,Aminoisobutyric,登记号冲突,62-57-7,144-90-1,23,48,0,1,name | profile
+B,NIST:8319,Guanosine-5'-(trihydrogendiphosphate) (GDP),SC:2129,"N-Carboxymethyl-N,N-bis(methylenephosphonic acid)",母体分子式缺失或不符,,2439-99-8,1,68,0,1,name
+B,SC:101,"1,4,7-Triazacyclodecane",SC:2748,2-(2'-Aminoethyl)pyridine,母体分子式缺失或不符,,2706-56-1,23,46,0,1,name
+B,SC:2129,"N-Carboxymethyl-N,N-bis(methylenephosphonic acid)",SC:4792,GDP,母体分子式缺失或不符,2439-99-8,146-91-8,68,1,0,1,name
+B,SC:6611,meso-Oxydisuccinic acid,SC:91,meso-Tartaric,母体分子式缺失或不符,84852-72-2,147-73-9,21,46,0,1,name
+B,NIST:8320,Inosine-5'-(tetrahydrogentriphosphate) (ITP),SC:2148,ITP,配位基准或质子数不一致,,35908-31-7,24,42,0,1,name
+B,SC:2748,2-(2'-Aminoethyl)pyridine,SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,2706-56-1,295-14-7,46,20,0,1,name
+B,JESS:2MeNTA-3,MNTA anion,SC:101,"1,4,7-Triazacyclodecane",母体分子式缺失或不符,,,41,23,0,1,name
+B,JESS:GlyHydroxam-1,2-Amino-N-hydroxyacetamate ion,NIST:6982,Aminoacetohydroxamic acid (Glycinehydroxamic acid),候选簇多重归属或登记号冲突,5349-80-4,,37,27,0,1,name | profile
+B,NIST:8244,Uridine-5'-(tetrahydrogentriphosphate) (UTP),SC:407,UTP,配位基准或质子数不一致,,63-39-8,24,40,0,1,name
+B,NIST:9323,2-Hydroxybenzohydroxamic acid,SC:204,2-Hydroxybenzohydroxamic acid (salicylhydroxamic acid),配位基准或质子数不一致,,89-73-6,2,62,0,1,name
+B,JESS:2MeNTA-3,MNTA anion,SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,,295-14-7,41,20,0,1,name
+B,SC:59,"DL-2,3-Diaminobutane",SC:6612,SS-Oxydisuccinic acid,母体分子式缺失或不符,563-86-0,137172-86-2,40,21,0,1,name
+B,NIST:8316,Guanosine-5'-(dihydrogenphosphate) (GMP-5),SC:2947,GMP-5,母体分子式缺失或不符,,85-32-5,12,48,0,1,name
+B,SC:101,"1,4,7-Triazacyclodecane",SC:1850,DPEN,母体分子式缺失或不符,,,23,36,0,1,name
+B,SC:58,Butanediamine,SC:6611,meso-Oxydisuccinic acid,母体分子式缺失或不符,20759-15-3,84852-72-2,36,21,0,1,name
+B,JESS:ClO4-1,Perchlorate ion,NIST:10167,Perchlorate ion,母体分子式缺失或不符,,,50,6,0,1,name
+B,SC:1850,DPEN,SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,,295-14-7,36,20,0,1,name
+B,NIST:8322,Guanosine-5'-(tetrahydrogentriphosphate) (GTP),SC:404,GTP,母体分子式缺失或不符,,86-01-1,14,40,0,1,name
+B,NIST:8380,Iminobis(methylenephosphonic acid) (IDP),SC:1232,"2,2'-Iminodipropanoic acid",母体分子式缺失或不符,,,20,34,0,1,name
+B,JESS:CysOMe-1,CysOMe-1,SC:3019,"2-Amino-3-mercaptopropanoic acid methyl ester, cysteine methyl ester",异构体、简称或命名需核对,,88806-98-8,25,27,0,1,name | profile
+B,SC:2748,2-(2'-Aminoethyl)pyridine,SC:340,N-(1-Methylethyl)iminodiethanoic acid,母体分子式缺失或不符,2706-56-1,5394-32-1,46,6,0,1,name
+B,JESS:EDMA-1,Ethylenediaminemonoacetate ion,SC:2784,EDMA,母体分子式缺失或不符,,,12,39,0,1,name
+B,SC:1234,N-Hydroxyiminodiethanoic acid,SC:6633,HIDA,母体分子式缺失或不符,,,43,8,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:2748,2-(2'-Aminoethyl)pyridine,母体分子式缺失或不符,,2706-56-1,2,46,0,1,name
+B,JESS:[27]N9,"1,4,7,10,13,16,19,22,25-Nonazacycloheptacosane",SC:5838,"1,4,7,10,13,16,19,22,25-Nonaazacycloheptacosane",环位置待核,57970-53-3,,27,21,0,1,name | profile
+B,JESS:2MeNTA-3,MNTA anion,SC:340,N-(1-Methylethyl)iminodiethanoic acid,母体分子式缺失或不符,,5394-32-1,41,6,0,1,name
+B,NIST:7944,"2,3-Dihydroxypyridine (3-Hydroxy-1,2-dihydropyridin-2-one) (3,2-HOPO)",SC:2316,"2,3-Dihydroxypyridine, 3-Hydroxypyridin-2(1H)-one",短别名待核,,16867-04-2,13,33,0,1,name | profile
+B,SC:1473,Nicotinamide,SC:1948,3-Acetamidopyridine,母体分子式缺失或不符,98-92-0,3724-16-1,39,7,0,1,name
+B,NIST:7941,3-Hydroxypyridine,SC:1475,3-Pyridinol,配位基准或质子数不一致,,109-00-2,18,26,0,1,name
+B,NIST:9464,3-Hydroxy-7-sulfo-2-naphthoic acid,SC:2658,3-Hydroxy-7-sulfo-2-naphthoic acid,母体分子式缺失或不符,,15509-36-1,24,20,0,1,name
+B,NIST:9514,6-Deoxy-5-beta-hydroxytetracycline (Doxycycline),SC:5650,6-Deoxy-5-beta-hydroxytetracycline,母体分子式缺失或不符,17086-28-1,14206-58-7,40,4,0,2,name
+B,SC:5606,"1,4,7,10,13,16,19-Heptaazacycloheneicosane",SC:9052,"1,4,7,10,13,16,19-Heptaazacycloheneicosane",母体分子式缺失或不符,,296-85-5,13,31,0,1,name
+B,JESS:2MeNTA-3,MNTA anion,JESS:N2OHPrIDA-2,N2OHPrIDA-2,母体分子式缺失或不符,,,41,2,0,1,name
+B,NIST:7809,1-Vinylimidazole,SC:8709,1-Vinylimidazole,母体分子式缺失或不符,,1072-63-5,19,24,0,1,name
+B,NIST:8241,Uridine-5'-(dihydrogenphosphate) (UMP-5),SC:2948,UMP-5,配位基准或质子数不一致,,58-97-9,13,30,0,1,name
+B,SC:101,"1,4,7-Triazacyclodecane",SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,,295-14-7,23,20,0,1,name
+B,NIST:8247,Thymidine-5'-(dihydrogenphosphate) (TMP-5),SC:2949,TMP-5,母体分子式缺失或不符,,365-07-1,13,29,0,1,name
+B,SC:1232,"2,2'-Iminodipropanoic acid",SC:3106,Iminodipropanoic acid,候选簇多重归属或登记号冲突,,,34,8,0,1,name
+B,SC:1850,DPEN,SC:340,N-(1-Methylethyl)iminodiethanoic acid,母体分子式缺失或不符,,5394-32-1,36,6,0,1,name
+B,SC:6611,meso-Oxydisuccinic acid,SC:6612,SS-Oxydisuccinic acid,登记号冲突,84852-72-2,137172-86-2,21,21,0,1,name
+B,JESS:N2SHEtIDA-2,N2SHEtIDA-2,NIST:6248,N-(2-Mercaptoethyl)iminodiacetic acid,配位基准或质子数不一致,,,28,13,0,1,name
+B,JESS:SiH2O4-2,Dihydrogen silicate ion,NIST:10101,Hydrogen silicate (Silicic acid),异构体、简称或命名需核对,1343-98-2,,33,8,0,1,name
+B,NIST:7530,"1,4,7,10,13,16,19-Heptaazacycloheneicosane ([21]aneN7)",SC:9052,"1,4,7,10,13,16,19-Heptaazacycloheneicosane",母体分子式缺失或不符,,296-85-5,10,31,0,1,name
+B,NIST:9459,1-Hydroxy-7-sulfo-2-naphthoic acid,SC:1994,1-Hydroxy-7-sulfo-2-naphthoic acid,母体分子式缺失或不符,,6407-91-6,11,30,0,1,name
+B,NIST:9506,"1,2-Dihydroxyanthraquinone-3-sulfonic acid (Alizarin Red S)",SC:950,DASA,母体分子式缺失或不符,,83-61-4,5,36,0,1,name
+B,NIST:9513,6-Deoxy-6-demethyl-6-methylene-5-hydroxytetracycline (Methacycline),NIST:9515,Metacycline,母体分子式缺失或不符,914-00-1,,27,14,0,1,name
+B,JESS:S-2,Sulfide ion,SC:705,Sulfide,母体分子式缺失或不符,,7783-06-4,13,27,0,1,name
+B,NIST:8243,Uridine-5'-(trihydrogendiphosphate) (UDP),SC:3288,UDP,配位基准或质子数不一致,,58-98-0,14,25,0,1,name
+B,JESS:ArgHydroxam-1,ArgHydroxam-1,SC:6357,"2-Amino-5-((Aminoiminomethyl)amino)-N-hydroxypentanamide, Arginine hydroxamic acid",配位基准或质子数不一致,,5699-67-2,14,24,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:1850,DPEN,母体分子式缺失或不符,,,2,36,0,1,name
+B,JESS:PhosForm-3,PhosForm-3,SC:5654,Phosphonoformic,母体分子式缺失或不符,,4428-95-9,2,36,0,2,name
+B,NIST:9384,"3,4,5-Trihydroxybenzoic acid (Gallic acid)",SC:446,Gallic acid,母体分子式缺失或不符,,149-91-7,5,33,0,1,name
+B,NIST:9300,2-Hydroxybenzaldehyde (Salicylaldehyde),SC:193,Salicylaldehyde,母体分子式缺失或不符,,90-02-8,17,20,0,1,name
+B,SC:1232,"2,2'-Iminodipropanoic acid",SC:3932,IDP,母体分子式缺失或不符,,,34,1,0,1,name
+B,JESS:Minocycline-2,Minocyclinate ion,NIST:9517,6-Demethyl-6-deoxy-7-(dimethylamino)tetracycline (Minocycline),母体分子式缺失或不符,10118-90-8,,20,14,0,1,name
+B,JESS:SeCN-1,Selenocyanate ion,NIST:10093,Selenocyanate ion,母体分子式缺失或不符,,,18,16,0,1,name
+B,NIST:6160,"N-Hydroxy-2,2'-iminodipropanoic acid (rac- or meso-isomer not stated)",SC:5806,N-(1-Carboxyethyl)-N-hydroxy-alanine,异构体、简称或命名需核对,,50825-12-2,13,21,0,1,name | profile
+B,NIST:8113,6-Methyl-2-(methylaminomethyl)pyridine,SC:1099,6-Methyl-2-(methylaminomethyl)pyridine,配位基准或质子数不一致,,6971-57-9,25,9,0,1,name
+B,NIST:9513,6-Deoxy-6-demethyl-6-methylene-5-hydroxytetracycline (Methacycline),SC:6020,Methacycline,配位基准或质子数不一致,914-00-1,3963-95-9,27,6,0,2,name
+B,NIST:9912,Desferriferrioxamin E (Nocardamin),SC:3519,Nocardamin,母体分子式缺失或不符,,,25,8,0,2,name
+B,JESS:DGEN,"N,N'-Diglycyl-1,2-diaminoethane",NIST:7066,"N,N'-Diglycylethylenediamine (DGEN)",短别名待核,,,17,15,0,1,name | profile
+B,NIST:6255,2-[Bis(carboxymethyl)aminoethyl]trimethylammonium (perchlorate),SC:287,Perchlorate,母体分子式缺失或不符,,7001-90-3,14,18,0,1,name
+B,NIST:7947,"3,4-Dihydroxypyridine (3-Hydroxy-1,4-dihydropyridin-4-one) (3,4-HOPO)",SC:2315,3-Hydroxypyridin-4(1H)-one,短别名待核,,1121-23-9,12,20,0,1,name | profile
+B,NIST:8249,Thymidine-5'-(tetrahydrogentriphosphate) (TTP),SC:402,TTP,母体分子式缺失或不符,,365-08-2,15,17,0,1,name
+B,NIST:9277,5-Bromo-2-hydroxybenzoic acid (5-Bromosalicylic acid),SC:1194,5-Bromosalicylic acid,配位基准或质子数不一致,,,21,11,0,2,name
+B,NIST:6308,"Ethylenebis-N,N'-(2,6-dicarboxypiperidine) (isomer not stated)",SC:3326,N-(2-Hydroxycyclohexyl)iminodiethanoic acid,母体分子式缺失或不符,,6243-06-7,10,21,0,1,name
+B,JESS:1OH2Pyridinone-1,"Hopo-1,2 ion",NIST:9903,"1-Hydroxy-1,2-dihydro-2-pyridinone (1,2-HOPO)",短别名待核,822-89-9,,27,3,0,1,name
+B,SC:1288,Nitrosalicylic,SC:1416,Nitrosalicylic,登记号冲突,619-19-2,85-38-1,2,28,0,1,name
+B,JESS:ValHydroxam-1,ValHydroxam-1,SC:834,2-Amino-N-hydroxypentanamide,母体分子式缺失或不符,,36207-49-5,14,15,0,1,name
+B,NIST:8042,Pyridine-4-carboxylic acid hydrazide (Isonicotinoylhydrazide),SC:1267,Isonicotinic hy,配位基准或质子数不一致,,54-85-3,10,19,0,1,name
+B,SC:101,"1,4,7-Triazacyclodecane",SC:340,N-(1-Methylethyl)iminodiethanoic acid,母体分子式缺失或不符,,5394-32-1,23,6,0,1,name
+B,SC:1416,Nitrosalicylic,SC:2682,Nitrosalicylic,登记号冲突,85-38-1,601-99-0,28,1,0,1,name
+B,JESS:4NitrPhenOPO3-2,4-Nitrophenyl phosphate,NIST:9153,Phosphoric acid 4-nitrophenyl ester (4-Nitrophenyl phosphate),母体分子式缺失或不符,,,15,13,0,1,name
+B,JESS:Minocycline-2,Minocyclinate ion,SC:2203,Minocycline,配位基准或质子数不一致,10118-90-8,13614-98-7,20,8,0,1,name
+B,SC:340,N-(1-Methylethyl)iminodiethanoic acid,SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,5394-32-1,295-14-7,6,20,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:101,"1,4,7-Triazacyclodecane",母体分子式缺失或不符,,,2,23,0,1,name
+B,NIST:9461,3-Hydroxy-2-naphthoic acid,SC:1130,2-Hydroxy-3-naphthoic acid (3-Hydroxy-2-naphthoic acid),母体分子式缺失或不符,,92-70-6,13,12,0,1,name
+B,NIST:9465,"3-Hydroxy-5,7-disulfo-2-naphthoic acid",SC:1618,"3-Hydroxy-5,7-disulfo-2-naphthoic acid",母体分子式缺失或不符,,67097-83-0,16,9,0,1,name
+B,JESS:PhenOPO3-2,Phenyl phosphate,NIST:9152,Phosphoric acid phenyl ester (Phenyl phosphate),母体分子式缺失或不符,,,13,11,0,1,name
+B,NIST:9395,"2'',6''-Dichloro-3,3'-dimethyl-4'-hydroxy-3''-sulfofuchson-5,5'-dicarboxylic acid (Chrome Azurol S)",SC:711,Chrome azurol S,立体标记待核,,1667-99-8,5,19,0,1,name
+B,JESS:GlyHisLys-1,GlyHisLys-1,NIST:6581,Glycyl-L-histidyl-L-lysine,母体分子式缺失或不符,72957-37-0,,15,8,0,1,name
+B,NIST:7530,"1,4,7,10,13,16,19-Heptaazacycloheneicosane ([21]aneN7)",SC:5606,"1,4,7,10,13,16,19-Heptaazacycloheneicosane",母体分子式缺失或不符,,,10,13,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:9,"1,4,7,10-Tetraazacyclotridecane",母体分子式缺失或不符,,295-14-7,2,20,0,1,name
+B,JESS:SarHydroxam-1,Sarcosinehydroxamate ion,SC:6039,Sarcosinehydroxamic acid,母体分子式缺失或不符,,,9,13,0,1,name
+B,NIST:6026,"3-(3-Hydroxy-4-oxo-1,4-dihydro-1-pyridinyl)propanoic acid (Mimosinic acid)",SC:2309,Mimosinic acid,配位基准或质子数不一致,,,9,13,0,1,name
+B,NIST:8964,2-Oxopentanedioic acid (alpha-Ketoglutaric acid),SC:1146,Ketoglutaric,母体分子式缺失或不符,,328-50-7,4,18,0,1,name
+B,NIST:9517,6-Demethyl-6-deoxy-7-(dimethylamino)tetracycline (Minocycline),SC:2203,Minocycline,母体分子式缺失或不符,,13614-98-7,14,8,0,1,name
+B,JESS:LDopaHydroxam-2,LDopaHydroxam-2,SC:6664,"3,4-Dihydroxyphenylalanine hydroxamic acid, DOPA hydroxamic acid",配位基准或质子数不一致,,,11,10,0,1,name
+B,NIST:7879,"4-Amino-1,2,4-triazole",SC:819,"4-Amino-1,2,4-triazole",母体分子式缺失或不符,,584-13-4,8,13,0,1,name
+B,NIST:8380,Iminobis(methylenephosphonic acid) (IDP),SC:3932,IDP,母体分子式缺失或不符,,,20,1,0,1,name
+B,JESS:2OH3Naphthoic-2,2OH3Naphthoic-2,SC:1130,2-Hydroxy-3-naphthoic acid (3-Hydroxy-2-naphthoic acid),候选簇多重归属或登记号冲突,,92-70-6,8,12,0,1,name | profile
+B,JESS:Glp-1,Pyroglutamate ion,SC:2110,5-Oxoproline,登记号冲突,98-79-3,149-87-1,15,5,0,1,name | profile
+B,JESS:EDDPI-2,EDDPI-2,SC:4287,Ethylenebis(iminomethylenephosphonous acid),短别名待核,,37107-07-6,6,12,0,1,name | profile
+B,JESS:PheHydroxam-1,Phenylalanine hydroxamate,SC:5893,"2-Amino-N-hydroxy-3-phenylpropanamide, phenylalanine hydroxamic acid",登记号冲突,36207-44-0,19254-08-1,10,8,0,1,name | profile
+B,JESS:[18]N2O4:2OHEt*2,"7,16-Bis(2-hydroxyethyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",NIST:7588,"7,16-Bis(2-hydroxyethyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane (BHE-[18]aneN2O4)",母体分子式缺失或不符,,,13,5,0,1,name
+B,NIST:9418,"1,5,10,14-Tetrakis(2,3-dihydroxy-5-sulfobenzoyl)-1,5,10,14-tetraazatetradecane (3,4,3-LICAMS)",SC:5477,"1,5,10,14-Tetrakis(2,3-dihydroxy-5-sulfobenzoyl)-1,5,10,14-tetraazatetradecane",配位基准或质子数不一致,,,6,12,0,1,name
+B,NIST:9489,"1,7-Dihydroxy-4-sulfo-2-naphthoic acid",SC:2683,"1,7-Dihydroxy-4-sulfo-2-naphthoic acid",母体分子式缺失或不符,,6407-90-5,7,11,0,1,name
+B,JESS:Caffeic-2,Caffeate ion,NIST:9368,"trans-3-(3,4-Dihydroxyphenyl)propenoic acid (Caffeic acid)",配位基准或质子数不一致,331-39-5,,8,9,0,1,name
+B,JESS:[12]225N3,"[12]ane-1,4,7-N3",SC:1531,"1,5,9-Triazacyclododecane",异构体、简称或命名需核对,,294-80-4,2,15,0,1,name
+B,NIST:9490,"3,5-Dihydroxy-7-sulfo-2-naphthoic acid",SC:8345,"3,5-Dihydroxy-7-sulfo-2-naphthoic acid",母体分子式缺失或不符,,6470-93-5,7,10,0,1,name
+B,JESS:1MeHis-1,1MeHis-1,JESS:amMeHis-1,amMeHis-1,登记号冲突,15507-76-3,332-80-9,6,10,0,1,name
+B,JESS:Adriamycin-2,Adriamycin-2,SC:2407,Adriamycin,配位基准或质子数不一致,23214-92-8,25316-40-9,7,9,0,1,name
+B,NIST:7375,"cis-3,5-Diaminopiperidine",SC:1866,"cis-3,5-Diaminopiperidine",母体分子式缺失或不符,,,6,10,0,1,name
+B,NIST:7581,"7,13-Bis(2-methoxyethyl)-1,4,10-trioxa-7,13-diazacyclopentadecane",SC:6953,"7,13-Bis(2-methoxyethyl)-1,4,10-trioxa-7,13-diazacyclopentadecane",母体分子式缺失或不符,,,1,15,0,1,name
+B,NIST:9928,"Butane-2,3-dione dioxime (Dimethylglyoxime)",SC:2032,Dimethylglyoxim,配位基准或质子数不一致,,95-45-4,5,11,0,1,name
+B,JESS:3MeHis-1,3MeHis-1,JESS:amMeHis-1,amMeHis-1,异构体、简称或命名需核对,,332-80-9,5,10,0,1,name
+B,JESS:EHPG-4,EHPG ion,NIST:5995,rac-Ethylenediiminobis[(2-hydroxyphenyl)acetic acid] (EHPG),异构体、简称或命名需核对,1170-02-1,,9,6,0,1,name | profile
+B,JESS:THEEN,Ethylenedinitrilotetra-2-ethanol,NIST:7312,Ethylenedinitrilotetra-2-ethanol,母体分子式缺失或不符,,,9,6,0,1,name
+B,JESS:[2.1.C5]crypt,"4,7,13-Trioxa-1,10-diazabicyclo[8.5.5]eicosane",NIST:7595,"4,7,13-Trioxa-1,10-diazabicyclo[8.5.5]eicosane ([2.1.C5]cryptand)",母体分子式缺失或不符,,,6,9,0,1,name
+B,SC:5485,"1,4,7,10,13-Pentaazacycloheptadecane",SC:97,"1,4,7,11,14-Pentaazacycloheptadecane",环位置待核,79569-23-6,,3,12,0,1,name
+B,NIST:7421,"1,4,7-Tris(2-mercaptoethyl)-1,4,7-triazacyclononane",SC:6952,TACN-TM,配位基准或质子数不一致,,,4,10,0,1,name
+B,NIST:7678,"1,4,7,10-Tetraazacyclododecane-1,4,7,10-tetraacetic acid tetrakis(methylamide) (DTMA)",SC:2334,DTMA,母体分子式缺失或不符,,55682-20-7,2,12,0,1,name
+B,SC:2403,"1,4,8-Triazacycloundecane",SC:5967,"1,4,7-Triazacycloundecane",环位置待核,36532-31-7,,11,3,0,1,name
+B,JESS:3Me5SulfSal-3,2-Hydroxy-3-methyl-5-sulfobenzoic acid,SC:8349,2-Hydroxy-3-methyl-5-sulfobenzoic acid,母体分子式缺失或不符,,31180-39-9,11,2,0,1,name
+B,JESS:PyridCHNHNHPyrid,"1,3-Bis(2-pyridyl)-1,2-diazaprop-2-ene",NIST:8176,2-(2-Pyridylmethylenehydrazino)pyridine (Pyridine-2-aldehyde 2'-pyridylhydrazone),母体分子式缺失或不符,,,2,11,0,1,name
+B,JESS:[18]N2O4:Meox*2,"7,16-Bis(2-methoxyethyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",NIST:7586,"7,16-Bis(2-methoxyethyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",母体分子式缺失或不符,,,3,10,0,1,name
+B,NIST:7620,"1,4-Dioxa-7,10,13,16-tetraazacyclooctadecane (cis-[18]aneN4O2)",SC:5880,"1,4-Dioxa-7,10,13,16-Tetraazacyclooctadecane",母体分子式缺失或不符,,40025-71-6,5,8,0,1,name
+B,NIST:8121,"Pyridine-3-carboxylic acid diethylamide (N,N-Diethylnicotinamide)",SC:1358,"N,N-Diethylnicotinamide",母体分子式缺失或不符,,59-26-7,8,5,0,1,name
+B,JESS:NAcAconylidOrth-2,NAcAconylidOrth-2,SC:1411,N-Acetylacetonylidene-orthanilic acid,配位基准或质子数不一致,,58943-48-9,3,9,0,1,name
+B,NIST:7158,Iminobis(acetamidoxime),SC:2934,Iminobis(acetamidoxime),配位基准或质子数不一致,,20004-00-6,8,4,0,1,name
+B,NIST:7880,"4-Amino-1,2,4-triazolidin-3,5-dione (Urazine)",SC:3541,Urazine;,配位基准或质子数不一致,,21531-96-4,8,4,0,2,name
+B,NIST:7983,2-(2-Pyridylazo)-1-naphthol-4-sulfonic acid (1-PAN-4S),SC:7010,1-PAN-4S,母体分子式缺失或不符,,,4,8,0,1,name
+B,NIST:8172,"6,6'-Bis(aminomethyl)-2,2'-bipyridyl",SC:7104,"6,6'-Bis(aminomethyl)-2,2'-bipyridyl",母体分子式缺失或不符,,,7,5,0,1,name
+B,NIST:8347,Piperidine-2-phosphonic acid,SC:223,PYPH,母体分子式缺失或不符,,,4,8,0,1,name
+B,NIST:9403,"1,5,10-Tris(2,3-dihydroxy-5-sulfobenzoyl)-1,5,10-triazadecane (3,4-LICAMS)",SC:5469,"3,4-LICAMS",母体分子式缺失或不符,,71659-79-5,3,9,0,1,name
+B,JESS:1MeHis-1,1MeHis-1,JESS:3MeHis-1,3MeHis-1,异构体、简称或命名需核对,15507-76-3,,6,5,0,1,name
+B,JESS:MeOPO3-2,Methyl phosphate,NIST:9150,Phosphoric acid methyl ester (Methyl phosphate),母体分子式缺失或不符,,,7,4,0,1,name
+B,JESS:PyridCHNHNHPyrid,"1,3-Bis(2-pyridyl)-1,2-diazaprop-2-ene",SC:1305,PAPHY,母体分子式缺失或不符,,2215-33-0,2,9,0,1,name
+B,NIST:7624,"4,7,13,16-Tetrakis(2-hydroxyethyl)-1,10-dioxa-4,7,13,16-tetraazacyclooctadecane",SC:5878,"4,7,13,16-Tetrakis(2-hydroxyethyl)-1,10-dioxa-4,7,13,16-tetraazacyclooctadecane",母体分子式缺失或不符,,118018-01-2,7,4,0,1,name
+B,NIST:7625,"4,7,13,16-Tetrakis(2-hydroxypropyl)-1,10-dioxa-4,7,13,16-tetraazacyclooctadecane",SC:5877,"4,7,13,16-Tetrakis(2-hydroxypropyl)-1,10-Dioxa-4,7,13,16-tetraazacyclooctadecane",母体分子式缺失或不符,,118018-00-1,7,4,0,1,name
+B,NIST:8273,"2,6-Dioxopurine (Xanthine)",SC:4305,Xanthine,母体分子式缺失或不符,,69-89-6,5,6,0,1,name
+B,NIST:8435,Trimethyl(phosphonomethyl)ammonium (iodide),NIST:9518,4-N-Methyltetracycline (iodide),母体分子式缺失或不符,,,2,9,0,1,name
+B,NIST:9314,2-Acetylphenol (2-Hydroxyacetophenone),SC:1888,2-Acetylphenol,母体分子式缺失或不符,,118-93-4,8,3,0,1,name
+B,NIST:9467,"1,2-Dihydroxynaphthalene-4-sulfonic acid",SC:2392,"1,2-Dihydroxynaphthalene-4-sulfonic acid",配位基准或质子数不一致,,,7,4,0,1,name
+B,NIST:9937,"Cycloheptane-1,2-dione dioxime (Heptoxime)",SC:1304,Heptoxime,配位基准或质子数不一致,,530-97-2,3,8,0,1,name
+B,JESS:3AmPr1Thiol-1,3AmPr1Thiol-1,SC:1566,3-Aminopropane-1-thiol,母体分子式缺失或不符,,462-47-5,4,6,0,1,name
+B,JESS:Aerobactin-3,Aerobactin-3,SC:2258,Aerobactin,配位基准或质子数不一致,,26198-65-2,5,5,0,1,name
+B,JESS:SerNH2,L-Serinamide,SC:6329,Serinamide,立体标记待核,,,4,6,0,1,name
+B,JESS:TyrNH2-1,Tyrosineamide ion,NIST:6876,L-Tyrosinamide,母体分子式缺失或不符,4985-46-0,,8,2,0,1,name
+B,NIST:9303,3-Chloro-2-hydroxybenzaldehyde (3-Chlorosalicylaldehyde),SC:3143,3-Chlorosalicylaldehyde,母体分子式缺失或不符,,1927-94-2,5,5,0,1,name
+B,NIST:9414,"N,N',N''-Tris(2,3-dihydroxybenzoyl)cyclo(O-seryl-O-seryl-O-seryl) (Enterobactin)",SC:2259,Enterobactin,母体分子式缺失或不符,,28384-96-5,2,8,0,1,name
+B,NIST:6977,Glycylglycine ethyl ester,SC:3110,Glycylglycine ethyl ester,配位基准或质子数不一致,,627-74-7,6,3,0,1,name
+B,NIST:9308,2-Hydroxy-5-nitrobenzaldehyde (5-Nitrosalicylaldehyde),SC:1887,5-Nitrosalicylaldehyde,母体分子式缺失或不符,,97-51-8,5,4,0,1,name
+B,NIST:9410,"1,3,5-Tris(2,3-dihydroxy-5-sulfobenzoylaminomethyl)benzene (MECAMS)",SC:8172,MECAMS,母体分子式缺失或不符,,71353-06-5,8,1,0,1,name
+B,NIST:9956,Benzoic acid hydrazide (Benzoylhydrazine),SC:2565,Benzhydrazide,配位基准或质子数不一致,,613-94-5,2,7,0,1,name
+B,JESS:124TriOH345TriMeoxCCPD,"1,2,4-Trihydroxy-3,4,5-trimethoxycarbonylcyclopentadiene",SC:2714,"1,2,4-Trihydroxy-3,4,5-trimethoxycarbonylcyclopentadiene",配位基准或质子数不一致,,69065-58-3,4,4,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:340,N-(1-Methylethyl)iminodiethanoic acid,母体分子式缺失或不符,,5394-32-1,2,6,0,1,name
+B,JESS:Ptetraen,Trimethylenedinitrilotetrakis(2-ethylamine),NIST:7350,Trimethylenedinitrilotetrakis(ethyleneamine) (Ptetraen),短别名待核,,,1,7,0,1,name
+B,NIST:7531,"1,4,7-Trimethyl-1,4,7,10,13,16,19-heptaazacyclohenicosane",SC:7076,"1,4,7-Trimethyl-1,4,7,10,13,16,19-heptaazacyclohenicosane",母体分子式缺失或不符,,,5,3,0,1,name
+B,NIST:7621,"1,10-Dioxa-4,7,13,16-tetraazacyclooctadecane (trans-[18]aneN4O2)",SC:2472,"1,10-Dioxa-4,7,13,16-tetraazacyclooctadecane",母体分子式缺失或不符,,296-36-6,5,3,0,1,name
+B,NIST:7846,2-Aminobenzimidazole,SC:8240,2-Aminobenzimidazole,母体分子式缺失或不符,,934-32-7,5,3,0,1,name
+B,NIST:8078,2-Aminopyridine 1-oxide,SC:3035,2-Aminopyridine 1-oxide,配位基准或质子数不一致,,,2,6,0,1,name
+B,NIST:9304,4-Chloro-2-hydroxybenzaldehyde (4-Chlorosalicylaldehyde),SC:3144,4-Chlorosalicylaldehyde,母体分子式缺失或不符,,2420-26-0,4,4,0,1,name
+B,NIST:9305,5-Chloro-2-hydroxybenzaldehyde (5-Chlorosalicylaldehyde),SC:3145,5-Chlorosalicylaldehyde,母体分子式缺失或不符,,635-93-8,4,4,0,1,name
+B,NIST:9306,6-Chloro-2-hydroxybenzaldehyde (6-Chlorosalicylaldehyde),SC:3747,2-Hydroxy-6-chlorobenzaldehyde (6-chlorosalicylaldehyde),母体分子式缺失或不符,,,4,4,0,2,name
+B,NIST:9309,"2-Hydroxy-3,5-dinitrobenzaldehyde (3,5-Dinitrosalicylaldehyde)",SC:3139,"3,5-Dinitrosalicylaldehyde",母体分子式缺失或不符,,2460-59-5,4,4,0,1,name
+B,NIST:9383,"2,3,4-Trihydroxybenzoic acid (Pyrogallolcarboxylic acid)",SC:3725,"2,3,4-Trihydroxybenzoic acid",母体分子式缺失或不符,,610-02-6,1,7,0,1,name
+B,SC:5289,"4-Hydroxy-2-aminopentane-1,5-dioic acid",SC:8081,"4-Hydroxy-2-aminopentane-1,5-dioic acid",母体分子式缺失或不符,,,3,5,0,1,name
+B,JESS:H2O2,"Hydrogen peroxide, aqueous",NIST:10143,Hydrogen peroxide,配位基准或质子数不一致,,,3,4,0,1,name
+B,NIST:8041,Pyridine-3-carboxylic acid hydrazide (Nicotinoylhydrazide),SC:4361,Pyridine-3-carboxylic acid hydrazide,配位基准或质子数不一致,,553-53-7,2,5,0,1,name
+B,NIST:9118,Iodomethylphosphonic acid,SC:1976,Iodomethylphosphonic acid,母体分子式缺失或不符,,13298-02-7,2,5,0,1,name
+B,NIST:9307,2-Hydroxy-3-nitrobenzaldehyde (3-Nitrosalicylaldehyde),SC:3148,3-Nitrosalicylaldehyde,母体分子式缺失或不符,,5274-70-4,4,3,0,1,name
+B,NIST:9957,4-Nitrobenzoic acid hydrazide (p-Nitrobenzoylhydrazine),SC:2645,4-Nitrobenzoic acid hydrazide,配位基准或质子数不一致,,636-97-5,2,5,0,1,name
+B,JESS:23DiOHNNDiMeBenzam,"2,3-Dihydroxy-N,N-dimethylbenzamide",NIST:9374,"2,3-Dihydroxybenzoic acid dimethylamide (DMB)",母体分子式缺失或不符,,,3,3,0,1,name
+B,JESS:23DiOHNNDiMeBenzam,"2,3-Dihydroxy-N,N-dimethylbenzamide",SC:2260,"2,3-Dihydroxy-N,N-dimethylbenzamide",配位基准或质子数不一致,,,3,3,0,1,name
+B,JESS:Aerobactin-3,Aerobactin-3,NIST:9068,Aerobactin,母体分子式缺失或不符,,,5,1,0,1,name
+B,JESS:PyoverdinPaA-4,PyoverdinPaA-4,SC:6918,Pyoverdin PaA,母体分子式缺失或不符,,104022-79-9,3,3,0,1,name
+B,JESS:Urazole,Urazole,NIST:7877,"1,2,4-Triazolidin-3,5-dione (Urazole)",短别名待核,3232-84-6,,3,3,0,1,name | profile
+B,NIST:6033,"1,4,7-Trimethyl-1,7-bis(4-carboxybenzyl)-1,4,7-triazaheptane",SC:7088,"1,4,7-Trimethyl-1,7-bis(4-carboxybenzyl)-1,4,7-triazaheptane",母体分子式缺失或不符,,,3,3,0,1,name
+B,NIST:7080,Oxamide dioxime (Diaminoglyoxime),SC:2971,Diaminoglyoxime,配位基准或质子数不一致,,110-21-4,3,3,0,2,name
+B,NIST:7527,"1,4,7,13-Tetramethyl-10,16-bis(2-pyridylmethyl)-1,4,7,10,13,16-hexaazacyclooctadecane",SC:7463,"1,4,7,13-Tetramethyl-10,16-bis(2-pyridylmethyl)-1,4,7,10,13,16-hexaazacyclooctadeca ne",母体分子式缺失或不符,,,4,2,0,1,name
+B,NIST:7642,"1,4-Dioxa-7,10,13,16,19-pentaazacycloheneicosane ([21]aneN5O2)",SC:6916,"1,4-Dioxa-7,10,13,16,19-pentaazacycloheneicosane",母体分子式缺失或不符,,,4,2,0,1,name
+B,NIST:7643,"10,13,16-Trimethyl-1,4-dioxa-7,10,13,16,19-pentaazacycloheneicosane (Me3[21]aneN5O2)",SC:6706,"10,13,16-Trimethyl-1,4-dioxa-7,10,13,16,19-pentaazacycloheneicosane",母体分子式缺失或不符,,,4,2,0,1,name
+B,NIST:7644,"13,16,19-Trimethyl-1,4,7-trioxa-10,13,16,19,22-pentaazacyclotetracosane (Me3[24]aneN5O3)",SC:6707,"13,16,19-Trimethyl-1,4,7-trioxa-10,13,16,19,22-pentaazacyclotetracosane",母体分子式缺失或不符,,,4,2,0,1,name
+B,NIST:7877,"1,2,4-Triazolidin-3,5-dione (Urazole)",SC:3540,Urazole,配位基准或质子数不一致,,3232-84-6,3,3,0,1,name
+B,NIST:8834,N-(Dithiocarboxy)aminoacetic acid,SC:3558,N-(Dithiocarboxy)aminoethanoic acid,配位基准或质子数不一致,,29596-83-6,2,4,0,1,name
+B,NIST:9068,Aerobactin,SC:2258,Aerobactin,母体分子式缺失或不符,,26198-65-2,1,5,0,1,name
+B,NIST:9463,3-Hydroxy-5-sulfo-2-naphthoic acid,SC:2657,3-Hydroxy-5-sulfo-2-naphthoic acid,母体分子式缺失或不符,,,4,2,0,1,name
+B,JESS:[Pentanone]2CH3CO-1,[Pentanone]2CH3CO-1,SC:4416,2-Acetylcyclopentanone,配位基准或质子数不一致,,1670-46-8,1,4,0,1,name
+B,NIST:7204,"Ethylenebis[imino-4-(4-methylpentan-2-one oxime)] (4,4,9,9-Tetramethyl-5,8-diazadodecane-2,11-dione dioxime)",SC:316,"4,4,9,9-Tetramethyl-5,8-diazadodecane-2,11-dione dioxime",配位基准或质子数不一致,,,1,4,0,1,name
+B,NIST:7514,"4,7,10,17,23-Pentamethyl-1,4,7,10,13,17,23-heptaazabicyclo[11.7.5]pentacosane",SC:6698,"4,7,10,17,23-Pentamethyl-1,4,7,10,13,17,23-heptaazabicyclo[11.7.5]pentacosane",母体分子式缺失或不符,,144140-22-7,3,2,0,1,name
+B,NIST:7667,"1-(2-Hydroxycyclohexyl)-1,4,7,10-tetraazacyclododecane",SC:7383,"1-(2-Hydroxycyclohexyl)-1,4,7,10-tetraazacyclododecane",母体分子式缺失或不符,,,3,2,0,1,name
+B,NIST:9417,"N,N',N''-Tris(2,3-dihydroxybenzoyl)nitrilotris(ethyleneamine) (TRENCAM)",SC:5754,Trencam,短别名待核,,,3,2,0,1,name
+B,NIST:9590,5-Hydroxy-2-iodomethyl-4-pyrone (Iodokojic acid),SC:3681,Iodokojic acid,母体分子式缺失或不符,,40838-33-3,4,1,0,1,name
+B,NIST:9965,"1,3-Diazolidine-2-thione-4-one (Thiohydantoin)",SC:387,Thiohydantoin,配位基准或质子数不一致,,503-87-7,2,3,0,1,name
+B,JESS:2'DeoxGuanosine,2'-Deoxyguanosine,SC:3911,Deoxyguanosine,配位基准或质子数不一致,,961-07-9,2,2,0,1,name
+B,JESS:Benzylpenicillin-1,Benzylpenicillin-1,SC:942,Penicillin G,母体分子式缺失或不符,,69-57-8,2,2,0,1,name
+B,JESS:H2O2,"Hydrogen peroxide, aqueous",NIST:10091,Hydrogen cyanate (Cyanic acid),母体分子式缺失或不符,,,3,1,0,1,name
+B,JESS:MECAM-6,MECAM ion,NIST:9409,"1,3,5-Tris(2,3-dihydroxybenzoylaminomethyl)benzene (MECAM)",短别名待核,69146-59-4,,3,1,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:334,N-(1-Methyl-2-hydroxyethyl)iminodiethanoic acid,异构体、简称或命名需核对,,,2,2,0,1,name
+B,JESS:N2OHPrIDA-2,N2OHPrIDA-2,SC:336,N-(2-Hydroxypropyl)iminodiethanoic acid,异构体、简称或命名需核对,,,2,2,0,1,name
+B,JESS:N5OHPentIDA-2,N5OHPentIDA-2,SC:338,N-(5-Hydroxypentyl)iminodiethanoic acid,母体分子式缺失或不符,,60470-38-4,2,2,0,1,name
+B,JESS:NFormTyr-2,NFormTyr-2,NIST:9293,N-Formyl-L-tyrosine,母体分子式缺失或不符,13200-86-7,,2,2,0,1,name
+B,JESS:[13]226N3,"1,4,7-Triazocyclotridecane",JESS:[13]N3,"1,5,9-Triazacyclotridecane",异构体、简称或命名需核对,,54365-83-2,2,2,0,1,name
+B,NIST:8097,N-(2-Aminoethyl)pyridinium (nitrate),NIST:8098,N-(3-Aminopropyl)pyridinium (nitrate),母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:8097,N-(2-Aminoethyl)pyridinium (nitrate),NIST:8099,N-(4-Aminobutyl)pyridinium (nitrate),母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:8097,N-(2-Aminoethyl)pyridinium (nitrate),NIST:8100,N-(5-Aminopentyl)pyridinium (nitrate),母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:8098,N-(3-Aminopropyl)pyridinium (nitrate),NIST:8099,N-(4-Aminobutyl)pyridinium (nitrate),母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:8098,N-(3-Aminopropyl)pyridinium (nitrate),NIST:8100,N-(5-Aminopentyl)pyridinium (nitrate),母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:8099,N-(4-Aminobutyl)pyridinium (nitrate),NIST:8100,N-(5-Aminopentyl)pyridinium (nitrate),母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:8216,"3-Hydrazino-6{2-[3-(1,1-dimethylethylamino)-2-hydroxypropoxy]phenyl}-1,2-diazine (Prizidilol)",SC:8367,Prizidilol,母体分子式缺失或不符,,73793-66-5,3,1,0,1,name
+B,NIST:9899,"N,N'-Di-2-propyltrimethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",NIST:9900,"N,N'-Di-2-propyltetramethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:9899,"N,N'-Di-2-propyltrimethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",NIST:9901,"N,N'-Di-2-propylpentamethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:9899,"N,N'-Di-2-propyltrimethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",NIST:9902,"N,N'-Di-2-propylhexamethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:9900,"N,N'-Di-2-propyltetramethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",NIST:9901,"N,N'-Di-2-propylpentamethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:9900,"N,N'-Di-2-propyltetramethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",NIST:9902,"N,N'-Di-2-propylhexamethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",母体分子式缺失或不符,,,2,2,0,1,name
+B,NIST:9901,"N,N'-Di-2-propylpentamethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",NIST:9902,"N,N'-Di-2-propylhexamethylenodihydroxamic acid (N,N'-Diisopropylglutarodihydroxamic acid)",母体分子式缺失或不符,,,2,2,0,1,name
+B,JESS:33ImbisPrAmidox,"3,3'-Iminobis(propanamidoxime)",SC:2713,"3,3'-Iminobis(propanamidoxime)",母体分子式缺失或不符,,,1,2,0,1,name
+B,JESS:3OHAcPhenone-1,3OHAcPhenone-1,NIST:9315,3-Acetylphenol (3-Hydroxyacetophenone),母体分子式缺失或不符,121-71-1,,2,1,0,1,name
+B,JESS:4OHAcPhenone-1,4OHAcPhenone-1,NIST:9316,4-Acetylphenol (4-Hydroxyacetophenone),母体分子式缺失或不符,99-93-4,,2,1,0,1,name
+B,NIST:7770,"2-Amino-4,5-dihydro-1,3-thiazole",SC:1400,2-Amino-2-thiazoline,母体分子式缺失或不符,,1779-81-3,1,2,0,1,name
+B,NIST:9521,Acetylbenzene (Acetophenone),SC:3187,Acetophenone,配位基准或质子数不一致,,98-86-2,1,2,0,1,name
+B,NIST:9724,2-Mercaptoethyltrimethylammonium (perchlorate) (Thiocholine),SC:2594,Thiocholine,母体分子式缺失或不符,,625-00-3,1,2,0,1,name
+B,SC:1288,Nitrosalicylic,SC:2682,Nitrosalicylic,登记号冲突,619-19-2,601-99-0,2,1,0,1,name
+B,JESS:3Am1OHPr11DiPhos-4,3Am1OHPr11DiPhos-4,NIST:8361,"3-Amino-1-hydroxypropane-1,1-diphosphonic acid",母体分子式缺失或不符,,,1,1,0,1,name
+B,JESS:5PhenValer-1,5-Phenylvalerate ion,NIST:8525,5-Phenylpentanoic acid,母体分子式缺失或不符,2270-20-4,,1,1,0,1,name
+B,JESS:6PhenHexan-1,6PhenHexan-1,NIST:8526,6-Phenylhexanoic acid,母体分子式缺失或不符,5581-75-9,,1,1,0,1,name
+B,JESS:HexMe323Tet,"4,4,9,9-Tetramethyl-5,8-diazadodecane-2,11-diamine",NIST:7231,"2,4,4,9,9,11-Hexamethyl-1,5,8,12-tetraazadodecane (4,4,9,9-Tetramethyl-5,8-diazadodecane-2,11-diamine)",母体分子式缺失或不符,,,1,1,0,1,name
+B,JESS:NCOOMeSer-2,Carboxymethylserinate ion,SC:4320,2-(Hydroxymethyl)iminodiethanoic acid,异构体、简称或命名需核对,,,1,1,0,1,name
+B,JESS:TriMeDiazaNonOxime,"2,6,6-Trimethyl-2,5-diazanonan-8-one Oxime",NIST:7321,"2,6,6-Trimethyl-2,5-diazanonan-8-one oxime",母体分子式缺失或不符,,,1,1,0,1,name
+B,NIST:6117,"9,17-Dioxo-1,4,7,10,13,16-hexaazacyclooctadecane-1,4,7-triacetic acid (DTPA-dien)",SC:7858,DTPA-dien,母体分子式缺失或不符,,159090-04-7,1,1,0,1,name
+B,NIST:6126,"(Carboxymethyl)trimethylammonium (nitrate) (N,N,N,-Trimethylglycine) (Betaine)",SC:4326,Betaine,母体分子式缺失或不符,,107-43-7,1,1,0,1,name
+B,NIST:8319,Guanosine-5'-(trihydrogendiphosphate) (GDP),SC:4792,GDP,母体分子式缺失或不符,,146-91-8,1,1,0,1,name
+B,NIST:8636,2-Hydroxybenzoic acid 2-(dihydrogenphosphate) (Salicyl phosphate),SC:822,Salicyl phosphate,配位基准或质子数不一致,,6064-83-1,1,1,0,1,name
+B,NIST:9408,"1,5,9-Tris(2,3-dihydroxy-5-sulfobenzoyl)-1,5,9-triazadecane (3,3,4-CYCAMS)",SC:8173,"3,3,4-CYCAMS",母体分子式缺失或不符,,77069-62-6,1,1,0,1,name
+B,SC:8687,"3'-Adenylic acid, mono[(8-hydroxy-2-quinolinyl)methyl] ester",SC:8688,"3'-Adenylic acid, mono[2-(8-hydroxy-2-quinolinyl)ethyl] ester",母体分子式缺失或不符,155933-76-9,183793-02-4,1,1,0,1,name
+C,SC:118,IDA,SC:21,Aspartic acid,登记号冲突,142-73-4,56-84-8,592,977,46,1,profile
+C,JESS:Lactic-1,Lactate ion,SC:82,L-Lactic acid,异构体、简称或命名需核对,,79-33-4,430,324,43,1,profile
+C,JESS:Lactic-1,Lactate ion,NIST:8641,D-2-Hydroxypropanoic acid (Lactic acid),异构体、简称或命名需核对,,,430,93,26,1,profile
+C,NIST:8641,D-2-Hydroxypropanoic acid (Lactic acid),SC:82,L-Lactic acid,缺少独立名称证据,,79-33-4,93,324,25,1,profile
+C,JESS:3OHPropan-1,3-Hydroxypropanoate ion,SC:82,L-Lactic acid,登记号冲突,503-66-2,79-33-4,39,324,21,1,profile
+C,SC:119,EDDA,SC:2333,"N,N-EDDA",登记号冲突 | 缺少独立名称证据,5657-17-0,5835-29-0,236,64,16,2,profile
+C,SC:4,Tyrosine,SC:736,m-Tyrosine,登记号冲突,60-18-4,587-33-7,325,31,15,1,profile
+C,SC:2337,o-Anisic acid,SC:2804,m-Anisic acid,登记号冲突,579-75-9,586-38-9,78,45,15,1,profile
+C,JESS:Atrolactic-1,Atrolactic-1,NIST:8660,DL-2-Phenyl-2-hydroxypropanoic acid (Atrolactic acid),缺少独立名称证据,515-30-0,,78,9,12,1,profile
+C,SC:1373,p-Anisic acid,SC:2804,m-Anisic acid,登记号冲突,100-09-4,586-38-9,38,45,12,1,profile
+C,NIST:8651,"DL-2-Hydroxy-2,4-dimethylpentanoic acid",SC:3738,"2-Hydroxy-2,4-dimethylpentanoic acid",缺少独立名称证据,,,8,65,12,1,profile
+C,SC:1600,2-Phenyl-2-methoxyethanoic acid,SC:1601,Tropic acid,登记号冲突,1878-49-5,529-64-6,26,40,11,1,profile
+C,NIST:8650,"DL-2-Hydroxy-2,3-dimethylbutanoic acid",SC:3658,"2-Hydroxy-2,3-dimethylbutanoic acid",缺少独立名称证据,,92841-97-9,20,28,11,1,profile
+C,JESS:EDTP-4,Ethylenedinitrilotetra(3-propanoate),SC:2936,EDTP,缺少独立名称证据,,,28,104,10,1,profile
+C,NIST:8665,"DL-2,3-Dihydroxy-2-methylbutanoic acid",SC:2327,"2,3-Dihydroxy-2-methylbutanoic acid",缺少独立名称证据,,19860-56-1,31,71,10,1,profile
+C,NIST:8657,1-Hydroxycyclohexanecarboxylic acid,SC:3731,2-Hydroxycyclohexanecarboxylic acid,缺少独立名称证据,,609-69-8,62,24,10,1,profile
+C,JESS:Mandelic-1,alpha-Hydroxybenzeneactate ion,SC:80,Mandelic Acid,异构体、简称或命名需核对,,611-72-3,163,105,8,1,profile
+C,SC:1144,Dimethylmalonic acid,SC:479,Ethylpropanedioic acid,缺少独立名称证据,595-46-0,601-75-2,79,78,8,1,profile
+C,SC:1742,BDTA,SC:4935,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,868-43-9,1798-13-6,103,48,8,1,profile
+C,SC:1025,HDA,SC:3008,"Hydrazine-N,N-diethanoic acid",登记号冲突 | 缺少独立名称证据,19247-05-3,39156-77-9,70,34,8,2,profile
+C,NIST:6336,Oxybis(1-methylethylenenitrilo)tetraacetic acid (rac- or meso-isomer not stated),SC:1593,"2,2'-Oxybis(propyliminodiethanoic acid)",登记号有多个归属,,87720-52-3,4,91,8,1,profile
+C,NIST:9436,"2-Nitroso-1-naphthol-4,8-disulfonic acid (Nitroso-Schollkopf's acid)",SC:4767,"1-Hydroxy-2-nitrosonaphthalene-4,8-disulfonic acid",缺少独立名称证据,,26276-77-7,79,9,8,1,profile
+C,NIST:5988,"trans-1,2-Cyclohexylenediiminodipropanedioic acid",SC:2587,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",缺少独立名称证据,,76079-31-7,26,43,8,1,profile
+C,NIST:6267,N-Methylethylenedinitrilotriacetic acid,SC:5717,MEDTA,缺少独立名称证据,,40423-02-7,29,36,8,1,profile
+C,NIST:8664,"DL-2,3-Dihydroxy-2-methylpropanoic acid",SC:2326,"2,3-Dihydroxy-2-methylpropanoic acid",缺少独立名称证据,,21620-60-0,20,45,8,1,profile
+C,NIST:8908,"DL-Propane-1,2-dicarboxylic acid (Methylsuccinic acid)",SC:2234,Methylsuccinic acid,缺少独立名称证据,,498-21-5,16,46,8,1,profile
+C,SC:7233,"1-Methyl-7-oxa-bicyclo[2.2.1]hept-5-en-2-exo,3-cis-dicarboxylic acid",SC:8406,"1-Methyl-(exo,exo)-7-oxabicyclo[2.2.1]hept-5-ene-2,3-dicarboxylic acid",缺少独立名称证据,,54384-22-4,30,30,8,1,profile
+C,JESS:2OH2Et3MeButan-1,2OH2Et3MeButan-1,SC:6266,"3-Hydroxy-3,4-dimethyl-pentanoic acid",缺少独立名称证据,,,30,28,8,1,profile
+C,NIST:8666,"DL-2,3-Dihydroxy-2,3-dimethylbutanoic acid",SC:1246,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",缺少独立名称证据,,1112-33-0,15,42,8,1,profile
+C,NIST:6365,{Bis[3-(bis(carboxymethyl)amino)propyl]methylammonio}acetate,SC:5528,(Bis(3-(bis(carboxymethyl)amino)propyl)methylammonio)ethanoate,缺少独立名称证据,,89378-46-1,28,28,8,1,profile
+C,NIST:8668,D-gluco-Pentahydroxyhexanoic acid (D-Gluconic acid),SC:904,Gluconic acid,缺少独立名称证据,,526-95-4,29,163,7,1,profile
+C,JESS:Mandelic-1,alpha-Hydroxybenzeneactate ion,NIST:8659,L-Phenyl(hydroxy)acetic acid (Mandelic acid),异构体、简称或命名需核对,,,163,20,6,1,profile
+C,NIST:6313,Tetramethylenedinitrilotetraacetic acid,SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,2458-58-4,50,88,6,2,profile
+C,NIST:6287,"rac-(1,2-Dimethylethylene)dinitrilotetraacetic acid",SC:1742,BDTA,缺少独立名称证据,,868-43-9,33,103,6,2,profile
+C,NIST:6279,DL-(Ethylethylene)dinitrilotetraacetic acid,SC:1742,BDTA,缺少独立名称证据,,868-43-9,25,103,6,1,profile
+C,NIST:8659,L-Phenyl(hydroxy)acetic acid (Mandelic acid),SC:80,Mandelic Acid,缺少独立名称证据,,611-72-3,20,105,6,1,profile
+C,NIST:6288,"meso-(1,2-Dimethylethylene)dinitrilotetraacetic acid",SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,22968-57-6,29,89,6,1,profile
+C,JESS:HPEDDA-4,"N,N'-Bis(2-hydroxyphenyl)ethylenediamine-N,N'-diacetate ion",SC:3501,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",登记号有多个归属,,10328-28-6,42,42,6,1,profile
+C,NIST:6279,DL-(Ethylethylene)dinitrilotetraacetic acid,SC:4935,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,1798-13-6,25,48,6,2,profile
+C,NIST:6284,DL-(Hexylethylene)dinitrilotetraacetic acid,SC:5138,"1,2-Diaminooctane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,25,44,6,2,profile
+C,JESS:2MePrEDTA-4,2MePrEDTA-4,NIST:6282,DL-(Butylethylene)dinitrilotetraacetic acid,缺少独立名称证据,,,26,41,6,1,profile
+C,NIST:6282,DL-(Butylethylene)dinitrilotetraacetic acid,NIST:6283,DL-(2-Methylpropylethylene)dinitrilotetraacetic acid,缺少独立名称证据,,,41,25,6,1,profile
+C,NIST:6282,DL-(Butylethylene)dinitrilotetraacetic acid,SC:5076,"4-Methyl-1,2-diaminopentane-N,N,N',N'-tetraethanoic acid",登记号有多个归属,,1633-00-7,41,24,6,1,profile
+C,NIST:6282,DL-(Butylethylene)dinitrilotetraacetic acid,SC:7165,"1,2-Diaminohexane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,41,18,6,1,profile
+C,JESS:EDD3Me2BuDA-4,EDD3Me2BuDA-4,NIST:6295,"DL-Ethylenedinitrilo-N,N'-bis(3-methyl-2-butanoic)-N,N'-diacetic acid",缺少独立名称证据,,,32,24,6,1,profile
+C,JESS:EDD3Me2BuDA-4,EDD3Me2BuDA-4,SC:5167,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-(3-methyl)butanoic acid",缺少独立名称证据,,,32,22,6,1,profile
+C,JESS:2OH2Et3MeButan-1,2OH2Et3MeButan-1,NIST:8654,DL-2-Hydroxy-2-ethyl-3-methylbutanoic acid,缺少独立名称证据,,,30,15,6,1,profile
+C,NIST:8654,DL-2-Hydroxy-2-ethyl-3-methylbutanoic acid,SC:6266,"3-Hydroxy-3,4-dimethyl-pentanoic acid",缺少独立名称证据,,,15,28,6,1,profile
+C,NIST:8660,DL-2-Phenyl-2-hydroxypropanoic acid (Atrolactic acid),SC:3859,Atrolactic acid,缺少独立名称证据,,940-31-8,9,36,5,1,profile
+C,NIST:8649,DL-2-Hydroxy-2-methylpentanoic acid,SC:3662,2-Hydroxy-2-methylpentanoic acid,缺少独立名称证据,,,6,26,5,1,profile
+C,SC:86,Alanine,SC:87,Sarcosine,登记号冲突,56-41-7,107-97-1,1131,54,4,1,profile
+C,SC:189,DL-Alanine,SC:86,Alanine,登记号冲突,302-72-7,56-41-7,44,1131,4,1,profile
+C,SC:2209,Quinaldic acid,SC:873,Quinoline-8-carboxylic acid,登记号冲突,93-10-7,86-59-9,80,37,4,1,profile
+C,JESS:N2MeSEtIDA-2,N2MeSEtIDA-2,SC:3184,N-(2-Methylthioethyl)iminodiethanoic acid,缺少独立名称证据,,,24,73,4,1,profile
+C,NIST:9362,"2,5-Dihydroxybenzenecarboxylic acid (Gentistic acid)",SC:1115,"2,5-Dihydroxybenzoic acid",缺少独立名称证据,,490-79-9,22,56,4,1,profile
+C,NIST:6216,"DL-N-(2,3-Dihydroxypropyl)iminodiacetic acid",SC:6079,"N-(2,3-Dihydroxypropyl)iminodiethanoic acid",缺少独立名称证据,,32013-58-4,23,52,4,1,profile
+C,NIST:9910,Desferriferrioxamin B,SC:2488,Desferrioxamine,缺少独立名称证据,,70-51-9,17,57,4,1,profile
+C,JESS:Di(2MeAc)EDDA-4,"Ethylenedinitrilo-N,N'-di(2-methylacetic)-N,N'-diacetate",SC:3389,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-propanoic acid",登记号冲突,32701-19-2,61368-60-3,33,31,4,1,profile
+C,NIST:9433,2-Nitroso-1-naphthol-8-sulfonic acid (Nitroso-S acid),SC:1814,2-Nitroso-1-hydroxynaphthalene-8-sulfonic acid,缺少独立名称证据,,,39,22,4,1,profile
+C,JESS:Di(2MeAc)EDDA-4,"Ethylenedinitrilo-N,N'-di(2-methylacetic)-N,N'-diacetate",NIST:6292,"DL-Ethylenedinitrilo-N,N'-di(2-propanoic)-N,N'-diacetic acid",缺少独立名称证据,32701-19-2,,33,27,4,1,profile
+C,JESS:PhenEDTA-4,Phenylethylenediaminetetraacetate ion,NIST:6289,DL-(Phenylethylene)dinitrilotetraacetic acid,缺少独立名称证据,,,31,29,4,1,profile
+C,JESS:PhenEDTA-4,Phenylethylenediaminetetraacetate ion,SC:1919,"1-Phenyl-ethylenediamine-N,N,N',N'-tetraethanoic acid (DL)",缺少独立名称证据,,6411-02-5,31,29,4,1,profile
+C,NIST:6289,DL-(Phenylethylene)dinitrilotetraacetic acid,SC:1919,"1-Phenyl-ethylenediamine-N,N,N',N'-tetraethanoic acid (DL)",缺少独立名称证据,,6411-02-5,29,29,4,1,profile
+C,NIST:6292,"DL-Ethylenedinitrilo-N,N'-di(2-propanoic)-N,N'-diacetic acid",SC:3389,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-propanoic acid",缺少独立名称证据,,61368-60-3,27,31,4,1,profile
+C,NIST:9447,1-Nitroso-2-naphthol-6-sulfonic acid (Nitroso-Schaffer's acid),SC:4766,1-Nitroso-2-hydroxynaphthalene-6-sulfonic acid,缺少独立名称证据,,,35,23,4,1,profile
+C,NIST:6002,"2-Hydroxy-1,3-propylenediiminodibutanedioic acid (rac- or meso-isomer not stated)",SC:2562,"2-Hydroxy-1,3-diaminopropane-N,N'-di(1,4-butanedioic) acid",缺少独立名称证据,,,23,30,4,1,profile
+C,JESS:EDDPentDA-4,EDDPentDA-4,NIST:6294,"DL-Ethylenedinitrilo-N,N'-di(2-pentanoic)-N,N'-diacetic acid",缺少独立名称证据,,,27,25,4,1,profile
+C,JESS:2MePrEDTA-4,2MePrEDTA-4,NIST:6283,DL-(2-Methylpropylethylene)dinitrilotetraacetic acid,缺少独立名称证据,,,26,25,4,1,profile
+C,JESS:2PrEDTA-4,2PrEDTA-4,NIST:6281,DL-(2-Propylethylene)dinitrilotetraacetic acid,缺少独立名称证据,,,26,25,4,1,profile
+C,JESS:2MePrEDTA-4,2MePrEDTA-4,SC:5076,"4-Methyl-1,2-diaminopentane-N,N,N',N'-tetraethanoic acid",登记号有多个归属,,1633-00-7,26,24,4,1,profile
+C,JESS:2PrEDTA-4,2PrEDTA-4,SC:5003,"3-Methyl-1,2-diaminobutane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,26,24,4,1,profile
+C,JESS:EDDPentDA-4,EDDPentDA-4,SC:5168,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-pentanoic acid",缺少独立名称证据,,,27,23,4,1,profile
+C,NIST:6280,DL-(Propylethylene)dinitrilotetraacetic acid,SC:5004,"1,2-Diaminopentane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,1198-14-7,25,24,4,1,profile
+C,NIST:6281,DL-(2-Propylethylene)dinitrilotetraacetic acid,SC:5003,"3-Methyl-1,2-diaminobutane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,25,24,4,1,profile
+C,NIST:6283,DL-(2-Methylpropylethylene)dinitrilotetraacetic acid,SC:5076,"4-Methyl-1,2-diaminopentane-N,N,N',N'-tetraethanoic acid",登记号有多个归属,,1633-00-7,25,24,4,1,profile
+C,NIST:6293,"DL-Ethylenedinitrilo-N,N'-di(2-butanoic)-N,N'-diacetic acid",SC:5075,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-butyric acid",缺少独立名称证据,,,25,24,4,1,profile
+C,NIST:6319,"rac-(1,3-Dimethyltrimethylene)dinitrilotetraacetic acid",SC:7164,"2,4-Diaminopentane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,25,24,4,1,profile
+C,NIST:6294,"DL-Ethylenedinitrilo-N,N'-di(2-pentanoic)-N,N'-diacetic acid",SC:5168,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-pentanoic acid",缺少独立名称证据,,,25,23,4,1,profile
+C,NIST:6295,"DL-Ethylenedinitrilo-N,N'-bis(3-methyl-2-butanoic)-N,N'-diacetic acid",SC:5167,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-(3-methyl)butanoic acid",缺少独立名称证据,,,24,22,4,1,profile
+C,NIST:6137,DL-2-Carboxy-2'-ethyliminodiacetic acid,SC:2926,"2-Aminobutanoic-N-propane-1,3-dioic acid",缺少独立名称证据,,,22,19,4,1,profile
+C,NIST:5990,DL-Trimethylenediiminodibutanedioic acid,SC:2573,"1,3-Diaminopropane-N,N'-di(1,4-butanedioic acid)",缺少独立名称证据,,,18,21,4,1,profile
+C,NIST:6272,N-Benzylethylenedinitrilotriacetic acid,SC:2944,BEDTA,缺少独立名称证据,,65311-06-0,17,20,4,1,profile
+C,NIST:6353,N-Ethyliminobis(ethylenenitrilo)tetraacetic acid,SC:5601,DEATA,缺少独立名称证据,,97315-55-4,17,17,4,1,profile
+C,NIST:9594,5-Hydroxy-2-hydroxymethyl-6-methyl-4-pyrone (6-Methylkojic acid),SC:2686,Methyl kojic,缺少独立名称证据,,,17,17,4,1,profile
+C,NIST:6305,"trans-1,4-Cyclohexylenedinitrilotetraacetic acid",SC:2843,"trans-1,4-CDTA",缺少独立名称证据,,92681-26-0,14,18,4,1,profile
+C,NIST:6750,Ethylenebis(oxybenzene-2-nitrilodiacetic acid),SC:8113,"1,2-Bis(2-aminophenoxy)ethane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,132796-79-3,16,16,4,1,profile
+C,NIST:6302,"cis-1,3-Cyclohexylenedinitrilotetraacetic acid",SC:2847,"cis-1,3-CDTA",缺少独立名称证据,,92681-23-7,15,14,4,1,profile
+C,JESS:[Hex]14DiCOO-2,"Cyclohexane-trans-1,4-dicarboxylate ion",NIST:8937,"trans-Cyclohexane-1,4-dicarboxylic acid",缺少独立名称证据,619-82-9,,14,14,4,1,profile
+C,JESS:[Hex]14DiCOO-2,"Cyclohexane-trans-1,4-dicarboxylate ion",SC:2224,"Cyclohexane-1,4-dicarboxylic acid",缺少独立名称证据,619-82-9,,14,14,4,1,profile
+C,NIST:6354,N-Phenyliminobis(ethylenenitrilo)tetraacetic acid,SC:5600,BEATA,缺少独立名称证据,,87732-99-8,14,14,4,1,profile
+C,NIST:8643,DL-2-Hydroxypentanoic acid,SC:474,2-Hydroxypentanoic acid,缺少独立名称证据,,617-31-2,14,14,4,1,profile
+C,NIST:8937,"trans-Cyclohexane-1,4-dicarboxylic acid",SC:2224,"Cyclohexane-1,4-dicarboxylic acid",缺少独立名称证据,,,14,14,4,1,profile
+C,NIST:6304,"cis-1,4-Cyclohexylenedinitrilotetraacetic acid",SC:2848,"cis-1,4-CDTA",缺少独立名称证据,,92681-25-9,14,13,4,1,profile
+C,SC:351,iso-Serine,SC:49,Serine,登记号冲突,632-12-2,56-45-1,34,591,3,1,profile
+C,NIST:5833,L-2-Amino-4-hydroxybutanoic acid (Homoserine),SC:48,Threonine,缺少独立名称证据,,72-19-5,9,533,3,1,profile
+C,NIST:5941,L-4-Hydroxypyrrolidine-2-carboxylic acid (L-Hydroxyproline),SC:416,Hydroxyproline,缺少独立名称证据,,51-35-4,11,154,3,1,profile
+C,NIST:6172,DL-2-Methylnitrilotriacetic acid,SC:1026,MNTA,缺少独立名称证据,,,26,42,3,1,profile
+C,NIST:6174,DL-2-Propylnitrilotriacetic acid,SC:7177,"2-Aminopentanoic-N,N-diethanoic acid",缺少独立名称证据,,,34,33,3,1,profile
+C,NIST:6022,"DL-N,N-Bis(2-hydroxyethyl)alanine",SC:4459,"N,N-Bis(2'-hydroxyethyl)alanine",缺少独立名称证据,,41244-51-3,20,40,3,1,profile
+C,NIST:6173,DL-2-Ethylnitrilotriacetic acid,SC:5681,"2-Aminobutanoic-N,N-diethanoic acid",缺少独立名称证据,,,23,35,3,1,profile
+C,NIST:8386,Ethylenebis[imino(dimethyl)methylenephosphonic acid] (EDIP),SC:3850,"2,2'-(Ethylenedi-imino)bis(propylphosphonic acid)",登记号有多个归属,,13516-59-1,30,26,3,1,profile
+C,JESS:HPEDDA-4,"N,N'-Bis(2-hydroxyphenyl)ethylenediamine-N,N'-diacetate ion",NIST:5994,"N,N'-Bis(2-hydroxyphenyl)ethylenediiminodiacetic acid (HPED)",缺少独立名称证据,,,42,12,3,1,profile
+C,NIST:5994,"N,N'-Bis(2-hydroxyphenyl)ethylenediiminodiacetic acid (HPED)",SC:3501,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",登记号有多个归属,,10328-28-6,12,42,3,1,profile
+C,JESS:EHPG-4,EHPG ion,SC:3501,"Ethylenedinitrilo-N,N'-bis(2'-hydroxyphenyl)-N,N'-diethanoic acid",登记号冲突,1170-02-1,10328-28-6,9,42,3,1,profile
+C,NIST:6089,"9,14-Dioxo-1,4,7,10,13-pentaazacyclopentadecane-1,4,7-triacetic acid",SC:6621,"1,4,7-Tris(carboxymethyl)-1,4,7,10,13-pentaazacyclopentadecan-9,14-dione",缺少独立名称证据,,,19,25,3,1,profile
+C,NIST:9065,DL-(Carboxymethoxy)butanedioic acid,SC:6770,Carboxymethoxysuccinic acid,缺少独立名称证据,,,12,22,3,1,profile
+C,JESS:Norval-1,Norvalinate ion,SC:43,Valine,登记号冲突,6600-40-4,72-18-4,56,462,2,1,profile
+C,SC:43,Valine,SC:689,Nor-Valine,登记号冲突,72-18-4,760-78-1,462,56,2,1,profile
+C,SC:186,DL-Valine,SC:43,Valine,登记号冲突 | 缺少独立名称证据,516-06-3,72-18-4,30,462,2,2,profile
+C,SC:55,Ala-Gly,SC:56,Gly-Ala,登记号冲突,687-69-4,3695-73-6,61,109,2,2,profile
+C,SC:93,D-Tartaric acid,SC:94,DL-Tartaric acd,缺少独立名称证据,147-71-7,133-37-9,118,37,2,1,profile
+C,SC:56,Gly-Ala,SC:66,Gly-DL-Ala,登记号冲突,3695-73-6,926-77-2,109,35,2,1,profile
+C,SC:1248,Leu-Gly,SC:255,Gly-Leu,登记号冲突,686-50-0,869-19-2,49,82,2,1,profile
+C,JESS:Citrul-1,Citrul-1,SC:579,Citrulline,缺少独立名称证据,372-75-8,,53,53,2,1,profile
+C,SC:55,Ala-Gly,SC:66,Gly-DL-Ala,登记号冲突,687-69-4,926-77-2,61,35,2,2,profile
+C,SC:566,"2,4-Pyridinedicarboxylic acid",SC:567,Quinolinic acid,登记号冲突,499-80-9,89-00-9,31,48,2,1,profile
+C,NIST:5852,L-2-Amino-5-ureidopentanoic acid (Citrulline),SC:579,Citrulline,缺少独立名称证据,,,11,53,2,1,profile
+C,NIST:5764,DL-2-Aminohexanoic acid (Norleucine),SC:602,Norleucine,缺少独立名称证据,,616-06-8,6,57,2,1,profile
+C,NIST:6135,L-2-(Carboxymethyl)iminodiacetic acid,SC:4367,N-Carboxymethyl-L-aspartic acid,缺少独立名称证据,,41035-84-1,23,34,2,1,profile
+C,NIST:6298,"trans-1,2-Cyclopentylenedinitrilotetraacetic acid",SC:3413,"trans-1,2-Cyclopentane-iminodiethanoic acid",缺少独立名称证据,,22991-70-4,40,9,2,1,profile
+C,NIST:6177,"2,2-Dimethylnitrilotriacetic acid",SC:3835,"2-Amino-2-carboxypropane-N,N-diethanoic acid",缺少独立名称证据,,,12,36,2,1,profile
+C,JESS:2EtNTA-3,PNTA ion,SC:5681,"2-Aminobutanoic-N,N-diethanoic acid",缺少独立名称证据,,,12,35,2,1,profile
+C,JESS:ProGly-1,ProGly-1,SC:262,Pro-Gly,缺少独立名称证据,2578-57-6,,26,17,2,1,profile
+C,NIST:6176,DL-2-Hexylnitrilotriacetic acid,SC:7209,"1-Carboxy-1-aminoheptane-N,N-diethanoic acid",缺少独立名称证据,,,22,11,2,1,profile
+C,JESS:GlyTyr-2,GlyTyr-2,SC:533,Gly-Tyr,缺少独立名称证据,658-79-7,,15,14,2,1,profile
+C,NIST:6303,"trans-1,3-Cyclohexylenedinitrilotetraacetic acid",SC:2849,"trans-1,3-CDTA",缺少独立名称证据,,92681-24-8,13,16,2,1,profile
+C,JESS:ThioSemicarbDiEthan-2,ThioSemicarbDiEthan-2,SC:2106,Thiosemicarbazone-diethanoic acid,缺少独立名称证据,,16907-58-7,6,20,2,1,profile
+C,JESS:BAMTPH-3,BAMTPH ion,SC:5915,BAMTPH,缺少独立名称证据,,87834-24-0,6,18,2,1,profile
+C,NIST:6299,"trans-1,3-Cyclopentylenedinitrilotetraacetic acid",SC:7929,"trans-1,3-Cyclopentanediaminotetraethanoic acid",缺少独立名称证据,,123064-92-6,12,12,2,1,profile
+C,NIST:6300,"cis-1,2-Cyclohexylenedinitrilotetraacetic acid",SC:2846,"cis-1,2-CDTA",缺少独立名称证据,,92761-75-6,11,13,2,1,profile
+C,NIST:9454,"1-(2-Arsonophenylazo)-2-naphthol-3,6-disulfonic acid (Thorin)",SC:2609,Thorin I,缺少独立名称证据,,3688-92-4,3,21,2,1,profile
+C,NIST:6334,"rac-(2,3-Dihydroxytetramethylene)dinitrilotetraacetic acid",SC:3993,"(2,3-Dihydroxytetramethylenedinitrilo)tetraethanoic acid",缺少独立名称证据,,10258-50-1,8,14,2,1,profile
+C,NIST:6100,"N'''-2-Hydroxypropyl-1,4,7,10-Tetraazacyclododecane-N,N',N''-triacetic acid (HP-DO3A)",SC:6702,"10-Hydroxypropyl-1,4,7,10-tetraazacyclododecane-1,4,7-triethanoic acid",缺少独立名称证据,,120041-08-9,7,13,2,1,profile
+C,JESS:DTPABMA-3,DTPABMA-3,SC:6505,"Diethylenetriaminepentaethanoic acid N,N'-bismethylamide",缺少独立名称证据,,,11,7,2,1,profile
+C,SC:56,Gly-Ala,SC:9057,Gly-b-Ala,登记号冲突,3695-73-6,7536-21-2,109,34,1,1,profile
+C,NIST:5809,L-2-Amino-3-phosphopropanoic acid (Phosphoserine),SC:1865,Phosphoserine,缺少独立名称证据,,17885-08-4,17,102,1,1,profile
+C,JESS:Norleu-1,Norleucinate ion,NIST:5764,DL-2-Aminohexanoic acid (Norleucine),缺少独立名称证据,327-57-1,,57,6,1,1,profile
+C,NIST:6405,L-Leucylglycine,SC:1248,Leu-Gly,缺少独立名称证据,,686-50-0,5,49,1,1,profile
+C,SC:454,4-Nitrophenol,SC:510,2-Nitrophenol,登记号冲突,100-02-7,88-75-5,30,13,1,1,profile
+C,NIST:7097,"1,3,5-Triamino-1,3,5-trideoxy-cis-inositol",SC:6613,"1,3,5-Triamino-1,3,5-trideoxy-cis-inositol,5-Amino-5-deoxy-streptamine",缺少独立名称证据,,,14,28,1,1,profile
+C,JESS:2EtNTA-3,PNTA ion,NIST:6173,DL-2-Ethylnitrilotriacetic acid,缺少独立名称证据,,,12,23,1,1,profile
+C,JESS:22PrNTA-3,IPNTA ion,NIST:6175,DL-2-(2-Propyl)nitrilotriacetic acid,缺少独立名称证据,,,12,22,1,1,profile
+C,NIST:6251,"N-(Thiourido)iminodiacetic acid (Thiosemicarbazide-1,1-diacetic acid)",SC:2106,Thiosemicarbazone-diethanoic acid,缺少独立名称证据,,16907-58-7,8,20,1,1,profile
+C,NIST:6393,Glycyl-L-serine,SC:281,Gly-Ser,缺少独立名称证据,,7361-43-5,2,21,1,1,profile
+C,NIST:7528,"3,6,10,13-Tetraaza-1,8(2,6)-dipyridinacyclotetradecanaphane",SC:6628,"3,6,14,17,23,24-Hexaazatricyclo[17.3.1.1]tetracosa-1(23),8,10,12(24),19,21-hexaene",缺少独立名称证据,,,5,17,1,1,profile
+C,NIST:9589,2-Chloromethyl-5-hydroxy-4-pyrone (Chlorokojic acid),SC:2689,5-Hydroxy-2-(chloromethyl)-4H-pyran-4-one,缺少独立名称证据,,,13,2,1,1,profile
+C,SC:424,Isoleucine,SC:47,Leucine,登记号冲突,73-32-5,61-90-5,188,297,0,1,profile
+C,JESS:5AMP-2,Adenosine-5'-monophosphate ion,SC:2438,AMP-3,登记号冲突,61-19-8,84-21-9,243,90,0,1,profile
+C,JESS:5AMP-2,Adenosine-5'-monophosphate ion,SC:2437,AMP-2,登记号冲突,61-19-8,81012-86-4,243,72,0,1,profile
+C,SC:11,Trien-tetramine,SC:817,Tren,登记号冲突,112-24-3,4097-89-6,223,90,0,1,profile
+C,SC:2438,AMP-3,SC:842,AMP-5,登记号冲突,84-21-9,18422-05-4,90,179,0,1,profile
+C,NIST:7224,"1,4,7,10-Tetraazadecane (Triethylenetetramine)(trien)(2,2,2-tet)",SC:11,Trien-tetramine,缺少独立名称证据,,112-24-3,29,223,0,1,profile
+C,SC:2437,AMP-2,SC:842,AMP-5,登记号冲突,81012-86-4,18422-05-4,72,179,0,1,profile
+C,NIST:8995,DL-Mercaptobutanedioic acid (Thiomalic acid),SC:109,Thiomalic acid,缺少独立名称证据,,70-49-5,20,205,0,1,profile
+C,SC:1862,1-Aminoethanephosphonic acid,SC:1863,2-Aminoethanephosphonic acid,登记号冲突,6323-97-3,2041-14-7,77,109,0,1,profile
+C,NIST:5762,DL-2-Aminobutanoic acid,SC:571,2-Aminobutyric,缺少独立名称证据,,2835-81-6,9,169,0,1,profile
+C,SC:2437,AMP-2,SC:2438,AMP-3,登记号冲突,81012-86-4,84-21-9,72,90,0,1,profile
+C,SC:125,Dimeen,SC:2661,"N,N-Dimethyl-1,2-diaminoethane",登记号冲突,110-70-3,108-00-9,86,69,0,1,profile
+C,NIST:7030,"DL-Methylethylenediamine (1,2-Propylenediamine) (pn)",SC:2905,"1,2-Diaminopropane",缺少独立名称证据,,78-90-0,27,105,0,1,profile
+C,NIST:6592,L-5-Glutamyl-L-cysteinylglycine (Glutathione),SC:333,Glutathione,缺少独立名称证据,,70-18-8,19,111,0,1,profile
+C,NIST:7949,"1,2-Dimethyl-3,4-dihydroxypyridine (1,2-Dimethyl-3-hydroxy-1,4-dihydropyridin-4-one)",SC:2458,"3-Hydroxy-1,2-dimethylpyridin-4(1H)-one",缺少独立名称证据,,30652-11-0,28,84,0,1,profile
+C,NIST:6401,Glycyl-L-histidine,SC:273,Gly-His,登记号冲突 | 缺少独立名称证据,2489-13-6,3486-76-8,55,55,0,2,profile
+C,NIST:6900,"2-Amino-2-hydroxymethyl-1,3-propanediol (THAM)(TRIS)",SC:550,Tris buffer,缺少独立名称证据,,77-86-1,23,83,0,1,profile
+C,SC:1982,3-Aminopropylphosphonic acid,SC:1986,"1,1-Dimethyl-1-aminomethylphosphonic acid",缺少独立名称证据,13138-33-5,,37,69,0,2,profile
+C,NIST:6983,L-2-Aminopropanohydroxamic acid (Alaninehydroxamic acid),SC:1582,Ala-hydroxamic,缺少独立名称证据,,16707-85-0,17,88,0,1,profile
+C,JESS:Cis-2,Cystinate ion,SC:1404,Cystine,缺少独立名称证据,,923-32-0,76,28,0,1,profile
+C,SC:139,"3,3'-Thiodipropanoic acid",SC:986,"2,2'-Thiodipropanic acid",登记号冲突,111-17-1,42715-54-8,83,16,0,1,profile
+C,JESS:[Hex]cis12DiAm,"cis-Cyclohexane-1,2-diamine",JESS:[Hex]trans12DiAm,"trans-Cyclohexane-1,2-diamine",缺少独立名称证据,,,46,52,0,1,profile
+C,NIST:9000,"DL-2,2'-Thiodipropanoic acid",SC:139,"3,3'-Thiodipropanoic acid",缺少独立名称证据,,111-17-1,13,83,0,1,profile
+C,SC:53,Ala-Ala,SC:67,DL-Ala-DL-Ala,登记号冲突,1948-31-8,2867-20-1,74,22,0,1,profile
+C,JESS:UramilIDA-3,"Uramil-N,N-diacetate ion",NIST:6243,"5-Amino-2,4,6-trioxo-1,3-perhydrodiazine-N,N-diacetic acid (Uramil-N,N-diacetic acid)",缺少独立名称证据,,,47,46,0,1,profile
+C,JESS:AspHydroxam-2,AspHydroxam-2,SC:6369,"N(1)-Hydroxyasparagine, aspartyl-beta-hydroxamic acid",缺少独立名称证据,,,36,51,0,1,profile
+C,JESS:Cis-2,Cystinate ion,NIST:5890,"L-3,3'-Dithiobis(2-aminopropanoic acid) (Cystine)",缺少独立名称证据,,,76,11,0,1,profile
+C,JESS:Norval-1,Norvalinate ion,SC:186,DL-Valine,登记号冲突,6600-40-4,516-06-3,56,30,0,1,profile
+C,JESS:PO4Ser-3,PO4Ser-3,NIST:5809,L-2-Amino-3-phosphopropanoic acid (Phosphoserine),缺少独立名称证据,407-41-0,,69,17,0,1,profile
+C,NIST:6422,beta-Alanyl-L-histidine (L-Carnosine),SC:272,Carnosine,缺少独立名称证据,,305-84-0,17,69,0,1,profile
+C,SC:2118,B-Ala-B-Ala,SC:53,Ala-Ala,登记号冲突,34322-87-7,1948-31-8,12,74,0,1,profile
+C,NIST:8380,Iminobis(methylenephosphonic acid) (IDP),SC:1335,IDPA,缺少独立名称证据,,32545-63-4,20,65,0,1,profile
+C,NIST:8775,DL-(2-Mercaptopropionyl)glycine,SC:2162,Thiopronin,缺少独立名称证据,,1953-02-2,19,64,0,1,profile
+C,NIST:8407,N-Methyliminobis(methylenephosphonic acid),SC:6735,"N-Methylimino-N,N-bis(methylenephosphonic acid)",缺少独立名称证据,,,13,67,0,1,profile
+C,NIST:9067,DL-(Carboxymethylthio)butanedioic acid,SC:3692,(Carboxymethylthio)butanedioic acid,缺少独立名称证据,,99-68-3,9,68,0,1,profile
+C,JESS:[Hex]trans12DiAm,"trans-Cyclohexane-1,2-diamine",NIST:7047,"DL(trans)-Cyclohexane-1,2-diamine",缺少独立名称证据,,,52,21,0,1,profile
+C,JESS:[Hex]trans12DiAm,"trans-Cyclohexane-1,2-diamine",SC:2456,"trans-1,2-Diaminocyclohexane",缺少独立名称证据,,21436-03-3,52,21,0,1,profile
+C,JESS:2ThenTriFAcone-1,2ThenTriFAcone-1,SC:165,TTA,缺少独立名称证据,,326-91-0,35,34,0,1,profile
+C,NIST:7181,2-(2-Aminoethylamino)ethanol [N-(2-Hydroxyethyl)ethylenediamine],SC:648,"N-(2-Hydroxyethyl)diaminoethane, 1,4-Diaza-7-oxaheptane",缺少独立名称证据,,111-41-1,26,43,0,1,profile
+C,NIST:8393,"N,N-Dimethylaminomethylphosphonic acid",SC:1982,3-Aminopropylphosphonic acid,缺少独立名称证据,,13138-33-5,31,37,0,1,profile
+C,NIST:7244,"1,4,7,10,13-Pentaazatridecane (Tetraethylenepentamine)(tetren)(2,2,2,2-pent)",SC:715,Tetren,缺少独立名称证据,,112-57-2,11,56,0,1,profile
+C,JESS:[Hex]cis12DiAm,"cis-Cyclohexane-1,2-diamine",NIST:7048,"meso(cis)-Cyclohexane-1,2-diamine",缺少独立名称证据,,,46,20,0,1,profile
+C,JESS:1OH2Pyridinone-1,"Hopo-1,2 ion",SC:5582,"1-Hydroxypyridin-2(1H)-one, 2-Hydroxypyridine 1-oxide",登记号冲突,822-89-9,13161-30-3,27,37,0,1,profile
+C,JESS:Citrul-1,Citrul-1,NIST:5852,L-2-Amino-5-ureidopentanoic acid (Citrulline),缺少独立名称证据,372-75-8,,53,11,0,1,profile
+C,JESS:ICRF198-2,ICRF-198 anion,NIST:6050,"DL-1-Methylethylenedinitrilotetraacetic acid N,N'-diamide",缺少独立名称证据,,,54,9,0,1,profile
+C,JESS:Norval-1,Norvalinate ion,NIST:5763,DL-2-Aminopentanoic acid (Norvaline),缺少独立名称证据,6600-40-4,,56,7,0,1,profile
+C,NIST:5763,DL-2-Aminopentanoic acid (Norvaline),SC:689,Nor-Valine,缺少独立名称证据,,760-78-1,7,56,0,1,profile
+C,JESS:EtThioAcet-1,Ethylthioacetate ion,SC:3007,S-Ethylthioethanoic acid,缺少独立名称证据,,627-04-3,33,29,0,1,profile
+C,JESS:4ImidAcet-1,4ImidAcet-1,SC:3620,4(or 5)-Imidazolylethanoic acid,缺少独立名称证据,,645-65-8,36,25,0,1,profile
+C,NIST:7035,"meso-1,2-Dimethylethylenediamine (meso-2,3-Butylenediamine)",SC:58,Butanediamine,缺少独立名称证据,,20759-15-3,25,36,0,1,profile
+C,NIST:8408,N-Ethyliminobis(methylenephosphonic acid),SC:1336,N-Ethyliminobis(methylenephosphonic) acid,缺少独立名称证据,,5995-26-6,17,44,0,1,profile
+C,NIST:7059,"1,3-Diamino-2-propanol (2-Hydroxytrimethylenediamine)",SC:1910,"1,3-Diaminopropane-2-ol",登记号冲突 | 缺少独立名称证据,52794-75-9,616-29-5,43,17,0,2,profile
+C,NIST:8163,Methylenedi-2-pyridine (Di-2-pyridylmethane),SC:2427,"(2,2'-Dipyridyl)methane",缺少独立名称证据,,1132-37-2,37,23,0,2,profile
+C,NIST:7943,"1-Hydroxy-1,2-dihydropyridin-2-one",SC:5582,"1-Hydroxypyridin-2(1H)-one, 2-Hydroxypyridine 1-oxide",缺少独立名称证据,,13161-30-3,22,37,0,1,profile
+C,JESS:[Hex]cis12DiAm,"cis-Cyclohexane-1,2-diamine",SC:3077,"cis-1,2-Diaminocyclohexane",缺少独立名称证据,,20439-47-8,46,12,0,1,profile
+C,NIST:6246,N-[2-(Ethoxyformylamino)ethyl]iminodiacetic acid,SC:3274,N-(2-(2-Ethoxycarbonylamino)ethyl)iminodiethanoic acid,缺少独立名称证据,,,40,18,0,1,profile
+C,JESS:ICRF226-2,ICRF-226 anion,NIST:6051,"DL-1-Ethylethylenedinitrilotetraacetic acid N,N'-diamide",缺少独立名称证据,,,48,9,0,1,profile
+C,SC:1982,3-Aminopropylphosphonic acid,SC:1989,Dimethylaminomethylphosphonic acid,登记号冲突,13138-33-5,35869-68-2,37,20,0,1,profile
+C,JESS:[9]N3:MePhos*3-6,"1,4,7-Triazacyclononane-N,N',N''-tris(methylenephosphonate) ion",SC:224,NOTPH,缺少独立名称证据,,,5,51,0,1,profile
+C,NIST:9092,Ethylenediphosphinotetraacetic acid,SC:6907,"1,2-Diphosphinoethane-P,P,P'P'-tetraethanoic acid",缺少独立名称证据,,,12,44,0,1,profile
+C,NIST:6167,N-(2-Carboxyethyl)iminodiacetic acid,SC:3165,N-(2'-Carboxyethyl)iminodiethanoic acid,缺少独立名称证据,,40199-58-4,20,35,0,2,profile
+C,NIST:6316,Octamethylenedinitrilotetraacetic acid,SC:2850,"1,8-Diaminooctane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,25,29,0,2,profile
+C,NIST:6420,L-Histidylglycine,SC:274,His-Gly,缺少独立名称证据,,2578-58-7,10,44,0,1,profile
+C,NIST:7034,"DL-1,2-Dimethylethylenediamine (DL-2,3-Butylenediamine)",SC:59,"DL-2,3-Diaminobutane",缺少独立名称证据,,563-86-0,14,40,0,1,profile
+C,NIST:7862,2-(2-Pyridyl)imidazole,SC:3792,2-(2'-Pyridyl)imidazole,缺少独立名称证据,,18653-75-3,22,32,0,1,profile
+C,SC:9057,Gly-b-Ala,SC:972,Gly-beta-Ala,登记号冲突,7536-21-2,3695-73-6,34,19,0,1,profile
+C,JESS:ODEN,Oxybis(2-ethylamine),NIST:7060,"4-Oxa-1,7-diazaheptane (Oxybis(ethyleneamine))",缺少独立名称证据,,,38,14,0,1,profile
+C,NIST:9346,"4-Chloro-1,2-dihydroxybenzene (4-Chlorocatechol)",SC:1656,4-Cl-Catechol,缺少独立名称证据,,2138-22-9,36,16,0,1,profile
+C,JESS:2ThenTriFAcone-1,2ThenTriFAcone-1,NIST:9560,"4-(2-Thiolyl)-1,1,1-trifluorobutane-2,4-dione (Thenoyltrifluoroacetone)",缺少独立名称证据,,,35,16,0,1,profile
+C,JESS:EtThioAcet-1,Ethylthioacetate ion,NIST:8786,(Ethylthio)acetic acid,缺少独立名称证据,,,33,18,0,1,profile
+C,NIST:6238,N-(2-Carbamylethyl)iminodiacetic acid,SC:280,Gly-Glu,缺少独立名称证据,,7412-78-4,20,31,0,1,profile
+C,NIST:7090,"4,7-Dithia-1,10-diazadecane (Ethylenebis(thioethyleneamine))",SC:3120,"3,6-Dithiaoctane-1,8-diamine",缺少独立名称证据,,,21,30,0,1,profile
+C,NIST:8393,"N,N-Dimethylaminomethylphosphonic acid",SC:1989,Dimethylaminomethylphosphonic acid,缺少独立名称证据,,35869-68-2,31,20,0,1,profile
+C,NIST:9434,"2-Nitroso-1-naphthol-4,6-disulfonic acid",SC:1627,"2-Nitroso-1-hydroxynaphthalene-4,6-disulfonic acid",缺少独立名称证据,,52664-45-6,31,20,0,1,profile
+C,NIST:6682,"N,N-[N'',N''''-Di(L-5-glutamyl)-L-cystinyl]di(glycine) (Oxidized glutathione) (Glutathione disulfide)",SC:1241,GSSG,缺少独立名称证据,,27025-41-8,7,43,0,1,profile
+C,NIST:7016,2-(2-Aminoethylthio)ethanol,SC:1220,1-Hydroxy-3-thia-5-aminopentane,缺少独立名称证据,,,35,15,0,1,profile
+C,NIST:9560,"4-(2-Thiolyl)-1,1,1-trifluorobutane-2,4-dione (Thenoyltrifluoroacetone)",SC:165,TTA,缺少独立名称证据,,326-91-0,16,34,0,1,profile
+C,JESS:1OH2Pyridinone-1,"Hopo-1,2 ion",NIST:7943,"1-Hydroxy-1,2-dihydropyridin-2-one",缺少独立名称证据,822-89-9,,27,22,0,1,profile
+C,NIST:9435,"2-Nitroso-1-naphthol-4,7-disulfonic acid",SC:1628,"2-Nitroso-1-hydroxynaphthalene-4,7-disulfonic acid",缺少独立名称证据,,,31,18,0,1,profile
+C,JESS:ADOPPH-5,ADOPPH-5,SC:228,ADOPPH,缺少独立名称证据,,82372-37-0,24,24,0,1,profile
+C,JESS:Bu1234TetrCOO-4,Bu1234TetrCOO-4,NIST:9072,"Butane-1,2,3,4-tetracarboxylic acid",缺少独立名称证据,,,37,11,0,1,profile
+C,JESS:ThioBis2EtAm,"1,7-Diaza-4-thiaheptane",SC:1854,"1,5-Diamino-3-thiapentane",缺少独立名称证据,,871-76-1,29,19,0,1,profile
+C,JESS:[12]N3O:Acet*3-3,"1-Oxa-4,7,10-triazacyclododecane-N,N',N''-triacetate ion",SC:5397,"1-Oxa-4,7,10-triazacyclododecane-4,7,10-triethanoic acid",缺少独立名称证据,,,29,19,0,2,profile
+C,JESS:ThioBis2EtAm,"1,7-Diaza-4-thiaheptane",NIST:7082,"4-Thia-1,7-diazaheptane (Thiobis(ethyleneamine))",缺少独立名称证据,,,29,18,0,1,profile
+C,NIST:8177,"Ethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,2-diaminoethane)",SC:1850,DPEN,缺少独立名称证据,,,11,36,0,2,profile
+C,NIST:8786,(Ethylthio)acetic acid,SC:3007,S-Ethylthioethanoic acid,缺少独立名称证据,,627-04-3,18,29,0,1,profile
+C,NIST:9430,2-Nitroso-1-naphthol-5-sulfonic acid (Nitroso-C acid),SC:1813,2-Nitroso-1-hydroxynaphthalene-5-sulfonic acid,缺少独立名称证据,,,36,11,0,1,profile
+C,JESS:AspHydroxam-2,AspHydroxam-2,NIST:5816,D-3-Amino-3-carboxypropanohydroxamic acid (Asparagine hydroxamic acid),缺少独立名称证据,,,36,10,0,1,profile
+C,NIST:5976,Ethylenediiminodi-3-propanoic acid (EDDP),SC:267,"1,2-Diaminoethane-N,N'-di(2-propanoic acid)",缺少独立名称证据,,,24,22,0,1,profile
+C,NIST:5865,L-2-Amino-3-(carboxymethylthio)propanoic acid,SC:1736,3-(Carboxymethyl)thio-L-alanine,缺少独立名称证据,638-23-3,,25,20,0,1,profile
+C,NIST:5976,Ethylenediiminodi-3-propanoic acid (EDDP),SC:3237,"1,2-Diaminoethane-N,N'-di(3-propanoic acid)",缺少独立名称证据,,13288-40-9,24,21,0,2,profile
+C,NIST:5864,L-2-Amino-4-(ethylthio)butanoic acid (Ethionine),SC:1909,Ethionine,缺少独立名称证据,,67-21-0,9,35,0,1,profile
+C,NIST:9074,Oxybis(propanedioic acid) (Ditartronic acid),SC:8108,Ditartronic ac,缺少独立名称证据,,,33,11,0,2,profile
+C,NIST:8674,DL-3-Hydroxybutanoic acid,SC:30,3-Hydroxybutanoic acid,缺少独立名称证据,,300-85-6,9,34,0,1,profile
+C,NIST:9895,Tetramethylenedihydroxamic acid (Adipodihydroxamic acid),SC:5911,"N,N-Dihydroxyhexanediamide",缺少独立名称证据,,4726-83-4,19,24,0,1,profile
+C,SC:267,"1,2-Diaminoethane-N,N'-di(2-propanoic acid)",SC:3237,"1,2-Diaminoethane-N,N'-di(3-propanoic acid)",缺少独立名称证据,,13288-40-9,22,21,0,1,profile
+C,NIST:7047,"DL(trans)-Cyclohexane-1,2-diamine",SC:2456,"trans-1,2-Diaminocyclohexane",缺少独立名称证据,,21436-03-3,21,21,0,1,profile
+C,NIST:7807,"4,5-Dimethylimidazole",SC:173,"1,2-Dimethylimidazole",缺少独立名称证据,,1739-84-0,8,34,0,1,profile
+C,NIST:9868,3-(Diphenylphosphino)benzenesulfonic acid (3-Sulfotriphenylphosphine),SC:3365,3-Diphenylphosphino-benzene sulfonic acid,缺少独立名称证据,,16704-71-5,21,21,0,1,profile
+C,NIST:6153,N-Allyliminodiacetic acid,SC:965,N-(Prop-2-enyl)iminodiethanoic acid,缺少独立名称证据,,16598-06-4,26,14,0,1,profile
+C,NIST:9145,"Benzo-1,3-dioxole-2,2-diphosphonic acid [(1,2-Phenylenedioxy)methylenediphosphonic acid]",SC:6892,"1,2-((Phenylenedioxo)methylene)diphosphonic acid)",缺少独立名称证据,,,21,19,0,1,profile
+C,NIST:9363,"2,6-Dihydroxybenzenecarboxylic acid (g-Resorcylic acid)",SC:1624,g-Resorcylic ac,缺少独立名称证据,,303-07-1,10,30,0,1,profile
+C,JESS:SalAld-1,Salicylaldehyde ion,SC:193,Salicylaldehyde,缺少独立名称证据,,90-02-8,19,20,0,1,profile
+C,NIST:5890,"L-3,3'-Dithiobis(2-aminopropanoic acid) (Cystine)",SC:1404,Cystine,缺少独立名称证据,,923-32-0,11,28,0,1,profile
+C,NIST:8164,"Ethylenedi-2-pyridine (1,2-Di-2-pyridylethane)",SC:4895,"1,2-Bis(2-pyridyl)-ethane",缺少独立名称证据,,4916-40-9,28,11,0,2,profile
+C,NIST:9083,(Ethanediylidenetetrathio)tetraacetic acid,SC:3914,"1,1,2,2-Tetrathioethane-S,S',S'',S'''-tetraethanoic acid",缺少独立名称证据,,10003-69-7,23,16,0,1,profile
+C,SC:1232,"2,2'-Iminodipropanoic acid",SC:5805,N-(1-Carboxyethyl)-alanine,缺少独立名称证据,,103954-11-6,34,5,0,1,profile
+C,SC:2343,"1-Oxa-4,13-diaza-7,10-dithiacyclopentadecane",SC:5395,"1-Oxa-4,13-dithia-7,10-diazacyclopentadecane",登记号冲突,40236-04-2,40236-30-4,19,20,0,1,profile
+C,JESS:13DiAm2AmMe2MePr,"1,3-Diamino-2-aminomethyl-2-methylpropane",SC:153,"1,1,1-Tris(aminomethyl)ethane",缺少独立名称证据,,15995-42-3,12,26,0,1,profile
+C,JESS:DGEN,"N,N'-Diglycyl-1,2-diaminoethane",SC:1529,"1,8-Diamino-3,6-diaza-2,7-octanedione",缺少独立名称证据,,,17,21,0,1,profile
+C,JESS:Mimosine-2,Mimosine ion,SC:2308,Mimosine,登记号冲突,500-44-7,2116-55-4,10,28,0,1,profile
+C,NIST:5976,Ethylenediiminodi-3-propanoic acid (EDDP),NIST:5977,Ethylenediiminodi-2-propanoic acid,缺少独立名称证据,,,24,14,0,1,profile
+C,NIST:6248,N-(2-Mercaptoethyl)iminodiacetic acid,SC:3124,N-2-Mercaptoethyliminodiethanoic acid,缺少独立名称证据,,,13,25,0,1,profile
+C,NIST:7008,L-Cysteine methyl ester,SC:3019,"2-Amino-3-mercaptopropanoic acid methyl ester, cysteine methyl ester",缺少独立名称证据,,88806-98-8,11,27,0,1,profile
+C,JESS:Et11DiPhos-4,"Ethane-1,1-diphosphonate ion",SC:3543,"Ethane-1,1-diphosphonic acid",缺少独立名称证据,,6145-33-1,12,25,0,1,profile
+C,JESS:RibosePO3-2,Ribose 5-phosphate,SC:2756,Ribose-5-phosph,缺少独立名称证据,,4300-28-1,17,20,0,1,profile
+C,NIST:7082,"4-Thia-1,7-diazaheptane (Thiobis(ethyleneamine))",SC:1854,"1,5-Diamino-3-thiapentane",缺少独立名称证据,,871-76-1,18,19,0,1,profile
+C,NIST:7314,"DL-Ethylenedinitrilotetrapropan-2-ol (N,N,N',N'-Tetrakis(2-hydroxypropyl)ethylenediamine)",SC:2678,"Tetra(2-hydroxypropyl)-N,N,N',N'-diaminoethane",缺少独立名称证据,,102-60-3,15,22,0,1,profile
+C,NIST:5904,L-2-Amino-3-(N(3)-benzyl-4-imidazolyl)propanoic acid (N(3)-Benzyl-L-histidine),SC:6,N3-Benzyl-L-histidine,缺少独立名称证据,,16832-24-9,13,23,0,1,profile
+C,NIST:5977,Ethylenediiminodi-2-propanoic acid,SC:267,"1,2-Diaminoethane-N,N'-di(2-propanoic acid)",缺少独立名称证据,,,14,22,0,1,profile
+C,NIST:7066,"N,N'-Diglycylethylenediamine (DGEN)",SC:1529,"1,8-Diamino-3,6-diaza-2,7-octanedione",缺少独立名称证据,,,15,21,0,1,profile
+C,NIST:9064,(Carboxymethoxy)propanedioic acid,SC:8107,Carboxymethyltartronic acid,缺少独立名称证据,,,24,12,0,1,profile
+C,NIST:9159,D(-)-Ribose-5-dihydrogenphosphate (Ribose-5-phosphate),SC:2756,Ribose-5-phosph,缺少独立名称证据,,4300-28-1,16,20,0,1,profile
+C,NIST:9697,"2,2'-Thiodiethanol (beta-Thiodiglycol)",SC:4275,"3-Thiapentan-1,5-diol",缺少独立名称证据,,111-48-8,17,19,0,1,profile
+C,JESS:Tet2PicEtDiAm,"2,2',2'',2'''-(Ethylenedinitrilo)tetramethylenetetrapyridine",SC:933,"N,N,N',N'-Tetrakis-(2-pyridylmethyl)-diaminoethane",缺少独立名称证据,,16858-02-9,17,18,0,1,profile
+C,NIST:5860,DL-2-Amino-3-(2-mercaptoimidazo-4-yl)propanoic acid (Thiohistidine),SC:5659,Thiolhistidine,缺少独立名称证据,,13552-61-9,8,27,0,1,profile
+C,NIST:5977,Ethylenediiminodi-2-propanoic acid,SC:3237,"1,2-Diaminoethane-N,N'-di(3-propanoic acid)",缺少独立名称证据,,13288-40-9,14,21,0,1,profile
+C,NIST:7202,"8-Oxa-5,11-dithia-2,14-diazapentadecane",SC:1787,"8-Oxa-2,14-diaza-5,11-dithiapentadecane",缺少独立名称证据,,68704-79-0,12,23,0,1,profile
+C,NIST:7214,"1,4,9-Triazanonane (2,4-tri)",SC:292,"1,4,9-Triazanonane, 3-Azaheptane-1,7-diamine",缺少独立名称证据,,35513-87-2,17,18,0,1,profile
+C,NIST:7768,"2-Amino-1,3-thiazole",SC:821,2-Aminothiazole,缺少独立名称证据,,96-50-4,14,21,0,1,profile
+C,SC:1233,"N-Hydroxyimino-2,2'-dipropanoic acid",SC:5806,N-(1-Carboxyethyl)-N-hydroxy-alanine,缺少独立名称证据,,50825-12-2,14,21,0,1,profile
+C,NIST:5891,"D-3,3'-Dithiobis(2-amino-3-methylbutanoic acid) (Penicillamine disulfide)",SC:5411,"Penicillamine disulfide, 3,3'-Dithiobis(2-amino-3-methylbutanoic acid)",缺少独立名称证据,,20902-45-8,13,21,0,1,profile
+C,NIST:6320,"trans-1,4-Diaminobut-2-ene-N,N,N',N'-tetraacetic acid",SC:8011,"trans-1,4-Diaminobuten-2-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,18,16,0,1,profile
+C,NIST:9028,"3,3'-Selenodipropanoic acid",SC:982,"3,3'-Selenodipropanic acid",缺少独立名称证据,,2168-88-9,18,16,0,1,profile
+C,NIST:9570,"1-Hydroxy-4-(1-methylethyl)cyclohepta-3,5,7-trien-2-one (beta-Isopropyltropolone)",SC:202,3-Isopropyltropolone,缺少独立名称证据,,1946-74-3,15,19,0,1,profile
+C,JESS:AlaCys-2,AlaCys-2,SC:670,Ala-Cys,缺少独立名称证据,,,12,21,0,1,profile
+C,JESS:AmBenzHis-1,Benzylhistinate-alpha-N ion,SC:6,N3-Benzyl-L-histidine,缺少独立名称证据,,16832-24-9,10,23,0,1,profile
+C,JESS:HPO3-2,Hydrogen phosphite ion,NIST:10112,Hydrogen phosphite (Phosphorous acid),缺少独立名称证据,13598-36-2,,24,9,0,1,profile
+C,JESS:RibosePO3-2,Ribose 5-phosphate,NIST:9159,D(-)-Ribose-5-dihydrogenphosphate (Ribose-5-phosphate),缺少独立名称证据,,,17,16,0,1,profile
+C,NIST:5771,DL-2-Amino-5-hexenoic acid,SC:1128,2-Amino-hex-5-enoic acid,缺少独立名称证据,,16258-05-2,20,13,0,1,profile
+C,NIST:7799,1-Butylimidazole,SC:8409,1-Butyl-1H-imidazole,缺少独立名称证据,,4316-42-1,21,12,0,1,profile
+C,SC:1372,p-Toluic acid,SC:7862,o-Toluic acid,登记号冲突,99-94-5,118-90-1,2,31,0,1,profile
+C,JESS:Ethionine-1,Ethioninate ion,NIST:5864,L-2-Amino-4-(ethylthio)butanoic acid (Ethionine),缺少独立名称证据,103364-66-5,,23,9,0,1,profile
+C,JESS:F*3Benzoylacetone-1,Trifluorobenzoylacetone,SC:196,"3-Benzoyl-1,1,1-trifluoroacetone",缺少独立名称证据,,326-06-7,10,22,0,1,profile
+C,JESS:HisHis-1,HisHis-1,SC:846,His-His,缺少独立名称证据,,306-14-9,17,15,0,1,profile
+C,JESS:MeDiAmPr-1,Aminomethylaminopropionate ion,SC:2557,"2-Amino-3-(methylamino)propanoic acid, CH3.NH.CH2.CH(NH2)COOH",缺少独立名称证据,,,16,16,0,1,profile
+C,JESS:tamm,Tris(aminomethyl)methane,SC:3000,"1,3-Diamino-2-aminomethylpropane",缺少独立名称证据,,14478-63-8,16,16,0,1,profile
+C,NIST:6082,"1-Oxa-4,7,10-triazacyclododecane-4,10-diacetic acid",SC:6393,"1-Oxa-4,7,10-triazacyclododecan-4,10-diethanoic acid",缺少独立名称证据,,,13,19,0,1,profile
+C,NIST:6329,"5,5'-Bis[bis(carboxymethyl)aminomethyl]-3,3'-dimethyl-4'-hydroxyfuchson-2''-carboxylic acid (Phthalein Complexon)",SC:1997,Cresolphthalexo,缺少独立名称证据,,2411-89-4,8,24,0,1,profile
+C,NIST:6352,N-Methyliminobis(ethylenenitrilo)tetraacetic acid,SC:3414,"N-Methyl-2,2'-iminobis(ethyliminodiethanoic acid)",缺少独立名称证据,,,21,11,0,1,profile
+C,NIST:6987,L-2-Amino-4-methylpentanohydroxamic acid (Leucinehydroxamic acid),SC:5984,Leucinehydroxamic acid,缺少独立名称证据,,,13,19,0,1,profile
+C,NIST:7048,"meso(cis)-Cyclohexane-1,2-diamine",SC:3077,"cis-1,2-Diaminocyclohexane",缺少独立名称证据,,20439-47-8,20,12,0,1,profile
+C,NIST:7094,"1,1,1-Tris(aminomethyl)ethane (2,2-Bis(aminomethyl)propylamine)",SC:153,"1,1,1-Tris(aminomethyl)ethane",缺少独立名称证据,,15995-42-3,6,26,0,1,profile
+C,NIST:8308,9-[2-(Phosphonylmethoxy)ethyl]adenine,SC:6693,9-(2-(Phosphonylmethoxy)ethyl)adenine,缺少独立名称证据,,106941-25-7,9,23,0,1,profile
+C,NIST:9075,rac-Oxybis(butanedioic acid),SC:6612,SS-Oxydisuccinic acid,缺少独立名称证据,,137172-86-2,11,21,0,1,profile
+C,NIST:9076,meso-Oxybis(butanedioic acid),SC:6611,meso-Oxydisuccinic acid,缺少独立名称证据,,84852-72-2,11,21,0,1,profile
+C,SC:1427,"2-Ethylamino-1,3,4-thiadiazole",SC:1456,"2-Amino-5-ethyl-1,3,4-thiadiazole",登记号冲突,13275-68-8,14068-53-2,20,12,0,1,profile
+C,JESS:1GlycerolOPO3-2,Glyceryl 1-phosphate,SC:2984,"2,3-Dihydroxypropylphosphoric acid, Glycerol 1-phosphate",缺少独立名称证据,,57-03-4,10,21,0,1,profile
+C,JESS:[18]O6:[Hex]*2,Dicyclohexyl-18-crown-6,NIST:9677,"cis-syn-cis-2,5,8,15,18,21-Hexaoxatricyclo[20.4.0.0(9,14)]hexacosane (A-Dicyclohexyl-18-Crown-6)",缺少独立名称证据,,,19,12,0,1,profile
+C,NIST:5772,DL-2-Amino-6-heptenoic acid,SC:1127,2-Amino-hept-6-enoic acid,缺少独立名称证据,,,20,11,0,1,profile
+C,NIST:9027,"DL-2,2'-Selenodipropanoic acid",SC:987,"2,2'-Selenodipropanic acid",缺少独立名称证据,,80030-00-8,15,16,0,1,profile
+C,NIST:9153,Phosphoric acid 4-nitrophenyl ester (4-Nitrophenyl phosphate),SC:5865,4-Nitrophenylphosphoric acid,缺少独立名称证据,,330-13-2,13,18,0,1,profile
+C,NIST:9446,1-Nitroso-2-naphthol-5-sulfonic acid,SC:2660,1-Nitroso-2-hydroxynaphthalene-5-sulfonic acid,缺少独立名称证据,,50332-97-3,26,5,0,1,profile
+C,JESS:AlaAlaCys-2,AlaAlaCys-2,SC:6477,Ala-Ala-Cys,缺少独立名称证据,,,11,19,0,1,profile
+C,JESS:GlyGlyHydroxam-1,Diglycine hydroxamate ion,SC:6027,Glycylglycine hydroxamic acid,缺少独立名称证据,,,10,20,0,1,profile
+C,NIST:6050,"DL-1-Methylethylenedinitrilotetraacetic acid N,N'-diamide",SC:8369,ICRF 198,缺少独立名称证据,,108430-47-3,9,21,0,1,profile
+C,JESS:Arsenazo1-6,Arsenazo I anion,SC:277,Arsenazo I,缺少独立名称证据,,520-10-5,19,10,0,1,profile
+C,NIST:6323,DL-(1-Carboxytrimethylene)dinitrilotetraacetic acid,SC:1081,"1-Carboxy-1,3-diaminopropane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,105147-09-9,8,21,0,1,profile
+C,NIST:7857,Glycylhistamine,SC:6725,Glycyl-histamine,缺少独立名称证据,,,14,15,0,1,profile
+C,NIST:7995,3-(3-Hydroxypropyl)pyridine,SC:2037,3-(3-Pyridyl)-1-propanol,缺少独立名称证据,,2859-67-8,16,13,0,1,profile
+C,NIST:9000,"DL-2,2'-Thiodipropanoic acid",SC:986,"2,2'-Thiodipropanic acid",缺少独立名称证据,,42715-54-8,13,16,0,1,profile
+C,NIST:9003,(2-Carboxyethylthio)acetic acid,SC:988,"3-Thiahexane-1,6-dioic acid",缺少独立名称证据,,36303-63-6,15,14,0,1,profile
+C,NIST:9096,"rac-3,6-Dioxaoctane-1,2,4,5,7,8-hexacarboxylic acid (TDS)",SC:5895,"3,6-Dioxaoctane-1,2,4,5,7,8-hexacarboxylic acid",缺少独立名称证据,,111451-17-3,11,18,0,1,profile
+C,NIST:6214,DL-N-(2-Hydroxyethyl)-2-methyliminodiacetic acid,SC:4451,N-(Carboxymethyl)-N-(2'-hydroxyethyl)alanine,缺少独立名称证据,,41433-03-8,8,20,0,1,profile
+C,NIST:6369,"1,2,3-Tris[bis(carboxymethyl)amino]propane",SC:4069,"1,2,3-Tris(N,N-bis(carboxymethyl)amino)propane",缺少独立名称证据,,21979-64-6,9,19,0,1,profile
+C,NIST:7098,"Tetrakis(aminomethyl)methane (2,2-Bis(aminomethyl)-1,3-propylenediamine)",SC:3614,Tetrakis(aminomethyl)methane,缺少独立名称证据,,,8,20,0,1,profile
+C,NIST:7290,"3-Hydroxy-1-methyl-1,4-dihydropyridin-4-one",SC:2311,3-Hydroxy-1-methylpyridin-4(1H)-one,登记号有多个归属,,19365-01-6,14,14,0,1,profile
+C,NIST:7439,"1,4,8,11-Tetraazacyclotetradecane ([14]aneN4)(Cyclam)",SC:8,Cyclam,缺少独立名称证据,,295-37-4,8,20,0,1,profile
+C,NIST:8039,3-(Acetamido)pyridine,SC:2035,3-N-Acetylaminoazine,缺少独立名称证据,,,16,12,0,1,profile
+C,NIST:9152,Phosphoric acid phenyl ester (Phenyl phosphate),SC:5866,Phenyl phosphoric acid,缺少独立名称证据,,701-64-4,11,17,0,1,profile
+C,NIST:9898,Octamethylenedihydroxamic acid (Decanodihydroxamic acid),SC:5914,"N,N-Dihydroxydecanediamide",缺少独立名称证据,,5578-84-7,15,13,0,1,profile
+C,SC:1463,2-Hydroxyphenyl-(N-2-pyridylmethylamino)methylphosphonic acid,SC:1464,2-Hydroxyphenyl-(N-3-pyridylmethylamino)methylphosphonic acid,登记号冲突,80767-78-8,85946-85-6,14,14,0,1,profile
+C,SC:1464,2-Hydroxyphenyl-(N-3-pyridylmethylamino)methylphosphonic acid,SC:1465,2-Hydroxyphenyl-(N-4-pyridylmethylamino)methylphosphonic acid,登记号冲突,85946-85-6,85946-86-7,14,14,0,1,profile
+C,JESS:1AmPentPhos-2,1-Aminopentylphosphonate ion,SC:1985,1-Aminopentylphosphonic acid,缺少独立名称证据,,13138-37-9,14,13,0,1,profile
+C,NIST:6160,"N-Hydroxy-2,2'-iminodipropanoic acid (rac- or meso-isomer not stated)",SC:1233,"N-Hydroxyimino-2,2'-dipropanoic acid",异构体、简称或命名需核对,,,13,14,0,1,profile
+C,NIST:6244,"5-Amino-1-methyl-2,4,6-trioxo-1,3-perhydrodiazine-N,N-diacetic acid (1-Methyluramil-N,N-diacetic acid)",SC:3877,"N-(1-Methyl-2,4,6-trioxo-perhydropyrimidinyl)iminodiethanoic acid",缺少独立名称证据,,,13,14,0,1,profile
+C,NIST:7095,"1,1,1-Tris(aminomethyl)propane (2,2-Bis(aminomethyl)butylamine)",SC:171,"1,1,1-Tris(aminomethyl)propane",缺少独立名称证据,,54473-27-7,6,21,0,1,profile
+C,NIST:7425,"1,4,7,10-Tetraazacyclododecane ([12]aneN4)(Cyclen)",SC:10,Cyclen,缺少独立名称证据,,294-90-6,8,19,0,1,profile
+C,NIST:7748,"1-Oxa-7,10-dithia-4,13-diazacyclopentadecane ([15]aneN2OS2)",SC:2343,"1-Oxa-4,13-diaza-7,10-dithiacyclopentadecane",缺少独立名称证据,,40236-04-2,8,19,0,1,profile
+C,NIST:7863,4-(2-Pyridyl)imidazole,SC:3793,4-(2'-Pyridyl)imidazole,缺少独立名称证据,,16576-78-6,15,12,0,1,profile
+C,NIST:8337,DL-1-Amino-2-methylpropylphosphonic acid (Val-P),SC:222,AMPPH,缺少独立名称证据,,18108-24-2,5,22,0,1,profile
+C,NIST:8396,"N,N-Dimethylaminomethylenediphosphonic acid",SC:6772,(Dimethylamino)-N-methylenediphosphonic acid,缺少独立名称证据,,,5,22,0,1,profile
+C,JESS:GlyGlyGlyHydroxam-1,Triglycine hydroxamate ion,SC:6028,Triglycine hydroxamic acid,缺少独立名称证据,,,13,13,0,1,profile
+C,JESS:Pimelic-2,Pimelate ion,SC:985,Pimelic acid,缺少独立名称证据,,111-16-0,9,17,0,1,profile
+C,NIST:6007,"L,L-Ethylenediimino-2,2'-bis(mercaptomethyl)acetic acid (N,N'-Ethylenedi-L-cysteine)",SC:6947,"2,7-Dicarboxy-3,6-diaza-1,8-octanedithiol",缺少独立名称证据,,,7,19,0,1,profile
+C,NIST:8305,"9-(beta-D-Ribofuranosyl)azolo[2,3-d]-6-amino-1,3-diazine-5'-(dihydrogenphosphate) (Tubercidin-5'-monophosphate)",SC:6026,"Tubercidin-5'-monophosphoric acid, 7-Deazaadenosine-5-monophosphoric acid",缺少独立名称证据,,16719-46-3,10,16,0,1,profile
+C,NIST:9897,Heptamethylenedihydroxamic acid (Azelaodihydroxamic acid),SC:5913,"N,N-Dihydroxynonanediamide",缺少独立名称证据,,18992-11-5,11,15,0,1,profile
+C,JESS:MeDiAmPr-1,Aminomethylaminopropionate ion,NIST:5884,L-2-Amino-3-(methylamino)propanoic acid,缺少独立名称证据,,,16,9,0,1,profile
+C,NIST:5884,L-2-Amino-3-(methylamino)propanoic acid,SC:2557,"2-Amino-3-(methylamino)propanoic acid, CH3.NH.CH2.CH(NH2)COOH",缺少独立名称证据,,,9,16,0,1,profile
+C,NIST:6051,"DL-1-Ethylethylenedinitrilotetraacetic acid N,N'-diamide",SC:8370,ICRF 226,缺少独立名称证据,,83266-80-2,9,16,0,1,profile
+C,NIST:6290,"rac-(1,2-Diphenylethylene)dinitrilotetraacetic acid",SC:1921,"rac-1,2-Diphenyl-1,2-diaminoethane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,91044-25-6,12,13,0,1,profile
+C,NIST:6995,DL-2-Amino-3-hydroxybutanohydroxamic acid (Threoninehydroxamic acid),SC:5892,Threoninehydroxamic acid,缺少独立名称证据,,4475-93-8,10,15,0,1,profile
+C,NIST:7060,"4-Oxa-1,7-diazaheptane (Oxybis(ethyleneamine))",SC:312,Bis-(2-aminoethyl)ether,缺少独立名称证据,,2752-17-2,14,11,0,1,profile
+C,NIST:8772,N-Acetyl-L-cysteine,SC:1187,N-Acetyl-Cys,缺少独立名称证据,,616-91-1,9,16,0,1,profile
+C,NIST:9077,"rac-1-Hydroxy-3-oxapentane-1,2,4,5-tetracarboxylic acid (TMS)",SC:5894,"1-Hydroxy-3-oxapentane-1,2,4,5-tetracarboxylic acid",缺少独立名称证据,,,11,14,0,1,profile
+C,SC:3979,N-(2'-Acetylphenyl)iminodiethanoic acid,SC:3980,N-(Benzoylmethyl)iminodiethanoic acid,缺少独立名称证据,90274-75-2,2847-18-9,9,16,0,1,profile
+C,JESS:3Am3PhosPr-3,3-Amino-3-phosphonopropionate,SC:1508,3-Amino-3-phosphonatopropanoic acid,缺少独立名称证据,,23052-80-4,4,20,0,1,profile
+C,JESS:S2O8-2,Peroxodisulphate ion,NIST:10155,Hydrogen peroxydisulfate (Peroxydisulfuric acid),缺少独立名称证据,,,14,10,0,1,profile
+C,JESS:Thiaproline-1,Thiaprolinate ion,NIST:5942,"DL-1,3-Thiazolidine-4-carboxylic acid (DL-Thiaproline)",缺少独立名称证据,44-27-9,,19,5,0,1,profile
+C,JESS:[18]N2O4:2OHEt*2,"7,16-Bis(2-hydroxyethyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",SC:1321,"N,N'-Bis(2-hydroxyethyl)-1,7,10,16-tetraoxa-4,13-diazacyclooctadecane",缺少独立名称证据,,69930-74-1,13,11,0,1,profile
+C,NIST:5776,DL-Aminophenylacetic acid (Phenylglycine),SC:6511,C-Phenylglycine,缺少独立名称证据,,2835-06-5,10,14,0,1,profile
+C,NIST:6005,Oxybis(ethyleneiminopropanedioic acid),SC:2615,"Bis-(2-aminoethylether)-N,N'di(1,3-propanedioic acid)",缺少独立名称证据,,616-90-0,10,14,0,1,profile
+C,NIST:6250,N-(2-Thienoylmethyl)iminodiacetic acid,SC:3929,N-(2-Thenoylmethyl)iminodiethanoic acid,缺少独立名称证据,,,13,11,0,1,profile
+C,NIST:6386,Glycyl-L-phenylalan-2-ene,SC:6598,"2,3-Dehydro-N-glycyl-phenylalanine",缺少独立名称证据,,,7,17,0,1,profile
+C,NIST:6740,"N-(4-Hydroxy-2,5-dicarboxyphenyl)iminodiacetic acid",SC:3975,"N-(2',5'-Dicarboxy-4'-hydroxyphenyl)iminodiethanoic acid",缺少独立名称证据,,,10,14,0,1,profile
+C,NIST:7762,"5-Amino-3,4-dimethyl-1,2-oxazole",SC:1429,"5-Amino-3,4-dimethylisoxazole",缺少独立名称证据,,,16,8,0,1,profile
+C,NIST:7766,"2,4-Dimethyl-1,3-thiazole",SC:1421,"2,4-Dimethylthiazole",缺少独立名称证据,,541-58-2,14,10,0,1,profile
+C,NIST:8120,3-(Dimethylamino)pyridine,SC:2039,"3-(N,N-Dimethylamino)pyridine",缺少独立名称证据,,20173-04-0,12,12,0,1,profile
+C,NIST:8861,"5-Nitro-1,3-dihydro-1,3-diazine-2,4-dione-6-carboxylic acid (5-Nitroorotic acid)",SC:3615,5-Nitroorotic,缺少独立名称证据,,17687-24-0,15,9,0,1,profile
+C,JESS:2Am3SulfPropan-2,2Am3SulfPropan-2,SC:2603,Cysteic acid,缺少独立名称证据,,23537-25-9,8,15,0,1,profile
+C,JESS:DiPhenEDTA-4,Diphenylethylenediaminetetraacetate,SC:1921,"rac-1,2-Diphenyl-1,2-diaminoethane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,91044-25-6,10,13,0,1,profile
+C,JESS:Tri2PicAm6Me,Tri-2-(6-methylpicolyl)amine,SC:931,Tris((6-methyl-2-pyridyl)methyl)-amine,缺少独立名称证据,,,13,10,0,1,profile
+C,NIST:6001,"2-Hydroxy-1,3-propylenediiminodipropanedioic acid",SC:2576,"2-Hydroxy-1,3-diaminopropane-N,N'-di(1,3-propanedioic acid)",缺少独立名称证据,,56360-11-3,9,14,0,1,profile
+C,NIST:6113,"1-Oxa-4,7,10,13-tetraazacyclopentadecane-4,7,10,13-tetraacetic acid",SC:8974,"4,7,10,13-Tetrakis-(carboxymethyl)-1-oxa-4,7,10,13-tetraazacyclopentadecane",缺少独立名称证据,,189282-31-3,13,10,0,1,profile
+C,NIST:6247,"N-Uridoiminodiacetic acid (Semicarbazide-1,1-diacetic acid)",SC:3622,"Semicarbazone-1,1-diethanoic acid",缺少独立名称证据,,4438-86-2,8,15,0,1,profile
+C,NIST:7040,"2-Methylenetrimethylenediamine (2-Methylene-1,3-propylenediamine)",SC:8023,"1,3-Diamino-2-methylenepropane",缺少独立名称证据,,56123-06-9,13,10,0,1,profile
+C,NIST:7184,"Ethylenediiminodi-2-ethanol [N,N'-Bis(2-hydroxyethyl)ethylenediamine]",SC:3119,"3,6-Diaza-1,8-dihydroxyoctane",缺少独立名称证据,,93798-65-3,13,10,0,1,profile
+C,NIST:7340,"1,3,5-Tris(dimethylamino)-1,3,5-trideoxy-cis-inositol",SC:6685,"1,3,5-Trideoxy-1,3,5-tris(dimethylamino)-cis-inositol",缺少独立名称证据,,,6,17,0,1,profile
+C,NIST:9157,"Propane-1,2,3-triol-1-(dihydrogenphosphate) (Glycerol-1-phosphate)",SC:2984,"2,3-Dihydroxypropylphosphoric acid, Glycerol 1-phosphate",缺少独立名称证据,,57-03-4,2,21,0,1,profile
+C,SC:1146,Ketoglutaric,SC:5476,3-Methyl-2-oxobutanedioic acid HOOC.CO.CH(CH3).COOH,登记号冲突 | 缺少独立名称证据,328-50-7,642-93-3,18,5,0,2,profile
+C,JESS:DiClMeDiPhos-4,Dichloromethanediphosphonate ion,SC:2370,Dichloromethanediphosphonic acid,缺少独立名称证据,,10596-23-3,10,12,0,1,profile
+C,JESS:DiPhenEDTA-4,Diphenylethylenediaminetetraacetate,NIST:6290,"rac-(1,2-Diphenylethylene)dinitrilotetraacetic acid",缺少独立名称证据,,,10,12,0,1,profile
+C,JESS:EtPhosphinDiAcet-2,Ethylphosphinodiacetate ion,SC:5652,Ethylphosphinediethanoic acid,缺少独立名称证据,,85931-58-4,11,11,0,1,profile
+C,JESS:LeuHydroxam-1,2-Amino-N-hydroxyhexamide ion,NIST:6987,L-2-Amino-4-methylpentanohydroxamic acid (Leucinehydroxamic acid),缺少独立名称证据,31982-78-2,,9,13,0,1,profile
+C,JESS:MeoxMimosine-1,MeoxMimosine-1,NIST:5914,"L-2-Amino-3-(3-methoxy-4-oxo-1,4-dihydro-1-pyridinyl)propanoic acid (Mimosine methyl ether)",缺少独立名称证据,,,13,9,0,1,profile
+C,JESS:[24]N6O2,Bisdien,SC:5479,O-BisDien,缺少独立名称证据,,43090-52-4,10,12,0,1,profile
+C,JESS:tamm,Tris(aminomethyl)methane,NIST:7093,"Tris(aminomethyl)methane (2,2-Bis(aminomethyl)ethylamine)",缺少独立名称证据,,,16,6,0,1,profile
+C,NIST:5987,"meso-(1,2-Dimethylethylene)diiminodibutanedioic acid",SC:2584,"meso-2,3-Diaminobutane-N,N'-di(1,4-butanedioic acid)",缺少独立名称证据,,63818-08-6,10,12,0,1,profile
+C,NIST:6221,DL-N-(1-Hydroxymethyl-2-hydroxy-2-phenylethyl)iminodiacetic acid,SC:6078,N-(2-Hydroxy-1-(hydroxybenzyl)-iminodiethanoic acid,缺少独立名称证据,,77553-78-7,8,14,0,1,profile
+C,NIST:6728,N-(8-Quinolyl)glycine,SC:1669,N-(8-Quinolyl)aminoethanoic acid,缺少独立名称证据,,,12,10,0,1,profile
+C,NIST:6755,"2-Methyl-1,3-phenylenedinitrilotetraacetic acid",SC:1907,"1-Methyl-2,6-diaminobenzene-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,95478-42-5,10,12,0,1,profile
+C,NIST:7093,"Tris(aminomethyl)methane (2,2-Bis(aminomethyl)ethylamine)",SC:3000,"1,3-Diamino-2-aminomethylpropane",缺少独立名称证据,,14478-63-8,6,16,0,1,profile
+C,NIST:7765,"4-Methyl-1,3-thiazole",SC:820,4-Methiazole,缺少独立名称证据,,693-95-8,10,12,0,1,profile
+C,NIST:8365,L-2-Aminopropanoylaminomethylphosphonic acid (L-Ala-Gly-P),SC:7118,Alanylaminomethylphosphonic acid,缺少独立名称证据,,,7,15,0,1,profile
+C,NIST:9138,Dichloromethylenediphosphonic acid (Clodronic acid),SC:2370,Dichloromethanediphosphonic acid,缺少独立名称证据,,10596-23-3,10,12,0,1,profile
+C,JESS:HomoSer-1,Homoserinate ion,NIST:5833,L-2-Amino-4-hydroxybutanoic acid (Homoserine),缺少独立名称证据,672-15-1,,12,9,0,1,profile
+C,NIST:6578,L-Aspartyl-L-alanyl-L-histidine methylamide,SC:2223,Asp-Ala-His-Me,缺少独立名称证据,,66277-14-3,8,13,0,1,profile
+C,NIST:8394,"N,N-Diethylaminomethylphosphonic acid",SC:1990,Diethylaminomethylphosphonic acid,缺少独立名称证据,,72696-97-0,11,10,0,1,profile
+C,NIST:9034,As-Phenylarsinodiacetic acid [Bis(carboxymethyl)phenylarsine],SC:3907,As-Phenylarsinodiethanoic acid,缺少独立名称证据,,51525-18-9,11,10,0,1,profile
+C,NIST:9151,Phosphoric acid butyl ester (Butyl phosphate),SC:5867,n-Butyl phosphoric acid,缺少独立名称证据,,,10,11,0,1,profile
+C,NIST:9896,Hexamethylenedihydroxamic acid (Caprylodihydroxamic acid),SC:5912,"N,N-Dihydroxyoctanediamide",缺少独立名称证据,,38937-66-5,12,9,0,1,profile
+C,JESS:DiClMeDiPhos-4,Dichloromethanediphosphonate ion,NIST:9138,Dichloromethylenediphosphonic acid (Clodronic acid),缺少独立名称证据,,,10,10,0,1,profile
+C,JESS:EtSen,e-sen,SC:3377,"5-Ethyl-5-(4-amino-2-azabutyl)-1,9-diamino-3,7-diazanonane",缺少独立名称证据,,,12,8,0,1,profile
+C,JESS:H2PO2-1,Hypophosphite ion,NIST:10111,Hydrogen hypophosphite (Hypophosphorous acid),缺少独立名称证据,,,15,5,0,1,profile
+C,JESS:HBEDPO-6,HBEDPO,NIST:8423,"N,N'-Bis(2-hydroxybenzyl)ethylenedinitrilo-N,N'-bis(methylenephosphonic acid)",缺少独立名称证据,,,10,10,0,1,profile
+C,JESS:MeoxMimosine-1,MeoxMimosine-1,SC:2310,"2-Amino-3-(3-methoxy-4-oxo-1,4-dihydropyridin-1-yl)propanoic acid",缺少独立名称证据,,,13,7,0,1,profile
+C,JESS:NicotHydroxam-1,NicotHydroxam-1,SC:1430,Nicotinylhydroxamic acid,缺少独立名称证据,,5657-61-4,8,12,0,1,profile
+C,JESS:Piperazine14DiAcet-2,Piperazine14DiAcet-2,SC:5607,"1,4-Piperazine-N,N'-diethanoic acid",缺少独立名称证据,,124099-98-5,9,11,0,1,profile
+C,JESS:Tris3AmPrAm,Tris(3-aminopropyl)amine,SC:546,Tris-(3-aminopropyl)amine,缺少独立名称证据,,4963-47-7,8,12,0,1,profile
+C,NIST:5833,L-2-Amino-4-hydroxybutanoic acid (Homoserine),SC:578,Homoserine,缺少独立名称证据,,1927-25-9,9,11,0,1,profile
+C,NIST:5893,"L-Methylenedithio-3,3'-bis(2-aminopropanoic acid) (Dienkolic acid)",SC:526,"S,S'-Methylenebis(L-cysteine)",缺少独立名称证据,,,11,9,0,1,profile
+C,NIST:6016,"N,N-Diethylglycine",SC:2907,"N,N'-Diethylglycine",缺少独立名称证据,,1606-01-5,11,9,0,1,profile
+C,NIST:6132,N-(2-Carboxyethyl)glycine,SC:3038,3-Carboxymethylaminopropanoic acid,缺少独立名称证据,,1948-48-7,10,10,0,1,profile
+C,NIST:6202,"5'-Bis(carboxymethyl)aminomethyl-3,3'-bis(methylethyl)-6,6'-dimethyl-4'-hydroxyfuchson-2''-sulfonic acid (Semi-Methylthymol Blue)",SC:427,SemiMeThymolBlu,缺少独立名称证据,,,9,11,0,1,profile
+C,NIST:6376,Glycyl-L-alan-2-ene,SC:6597,"2,3-Dehydro-N-glycyl-alanine",缺少独立名称证据,,,4,16,0,1,profile
+C,NIST:6749,"N-[2,5-Dicarboxy-4-(carboxymethylamino)phenyl]iminodiacetic acid",SC:5070,"2-Carboxymethylamino-5-(bis(carboxymethyl)amino)-1,4-dibenzoic acid",缺少独立名称证据,,41379-95-7,9,11,0,1,profile
+C,NIST:7003,"L-3,3'-Dithiobis(2-Aminopropanohydroxamic acid) (Cystinedihydroxamic acid)",SC:6642,Cystine dihydroxamic acid,缺少独立名称证据,,,9,11,0,1,profile
+C,NIST:8082,2-Aminomethyl-6-methylpyridine,SC:3729,6-Methyl-2-(aminomethyl)pyridine,缺少独立名称证据,,6627-60-7,11,9,0,1,profile
+C,NIST:8364,L-1-(Aminomethanoylamino)ethylphosphonic acid (Gly-L-Ala-P),SC:7121,Glycyl-1-aminoethylphosphonic acid,缺少独立名称证据,,,6,14,0,1,profile
+C,NIST:9122,Ethoxymethylphosphonic acid,SC:6694,(Phosphonylmethoxy)ethane,缺少独立名称证据,,,10,10,0,1,profile
+C,SC:1461,2-Hydroxyphenyl-(N-3-pyridylmethylamino)methylphosphinic acid,SC:1462,2-Hydroxyphenyl-(N-4-pyridylmethylamino)methylphosphinic acid,登记号冲突,80767-73-3,80767-74-4,10,10,0,1,profile
+C,SC:3223,(Phenylthio)ethanoic acid,SC:4506,4-(Methylthio)benzoic acid,缺少独立名称证据,103-04-8,13205-48-6,14,6,0,1,profile
+C,JESS:2Am3ClPr-1,2-Amino-3-chloropropanoate anion,SC:8169,3-Chloroalanine,缺少独立名称证据,,,11,8,0,1,profile
+C,JESS:Djenkolic-2,Djenkolate ion,NIST:5893,"L-Methylenedithio-3,3'-bis(2-aminopropanoic acid) (Dienkolic acid)",缺少独立名称证据,498-59-9,,8,11,0,1,profile
+C,NIST:6000,Ethylenediiminobis(4-hydroxy-2-butanoic acid) (rac- or meso-isomer not stated),SC:7208,"1,2-Diaminoethane-N,N'-bis(3-hydroxy-2-butanoic acid))",缺少独立名称证据,,,10,9,0,1,profile
+C,NIST:6058,"1,4-Diazacyclohexane-N,N'-diacetic acid (Piperazine-1,4-diacetic acid)",SC:5607,"1,4-Piperazine-N,N'-diethanoic acid",缺少独立名称证据,,124099-98-5,8,11,0,1,profile
+C,NIST:6355,Ethylenebis[(N-methylimino)ethylenenitrilo]tetraacetic acid,SC:3473,"N,N'-Dimethyl-2,2'-ethylenedi-iminobis(ethylenediethanoic acid)",缺少独立名称证据,,,7,12,0,1,profile
+C,NIST:6576,Glycyl-L-histidylglycine,SC:716,Gly-His-Gly,缺少独立名称证据,,7758-33-0,4,15,0,1,profile
+C,NIST:6756,"4-Methyl-1,3-phenylenedinitrilotetraacetic acid",SC:1906,"1-Methyl-2,4-diaminobenzene-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,,13,6,0,1,profile
+C,NIST:7061,"4,7-Dioxa-1,10-diazadecane (Ethylenebis(oxyethyleneamine))",SC:915,"3,6-Dioxaoctane-1,8-diamine",缺少独立名称证据,,,5,14,0,1,profile
+C,NIST:7350,Trimethylenedinitrilotetrakis(ethyleneamine) (Ptetraen),SC:4822,"2,2',2"",2""'-(Trimethylenedinitrilo)tetrakis(ethylamine)",缺少独立名称证据,,65845-29-6,7,12,0,1,profile
+C,NIST:8165,"Trimethylenedi-2-pyridine (1,3-Di-2-pyridylpropane)",SC:4972,"1,3-Bis(2'-pyridyl)-propane",缺少独立名称证据,,104986-55-2,9,10,0,1,profile
+C,NIST:8362,"4-Amino-1-hydroxybutane-1,1-diphosphonic acid",SC:1347,"1-Hydroxy-4-aminobutyl-1,1-diphosphonic acid",缺少独立名称证据,,63132-40-1,8,11,0,1,profile
+C,NIST:8987,Oxybis(ethyleneoxyacetic acid) (Diethylenetrioxydiacetic acid),SC:241,Di(carboxymethoxy)ethyl ether,缺少独立名称证据,,,10,9,0,1,profile
+C,NIST:8988,Ethylenebis(oxyethyleneoxyacetic acid) (Triethylenetetraoxydiacetic acid),SC:240,"1,12-Dicarboxy-2,5,8,11-tetraoxadodecane",缺少独立名称证据,,32775-08-9,10,9,0,1,profile
+C,NIST:9166,Diphosphoric acid butyl ester (Butyl diphosphate),SC:7665,N-Butyldiphosphoric acid,缺少独立名称证据,,52811-47-9,10,9,0,1,profile
+C,NIST:9167,Diphosphoric acid phenyl ester (Phenyl diphosphate),SC:7666,Phenyldiphosphoric acid,缺少独立名称证据,,101378-64-7,10,9,0,1,profile
+C,NIST:9431,2-Nitroso-1-naphthol-6-sulfonic acid,SC:4763,2-Nitroso-1-hydroxynaphthalene-6-sulfonic acid,登记号有多个归属,,26276-78-8,14,5,0,1,profile
+C,JESS:232Dpa,"2,3,2-dpa",NIST:8178,"Trimethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,3-diaminopropane)",缺少独立名称证据,,,9,9,0,1,profile
+C,JESS:242Dpa,"2,4,2-dpa",NIST:8179,"Tetramethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,4-diaminobutane)",缺少独立名称证据,,,9,9,0,1,profile
+C,JESS:AmBenzHis-1,Benzylhistinate-alpha-N ion,NIST:5961,L-2-(Benzylamino)-3-(4-imidazolyl)propanoic acid (N(alpha)-Benzyl-L-histidine),缺少独立名称证据,,,10,8,0,1,profile
+C,JESS:ICRF236-2,ICRF-236 anion,NIST:6053,"meso-1,2-Dimethylethylenedinitrilotetraacetic acid N,N'-diamide",缺少独立名称证据,,,11,7,0,1,profile
+C,JESS:ThrHydroxam-1,Threonine hydroxamate,NIST:6995,DL-2-Amino-3-hydroxybutanohydroxamic acid (Threoninehydroxamic acid),缺少独立名称证据,36207-45-1,,8,10,0,1,profile
+C,JESS:Tri2PicAm,"2,2',2''-Nitrilotrimethylenetripyridine",SC:1528,Tris(2-pyridylmethyl)amine,缺少独立名称证据,,16858-01-8,6,12,0,1,profile
+C,JESS:[18]N2O4:2OH[Hex]*2,"7,16-Bis(trans-2-hydroxycyclohexyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",NIST:7591,"trans-7,16-Bis(2-hydroxycyclohexyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",缺少独立名称证据,,,9,9,0,1,profile
+C,JESS:amamDiMeHis-1,amamDiMeHis-1,NIST:6027,L-2-(Dimethylamino)-3-(4-imidazolyl)propanoic acid (N(alpha)-Dimethylhistidine),缺少独立名称证据,24940-57-6,,10,8,0,1,profile
+C,JESS:amamDiMeHis-1,amamDiMeHis-1,SC:1193,DiMe-Histidine,缺少独立名称证据,24940-57-6,,10,8,0,1,profile
+C,NIST:5786,DL-Amino-4-sulfophenylacetic acid (4-Sulfophenylglycine),SC:6513,2-Amino-4-sulfobenzeneethanoic acid,缺少独立名称证据,,,10,8,0,1,profile
+C,NIST:5838,DL-Amino-4-Methoxyphenylacetic acid (4-Methoxyphenylglycine),SC:6512,2-Amino-2-(4'-methoxyphenyl)ethanoic acid,缺少独立名称证据,,,10,8,0,1,profile
+C,NIST:6120,"3,11-Bis(carboxymethyl)-7-methyl-3,7,11-triaza-1(2,6)-pyridinacyclododecaphane",SC:7378,"7-Methyl-3,7,11,17-tetraazabicyclo[11.3.1]heptadeca-1(17),13,15-triene-3,11-diethan oic acid",缺少独立名称证据,,,11,7,0,1,profile
+C,NIST:7083,"4-Thia-1,8-diazaoctane",SC:1855,"1,6-Diamino-3-thiahexane",缺少独立名称证据,,56973-49-0,10,8,0,1,profile
+C,NIST:7183,2-(3-Aminopropylamino)ethanol [N-(2-Hydroxyethyl)trimethylenediamine],SC:3628,"N-(2'-Hydroxyethyl)-1,3-diaminopropane",缺少独立名称证据,,,7,11,0,1,profile
+C,NIST:7232,"1,5,9,13-Tetraazatridecane (3,3,3-tet)(Thermine)(tripn)",SC:546,Tris-(3-aminopropyl)amine,缺少独立名称证据,,4963-47-7,6,12,0,1,profile
+C,NIST:7669,"1,4,8,11-Tetrakis(2-hydroxyethyl)-1,4,8,11-tetraazacyclotetradecane",SC:867,"N,N',N"",N""'-Tetrakis(2-hydroxyethyl)-1,4,8,11-tetraazacyclotetradecane",缺少独立名称证据,,,9,9,0,1,profile
+C,NIST:8242,Orotidine-5'-(dihydrogenphosphate) (OMP-5),SC:6665,Orotidylic acid,缺少独立名称证据,,68244-58-6,9,9,0,1,profile
+C,NIST:8978,"DL-3,3'-Oxydipropanoic acid",SC:981,"3,3'-Oxodipropionic acid",缺少独立名称证据,,5961-83-1,9,9,0,1,profile
+C,SC:3357,N-(3-Carboxyphenyl)iminodiethanoic acid,SC:3358,N-(4-Carboxyphenyl)iminodiethanoic acid,缺少独立名称证据,,,10,8,0,2,profile
+C,JESS:232Dpa,"2,3,2-dpa",SC:1851,DPTN,缺少独立名称证据,,63671-70-5,9,8,0,1,profile
+C,JESS:AmImDiBenzHis-1,Dibenzylhistidinate ion,NIST:5962,"L-2-(Benzylamino)-3-(3-benzyl-5-imidazolyl)propanoic acid (N(alpha),N(3)-Dibenzyl-L-histidine)",缺少独立名称证据,57101-60-7,,11,6,0,1,profile
+C,JESS:COOMeAmAcetHydroxam-2,COOMeAmAcetHydroxam-2,SC:4267,N-Carboxymethyliminoacethydroxamic acid,缺少独立名称证据,,36244-81-2,10,7,0,1,profile
+C,JESS:Glp-1,Pyroglutamate ion,NIST:8711,L-5-Pyrrolidone-2-carboxylic acid (Pyroglutamic acid),缺少独立名称证据,98-79-3,,15,2,0,1,profile
+C,JESS:Piperazine14DiAcet-2,Piperazine14DiAcet-2,NIST:6058,"1,4-Diazacyclohexane-N,N'-diacetic acid (Piperazine-1,4-diacetic acid)",缺少独立名称证据,,,9,8,0,1,profile
+C,JESS:THEEN,Ethylenedinitrilotetra-2-ethanol,SC:2669,"N,N,N',N'-Tetra(2-hydroxyethyl)diaminoethane",缺少独立名称证据,,140-07-8,9,8,0,1,profile
+C,JESS:[18]N2O4:Meox*2,"7,16-Bis(2-methoxyethyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",SC:649,"4,13-Bis(2-methoxyethyl)-1,7,10,16-tetraoxo-4,13-diazacyclooctadecane",缺少独立名称证据,,72911-99-0,3,14,0,1,profile
+C,NIST:5986,"meso-(1,2-Dimethylethylene)diiminodipropanedioic acid",SC:2583,"meso-2,3-Diaminobutane-N,N'-di(1,3-propanedioic acid)",缺少独立名称证据,,63501-20-2,9,8,0,1,profile
+C,NIST:6230,N-(Diethylcarbamylmethyl)iminodiacetic acid (Nitrilotriacetic acid monodiethylamide),SC:6634,"N,N-Diethylacetamidoiminodiethanoic acid",缺少独立名称证据,,,8,9,0,1,profile
+C,NIST:6308,"Ethylenebis-N,N'-(2,6-dicarboxypiperidine) (isomer not stated)",SC:1256,"Ethylene-bis(N,N'-(2,6-dicarboxy)piperidine)",缺少独立名称证据,,38557-30-1,10,7,0,1,profile
+C,NIST:8178,"Trimethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,3-diaminopropane)",SC:1851,DPTN,缺少独立名称证据,,63671-70-5,9,8,0,1,profile
+C,NIST:8388,Ethylenebis[imino(phenyl)methylenephosphonic acid],SC:5192,"2,2'-(Ethylenedi-imino)bis(benzylphosphonic acid)",缺少独立名称证据,,86857-07-0,9,8,0,1,profile
+C,NIST:9050,3-(Carboxymethyl)pentanedioic acid,SC:5947,2-(Carboxymethyl)glutaric acid,缺少独立名称证据,,57056-39-0,5,12,0,1,profile
+C,JESS:1AmPentPhos-2,1-Aminopentylphosphonate ion,NIST:8336,DL-1-Aminopentylphosphonic acid (Norleu-P),缺少独立名称证据,,,14,2,0,1,profile
+C,JESS:32PyridAla-1,32PyridAla-1,NIST:5915,L-2-Amino-3-(2-pyridyl)propanoic acid (3-(2-Pyridyl)alanine),缺少独立名称证据,,,8,8,0,1,profile
+C,JESS:DHEEN,"1,10-Dioxa-4,7-diazadecane",SC:3119,"3,6-Diaza-1,8-dihydroxyoctane",缺少独立名称证据,,93798-65-3,6,10,0,1,profile
+C,JESS:HBEDPO-6,HBEDPO,SC:2325,"N,N'-Bis(2-hydroxybenzyl)ethylenediamine-N,N'-bis(methylenephosphonic)",缺少独立名称证据,,53431-87-1,10,6,0,1,profile
+C,JESS:HBEDPOEt-4,HBED ethyl ester ion,SC:8106,"N,N'-Bis(2-hydroxybenzyl)diaminoethane-N,N'-bis(methylenephosphonic acid monoethyl ester)",缺少独立名称证据,,92278-41-6,11,5,0,1,profile
+C,JESS:HBEDPOMe-4,HBED methyl ester ion,SC:8105,"N,N'-Bis(2-hydroxybenzyl)diaminoethane-N,N'-bis(methylenephosphonic acid monomethyl ester)",缺少独立名称证据,,112827-88-0,11,5,0,1,profile
+C,JESS:ICRF243-2,ICRF-243 anion,NIST:6052,"rac-1,2-Dimethylethylenedinitrilotetraacetic acid N,N'-diamide",缺少独立名称证据,,,10,6,0,1,profile
+C,JESS:[18]N2O4:2OH[Hex]*2,"7,16-Bis(trans-2-hydroxycyclohexyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",SC:6567,"7,16-Bis(trans-2-hydroxycyclohexyl)-1,4,10,13-tetraoxa-7,16-diazocyclooctadecane",缺少独立名称证据,,,9,7,0,1,profile
+C,JESS:amMeHis-1,amMeHis-1,SC:1192,L-N-MeHistidine,登记号冲突,332-80-9,31632-58-3,10,6,0,1,profile
+C,NIST:5914,"L-2-Amino-3-(3-methoxy-4-oxo-1,4-dihydro-1-pyridinyl)propanoic acid (Mimosine methyl ether)",SC:2310,"2-Amino-3-(3-methoxy-4-oxo-1,4-dihydropyridin-1-yl)propanoic acid",缺少独立名称证据,,,9,7,0,1,profile
+C,NIST:5916,L-2-Amino-3-(6-methyl-2-pyridyl)propanoic acid (3-(6-Methyl-2-pyridyl)alanine),SC:2762,beta-(6-Methyl-2-pyridyl)-alpha-alanine,缺少独立名称证据,,80028-35-9,8,8,0,1,profile
+C,NIST:6027,L-2-(Dimethylamino)-3-(4-imidazolyl)propanoic acid (N(alpha)-Dimethylhistidine),SC:1193,DiMe-Histidine,缺少独立名称证据,,,8,8,0,1,profile
+C,NIST:6040,"N,N'-Bis(2-mercaptoethyl)ethylenedinitrilodiacetic acid",SC:6912,EDDASS,缺少独立名称证据,,,6,10,0,1,profile
+C,NIST:6090,"9,15-Dioxo-1,4,7,10,14-pentaazacyclohexadecane-1,4,7-triacetic acid",SC:6622,"1,4,7-Tris(carboxymethyl)-1,4,7,10,14-pentaazacyclohexadecane-9,15-dione",缺少独立名称证据,,,8,8,0,1,profile
+C,NIST:6112,"1,4,8,12-Tetraazacyclopentadecane-N,N',N'',N'''-tetraacetic acid (PENTA)",SC:8328,cPenta,缺少独立名称证据,,98515-24-3,7,9,0,1,profile
+C,NIST:6133,Iminodi-3-propanoic acid,SC:3106,Iminodipropanoic acid,缺少独立名称证据,,,8,8,0,1,profile
+C,NIST:6324,L-(1-Carboxytetramethylene)dinitrilotetraacetic acid,SC:1082,"1-Carboxy-1,4-diaminobutane-N,N,N',N'-tetraethanoic acid",缺少独立名称证据,,88897-18-1,11,5,0,1,profile
+C,NIST:6436,L-Valyl-L-alan-2-ene,SC:6601,"2,3-Dehydro-N-valyl-alanine",缺少独立名称证据,,,4,12,0,1,profile
+C,NIST:6988,L-2-Amino-3-methylpentanohydroxamic acid (Isoleucinehydroxamic acid),SC:7229,2-Amino-N-hydroxy-3-methylpentanamide,缺少独立名称证据,,,6,10,0,1,profile
+C,NIST:7099,"1,1,2,2-Tetrakis(2-aminoethylthio)ethane (Ethanediylidenetetrakis(thioethyleneamine))",SC:1178,"1,1,2,2-Tetramercaptoethylamine-ethane",缺少独立名称证据,,55677-43-5,9,7,0,1,profile
+C,NIST:7346,Nitrilotris(trimethyleneamine),SC:546,Tris-(3-aminopropyl)amine,缺少独立名称证据,,4963-47-7,4,12,0,1,profile
+C,NIST:7591,"trans-7,16-Bis(2-hydroxycyclohexyl)-1,4,10,13-tetraoxa-7,16-diazacyclooctadecane",SC:6567,"7,16-Bis(trans-2-hydroxycyclohexyl)-1,4,10,13-tetraoxa-7,16-diazocyclooctadecane",缺少独立名称证据,,,9,7,0,1,profile
+C,NIST:8166,"Tetramethylenedi-2-pyridine (1,4-Di-2-pyridylbutane)",SC:5033,"1,4-Bis(2'-pyridyl)butane",缺少独立名称证据,,,9,7,0,1,profile
+C,NIST:8388,Ethylenebis[imino(phenyl)methylenephosphonic acid],SC:5193,"2,2'-(Ethylenedi-imino)bis(2-hydroxybenzylphosphinic acid)",缺少独立名称证据,,85425-45-2,9,7,0,1,profile
+C,NIST:8423,"N,N'-Bis(2-hydroxybenzyl)ethylenedinitrilo-N,N'-bis(methylenephosphonic acid)",SC:2325,"N,N'-Bis(2-hydroxybenzyl)ethylenediamine-N,N'-bis(methylenephosphonic)",缺少独立名称证据,,53431-87-1,10,6,0,1,profile
+C,JESS:242Dpa,"2,4,2-dpa",SC:1852,DPTE,缺少独立名称证据,,81747-99-1,9,6,0,1,profile
+C,JESS:NOxNTMP-6,NOxNTMP-6,SC:3559,Nitrilotri(methylphosphonic acid) N-oxide,缺少独立名称证据,,15834-10-3,8,7,0,1,profile
+C,JESS:[24]N6O2,Bisdien,NIST:7645,"1,13-Dioxa-4,7,10,16,19,22-hexaazacyclotetracosane (O-Bisdien) [24]aneN6O2",缺少独立名称证据,,,10,5,0,1,profile
+C,NIST:6085,"1-Oxa-4,7,11-triazacyclotridecane-4,7,11-triacetic acid",SC:7396,"4,7,11-Tris(carboxymethyl)-1-oxa-4,7,11-triazacyclotridecane",缺少独立名称证据,,,9,6,0,1,profile
+C,NIST:6091,"9,16-Dioxo-1,4,7,10,15-pentaazacycloheptadecane-1,4,7-triacetic acid",SC:7300,"1,4,7-Tris(carboxymethyl)-1,4,7,10,14-pentaazacycloheptadeca-9,15-dione",缺少独立名称证据,,,8,7,0,1,profile
+C,NIST:6256,"N,N-Bis(phosphonomethyl)ethylenedinitrilodiacetic acid",SC:5667,"1,2-Diaminoethane-N,N-diethanoic-N',N'-dimethylphosphonic acid",登记号有多个归属,,2310-83-0,7,8,0,1,profile
+C,NIST:6383,Glycyl-L-leuc-2-ene,SC:6599,"2,3-Dehydro-N-glycyl-leucine",缺少独立名称证据,,,7,8,0,1,profile
+C,NIST:7484,"1,4,7,10-Tetraazabicyclo[8.2.2]tetradecane (1,4-C2-[12]aneN4)",SC:6153,"1,4,7,10-Tetraaza-bicyclo[8.2.2]tetradecane",缺少独立名称证据,,82413-08-9,10,5,0,1,profile
+C,NIST:8023,Pyridine-3-carboxylic acid methylamide,SC:1506,"N-Methylnicotinamide, N-methyl-pyridine-3-carboxylic acid amide",缺少独立名称证据,,114-33-0,10,5,0,1,profile
+C,NIST:8179,"Tetramethylenebis(aminomethylene-2-pyridine) (N,N'-Bis(2-pyridylmethyl)-1,4-diaminobutane)",SC:1852,DPTE,缺少独立名称证据,,81747-99-1,9,6,0,1,profile
+C,NIST:8296,Inosine N(1)-oxide,SC:3910,Purin-6-one 9-riboside N(1)-oxide    (Inosine N(1)-oxide),缺少独立名称证据,,40281-74-1,8,7,0,1,profile
+C,NIST:8336,DL-1-Aminopentylphosphonic acid (Norleu-P),SC:1985,1-Aminopentylphosphonic acid,缺少独立名称证据,,13138-37-9,2,13,0,1,profile
+C,NIST:8397,(Pentamethyleneimino)methylenediphosphonic acid (N-(Diphosphonomethyl)piperidine),SC:6891,Piperidine-N-Methylenedi(phosphonic acid),缺少独立名称证据,,,5,10,0,1,profile
+C,NIST:9023,Oxybis(ethylenethioacetic acid),SC:8332,Oxybis(ethylenethio)diethanoic acid,缺少独立名称证据,,4408-66-6,8,7,0,1,profile
+C,SC:5192,"2,2'-(Ethylenedi-imino)bis(benzylphosphonic acid)",SC:5193,"2,2'-(Ethylenedi-imino)bis(2-hydroxybenzylphosphinic acid)",登记号冲突,86857-07-0,85425-45-2,8,7,0,1,profile
+C,JESS:2Am3ClPr-1,2-Amino-3-chloropropanoate anion,NIST:5778,DL-2-Amino-3-chloropropanoic acid (3-Chloroalanine),缺少独立名称证据,,,11,3,0,1,profile
+C,JESS:32PyridAla-1,32PyridAla-1,SC:2763,2-(2'-Pyridyl)-2-aminopropanoic acid,缺少独立名称证据,,2444-13-5,8,6,0,1,profile
+C,JESS:EtPhosphinDiAcet-2,Ethylphosphinodiacetate ion,NIST:9032,P-Ethylphosphinodiacetic acid [Bis(carboxymethyl)ethylphosphine],缺少独立名称证据,,,11,3,0,1,profile
+C,JESS:Tris3AmPrAm,Tris(3-aminopropyl)amine,NIST:7232,"1,5,9,13-Tetraazatridecane (3,3,3-tet)(Thermine)(tripn)",缺少独立名称证据,,,8,6,0,1,profile
+C,JESS:[12]N4:2OHPr*4,"1,4,7,10-Tetra(2-hydroxypropyl)-1,4,7,10-tetraazacyclododecane",NIST:7670,"1,4,7,10-Tetrakis(2-hydroxypropyl)-1,4,7,10-tetraazacyclododecane",缺少独立名称证据,,,7,7,0,1,profile
+C,JESS:oCresol-1,o-Cresolate ion,SC:471,p-Cresol,登记号冲突,95-48-7,106-44-5,4,10,0,1,profile
+C,NIST:5845,L-2-Amino-6-(2-methylpropamido)hexanoic acid (N(6)-Isobutyroyl-L-lysine),SC:6057,NIBL,缺少独立名称证据,,,8,6,0,1,profile
+C,NIST:5915,L-2-Amino-3-(2-pyridyl)propanoic acid (3-(2-Pyridyl)alanine),SC:2763,2-(2'-Pyridyl)-2-aminopropanoic acid,缺少独立名称证据,,2444-13-5,8,6,0,1,profile
+C,NIST:6194,N-(2-Phosphonoethyl)iminodiacetic acid,SC:3127,N-2-Phosphoethyliminodiethanoic acid,缺少独立名称证据,,55339-27-0,5,9,0,1,profile
+C,NIST:6225,N-(2-Furylmethyl)iminodiacetic acid,SC:3876,N-(2'-Furfuryl)iminodiethanoic acid,缺少独立名称证据,,57362-11-5,8,6,0,1,profile
+C,NIST:6761,"1,4-Diazine-2,3-dicarboxylic acid",SC:5801,"Pyrazine-2,3-dicarboxylic acid",缺少独立名称证据,,89-01-0,4,10,0,1,profile
+C,NIST:7616,"1,4-Dioxa-7,10,14-triazacyclohexadecane ([16]aneN3O2)",SC:7052,"1,4-Dioxa-7,11,14-triazacyclohexadecane",缺少独立名称证据,,,8,6,0,1,profile
+C,NIST:8024,Pyridine-3-carboxylic acid hydroxymethylamide,SC:1950,N-(Hydroxymethyl)isonicotinamide,缺少独立名称证据,,3569-99-1,8,6,0,1,profile
+C,NIST:8062,2-[3-Aminopropylthiomethyl]pyridine,SC:352,3-[(2-Pyridinylmethyl)thio]-1-propanamine,缺少独立名称证据,,80191-92-0,6,8,0,1,profile
+C,NIST:8168,"Hexamethylenedi-2-pyridine (1,6-Di-2-pyridylhexane)",SC:5146,"1,6-Bis(2-pyridyl)-hexane",缺少独立名称证据,,,7,7,0,1,profile
+C,NIST:9032,P-Ethylphosphinodiacetic acid [Bis(carboxymethyl)ethylphosphine],SC:5652,Ethylphosphinediethanoic acid,缺少独立名称证据,,85931-58-4,3,11,0,1,profile
+C,NIST:9165,Diphosphoric acid methyl ester (Methyl diphosphate),SC:7664,Methyldiphosphoric acid,缺少独立名称证据,,56399-35-0,7,7,0,1,profile
+C,JESS:2OH3MeButan-1,2OH3MeButan-1,SC:422,2-Hydroxy-3-methylbutanoic acid,登记号冲突,17407-55-5,4026-18-0,6,7,0,1,profile
+C,JESS:AlaAlaAlaAla-1,AlaAlaAlaAla-1,NIST:6597,L-Alanyl-L-alanyl-L-alanyl-L-alanine,缺少独立名称证据,,,11,2,0,1,profile
+C,JESS:Et12DiPhos-4,"Ethane-1,2-diphosphonate ion",SC:2579,"1,2-Ethylenediphosphonic acid",缺少独立名称证据,,6145-31-9,4,9,0,1,profile
+C,JESS:[12]N4:2OHPr*4,"1,4,7,10-Tetra(2-hydroxypropyl)-1,4,7,10-tetraazacyclododecane",SC:6041,"1,4,7,10-Tetra-(2-hydroxypropyl)-1,4,7,10-tetraazacyclododecane",缺少独立名称证据,,102202-74-4,7,6,0,1,profile
+C,NIST:5879,L-2-Amino-3-(2-aminoethylthio)propanoic acid (S-(2-Aminoethyl)cysteine),SC:1737,3-(2-Aminoethyl)thio-L-alanine,缺少独立名称证据,,,4,9,0,1,profile
+C,NIST:6181,DL-2-(4-Methylphenyl)nitrilotriacetic acid,SC:4025,N-(alpha-Carboxy-4'-methylbenzyl)iminodiethanoic acid,缺少独立名称证据,,,5,8,0,2,profile
+C,NIST:6183,DL-2-Methyl-2-phenylnitrilotriacetic acid,SC:4026,N-(1'-Carboxy-1'-phenylethyl)iminodiethanoic acid,缺少独立名称证据,,,5,8,0,2,profile
+C,NIST:6191,DL-2-(2-Carboxyethyl)nitrilotriacetic acid,SC:7012,"1,3-Dicarboxypropane-1-iminodiethanoic acid",缺少独立名称证据,,,6,7,0,1,profile
+C,NIST:7197,"4-Thia-1,7-diazaoctane",SC:1299,2-Aza-5-thia-7-amino-heptane,缺少独立名称证据,,,4,9,0,1,profile
+C,NIST:7287,trans-1-[Bis(2-hydroxyethyl)amino]-2-hydroxycyclohexane,SC:6568,Trans-1-(bis(2-hydroxyethyl)amino)-2-hydroxycyclohexane,缺少独立名称证据,,,7,6,0,1,profile
+C,NIST:7489,"3,6,9-Triaza-1(2,6)-pyridinacyclodecaphane",SC:6708,"3,6,9,15-Tetraazabicyclo[9.3.1]pentadeca-1(15),11,13-triene",缺少独立名称证据,,78668-34-5,7,6,0,1,profile
+C,NIST:7670,"1,4,7,10-Tetrakis(2-hydroxypropyl)-1,4,7,10-tetraazacyclododecane",SC:6041,"1,4,7,10-Tetra-(2-hydroxypropyl)-1,4,7,10-tetraazacyclododecane",缺少独立名称证据,,102202-74-4,7,6,0,1,profile
+C,NIST:7911,2-But-3-enylpyridine,SC:301,2-(But-3-enyl)pyridine,缺少独立名称证据,,2294-75-9,7,6,0,1,profile
+C,NIST:7912,2-Pent-4-enylpyridine,SC:302,2-(Pent-4-enyl)pyridine,缺少独立名称证据,,100190-73-6,7,6,0,1,profile
+C,NIST:7980,Pyridoxamine-5'-(dihydrogenphosphate),SC:2556,Pyridoxamine-5-phosphate,缺少独立名称证据,,951-83-7,5,8,0,1,profile
+C,NIST:8369,L-1-(L-2-Aminopropanoylamino)ethylphosphonic acid (L-Ala-L-Ala-P),SC:7122,"(S,S)-Alanyl-1-aminoethylphosphonic acid",缺少独立名称证据,,,6,7,0,1,profile
+C,NIST:8446,"Aminomethyl(1,1-dimethylethyl)phosphinic acid",SC:7265,Aminomethyl(butylphosphinic acid),缺少独立名称证据,,,4,9,0,1,profile
+C,NIST:8460,2-Pyridylmethyl(dihydrogenphosphate) (O-Phosphorylpicolinol),SC:3713,2-Pyridylmethanephosphoric acid (1'-picolyl phosphate),缺少独立名称证据,,,6,7,0,1,profile
+C,JESS:2Am3ClBu-1,2-Amino-3-chlorobutanoate anion,SC:8170,3-Chloro-2-aminobutanoic acid,缺少独立名称证据,,,6,6,0,1,profile
+C,JESS:2PhenNTA-3,2PhenNTA-3,NIST:6179,DL-2-Phenylnitrilotriacetic acid,缺少独立名称证据,,,7,5,0,1,profile
+C,JESS:2PhenNTA-3,2PhenNTA-3,SC:3981,1-(Carboxybenzyl)iminodiethanoic acid,缺少独立名称证据,,17335-88-5,7,5,0,1,profile
+C,JESS:4ClPhen2NTA-3,4ClPhen2NTA-3,NIST:6180,DL-2-(4-Chlorophenyl)nitrilotriacetic acid,缺少独立名称证据,,,7,5,0,1,profile
+C,JESS:4ClPhen2NTA-3,4ClPhen2NTA-3,SC:4004,(alpha-Carboxy-4'-chlorobenzyl)iminodiethanoic acid,缺少独立名称证据,,,7,5,0,1,profile
+C,JESS:5BrOrotic-2,5BrOrotic-2,SC:3629,5-Bromoorotic,缺少独立名称证据,,15018-62-9,6,6,0,1,profile
+C,JESS:5IOrotic-2,5IOrotic-2,SC:3630,5-Iodoorotic,缺少独立名称证据,,17687-22-8,6,6,0,1,profile
+C,JESS:Bu3ene11DiCOO-2,Bu3ene11DiCOO-2,NIST:8882,"But-3-ene-1,1-dicarboxylic acid (Allylmalonic acid)",缺少独立名称证据,,,6,6,0,1,profile
+C,JESS:COOMeAmAcetHydroxam-2,COOMeAmAcetHydroxam-2,NIST:5938,(Carboxymethylamino)acetohydroxamic acid,缺少独立名称证据,,,10,2,0,1,profile
+C,JESS:DiMeAmMeEtPhos-2,(1-Dimethylamino-1-methylethyl)phosphonate ion,SC:544,2-(2-Dimethylaminopropyl)phosphonic acid,缺少独立名称证据,,82101-93-7,6,6,0,1,profile
+C,JESS:EDTPI-4,EDTPI-4,NIST:8443,Ethylenedinitrilotetrakis(methylenephosphonous acid),缺少独立名称证据,,,6,6,0,1,profile
+C,JESS:EDTPI-4,EDTPI-4,SC:4402,Ethylenediaminetetra(methylenephosphonous acid),缺少独立名称证据,,,6,6,0,1,profile
+C,JESS:Pent4ene11DiCOO-2,Pent4ene11DiCOO-2,NIST:8883,"Pent-4-ene-1,1-dicarboxylic acid",缺少独立名称证据,,,6,6,0,1,profile
+C,JESS:THEDACH,"N,N,N',N'-tetrakis(2'-hydroxyethyl)-trans-1,2-diaminocyclohexane",NIST:7315,"trans-N,N,N',N'-Tetrakis(2-hydroxyethyl)-1,2-diaminocyclohexane",缺少独立名称证据,,,6,6,0,1,profile
+C,JESS:Tris3AmPrAm,Tris(3-aminopropyl)amine,NIST:7346,Nitrilotris(trimethyleneamine),缺少独立名称证据,,,8,4,0,1,profile
+C,JESS:Xanthine-1,Xanthine ion,SC:4305,Xanthine,缺少独立名称证据,,69-89-6,6,6,0,1,profile
+C,JESS:mEHPG-4,meso-EHPG ion,NIST:5996,meso-Ethylenediiminobis[(2-hydroxyphenyl)acetic acid] (EHPG),缺少独立名称证据,,,6,6,0,1,profile
+C,NIST:5847,L-2-Amino-6-acetamidohexanoic acid (N(6)-Acetyl-L-lysine),SC:3838,6-Acetylamino-2-aminohexanoic acid,缺少独立名称证据,,83874-82-2,5,7,0,1,profile
+C,NIST:6086,"1-Oxa-4,8,12-triazacyclotetradecane-4,8,12-triacetic acid",SC:7395,"4,8,12-Tris(carboxymethyl)-1-oxa-4,8,12-triazacyclotetradecane",缺少独立名称证据,,,7,5,0,1,profile
+C,NIST:6171,Nitrilotri-3-propanoic acid,SC:3271,"3,3',3''-Nitrilotripropanoic acid",缺少独立名称证据,,817-11-8,6,6,0,1,profile
+C,NIST:6182,DL-2-(4-Methoxyphenyl)nitrilotriacetic acid,SC:4027,N-(alpha-Carboxy-4'-methoxybenzyl)iminodiethanoic acid,缺少独立名称证据,,50444-50-3,5,7,0,2,profile
+C,NIST:6190,DL-2-(Carboxymethyl)nitrilotriacetic acid,SC:2572,"2-Amino(N,N-diethanoic)-1,4-butanedioic acid",缺少独立名称证据,,24868-49-3,5,7,0,1,profile
+C,NIST:6439,L-Phenylalanyl-L-alan-2-ene,SC:6602,"2,3-Dehydro-N-phenylalanyl-alanine",缺少独立名称证据,,,4,8,0,1,profile
+C,NIST:6889,3-Aminopropanol,SC:906,3-Aminopropan-1-ol,缺少独立名称证据,,156-87-6,4,8,0,1,profile
+C,NIST:7352,Nitrilotris(ethylenedimethylamine) {Tris[2-(dimethylamino)ethyl]amine} (Hexamethyltren),SC:6740,Tris(2-(dimethylamino)ethyl)amine,缺少独立名称证据,,,5,7,0,1,profile
+C,NIST:7490,"4,7,11-Triaza-1(2,6)-pyrininacycloundecaphane",SC:6709,"3,7,10,16-Tetraazabicyclo[10.3.1]hexadeca-1(16),12,14-triene",缺少独立名称证据,,,7,5,0,1,profile
+C,NIST:7580,"7,13-Bis(2-hydroxypropyl)-1,4,10-trioxa-7,13-diazacyclopentadecane",SC:8327,DHPK-21,缺少独立名称证据,,106288-71-5,7,5,0,1,profile
+C,NIST:7723,"14-Oxo-1,4,7,10,13-pentaazacyclohexadecane",SC:1605,"1,5,8,11,14-Pentaazacyclohexadecane-2-one",缺少独立名称证据,,91328-02-8,4,8,0,1,profile
+C,NIST:7769,"2-Amino-4-methyl-1,3-thiazole",SC:1422,2-Amino-4-methylthiazole,登记号冲突,1603-91-4,7063-91-4,8,4,0,1,profile
+C,NIST:8061,2-[2-Aminoethylthiomethyl]pyridine,SC:8242,2-[(2-Pyridinylmethyl)thio]ethanamine,缺少独立名称证据,,38585-75-0,6,6,0,1,profile
+C,NIST:8063,2-[2-(2-Aminoethylthio)ethyl]pyridine,SC:8262,2-[[2-(2-Pyridinyl)ethyl)thio]ethanamine,缺少独立名称证据,,80191-93-1,6,6,0,1,profile
+C,NIST:8167,"Pentamethylenedi-2-pyridine (1,5-Di-2-pyridylpentane)",SC:5106,"1,5-Bis(2-pyridyl)-pentane",缺少独立名称证据,,,7,5,0,1,profile
+C,NIST:8443,Ethylenedinitrilotetrakis(methylenephosphonous acid),SC:4402,Ethylenediaminetetra(methylenephosphonous acid),缺少独立名称证据,,,6,6,0,1,profile
+C,NIST:8863,"2-Ethylthio-1,3-dihydro-1,3-diazine-4-one-5-carboxylic acid (2-(Ethylthio)isoorotic acid)",SC:3783,"2-Ethylthio-1H-1,3-diazin-4-one-5-carboxylic acid",缺少独立名称证据,,,6,6,0,1,profile
+C,JESS:2AmOx3PhenPropan-1,2AmOx3PhenPropan-1,SC:1897,2-Aminooxy-3-phenyl-propanoic acid,缺少独立名称证据,,78547-13-4,6,5,0,1,profile
+C,JESS:BHAMP-2,"N,N,-Bis(2-hydroxyethyl)aminomethylphosphonate ion",SC:1302,"N,N'-Bis(2-hydroxyethyl)aminomethylphosphonic acid",缺少独立名称证据,,5994-60-5,5,6,0,1,profile
+C,JESS:Bis2OHEtEDDA-2,"N,N'-Dihydroxyethylethylenediaminediacetic Acid",SC:570,"N,N'-Bis(2-hydroxyethyl)diaminoethane-N,N'-diethanoic acid",缺少独立名称证据,,5616-21-7,5,6,0,1,profile
+C,JESS:Bu3ene11DiCOO-2,Bu3ene11DiCOO-2,SC:958,2-Allylpropanedioic acid,缺少独立名称证据,,2583-25-7,6,5,0,1,profile
+C,JESS:EtDiAmDiAcDiHydroxam-4,"Ethylenedinitrilo-N,N'-diactetohydroxamic-N,N'-diacetat",SC:4751,"Ethylenedinitrilo-N,N'-diacetohydroxamic-N,N'-diethanoic acid",缺少独立名称证据,,,6,5,0,1,profile
+C,JESS:Hex5ene11DiCOO-2,Hex5ene11DiCOO-2,NIST:8884,"Hex-5-ene-1,1-dicarboxylic acid",缺少独立名称证据,,,6,5,0,1,profile
+C,JESS:PhenPhos-2,Phenylphosphonate ion,SC:521,Phenylphosphonic acid,缺少独立名称证据,,1571-33-1,6,5,0,1,profile
+C,NIST:5778,DL-2-Amino-3-chloropropanoic acid (3-Chloroalanine),SC:8169,3-Chloroalanine,缺少独立名称证据,,,3,8,0,1,profile
+C,NIST:6792,N-(2-Pyridylmethyl)glycine,SC:3227,N-(2'-Pyridylmethyl)glycine,缺少独立名称证据,,,6,5,0,1,profile
+C,NIST:7046,"Bicyclohexyl-1,1'-diamine",SC:3962,"1,1'-Diaminobicyclohexyl",缺少独立名称证据,,67483-65-2,6,5,0,1,profile
+C,NIST:7084,"4-Thia-1,9-diazanonane",SC:1873,"1,7-Diamino-3-thiaheptane",缺少独立名称证据,,,6,5,0,1,profile
+C,NIST:7193,"7-Thia-1,4-diazaoctane [N-(2-Methylthioethyl)ethylenediamine]",SC:1853,1-Amino-3-aza-6-thiaheptane,缺少独立名称证据,,53204-43-6,4,7,0,1,profile
+C,NIST:8415,"N,N-Bis(2-hydroxyethyl)aminomethylphosphonic acid",SC:1302,"N,N'-Bis(2-hydroxyethyl)aminomethylphosphonic acid",缺少独立名称证据,,5994-60-5,5,6,0,1,profile
+C,NIST:8882,"But-3-ene-1,1-dicarboxylic acid (Allylmalonic acid)",SC:958,2-Allylpropanedioic acid,缺少独立名称证据,,2583-25-7,6,5,0,1,profile
+C,NIST:9491,"2-(2-Carboxyphenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:4119,2-(2'-Carboxyphenylazo)chromotropic acid,缺少独立名称证据,,3440-76-4,4,7,0,1,profile
+C,JESS:AlaSer-1,AlaSer-1,SC:3701,DL-Ala-DL-Ser,缺少独立名称证据,,3062-19-9,7,3,0,1,profile
+C,JESS:BHAMP-2,"N,N,-Bis(2-hydroxyethyl)aminomethylphosphonate ion",NIST:8415,"N,N-Bis(2-hydroxyethyl)aminomethylphosphonic acid",缺少独立名称证据,,,5,5,0,1,profile
+C,JESS:Hex5ene11DiCOO-2,Hex5ene11DiCOO-2,SC:960,Hex-1-ene-6-dioic acid,缺少独立名称证据,,,6,4,0,1,profile
+C,JESS:THEDACH,"N,N,N',N'-tetrakis(2'-hydroxyethyl)-trans-1,2-diaminocyclohexane",SC:6566,"N,N,N',N'-Tetrakis(2-hydroxyethyl)-trans-1,2-diaminocyclohexane",缺少独立名称证据,,,6,4,0,1,profile
+C,NIST:5934,L-2-(Iminomethylamino)pentanedioic acid,SC:3695,N-(Iminomethyl)-2-aminopentanedioic acid,缺少独立名称证据,,,4,6,0,1,profile
+C,NIST:6020,N-(Carboxymethyl)-N-(2-hydroxyethyl)aminoacetohydroxamic acid,SC:4384,N-(Carboxymethyl)-N-(2-hydroxyethyl)aminoacethydroxamic acid,缺少独立名称证据,,,2,8,0,1,profile
+C,NIST:6179,DL-2-Phenylnitrilotriacetic acid,SC:3981,1-(Carboxybenzyl)iminodiethanoic acid,缺少独立名称证据,,17335-88-5,5,5,0,1,profile
+C,NIST:6180,DL-2-(4-Chlorophenyl)nitrilotriacetic acid,SC:4004,(alpha-Carboxy-4'-chlorobenzyl)iminodiethanoic acid,缺少独立名称证据,,,5,5,0,1,profile
+C,NIST:6350,Ethylenebis(thioethylenenitrilo)tetraacetic acid,SC:3441,"2,2'-Ethylenebisthio(ethyliminodiethanoic acid)",缺少独立名称证据,,,4,6,0,1,profile
+C,NIST:6371,"1,4-Bis[2,5,5-tris(carboxymethyl)-2,5-diazapentyl]benzene (PXED3A)",SC:5480,"1,4-Bis(2,5,5-tris(carboxymethyl)-2,5-diazapentyl)benzene",缺少独立名称证据,,,7,3,0,1,profile
+C,NIST:6724,2-(Carboxymethylamino)benzoic acid (N-(2-Carboxyphenyl)glycine),SC:3263,N-(Carboxymethyl)anthranilic acid,缺少独立名称证据,,612-42-0,7,3,0,1,profile
+C,NIST:6729,(4-Aminophenylamino)butanedioic acid (N-(4-Aminophenyl)aspartic acid),SC:8436,DL-N-(4-Aminophenyl)aspartic acid,缺少独立名称证据,,91856-13-2,5,5,0,1,profile
+C,NIST:6746,N-(2-Methoxyphenyl)iminodiacetic acid,SC:3945,N-(2'-Methoxyphenyl)iminodiethanoic acid,缺少独立名称证据,,4596-54-7,5,5,0,1,profile
+C,NIST:7315,"trans-N,N,N',N'-Tetrakis(2-hydroxyethyl)-1,2-diaminocyclohexane",SC:6566,"N,N,N',N'-Tetrakis(2-hydroxyethyl)-trans-1,2-diaminocyclohexane",缺少独立名称证据,,,6,4,0,1,profile
+C,NIST:8116,Bis(2-hydroxyethyl)aminomethylpyridine,SC:7408,N-(2-Pyridylmethyl)iminodiethanol,缺少独立名称证据,,,5,5,0,1,profile
+C,NIST:8326,"1,N(6)-Ethenoadenosine-5'-(tetrahydrogentriphosphate)",SC:5714,e-ATP,缺少独立名称证据,,37482-17-0,4,6,0,1,profile
+C,NIST:8409,N-(2-Methyl-2-propyl)iminobis(methylenephosphonic acid),SC:1339,N-t-Butyliminobis(methylenephosphonic) acid,缺少独立名称证据,,5995-28-8,2,8,0,1,profile
+C,NIST:8447,Aminomethyl(phenyl)phosphinic acid,SC:7267,Aminomethyl(phenylphosphinic acid),缺少独立名称证据,,,4,6,0,1,profile
+C,NIST:8883,"Pent-4-ene-1,1-dicarboxylic acid",SC:959,Pent-1-ene-5-dioic acid,缺少独立名称证据,,5164-76-1,6,4,0,1,profile
+C,NIST:9455,"1-(2-Phosphonophenylazo)-2-naphthol-3,6-disulfonic acid",SC:5205,"1-(2-Phosphonophenylazo)-2-hydroxynaphthalene-3,6-disulfonic acid",缺少独立名称证据,,,5,5,0,1,profile
+C,NIST:9494,"2-[2-(Carboxymethoxy)phenylazo]-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:4133,2-(2'-(Carboxymethoxy)phenylazo)chromotropic acid,缺少独立名称证据,,,4,6,0,1,profile
+C,JESS:2Am3ClBu-1,2-Amino-3-chlorobutanoate anion,NIST:5779,DL-2-Amino-3-chlorobutanoic acid,缺少独立名称证据,,,6,3,0,1,profile
+C,JESS:VTE:DCSA-4,"2,9-Diamino-5,6-dicarboxy-4,7-dithiadecanedioate anion",SC:996,"2,9-Diamino-5,6-dicarboxy-4,7-dithiadecanedioic acid",缺少独立名称证据,,,6,3,0,1,profile
+C,NIST:5779,DL-2-Amino-3-chlorobutanoic acid,SC:8170,3-Chloro-2-aminobutanoic acid,缺少独立名称证据,,,3,6,0,1,profile
+C,NIST:5938,(Carboxymethylamino)acetohydroxamic acid,SC:4267,N-Carboxymethyliminoacethydroxamic acid,缺少独立名称证据,,36244-81-2,2,7,0,1,profile
+C,NIST:6239,"N,N-Bis(carboxymethyl)glycylglycine",SC:669,"Glycylglycine-N,N-diethanoic acid",缺少独立名称证据,,43101-36-6,5,4,0,1,profile
+C,NIST:6240,"N,N-Bis(carboxymethyl)glycylglycylglycine",SC:2463,"Triglycine-N,N-diethanoic acid",缺少独立名称证据,,43068-75-3,5,4,0,1,profile
+C,NIST:6326,"2-Hydroxy-5-methyl-1,3-phenylenebis(methylenenitrilo)tetraacetic acid",SC:3493,"2-Hydroxy-5-methyl-1,3-phenylenebis(methyliminodiethanoic acid)",缺少独立名称证据,,85929-35-7,4,5,0,1,profile
+C,NIST:7401,"N,N'-Bis(2-aminoethyl)-1,5-diazacyclooctane",SC:6516,"1,5-Bis(2-aminoethyl)-1,5-diazacyclooctane",缺少独立名称证据,,91135-29-4,5,4,0,1,profile
+C,NIST:7988,2-(2-Hydroxypropyl)pyridine,SC:298,2-(2'-Hydroxypropyl)pyridine,缺少独立名称证据,,20609-07-8,5,4,0,1,profile
+C,NIST:8406,N-Benzyl-N-methylaminomethylenediphosphonic acid,SC:6888,N-Benzyl-N-methylaminomethylenedi(phosphonic acid),缺少独立名称证据,,,3,6,0,1,profile
+C,NIST:8413,Nitrilotris(methylenephosphonic acid) N-oxide,SC:3559,Nitrilotri(methylphosphonic acid) N-oxide,缺少独立名称证据,,15834-10-3,2,7,0,1,profile
+C,NIST:8444,Aminomethyl(methyl)phosphinic acid,SC:7266,Aminomethyl(methylphosphinic acid),缺少独立名称证据,,,4,5,0,1,profile
+C,NIST:8795,(But-3-enylthio)acetic acid,SC:4369,(But-1-enylthio)ethanoic acid,缺少独立名称证据,,29431-24-1,7,2,0,1,profile
+C,NIST:8884,"Hex-5-ene-1,1-dicarboxylic acid",SC:960,Hex-1-ene-6-dioic acid,缺少独立名称证据,,,5,4,0,1,profile
+C,NIST:9087,(Ethanediylidenetetrathio)tetrapropanoic acid,SC:1160,Ethane-tetramercaptopropanoic acid,缺少独立名称证据,,,5,4,0,1,profile
+C,NIST:9493,"2-(2-Oxalophenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:5251,2-(2'-Oxalophenylazo)chromotropic acid,缺少独立名称证据,,,4,5,0,1,profile
+C,JESS:5AmOrotic-2,5AmOrotic-2,SC:3619,5-Aminoorotic,缺少独立名称证据,,7164-43-4,4,4,0,1,profile
+C,JESS:AmMalon-2,Aminomalonate ion,NIST:5801,Aminopropanedioic acid (Aminomalonic acid),缺少独立名称证据,,,5,3,0,1,profile
+C,JESS:EtThioMePhos-2,Ethylthiomethylphosphonate ion,SC:545,(Ethylthiomethyl)phosphonic acid,缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:5991,"cis-1,4-Cyclohexylenediiminodipropanedioic acid",SC:2930,"cis-1,4-Diaminocyclohexane-N,N'-di(propanedioic acid)",缺少独立名称证据,,77441-50-0,4,4,0,1,profile
+C,NIST:5992,"trans-1,4-Cyclohexylenediiminodipropanedioic acid",SC:2931,"trans-1,4-Diaminocyclohexane-N,N'-di(propanedioic acid)",缺少独立名称证据,,82481-42-3,4,4,0,1,profile
+C,NIST:6010,"Ethane-1,1,1-tris(methyleneiminoacetic acid)",SC:1857,"1,1,1-Tris(aminomethyl)ethane-N,N',N''-triethanoic acid",缺少独立名称证据,,65439-22-7,4,4,0,1,profile
+C,NIST:6011,"cis,cis-Cyclohexane-1,3,5-tris(iminoacetic acid)",SC:4936,"cis,cis-1,3,5-Tris(carboxymethylamino)cyclohexane",缺少独立名称证据,,31824-09-6,4,4,0,1,profile
+C,NIST:6048,"N,N'-Bis(2-hydroxyethyl)ethylenedinitrilodiacetic acid",SC:570,"N,N'-Bis(2-hydroxyethyl)diaminoethane-N,N'-diethanoic acid",缺少独立名称证据,,5616-21-7,2,6,0,1,profile
+C,NIST:6189,2-Carboxynitrilotriacetic acid,SC:8068,"2-Aminopropane-1,3-dioic-N,N-bis(ethanoic acid)",缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:6241,"N,N-Bis(carboxymethyl)glycylglycylglycylglycine",SC:2935,"Tetraglycine-N,N-diethanoic acid",缺少独立名称证据,,43101-37-7,5,3,0,1,profile
+C,NIST:6782,"4-(Dimethylamino)pyridine-2,6-dicarboxylic acid",SC:3871,"4-(N',N'-Dimethylamino)pyridine-2,6-dicarboxylic acid",缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:7177,"N,N'-Dimethyltrimethylenediamine",SC:938,"2,6-Diazaheptane, N,N'-Dimethyl-1,3-diaminopropane",缺少独立名称证据,,111-33-1,2,6,0,1,profile
+C,NIST:7313,DL-N-(2-Hydroxyethyl)ethylenedinitrilotripropan-2-ol,SC:3415,"N-(2-Hydroxyethyl)-N,N',N'-tri(2-hydroxypropyl)ethylenediamine",缺少独立名称证据,,139-90-2,5,3,0,1,profile
+C,NIST:7492,"7-Methyl-3,7,11-triaza-1(2,6)-pyridinacyclododecaphane",SC:6711,"7-Methyl-3,7,11,17-tetraazabicyclo[11.3.1]heptadeca-1(17),13,15-triene",缺少独立名称证据,,106202-21-5,5,3,0,1,profile
+C,NIST:7529,"3,7,11,15-Tetraaza-1,9(2,6)-dipyridinacyclohexadecanaphane",SC:7250,"3,7,15,19,25,26-Hexaazatricyclo[19.3.1.1]hexacosa-1(25),9,11,13(26),21,23-hexaene",缺少独立名称证据,,,6,2,0,1,profile
+C,NIST:7653,"6,16-Dioxa-3,9,13,19-tetraaza-1,11(2,6)-dipyridinacycloeicosanaphane (O-BISBAMP)",SC:5868,BISBAMP,缺少独立名称证据,,,5,3,0,1,profile
+C,NIST:7866,"N,N'-Bis(4-imidazolylmethyl)ethylenediamine",SC:3898,"N,N'-Bis(4'-(5')-imidazolylmethyl)-1,2-diaminoethane",缺少独立名称证据,,53596-58-0,4,4,0,1,profile
+C,NIST:7869,"1,9-Di-4-imidazolyl-2,5,8-triazanonane (4-IMDIEN)",SC:1870,"1,9-Bis(4-imidazolyl)-2,5,8-triazanonane",缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:7898,4-(2-Methyl-2-propyl)pyridine,SC:493,4-t-Butylpyridine,缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:7989,2-(2-Hydroxy-2-phenylethyl)pyridine,SC:297,2-(2-Phenyl-2-hydroxy)ethylpyridine,缺少独立名称证据,,35854-45-6,5,3,0,1,profile
+C,NIST:8329,"7'-Hydroxy-5'-propyl-1,2,4-triazolo[1,5-a]pyrimidine",SC:3826,"5-Propyl-7-hydroxy[1,2,4]triazolo[1,5-a][1,3]diazine",缺少独立名称证据,,40775-87-9,5,3,0,1,profile
+C,NIST:8330,"7'-Hydroxy-6'-ethyl-5'-methyl-1,2,4-triazolo[1,5-a]pyrimidine",SC:3827,"5-Methyl-6-ethyl-7-hydroxy[1,2,4]triazolo[1,5-a][1,3]diazine",缺少独立名称证据,,34375-07-0,5,3,0,1,profile
+C,NIST:8894,"4-Methylhexane-3,3-dicarboxylic acid (s-Butylethylmalonic acid)",SC:484,Ethyl(2-methylpropyl)propanedioic acid,缺少独立名称证据,,57218-62-9,5,3,0,1,profile
+C,NIST:9088,"(1,3-Propanediylidenetetrathio)tetrapropanoic acid",SC:1161,"Propane-1,1,3,3-tetramercaptopropanoic acid",缺少独立名称证据,,53480-91-4,5,3,0,1,profile
+C,NIST:9089,"(1,4-Butanediylidenetetrathio)tetrapropanoic acid",SC:1162,"Butane-1,1,4,4-tetramercaptopropanoic acid",缺少独立名称证据,,53480-92-5,5,3,0,1,profile
+C,NIST:9090,"(1,5-Pentanediylidenetetrathio)tetrapropanoic acid",SC:1163,"Pentane-1,1,5,5-tetramercaptopropionic acid",缺少独立名称证据,,,5,3,0,1,profile
+C,NIST:9160,D(-)-Fructose-1-dihydrogenphosphate (Fructose-1-phosphate),SC:7139,Fructose-6-phosphoric acid,缺少独立名称证据,,26177-86-6,2,6,0,1,profile
+C,NIST:9453,"2-(2-Arsonophenylazo)-1-naphthol-3,6-disulfonic acid",SC:5204,"2-(2-Arsonophenylazo)-1-hydroxynaphthalene-3,6-disulfonic acid",缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:9492,"2-[2-(Carboxymethyl)phenylazo]-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:5253,2-(2-Phenylethanoic acidazo)chromotropic acid,缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:9495,"2-{2-[Carboxy(hydroxy)methyl]phenylazo}-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:4132,2-(2'-(Carboxyhydroxymethyl)phenylazo)chromotropic acid,缺少独立名称证据,,,4,4,0,1,profile
+C,NIST:9498,"2-(2-Hydroxyphenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:4094,2-(2'-Hydroxyphenylazo)chromotropic acid,缺少独立名称证据,,26197-92-2,4,4,0,1,profile
+C,NIST:9704,"4,7,13,16-Tetraoxa-1,10-dithiacyclooctadecane",SC:4938,"1,4,10,13-Tetraoxa-7,16-dithiacyclooctadecane",缺少独立名称证据,,296-39-9,6,2,0,1,profile
+C,JESS:23NSNMe*2,1-Amino-3-thia-7-aza-7'-methyl-octane,NIST:7326,"8-Methyl-4-thia-1,8-diazanonane",缺少独立名称证据,,,4,3,0,1,profile
+C,JESS:4COO3Me3AzaBu*3N-3,Tris(4-carboxy-3-methyl-3-azabutyl)amine ion,SC:6472,Tris(4-Carboxy-3-methyl-3-azabutyl)amine,缺少独立名称证据,,,5,2,0,1,profile
+C,JESS:EtThioMePhos-2,Ethylthiomethylphosphonate ion,NIST:9125,Ethylthiomethylphosphonic acid,缺少独立名称证据,,,4,3,0,1,profile
+C,NIST:6003,"6-Oxa-3,9-diazaundecanedioic acid [Oxybis(ethyleneiminoacetic acid)]",SC:5461,"1,9-Dicarboxy-2,8-diaza-5-oxanonane (HOOC.CH2.NH.CH2.CH2)2O",缺少独立名称证据,,20811-97-6,4,3,0,1,profile
+C,NIST:7154,Iminodiacetohydroxamic acid,SC:4271,Iminodiacethydroxamic acid,缺少独立名称证据,,,3,4,0,1,profile
+C,NIST:7242,"7-Oxa-1,4,10,13-tetraazatridecane",SC:5464,"1,4,10,13-Tetraaza-7-oxatridecane",缺少独立名称证据,,80042-24-6,4,3,0,1,profile
+C,NIST:7243,"7-Thia-1,4,10,13-tetraazatridecane",SC:5465,"1,4,10,13-Tetraaza-7-thiatridecane",缺少独立名称证据,,80042-28-0,4,3,0,1,profile
+C,NIST:7393,"N,N'-Bis(2-aminoethyl)piperazine",SC:6515,"1,4-Bis(2-aminoethyl)-1,4-diazacyclohexane",缺少独立名称证据,,6531-38-0,4,3,0,1,profile
+C,NIST:8233,2'-Deoxycytidine-5'-(dihydrogenphosphate),SC:5783,dCMP,缺少独立名称证据,,1032-65-1,3,4,0,1,profile
+C,NIST:8325,"1,N(6)-Ethenoadenosine-5'-(dihydrogenphosphate)",SC:6334,e-AMP,缺少独立名称证据,,361-99-9,4,3,0,1,profile
+C,NIST:8711,L-5-Pyrrolidone-2-carboxylic acid (Pyroglutamic acid),SC:2110,5-Oxoproline,缺少独立名称证据,,149-87-1,2,5,0,1,profile
+C,NIST:8909,"2-Methylpropane-1,2-dicarboxylic acid (2,2-Dimethylsuccinic acid)",SC:2693,"2,2-Dimethylbutanedioic acid",缺少独立名称证据,,597-43-3,3,4,0,1,profile
+C,NIST:9020,"4-Methylbenzene-1,2-bis(thioacetic acid)",SC:4840,"4-Methyl-1,2-phenylenebisthioethanoic acid",缺少独立名称证据,,4265-49-0,5,2,0,1,profile
+C,NIST:9125,Ethylthiomethylphosphonic acid,SC:545,(Ethylthiomethyl)phosphonic acid,缺少独立名称证据,,,3,4,0,1,profile
+C,NIST:9478,"2-(2-Sulfophenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:4095,2-(2'-Sulphophenylazo)chromotropic acid,缺少独立名称证据,,,3,4,0,1,profile
+C,NIST:9497,"2-(2-Acetylphenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:5252,2-(2'-Methyl-benzoylazo)chromotropic acid,缺少独立名称证据,,,4,3,0,1,profile
+C,NIST:9590,5-Hydroxy-2-iodomethyl-4-pyrone (Iodokojic acid),SC:2690,5-Hydroxy-2-(iodomethyl)-4H-pyran-4-one,缺少独立名称证据,,16065-34-2,4,3,0,1,profile
+C,JESS:2AmOx4MePentan-1,2AmOx4MePentan-1,SC:1896,2-Aminooxy-4-methyl-pentanoic acid,缺少独立名称证据,,28120-18-5,3,3,0,1,profile
+C,JESS:BuXanthate-1,BuXanthate-1,SC:591,(Butoxy)dithiomethanoic acid,缺少独立名称证据,,110-50-9,2,4,0,1,profile
+C,JESS:HBPLED-4,"N-(2-Hydroxybenzyl)-N'-pyridoxal-ethylenediamine-N,N'-diacetate",NIST:6044,N-(2-Hydroxybenzyl)-N'-(3-hydroxy-5-hydroxymethyl-2-methyl-4-pyridylmethyl)ethylenedinitrilodiacetic acid (HBPLED),缺少独立名称证据,,,3,3,0,1,profile
+C,JESS:N2NitrBenzIDA-2,N2NitrBenzIDA-2,SC:3942,N-(2-Nitrobenzyl)iminodiethanoic acid,缺少独立名称证据,,,2,4,0,2,profile
+C,JESS:Suberic-2,Suberate ion,SC:517,Suberic acid,缺少独立名称证据,,505-48-6,2,4,0,1,profile
+C,NIST:5997,"rac-Trimethylenebis[2-(2-hydroxy-3,5-dimethylphenyl)glycine] (rac-TMPHPG)",SC:6543,"N,N'-Trimethylenebis(2-(2-hydroxy-3,5-dimethylphenyl)glycine)",缺少独立名称证据,,132750-98-2,3,3,0,1,profile
+C,NIST:6047,"N,N''-Bis(3-hydroxy-6-methyl-2-pyridinylmethyl)diethylenetrinitrilotriacetic acid (DTTA-HP)",SC:6747,"N,N""-Bis(3-hydroxy-6-methyl-2-pyridylmethyl)diethylenetriamine-N,N'.N""-triethanoic acid",缺少独立名称证据,,,3,3,0,1,profile
+C,NIST:6306,"trans-1,2-Benzo[4,5]cyclohexylenedinitrilotetraacetic acid",SC:5244,"(trans-1,2,3,4-Tetrahydronaphthalene-2,3-dinitrilo)tetraethanoic acid",缺少独立名称证据,,,3,3,0,1,profile
+C,NIST:6370,Nitrilotris(ethylenenitrilo)hexaacetic acid,SC:3504,"2,2',2''-Nitrilotris(ethyliminodiethanoic acid)",登记号有多个归属,,869-52-3,2,4,0,1,profile
+C,NIST:7324,"7-Methyl-4-thia-1,7-diazaoctane",SC:1297,2-Aza-2'-methyl-5-thia-7-amino-heptane,缺少独立名称证据,,,2,4,0,1,profile
+C,NIST:7399,"N,N'-Bis(3-Aminopropyl)-1,4-diazacycloheptane",SC:5396,"N,N'-Bis(2-aminopropyl)-1,4-diazacycloheptane",缺少独立名称证据,,124099-97-4,4,2,0,1,profile
+C,NIST:7867,"1,9-Di-4-imidazolyl-5-oxa-2,8-diazanonane",SC:5462,"1,9-Bis(4-imidazolyl)-2,8-diaza-5-oxanonane",缺少独立名称证据,,,4,2,0,1,profile
+C,NIST:8119,"2,6-Bis[1-(2-aminoethylamino)ethyl]pyridine (epyden) (rac- or meso-isomer not specified)",SC:2943,"2,6-Bis-(5-(1,4-diazahexyl)pyridine",缺少独立名称证据,,,4,2,0,1,profile
+C,NIST:8368,2-(Aminomethanoylamino)ethylphosphonic acid (Gly-b-Ala-P),SC:9088,2[(Aminoacetyl)amino]ethylphosphonic acid,缺少独立名称证据,,53626-52-1,3,3,0,1,profile
+C,NIST:8381,N-Methylaminomethylenediphosphonic acid,SC:6889,N-Methylaminomethylenedi(phosphonic acid),缺少独立名称证据,,,2,4,0,1,profile
+C,NIST:9370,"5,5'-Azobis(2-hydroxybenzoic acid) (Olsalazine)",SC:2938,3-3'-Azo-bis(6-hydroxybenzoic acid),缺少独立名称证据,,15722-48-2,3,3,0,1,profile
+C,NIST:9812,trans-But-2-en-1-ol (Crotyl alcohol),SC:2993,Crotyl alcohol,缺少独立名称证据,,6117-91-5,3,3,0,1,profile
+C,JESS:EDBA-2,Ethylendiiminodibutyrate ion,NIST:5978,Ethylenediiminodi-2-butanoic acid,缺少独立名称证据,498-17-9,,3,2,0,1,profile
+C,JESS:Hex24Dione-1,Hex24Dione-1,SC:2742,"2,4-Hexanedione",缺少独立名称证据,,3002-24-2,2,3,0,1,profile
+C,NIST:7572,"1,4-Dioxa-7,10-diazacyclododecane ([12]ane(1,4)N2O2)",SC:5708,"1,4-Dioxa-7,10-diazacyclododecane",缺少独立名称证据,,60350-13-2,3,2,0,1,profile
+C,NIST:7622,"4,13-Dioxa-1,7,10,16-tetraazabicyclo[14.2.2]eicosane",SC:6364,"1,7,10,16-Tetraaza-4,13-dioxabicyclo[14.2.2]eicosane",缺少独立名称证据,,,3,2,0,1,profile
+C,NIST:8067,4-(2-Thienyl)pyridine,SC:3866,2-(2'-Pyridyl)thiophene,缺少独立名称证据,,,3,2,0,1,profile
+C,NIST:8073,"5-(2-Pyridyl)-1,3-thiazole",SC:3816,"5-(2'-Pyridyl)-1,3-thiazole",缺少独立名称证据,,53911-40-3,3,2,0,1,profile
+C,NIST:8324,"1'-(beta-D-Ribofuranosyl)di(1,3-diazolo)[2,3-c][4',5'-e]-1,3-diazine (1,N(6)-Ethenoadenosine)",SC:6331,Ethenoadenosine,缺少独立名称证据,,39007-51-7,3,2,0,1,profile
+C,NIST:9474,"2-(2-Methylphenylazo)-1,8-dihydroxynaphthalene-3,6-disulfonic acid",SC:2605,2-(2-Tolylazo)-chromotropic acid,缺少独立名称证据,,15475-90-8,2,3,0,1,profile
+C,JESS:2266TetrMeHept35Dione-1,2266TetrMeHept35Dione-1,SC:363,Dipivaloylmeth.,缺少独立名称证据,,1118-71-4,2,2,0,1,profile
+C,JESS:2SHEtAmNN(MePhos)*2-5,2SHEtAmNN(MePhos)*2-5,SC:2649,"2-Mercaptoethylamine-N,N-bis(methylphosphonic acid)",缺少独立名称证据,,78014-43-4,2,2,0,1,profile
+C,JESS:[12]N3:22'4Me*3,"2,2',4-Trimethyl-1,5,9-triazacyclododecane",NIST:7413,"DL-2,2,4-Trimethyl-1,5,9-triazacyclododecane",缺少独立名称证据,69881-53-4,,2,2,0,1,profile
+C,NIST:6008,"N,N'-Bis(2,2-dimethyl-2-mercaptoethyl)ethylenedinitrilodiacetic acid",SC:7915,CAS RH,缺少独立名称证据,,,2,2,0,1,profile
+C,NIST:6226,N-(2-Phenoxyethyl)iminodiacetic acid,SC:3982,N-(2'-Phenoxyethyl)iminodiethanoic acid,缺少独立名称证据,,,2,2,0,1,profile
+C,NIST:6242,N-(4-Bromophenylcarbamylmethyl)iminodiacetic acid,SC:4005,(2'-(4''-Bromoanilino)-2'-oxoethyl)iminodiethanoic acid,缺少独立名称证据,,,2,2,0,1,profile
+C,NIST:8698,2-Oxobutanedioic acid 4-ethyl ester (4-Ethyl oxaloacetate),SC:5458,4-Ethyl-oxaloethanoic acid HOOC.CO.CH2.C(O)O.CH2.CH3,缺少独立名称证据,,,2,2,0,1,profile
+C,NIST:9102,2-Methyl-2-propylphosphonic acid,SC:524,Butylphosphonic acid,缺少独立名称证据,,4923-84-6,2,2,0,1,profile
+C,NIST:9803,DL-But-1-en-3-ol,SC:2994,1-Methylallyl alcohol,缺少独立名称证据,,56640-70-1,2,2,0,1,profile

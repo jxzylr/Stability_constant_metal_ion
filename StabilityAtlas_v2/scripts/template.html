@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金属配位常数 · 离线查询</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#183430;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif}header{background:#113f3b;color:#fff}main,.wrap{max-width:1470px;margin:auto;padding:24px 4%}header .wrap{padding-bottom:0}h1{font-size:25px;font-weight:630;margin:6px 0}small,.sub{color:#617573;font-size:13px}.brand{color:#abdbca;letter-spacing:1px;font-size:12px}nav{display:flex;gap:22px;margin-top:21px;overflow:auto}button,select,input{font:inherit;border-radius:6px;border:1px solid #cad8d4;background:white;color:inherit;padding:8px 12px;outline-color:#078271;min-width:0}button,select{cursor:pointer}button:hover{background:#edf8f4}nav button{background:transparent;border:0;border-radius:0;color:#c6e0d9;white-space:nowrap;padding:10px 0;border-bottom:3px solid transparent}nav button.active,nav button:hover{color:white;background:transparent;border-color:#72d9b6}button.action{background:#116957;border:0;color:white}button:disabled{opacity:.4;cursor:default}.flex{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.panel{background:white;border:1px solid #dbe4e0;padding:18px;border-radius:10px;margin-bottom:17px}.fields{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}label{flex:1;min-width:120px;display:grid;gap:4px;color:#435d58;font-size:13px}label.wide{flex:2.2;min-width:196px}label select,label input{color:#133733;width:100%}#meta{padding:14px 0 0;color:#516763}h2{font-size:18px;margin:0}#summary{margin:18px 0 10px}table{border-collapse:collapse;min-width:100%;text-align:left;font-size:13px;font-variant-numeric:tabular-nums}th,td{padding:10px 13px;border-bottom:1px solid #e6edea;white-space:nowrap}thead{position:sticky;top:0;background:#e4eeea;color:#30574e}td:nth-child(4){white-space:normal;overflow-wrap:anywhere;max-width:250px}td:nth-child(1),td:nth-child(3){white-space:normal;min-width:145px;max-width:310px;overflow-wrap:anywhere}tbody tr:hover{background:#edf8f4;cursor:pointer}.val{font-weight:bold;color:#0b6957}.hint{color:#805013;background:#fff4da;border-radius:4px;padding:3px 6px}.grid{padding:0;overflow:auto;max-height:62vh}dialog{border:0;box-shadow:0 20px 90px #10251e47;border-radius:14px;max-width:min(720px,94vw);width:100%;color:inherit;padding:23px;overflow-wrap:anywhere}dialog::backdrop{background:#13312a66}hr{border:0;border-top:1px solid #d4e5de;margin:16px 0}.ref{background:#f1f6f3;padding:12px;border-radius:6px;margin:8px 0}.pager{display:flex;align-items:center;gap:10px}footer{border-top:1px solid #d9e2de;margin-top:22px;padding-top:14px;color:#637872;font-size:12px}#notice{margin:12px 0;color:#635734}b{font-weight:650}[hidden]{display:none!important}
+</style>
+<header><div class="wrap"><div class="brand">V2　 ·　 SC-DATABASE　 /　 NIST SRD 46　 /　 JESS v8.9</div>
+<div class="flex"><h1>金属配位常数查询</h1><div style="color:#d6ece6"><span id="stats"></span></div></div>
+<nav id="nav"><button class="active">按配体</button><button>按金属</button><button>双金属对照</button><button>游离配体质子化</button></nav></div></header>
+<main><div id="loading" class="panel">正在加载本地数据…</div>
+<div id="app" hidden>
+<section class="panel">
+<div class="fields" id="top">
+<label class="wide" id="searchBox">查找配体<input id="search" placeholder="名称、CAS、分子式、编号或别名" autocomplete="off"></label>
+<label id="ligBox" class="wide">配体编号与名称<select id="lig"></select></label>
+<label id="boxA"><span id="labelA">金属物种</span><select id="ma"></select></label>
+<label id="boxB">金属 B<select id="mb"></select></label>
+<button id="reset">重置</button></div>
+<div class="flex"><div id="meta"></div><label style="display:block;flex:0 0 auto;min-width:154px;padding-top:13px"><input style="width:auto;accent-color:#116957" id="merged" type="checkbox"> 仅看本轮归并的配体</label></div>
+<details hidden id="links" style="margin-top:8px"><summary style="cursor:pointer;color:#116957">查看本轮配体编号及归并依据</summary><div id="explain"></div></details><hr>
+<div class="fields">
+<label class="wide">常数类别<select id="family"></select></label>
+<label>具体标签<select id="label"></select></label>
+<label>温度 °C<input id="temp" placeholder="如 25"></label>
+<label>离子强度 I<input id="strength" placeholder="如 0.1"></label>
+<label>介质<select id="medium"></select></label>
+<label id="unitBox">单位依据<select id="units"><option value="">全部</option><option value="yes">双方单位明确</option></select></label>
+</div></section>
+<div class="flex" id="summary"><h2 id="total"></h2><button class="action" id="save">导出筛选结果 CSV</button></div>
+<div id="notice"></div><div class="panel grid" id="grid"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<div class="flex"><span class="sub">点击记录查看定义、出处与来源编号。每页 40 行。</span>
+<div class="pager"><button id="back">上一页</button><span id="page"></span><button id="next">下一页</button></div></div>
+</div>
+<footer>配体身份整理版 · 2026-12-14　数据仅在本机处理。配体编号可能包含未归并别名。配位形态与中性母体的化学式、CAS 可能不同。<br>
+JESS v8.9 © JESS Owners · J. Bonet, M. Filella, P. M. May, R. F. May & K. Murray · DOI 10.5281/zenodo.7700024。资料按原样提供，使用风险自负。许可详见随包原件。</footer></main>
+<dialog id="info"><div class="flex"><h2>记录与来源</h2><button id="close">关闭</button></div><div id="detail"></div></dialog>
+<script>
+const $=s=>document.getElementById(s), esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const num=n=>n.toLocaleString('en-US'), pick=(s,v)=>$(s).value=v, get=s=>$(s).value;
+const raw='__DATA__';
+async function start(){
+ const compressed=Uint8Array.from(atob(raw),v=>v.charCodeAt(0));
+ const {C,P,L,M,E,B,I,A,U}=await new Response(new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ const exact=new Map(),origin=new Map(),older=new Map();
+ for(let [id,k] of I){let key=id.toLowerCase();if(!exact.has(key))exact.set(key,new Set());exact.get(key).add(k)}
+ for(let [id,k,name,n,why] of A){if(!origin.has(k))origin.set(k,[]);origin.get(k).push([id,name,why]);}
+ for(let [uids,old,unit] of U)for(let u of uids.split('|'))older.set(u,[old,unit]);
+ $('stats').textContent=num(Object.keys(L).length)+' 个配体编号　·　'+M.length+' 个金属物种　·　'+num(C.length)+' 条归组常数';
+ const ids=Object.keys(L),names=new Map(ids.map(k=>[k,[k,...L[k].slice(0,8)].join(' ').toLowerCase()]));
+ const pids=new Set(P.map(r=>r[0]));
+ let mode=0,pg=0,filtered=[],data=[],keys,rows,headers;
+ const opts=(id,items,all='全部',sel='')=>{
+  $(id).innerHTML=(all?'<option value="">'+esc(all)+'</option>':'')+items.map(x=>{
+   let [k,v]=Array.isArray(x)?x:[x,x];return '<option value="'+esc(k)+'">'+esc(v)+'</option>'}).join('');
+  if(sel && [...$(id).options].some(o=>o.value===sel))pick(id,sel)
+ };
+ function search(preferred=''){
+  let q=get('search').toLowerCase().trim();
+  keys=ids.filter(k=>(!$('merged').checked||origin.has(k))&&(mode!==3||pids.has(k))&&(!q||(exact.has(q)?exact.get(q).has(k):names.get(k).includes(q))));
+  if(q)keys.sort((a,b)=>Number(L[b][0].toLowerCase()===q)-Number(L[a][0].toLowerCase()===q));
+  opts('lig',keys.map(k=>[k,L[k][0]+' · '+k]),'全部匹配配体 ('+num(keys.length)+')',preferred||((q&&keys.length===1)?keys[0]:''));
+  prepare();
+ }
+ function init(m){
+  $('merged').checked=false;clearTimeout(timer);mode=m;[...$('nav').children].forEach((b,i)=>b.classList.toggle('active',i===m));
+  $('boxB').hidden=$('unitBox').hidden=m!==2;$('boxA').hidden=m===3;
+  $('labelA').textContent=m===2?'金属 A':'金属物种';
+  $('boxA').style.order=m===1||m===2?'-2':'0';$('boxB').style.order='-1';
+  opts('ma',M,m===2?'':'全部',m===2?'Lu3+':m===1?'Cu2+':'');opts('mb',M,'','Yb3+');
+  for(let k of ['search','temp','strength','units'])pick(k,'');
+  search(m===0||m===3?'SC:120':'');
+ }
+ const single=x=>mode===2?x[0]:x;
+ function prepare(){
+  let lig=get('lig'),set=new Set(lig?[lig]:keys),a=get('ma'),b=get('mb');
+  $('meta').textContent=lig?[L[lig][0],lig,L[lig][1],L[lig][2]?'SC CAS '+L[lig][2]:'',L[lig][3]?'NIST '+L[lig][3]:'',L[lig][4]?'JESS '+L[lig][4]:''].filter(Boolean).join('   ·   '):'可搜索 '+num(keys.length)+' 个配体编号。可在下拉框中选定单个配体。';
+  $('links').hidden=!origin.has(lig);$('links').open=false;
+  $('explain').innerHTML=(origin.get(lig)||[]).map(r=>'<div class="ref"><b>'+esc(r[0])+'</b>　'+esc(r[1])+'<br><small>'+esc(r[2])+'</small></div>').join('');
+  if(mode===2){
+   const right=new Map();data=[];
+   if(a!==b){
+    for(let r of C)if(r[1]===b&&r[11]&&set.has(r[0])){if(!right.has(r[11]))right.set(r[11],[]);right.get(r[11]).push(r)}
+    for(let r of C)if(r[1]===a&&right.has(r[11]))for(let v of right.get(r[11]))data.push([r,v]);
+   }
+  }else data=(mode===3?P:C).filter(r=>set.has(r[0])&&(mode===3||!a||r[1]===a));
+  let vals=i=>[...new Set(data.map(x=>single(x)[i]))].filter(Boolean).sort();
+  opts('family',vals(2));opts('medium',[...vals(8),['__none','未注明']]);labels();
+ }
+ function labels(){
+  opts('label',[...new Set(data.map(single).filter(r=>!get('family')||get('family')===r[2]).map(r=>r[3]))].sort());
+  apply();
+ }
+ const delta=(r,t)=>Number((Number(r[4])-Number(t[4])).toFixed(10));
+ const unitOK=(r,t)=>r[12]==='单位明确'&&t[12]==='单位明确';
+ const same=(v,s)=>!s||v===s||v!==''&&Number(v)===Number(s);
+ function apply(){
+  let [f,l,t,i,m,u]=['family','label','temp','strength','medium','units'].map(get);
+  filtered=data.filter(x=>{let r=single(x);return (!f||r[2]===f)&&(!l||r[3]===l)&&same(r[5],t.trim())&&same(r[6],i.trim())&&(!m||r[8]===(m==='__none'?'':m))&&(!u||mode!==2||unitOK(r,x[1]))});
+  let count=new Set(filtered.map(x=>single(x)[0])).size;
+  $('total').textContent=num(filtered.length)+(mode===2?' 组候选对照':' 条记录')+'  ·  '+num(count)+' 个配体编号'+(mode===3||mode===2?'':'  ·  '+new Set(filtered.map(r=>r[1])).size+' 个金属物种');
+  $('notice').textContent=mode===2?(get('ma')===get('mb')?'请选择两种不同的金属物种。':'Δ = log K(A) − log K(B)。按相同反应标签和名义条件逐条配对，多次测量可能产生多组。介质筛选按 A 侧，I = 0 时可匹配无限稀释。请核查单位和原始定义，Δ 不能直接视为分离因子。'):mode===3?'仅列 JESS 中游离配体结合 H⁺ 的正向反应，箭头表示结合前后的氢计量数。保留原始 log K，未换算为酸解离顺序的 pKa。':'名义条件下相同的数值已归组，可能含单位未明确的来源。点击记录可核对原编号。Bₙ 表示累积常数 βₙ，请分开比较不同反应标签。';
+  $('save').disabled=!filtered.length;pg=0;render();
+ }
+ function line(x){
+  let r=single(x),t=x[1],base=[L[r[0]][0],r[0],r[2],r[3]];
+  if(mode===2)return [...base,r[4],t[4],delta(r,t),r[5],r[6],r[8],t[8],unitOK(r,t)?'单位明确':'单位待核',r[7],t[7],r[10],t[10]];
+  return [base[0],mode===3?r[13]:r[1],base[2],base[3],r[4],r[5],r[6],r[7],r[8],mode===3?r[14]:r[9],r[0],r[10],...(mode===3?[r[15],r[16],r[17],r[19]]:[])];
+ }
+ function render(){
+  headers=mode===2?['配体','配体编号','类别','标签',get('ma')+' (A)',get('mb')+' (B)','Δ A−B','°C','I','介质 A','介质 B','单位依据','单位 A','单位 B','来源编号 A','来源编号 B']:['配体',mode===3?'反应式':'金属','类别',mode===3?'H 计量':'标签','log K','°C','I','单位','介质',mode===3?'W':'来源','配体编号','来源编号',...(mode===3?['文献编号','PDF','页码','方法']:[])];
+  let n=mode===2?12:10;
+  $('head').innerHTML='<tr>'+headers.slice(0,n).map(v=>'<th>'+esc(v)+'</th>').join('')+'</tr>';
+  $('body').innerHTML=filtered.slice(pg*40,pg*40+40).map((r,j)=>'<tr tabindex="0" data-i="'+(pg*40+j)+'">'+line(r).slice(0,n).map((v,i)=>'<td class="'+(i===(mode===2?6:4)?'val':'')+'">'+(v==='单位待核'?'<span class="hint">单位待核</span>':esc(v===''?'—':v))+'</td>').join('')+'</tr>').join('')||'<tr><td colspan="12">没有匹配的记录。请调整筛选条件。</td></tr>';
+  $('page').textContent=(filtered.length?pg+1:0)+' / '+Math.ceil(filtered.length/40);
+  $('back').disabled=!pg;$('next').disabled=(pg+1)*40>=filtered.length;$('grid').scrollTop=0;
+ }
+ function evidence(r){
+  let s='<hr><b>'+esc([r[1],r[3],'log K = '+r[4],r[5]+' °C','I = '+r[6]+' '+r[7],r[8]||'电解质未注明'].join(' · '))+'</b>';
+  for(let id of r[10].split('|')){
+   let [def,ref,pdf,page,w,tech,li,me,kind]=mode===3?[r[13],r[15]?'JESS:'+r[15]:'',r[16],r[17],r[14],r[19],r[0],'H+',r[2]]:E[id];
+   let reftext=id.startsWith('NIST:')?'按配体 '+li+' 与金属 '+me+' 查询 09_NIST_pair_refs.csv，保留未采用标记。':ref?[ref,...(B[ref]||[])].join('  '):'未列文献编号';
+   s+='<div class="ref"><b>'+esc(id)+'</b>　'+(older.has(id)?'<small>'+esc('归组前 '+older.get(id).join(' · ')+' · 单位待核')+'</small><br>':'')+esc([pdf?page+' 页 · '+pdf:'',tech,w?'W = '+w:''].filter(Boolean).join(' · '))+'<br>'+esc(def)+'<br><small>'+esc(reftext)+'</small></div>';
+  }return s;
+ }
+ function show(row){
+  if(!row)return;let x=filtered[+row.dataset.i],r=single(x),l=L[r[0]];
+  $('detail').innerHTML='<h3>'+esc(l[0])+'</h3>'+esc([r[0],l[1],l[8]].join(' · '))+'<br><small>'+esc(l[7])+'</small>'+evidence(r)+(mode===2?evidence(x[1]):'');$('info').showModal();
+ }
+ $('body').onclick=e=>show(e.target.closest('tr[data-i]'));$('body').onkeydown=e=>{if(e.key==='Enter')show(e.target.closest('tr[data-i]'))};
+ $('merged').onchange=()=>search();
+ $('close').onclick=()=>$('info').close();
+ $('save').onclick=()=>{
+  const csv=row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',');
+  const url=URL.createObjectURL(new Blob(['\ufeff',csv(headers),'\r\n',filtered.map(x=>csv(line(x))).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+  let a=document.createElement('a');a.href=url;a.download=['ligand','metal','comparison','protonation'][mode]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);
+ };
+ [...$('nav').children].forEach((b,i)=>b.onclick=()=>init(i));
+ let timer;$('search').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>search(),180)};
+ for(let id of ['ma','mb','lig'])$(id).onchange=prepare;
+ for(let id of ['label','medium','units'])$(id).onchange=apply;
+ for(let id of ['temp','strength'])$(id).oninput=apply;
+ $('family').onchange=labels;$('reset').onclick=()=>init(mode);$('back').onclick=()=>{pg--;render()};$('next').onclick=()=>{pg++;render()};
+ init(0);$('loading').hidden=true;$('app').hidden=false;
+}
+start().catch(e=>{$('loading').textContent='加载失败，请用新版 Chrome、Edge 或 Firefox 打开下载后的 HTML 文件。'+e.message;console.error(e)});
+</script></html>

@@ -1,0 +1,997 @@
+﻿ligand_id,name,family,constant_label,metal_A,metal_B,log_A,log_B,delta_A_minus_B,temperature_C,ionic_strength,unit_A,unit_B,medium_A,medium_B,unit_status,source_A,source_B,uid_A,uid_B,refs_A,refs_B,jess_W_A,jess_W_B,condition_id
+JESS:1NO2Naphthol-1,1NO2Naphthol-1,K1,K1,Lu3+,Yb3+,4.48,4.46,0.02,25,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:30288:1,JESS:30295:1,JESS:2261,JESS:2261,5,5,30615
+JESS:1OH47DiSulf2Naphthoic-4,"1-Hydroxy-4,7-disulfo-2-naphthoate ion",累积 βₙ,B2,Lu3+,Yb3+,14.5,14.6,-0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36907:1,JESS:36904:1,JESS:3849,JESS:3849,6,6,30472
+JESS:1OH47DiSulf2Naphthoic-4,"1-Hydroxy-4,7-disulfo-2-naphthoate ion",指定配体加成,K(M+HL),Lu3+,Yb3+,2.0,1.9,0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36905:1,JESS:36902:1,JESS:3849,JESS:3849,6,6,31365
+JESS:1OH47DiSulf2Naphthoic-4,"1-Hydroxy-4,7-disulfo-2-naphthoate ion",K1,K1,Lu3+,Yb3+,8.8,8.9,-0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36906:1,JESS:36903:1,JESS:3849,JESS:3849,6,6,30471
+JESS:1PrEDTA-4,DL-(1-Propylethylene)dinitrilotetraacetate,K1,K1,Lu3+,Yb3+,21.0,20.8,0.2,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:66155:1,JESS:66154:1,JESS:1994,JESS:1994,6,6,31279
+JESS:23DiOH2MePropan-1,"2,3-Dihydroxy-2-methylpropanoic acid",K1,K1,Lu3+,Yb3+,3.30,3.27,0.03,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:67681:1,JESS:67678:1,JESS:6516,JESS:6516,5,5,33994
+JESS:23DiOH2MePropan-1,"2,3-Dihydroxy-2-methylpropanoic acid",逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.60,2.58,0.02,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:67682:1,JESS:67679:1,JESS:6516,JESS:6516,5,5,33995
+JESS:23DiOH2MePropan-1,"2,3-Dihydroxy-2-methylpropanoic acid",逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.85,1.82,0.03,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:67683:1,JESS:67680:1,JESS:6516,JESS:6516,5,5,33996
+JESS:23DiOH6SulfNaphthoic-3,23DiOH6SulfNaphthoic-3,含氢配合物累积,B(MHL2),Lu3+,Yb3+,26.05,25.85,0.2,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:33718:1,JESS:33715:1,JESS:3060,JESS:3060,5,5,31007
+JESS:23DiOH6SulfNaphthoic-3,23DiOH6SulfNaphthoic-3,累积 βₙ,B2,Lu3+,Yb3+,19.28,19.08,0.2,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:33717:1,JESS:33714:1,JESS:3060,JESS:3060,5,5,31006
+JESS:23DiOH6SulfNaphthoic-3,23DiOH6SulfNaphthoic-3,累积 βₙ,B3,Lu3+,Yb3+,24.1,23.6,0.5,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:33721:1,JESS:33720:1,JESS:3060,JESS:3060,5,5,31011
+JESS:23DiOH6SulfNaphthoic-3,23DiOH6SulfNaphthoic-3,K1,K1,Lu3+,Yb3+,10.44,10.43,0.01,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:33716:1,JESS:33713:1,JESS:3060,JESS:3060,5,5,31001
+JESS:2AmBenz-1,2AmBenz-1,累积 βₙ,B2,Lu3+,Yb3+,4.5,4.4,0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:68740:1,JESS:68739:1,JESS:6794,JESS:6794,4,4,34145
+JESS:2AmBenz-1,2AmBenz-1,K1,K1,Lu3+,Yb3+,2.2,2.24,-0.04,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:44368:1,JESS:44385:1,JESS:6794,JESS:6794,4,4,27882
+JESS:2MePrEDTA-4,2MePrEDTA-4,K1,K1,Lu3+,Yb3+,20.9,20.7,0.2,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:32995:1,JESS:32994:1,JESS:2012,JESS:2012,6,6,30929
+JESS:2OH2Et3MeButan-1,2OH2Et3MeButan-1,累积 βₙ,B2,Lu3+,Yb3+,4.86,4.92,-0.06,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:70886:1,JESS:70899:1,JESS:7271,JESS:7271,5,5,34327
+JESS:2OH2Et3MeButan-1,2OH2Et3MeButan-1,K1,K1,Lu3+,Yb3+,3.03,3.02,0.01,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:70887:1,JESS:70898:1,JESS:7271,JESS:7271,5,5,34326
+JESS:2PrEDTA-4,2PrEDTA-4,K1,K1,Lu3+,Yb3+,20.8,20.7,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:32976:1,JESS:32975:1,JESS:2012,JESS:2012,6,6,30927
+JESS:35DiSulfSal-4,35DiSulfSal-4,累积 βₙ,B2,Lu3+,Yb3+,14.9,14.9,0.0,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:59792:1,JESS:59790:1,JESS:3059,JESS:3059,6,6,33624
+JESS:35DiSulfSal-4,35DiSulfSal-4,K1,K1,Lu3+,Yb3+,8.86,8.90,-0.04,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:59791:1,JESS:59789:1,JESS:3059,JESS:3059,6,6,33623
+JESS:35DiSulfSal-4,35DiSulfSal-4,逐级 K₂ 及以上,K2,Lu3+,Yb3+,5.99,5.99,0.0,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:61112:1,JESS:61111:1,JESS:5987,JESS:5987,6,6,33806
+JESS:3FBenz-1,3FBenz-1,K1,K1,Lu3+,Yb3+,1.80,1.79,0.01,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:33325:1,JESS:33331:1,JESS:2261,JESS:2261,5,5,30969
+JESS:Atrolactic-1,Atrolactic-1,累积 βₙ,B2,Lu3+,Yb3+,6.27,6.29,-0.02,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:70963:1,JESS:70971:1,JESS:7703,JESS:7703,5,5,34330
+JESS:Atrolactic-1,Atrolactic-1,K1,K1,Lu3+,Yb3+,3.40,3.42,-0.02,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:70962:1,JESS:40260:1,JESS:7703,JESS:7703,5,5,31791
+JESS:CDTA-4,"trans-1,2-cyclohexylenedinitrilotetraacetate ion",K1,K1,Lu3+,Yb3+,21.5,21.1,0.4,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14689:2,JESS:14707:2,JESS:2005,JESS:2005,5,5,23710
+JESS:CDTA-4,"trans-1,2-cyclohexylenedinitrilotetraacetate ion",K1,K1,Lu3+,Yb3+,21.5,21.1,0.4,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14689:4,JESS:14707:4,JESS:197,JESS:197,6,6,23712
+JESS:CDTA-4,"trans-1,2-cyclohexylenedinitrilotetraacetate ion",K1,K1,Lu3+,Yb3+,21.5,20.80,0.7,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14689:4,JESS:14707:5,JESS:197,JESS:999|JESS:3253,6,6|5,23712
+JESS:CEDTA-5,CEDTA-5,K1,K1,Lu3+,Yb3+,16.28,16.46,-0.18,23,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:45438:1,JESS:45445:1,JESS:906,JESS:906,4,4,32368
+JESS:Croconic-2,Croconate ion,累积 βₙ,B2,Lu3+,Yb3+,4.447,4.574,-0.127,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36303:1,JESS:36301:1,JESS:3231,JESS:3231,5,5,31298
+JESS:Croconic-2,Croconate ion,K1,K1,Lu3+,Yb3+,2.915,2.927,-0.012,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36302:1,JESS:36300:1,JESS:3231,JESS:3231,5,5,31297
+JESS:Di(2MeAc)EDDA-4,"Ethylenedinitrilo-N,N'-di(2-methylacetic)-N,N'-diacetate",K1,K1,Lu3+,Yb3+,19.4,19.2,0.2,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:30083:1,JESS:30082:1,JESS:1998,JESS:1998,6,6,30503
+JESS:EDD3Me2BuDA-4,EDD3Me2BuDA-4,K1,K1,Lu3+,Yb3+,15.8,15.4,0.4,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:45510:1,JESS:45520:1,JESS:2008,JESS:2008,5,5,32387
+JESS:EDD3Me2BuDA-4,EDD3Me2BuDA-4,K1,K1,Lu3+,Yb3+,15.8,15.6,0.2,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:45510:1,JESS:45520:2,JESS:2008,JESS:2008,5,5,32387
+JESS:EDD3Me2BuDA-4,EDD3Me2BuDA-4,K1,K1,Lu3+,Yb3+,15.5,15.4,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:45510:2,JESS:45520:1,JESS:2008,JESS:2008,5,5,32387
+JESS:EDD3Me2BuDA-4,EDD3Me2BuDA-4,K1,K1,Lu3+,Yb3+,15.5,15.6,-0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:45510:2,JESS:45520:2,JESS:2008,JESS:2008,5,5,32387
+JESS:EDDPentDA-4,EDDPentDA-4,K1,K1,Lu3+,Yb3+,18.9,18.8,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:45538:1,JESS:45548:1,JESS:2008,JESS:2008,5,5,32389
+JESS:Glyoxylic-1,Glyoxylate ion,K1,K1,Lu3+,Yb3+,2.68,2.65,0.03,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:40355:1,JESS:40376:1,JESS:931,JESS:931,5,5,31797
+JESS:Glyoxylic-1,Glyoxylate ion,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.15,2.08,0.07,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:40356:1,JESS:40377:1,JESS:931,JESS:931,5,5,31798
+JESS:Glyoxylic-1,Glyoxylate ion,逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.7,1.7,0.0,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:40357:1,JESS:40378:1,JESS:931,JESS:931,5,5,31799
+JESS:Lactic-1,Lactate ion,累积 βₙ,B2,Lu3+,Yb3+,5.88,5.82,0.06,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19939:1,JESS:19958:1,JESS:999,JESS:999,6,6,25945
+JESS:Lactic-1,Lactate ion,累积 βₙ,B2,Lu3+,Yb3+,5.56,5.45,0.11,25,0.2,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19939:3,JESS:19958:2,JESS:11516,JESS:11516,5,5,25947
+JESS:Lactic-1,Lactate ion,累积 βₙ,B3,Lu3+,Yb3+,7.78,7.58,0.2,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19940:1,JESS:19959:1,JESS:999,JESS:999,6,6,25950
+JESS:Lactic-1,Lactate ion,K1,K1,Lu3+,Yb3+,3.273,3.230,0.043,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19936:1,JESS:7468:1,JESS:999,JESS:999,6,6,24715
+JESS:Lactic-1,Lactate ion,K1,K1,Lu3+,Yb3+,3.05,3.03,0.02,25,0.2,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19936:5,JESS:7468:2,JESS:999,JESS:999,6,6,24717
+JESS:Lactic-1,Lactate ion,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.61,2.59,0.02,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19937:1,JESS:7469:1,JESS:11516,JESS:11516,5,5,25959
+JESS:Lactic-1,Lactate ion,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.51,2.42,0.09,25,0.2,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19937:3,JESS:7469:2,JESS:999,JESS:999,6,6,25962
+JESS:Lactic-1,Lactate ion,逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.41,1.34,0.07,25,0.2,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19938:1,JESS:19957:1,JESS:999,JESS:999,6,6,26000
+JESS:Mandelic-1,alpha-Hydroxybenzeneactate ion,累积 βₙ,B2,Lu3+,Yb3+,5.83,5.76,0.07,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:68676:1,JESS:68675:1,JESS:6794,JESS:6794,5,5,27924
+JESS:Mandelic-1,alpha-Hydroxybenzeneactate ion,K1,K1,Lu3+,Yb3+,3.25,3.29,-0.04,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:13499:1,JESS:13515:1,JESS:6794,JESS:6794,5,5,24815
+JESS:PhenEDTA-4,Phenylethylenediaminetetraacetate ion,K1,K1,Lu3+,Yb3+,19.8,19.7,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:24244:1,JESS:24250:1,JESS:2010,JESS:2010,4,4,28546
+JESS:SulfSal-3,5-Sulfosalicylate ion,指定配体加成,K(M+HL),Lu3+,Yb3+,2.47,2.30,0.17,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:20165:1,JESS:18289:1,JESS:931,JESS:931,5,5,28866
+JESS:SulfSal-3,5-Sulfosalicylate ion,指定配体加成,K(M+HL),Lu3+,Yb3+,2.5,2.3,0.2,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:20165:2,JESS:18289:2,,,1,1,28867
+JESS:SulfSal-3,5-Sulfosalicylate ion,K1,K1,Lu3+,Yb3+,8.43,8.35,0.08,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:13364:1,JESS:13380:1,JESS:931,JESS:931,5,5,24779
+JESS:SulfSal-3,5-Sulfosalicylate ion,K1,K1,Lu3+,Yb3+,7.3,7.3,0.0,20,1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:13364:2,JESS:13380:2,JESS:906,JESS:906,4,4,24780
+JESS:SulfSal-3,5-Sulfosalicylate ion,K1,K1,Lu3+,Yb3+,8.6,8.5,0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:13364:3,JESS:13380:3,,,1,1,24781
+JESS:SulfSal-3,5-Sulfosalicylate ion,逐级 K₂ 及以上,K2,Lu3+,Yb3+,7.3,6.9,0.4,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:13365:3,JESS:13381:3,,,1,1,27858
+JESS:SulfSal-3,5-Sulfosalicylate ion,逐级 K₂ 及以上,K2,Lu3+,Yb3+,7.03,6.81,0.22,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:13365:1,JESS:13381:1,JESS:931,JESS:931,5,5,27863
+JESS:SulfSal-3,5-Sulfosalicylate ion,逐级 K₂ 及以上,K2,Lu3+,Yb3+,6.0,5.9,0.1,20,1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:13365:2,JESS:13381:2,JESS:906,JESS:906,4,4,27864
+JESS:[18]N2O4:EtCOO*2-2,"1,10-Diaza-4,7,13,16-tetraoxacyclooctadecane-N,N'-di-b-propionate",K1,K1,Lu3+,Yb3+,6.0,6.10,-0.1,25,0.1,mol/L,mol/L,Me4NCl,Me4NCl,单位明确,JESS,JESS,JESS:15349:1,JESS:15348:1,JESS:1335,JESS:1335,3,4,28310
+JESS:[18]N2O4:MeCOO-1,"1,10-Diaza-4,7,13,16-tetraoxacyclooctadecane-N-acetate ion",K1,K1,Lu3+,Yb3+,6.01,6.39,-0.38,25,0.1,mol/L,mol/L,Me4NCl,Me4NCl,单位明确,JESS,JESS,JESS:15330:1,JESS:15329:1,JESS:1335,JESS:1335,4,4,28309
+JESS:[Hex]14DiCOO-2,"Cyclohexane-trans-1,4-dicarboxylate ion",K1,K1,Lu3+,Yb3+,4.3,4.34,-0.04,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:18585:1,JESS:18584:1,JESS:1499,JESS:1499,4,6,28903
+NIST:10085,Hexacyanoferrate(III) ion,K1,K1,Lu3+,Yb3+,3.7,3.7,0.0,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST,NIST,NIST:171771,NIST:171768,,,,,22481
+NIST:6095,"9,20-Dioxo-13,16-dioxa-1,4,7,10,19-pentaazacycloheneicosane-1,4,7-triacetic acid",K1,K1,Lu3+,Yb3+,17.0,17.1,-0.1,25,0.1,source_unspecified,source_unspecified,KCl,KCl,单位待核,NIST,NIST,NIST:103313,NIST:103312,,,,,21894
+NIST:6096,"6,14-Dioxo-1,4,7,10,13-pentaazacyclopentadecane-1,4,10-triacetic acid",K1,K1,Lu3+,Yb3+,14.2,14.4,-0.2,25,0.1,source_unspecified,source_unspecified,KCl,KCl,单位待核,NIST,NIST,NIST:103332,NIST:103331,,,,,21895
+NIST:6187,"cis(CO2H)-2,6-Dicarboxypiperidine-N-acetic acid",K1,K1,Lu3+,Yb3+,11.7,11.7,0.0,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:40707:1,JESS:40726:1,JESS:931,JESS:931,6,6,31836
+NIST:6187,"cis(CO2H)-2,6-Dicarboxypiperidine-N-acetic acid",逐级 K₂ 及以上,K2,Lu3+,Yb3+,8.9,8.9,0.0,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:40708:1,JESS:40727:1,JESS:931,JESS:931,6,6,31837
+NIST:6282,DL-(Butylethylene)dinitrilotetraacetic acid,K1,K1,Lu3+,Yb3+,20.8,20.6,0.2,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:27326:1,JESS:27325:1,JESS:1994,JESS:1994,6,6,30306
+NIST:6311,Trimethylenedinitrilotetraacetic acid (TMDTA),K1,K1,Lu3+,Yb3+,15.54,15.42,0.12,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14383:1,JESS:14379:1,JESS:1974,JESS:1974,6,4,28144
+NIST:6311,Trimethylenedinitrilotetraacetic acid (TMDTA),K1,K1,Lu3+,Yb3+,15.54,15.88,-0.34,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14383:1,JESS:14379:2,JESS:1974,JESS:2043,6,2,28144
+NIST:6311,Trimethylenedinitrilotetraacetic acid (TMDTA),K1,K1,Lu3+,Yb3+,15.54,15.94,-0.4,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14383:1,JESS:14379:3,JESS:1974,JESS:2043,6,2,28144
+NIST:6311,Trimethylenedinitrilotetraacetic acid (TMDTA),K1,K1,Lu3+,Yb3+,15.59,15.47,0.12,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14383:3,JESS:14379:4,JESS:1492,JESS:1492,6,4,28151
+NIST:8953,L-Hydroxybutanedioic acid (Hydroxysuccinic acid)(Malic acid),累积 βₙ,B2,Lu3+,Yb3+,8.67,8.58,0.09,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:68918:2,JESS:68917:3,JESS:11516,JESS:11516,5,2,30301
+NIST:8953,L-Hydroxybutanedioic acid (Hydroxysuccinic acid)(Malic acid),累积 βₙ,B2,Lu3+,Yb3+,8.23,8.28,-0.05,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:68918:1,JESS:68917:1,JESS:6670,JESS:6670,4,2,34152
+NIST:8953,L-Hydroxybutanedioic acid (Hydroxysuccinic acid)(Malic acid),K1,K1,Lu3+,Yb3+,5.1,5.1,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:10595:2,JESS:10608:4,JESS:999,JESS:999,4,4,23517
+NIST:8953,L-Hydroxybutanedioic acid (Hydroxysuccinic acid)(Malic acid),K1,K1,Lu3+,Yb3+,4.96,4.7,0.26,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:10595:1,JESS:10608:1,JESS:6670,JESS:6670,5,5,24737
+NIST:8953,L-Hydroxybutanedioic acid (Hydroxysuccinic acid)(Malic acid),逐级 K₂ 及以上,K2,Lu3+,Yb3+,3.25,3.55,-0.3,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:10596:1,JESS:10609:1,JESS:11516,JESS:11516,5,5,26960
+NIST:8953,L-Hydroxybutanedioic acid (Hydroxysuccinic acid)(Malic acid),逐级 K₂ 及以上,K2,Lu3+,Yb3+,3.6,3.5,0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:10596:2,JESS:10609:3,JESS:999,JESS:999,4,4,26961
+NIST:9285,3-Bromo-2-hydroxy-5-sulfobenzoic acid (3-Bromo-5-sulfosalicylic acid),含氢配合物累积,B(MHL),Lu3+,Yb3+,12.33,12.39,-0.06,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:61201:1,JESS:61196:1,JESS:2270,JESS:2270,6,6,33812
+NIST:9285,3-Bromo-2-hydroxy-5-sulfobenzoic acid (3-Bromo-5-sulfosalicylic acid),累积 βₙ,B2,Lu3+,Yb3+,13.4,13.7,-0.3,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:61199:1,JESS:61194:1,JESS:2270,JESS:2270,6,6,33811
+NIST:9285,3-Bromo-2-hydroxy-5-sulfobenzoic acid (3-Bromo-5-sulfosalicylic acid),K1,K1,Lu3+,Yb3+,7.6,7.83,-0.23,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:61198:1,JESS:61193:1,JESS:2270,JESS:2270,6,6,33808
+NIST:9285,3-Bromo-2-hydroxy-5-sulfobenzoic acid (3-Bromo-5-sulfosalicylic acid),逐级 K₂ 及以上,K2,Lu3+,Yb3+,5.86,5.83,0.03,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:61200:1,JESS:61195:1,JESS:5987,JESS:5987,6,6,33809
+NIST:9436,"2-Nitroso-1-naphthol-4,8-disulfonic acid (Nitroso-Schollkopf's acid)",累积 βₙ,B2,Lu3+,Yb3+,9.91,9.91,0.0,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST,NIST,NIST:163562,NIST:163558,,,,,22367
+NIST:9436,"2-Nitroso-1-naphthol-4,8-disulfonic acid (Nitroso-Schollkopf's acid)",K1,K1,Lu3+,Yb3+,6.67,6.66,0.01,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST,NIST,NIST:163560,NIST:163556,,,,,22366
+NIST:9595,6-Bromo-5-hydroxy-2-hydroxymethyl-4-pyrone (6-Bromokojic acid),K1,K1,Lu3+,Yb3+,5.64,5.68,-0.04,25,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:18962:1,JESS:18961:1,JESS:1526,JESS:1526,6,6,28971
+NIST:9596,5-Hydroxy-2-hydroxymethyl-6-iodo-4-pyrone (6-Iodokojic acid),K1,K1,Lu3+,Yb3+,5.71,5.72,-0.01,25,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:18976:1,JESS:18975:1,JESS:1526,JESS:1526,6,6,28976
+SC:1017,DOTA,K1,K1,Lu3+,Yb3+,23.5,24.0,-0.5,37,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:543:1,SC:Yb:1:696:1,SC:1994TBb|JESS:932,SC:1994TBb|JESS:932,6,6,19449
+SC:1017,DOTA,K1,K1,Lu3+,Yb3+,25.4,25.0,0.4,23,0.1,mol/L,mol/L,NaCl,NaCl,单位明确,JESS,JESS,JESS:26392:2,JESS:37919:1,JESS:1377,JESS:1377,3,4,30210
+SC:1025,HDA,累积 βₙ,B2,Lu3+,Yb3+,11.14,11.19,-0.05,60,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:143:2,SC:Yb:1:195:2,SC:1978NBa|JESS:2261,SC:1978NBa|JESS:2261,5,5,19228
+SC:1025,HDA,累积 βₙ,B3,Lu3+,Yb3+,8.83,8.28,0.55,60,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC+JESS,SC:Lu:1:143:3,SC:Yb:1:195:3,SC:1978NBa,SC:1978NBa|JESS:2261,,3,19229
+SC:1025,HDA,K1,K1,Lu3+,Yb3+,6.44,6.48,-0.04,60,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:143:1,SC:Yb:1:195:1,SC:1978NBa|JESS:2261,SC:1978NBa|JESS:2261,5,5,19227
+SC:104,Tiron,含氢配合物累积,B(MHL2),Lu3+,Yb3+,30.29,30.27,0.02,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:203:3,SC:Yb:1:264:3,SC:1976LAb|JESS:3058,SC:1976LAb|JESS:3058,5,5,347
+SC:104,Tiron,累积 βₙ,B2,Lu3+,Yb3+,22.85,22.76,0.09,25,0.5,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+JESS,JESS:33758:1,SC:Yb:1:264:2,JESS:3058,SC:1976LAb|JESS:3058,5,5,345
+SC:104,Tiron,累积 βₙ,B2,Lu3+,Yb3+,22.86,22.76,0.1,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:203:2,SC:Yb:1:264:2,SC:1976LAb,SC:1976LAb|JESS:3058,,5,345
+SC:104,Tiron,K1,K1,Lu3+,Yb3+,13.29,13.25,0.04,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:203:1,SC:Yb:1:264:1,SC:1976LAb|JESS:3058,SC:1976LAb|JESS:3058,5,5,344
+SC:1054,4-Dimethylamino-benzylidenepyruvic acid,K1,K1,Lu3+,Yb3+,2.367,2.269,0.098,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:427:1,SC:Yb:1:557:1,SC:1987MSa,SC:1987MSa,,,3175
+SC:1055,2-Chloro-4-dimethylamino-benzylidenepyruvic acid,K1,K1,Lu3+,Yb3+,2.248,2.112,0.136,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:425:1,SC:Yb:1:555:1,SC:1987MSa,SC:1987MSa,,,3170
+SC:1084,6-Bromo-5-hydroxy-2-(hydroxymethyl)-4H-pyran-4-one,K1,K1,Lu3+,Yb3+,5.64,5.68,-0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:197:1,SC:Yb:1:255:1,SC:1987PLa,SC:1987PLa,,,10647
+SC:1085,6-Iodo-5-hydroxy-2-hydroxymethyl-4H-pyran-4-one,K1,K1,Lu3+,Yb3+,5.71,5.72,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:198:1,SC:Yb:1:257:1,SC:1987PLa,SC:1987PLa,,,10648
+SC:1100,EDDS,累积 βₙ,B2,Lu3+,Yb3+,20.12,19.89,0.23,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:366:2,SC:Yb:1:480:2,SC:1975DPa,SC:1975DPa,,,21126
+SC:1100,EDDS,指定配体加成,K(M+HL),Lu3+,Yb3+,7.17,7.07,0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:364:2,SC:Yb:1:478:2,SC:1980MMe,SC:1980MMe,,,19389
+SC:1100,EDDS,K1,K1,Lu3+,Yb3+,14.3,14.1,0.2,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14102:2,JESS:14123:2,JESS:999,JESS:999,4,5,1824
+SC:1100,EDDS,K1,K1,Lu3+,Yb3+,14.3,14.13,0.17,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:14102:2,SC:Yb:1:482:1,JESS:999,SC:1971BGb,4,,1824
+SC:1100,EDDS,K1,K1,Lu3+,Yb3+,14.32,14.1,0.22,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:367:1,JESS:14123:2,SC:1971BGb,JESS:999,,5,1824
+SC:1100,EDDS,K1,K1,Lu3+,Yb3+,14.32,14.13,0.19,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:367:1,SC:Yb:1:482:1,SC:1971BGb,SC:1971BGb,,,1824
+SC:1100,EDDS,K1,K1,Lu3+,Yb3+,14.15,14.11,0.04,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:366:1,SC:Yb:1:480:1,SC:1975DPa,SC:1975DPa,,,1826
+SC:1100,EDDS,K1,K1,Lu3+,Yb3+,13.66,13.60,0.06,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:364:1,SC:Yb:1:478:1,SC:1980MMe,SC:1980MMe,,,19388
+SC:1100,EDDS,逐级 K₂ 及以上,K2,Lu3+,Yb3+,4.80,4.25,0.55,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:365:1,SC:Yb:1:479:1,SC:1979MMe,SC:1979MMe,,,21137
+SC:1101,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",累积 βₙ,B2,Lu3+,Yb3+,16.52,16.28,0.24,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:434:2,SC:Yb:1:565:2,SC:1975DPa,SC:1975DPa,,,20994
+SC:1101,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",K1,K1,Lu3+,Yb3+,10.00,9.82,0.18,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:434:1,SC:Yb:1:565:1,SC:1975DPa,SC:1975DPa,,,2010
+SC:1101,"1,2-Diaminoethane-N,N'-di(2-pentane-1,5-dioic acid)",K1,K1,Lu3+,Yb3+,9.50,9.40,0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:435:1,SC:Yb:1:566:1,SC:1973GBd|JESS:999,SC:1973GBd|JESS:999,3,3,2012
+SC:111,Maleic acid,累积 βₙ,B2,Lu3+,Yb3+,5.68,5.73,-0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:115:2,SC:Yb:1:164:2,SC:1970RFa,SC:1970RFa|JESS:11516,,3,4623
+SC:111,Maleic acid,K1,K1,Lu3+,Yb3+,3.59,3.64,-0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:114:1,SC:Yb:1:162:1,SC:1973CDc|JESS:906,SC:1973CDc|SC:1970RFa|JESS:906|JESS:999,5,5|5,3498
+SC:111,Maleic acid,K1,K1,Lu3+,Yb3+,3.60,3.64,-0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:115:1,SC:Yb:1:162:1,SC:1970RFa|JESS:999,SC:1973CDc|SC:1970RFa|JESS:906|JESS:999,5,5|5,3498
+SC:111,Maleic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.08,2.09,-0.01,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:10414:1,JESS:10431:1,JESS:999,JESS:11516,4,3,26920
+SC:1115,"2,5-Dihydroxybenzoic acid",指定配体加成,K(M+H2L),Lu3+,Yb3+,1.74,1.75,-0.01,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:60941:1,JESS:60940:1,JESS:5987,JESS:5987,6,6,33764
+SC:112,Succinic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.76,1.72,0.04,25,0.15,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:121:1,SC:Yb:1:169:1,SC:1968KKc|JESS:5698,SC:1968KKc|JESS:5698,3,3,19210
+SC:112,Succinic acid,指定配体加成,K(MHL+HL),Lu3+,Yb3+,1.3,1.2,0.1,25,0.15,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:121:2,SC:Yb:1:169:2,SC:1968KKc,SC:1968KKc,,,19211
+SC:1142,Glyoxylic acid,累积 βₙ,B2,Lu3+,Yb3+,4.83,4.73,0.1,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:66:2,SC:Yb:1:94:2,SC:1964PSd,SC:1964PSd,,,15850
+SC:1142,Glyoxylic acid,K1,K1,Lu3+,Yb3+,2.68,2.65,0.03,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:66:1,SC:Yb:1:94:1,SC:1964PSd,SC:1964PSd,,,15849
+SC:1142,Glyoxylic acid,逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.7,1.7,0.0,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:66:3,SC:Yb:1:94:3,SC:1964PSd,SC:1964PSd,,,15851
+SC:1148,Arsenazo III,指定配体加成,K(M+H5L),Lu3+,Yb3+,7.21,7.23,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:582:1,SC:Yb:1:749:1,SC:1975NMa,SC:1975NMa,,,16112
+SC:118,IDA,累积 βₙ,B2,Lu3+,Yb3+,13.7,13.3,0.4,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:11176:1,JESS:18220:2,JESS:13242,JESS:13242,5,5,4326
+SC:118,IDA,累积 βₙ,B2,Lu3+,Yb3+,13.7,13.38,0.32,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:11176:1,SC:Yb:1:191:2,JESS:13242,SC:1969PMd,5,,4326
+SC:118,IDA,累积 βₙ,B2,Lu3+,Yb3+,13.7,13.27,0.43,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:11176:1,SC:Yb:1:192:2,JESS:13242,SC:1962THa,5,,4326
+SC:118,IDA,累积 βₙ,B2,Lu3+,Yb3+,13.73,13.3,0.43,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:139:2,JESS:18220:2,SC:1962THa,JESS:13242,,5,4326
+SC:118,IDA,累积 βₙ,B2,Lu3+,Yb3+,13.73,13.38,0.35,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:139:2,SC:Yb:1:191:2,SC:1962THa,SC:1969PMd,,,4326
+SC:118,IDA,累积 βₙ,B2,Lu3+,Yb3+,13.73,13.27,0.46,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:139:2,SC:Yb:1:192:2,SC:1962THa,SC:1962THa,,,4326
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.6,7.5,0.1,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:11175:1,JESS:11193:2,JESS:999|JESS:13242,JESS:999,4|5,4,4325
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.6,7.4,0.2,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:11175:1,JESS:11193:3,JESS:999|JESS:13242,JESS:13242,4|5,5,4325
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.6,7.49,0.11,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:11175:1,SC:Yb:1:191:1,JESS:999|JESS:13242,SC:1969PMd,4|5,,4325
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.6,7.42,0.18,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:11175:1,SC:Yb:1:192:1,JESS:999|JESS:13242,SC:1962THa,4|5,,4325
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.61,7.5,0.11,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:139:1,JESS:11193:2,SC:1962THa,JESS:999,,4,4325
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.61,7.4,0.21,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:139:1,JESS:11193:3,SC:1962THa,JESS:13242,,5,4325
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.61,7.49,0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:139:1,SC:Yb:1:191:1,SC:1962THa,SC:1969PMd,,,4325
+SC:118,IDA,K1,K1,Lu3+,Yb3+,7.61,7.42,0.19,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:139:1,SC:Yb:1:192:1,SC:1962THa,SC:1962THa,,,4325
+SC:118,IDA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,6.12,5.9,0.22,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:11213:1,JESS:11194:1,JESS:999,JESS:999,4,4,27065
+SC:119,EDDA,累积 βₙ,B2,Lu3+,Yb3+,17.57,16.85,0.72,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:231:2,SC:Yb:1:301:2,SC:1962THb,SC:1962THb,,,4079
+SC:119,EDDA,K1,K1,Lu3+,Yb3+,9.09,8.93,0.16,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:231:1,SC:Yb:1:301:1,SC:1962THb|JESS:2028,SC:1962THb|JESS:2028,6,6,4078
+SC:119,EDDA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,8.48,7.92,0.56,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12823:1,JESS:12835:1,JESS:2028,JESS:2028,6,6,27615
+SC:1191,Saccharic acid,K1,K1,Lu3+,Yb3+,4.68,4.67,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:225:1,SC:Yb:1:295:1,SC:1997PPb,SC:1997PPb,,,5125
+SC:120,EDTA,含氢配合物累积,B(MHL),Lu3+,Yb3+,23.31,22.91,0.4,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:77919:1,JESS:78511:1,,,1,1,23672
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.06,19.3,-0.24,20,0.1,mol/L_or_source_unspecified,mol/L,KCl,KCl,单位待核,SC,JESS,SC:Lu:1:379:1,JESS:5498:6,SC:1953WSa,JESS:903,,2,75
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.06,18.68,0.38,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:379:1,SC:Yb:1:493:1,SC:1953WSa,SC:1953WSa,,,75
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.06,18.70,0.36,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:379:1,SC:Yb:1:494:1,SC:1953WSa,SC:1952VIa,,,75
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.81,19.51,0.3,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:16,JESS:5498:18,JESS:1492,JESS:1492,3,3,517
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.8,19.80,0.0,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:12,JESS:5498:10,JESS:1998,JESS:903,3,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.8,19.39,0.41,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:12,JESS:5498:7,JESS:1998,JESS:140,3,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.8,19.7,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:12,JESS:5498:8,JESS:1998,JESS:903|JESS:1995,3,4|5|4,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.8,19.67,0.13,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:5500:12,SC:Yb:1:485:1,JESS:1998,SC:1978NLb,3,,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.8,19.51,0.29,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:5500:12,SC:Yb:1:492:1,JESS:1998,SC:1954SGa|JESS:6950,3,3,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.0,19.80,0.2,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:8,JESS:5498:10,JESS:903|JESS:1995,JESS:903,7|5|6,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.0,19.39,0.61,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:8,JESS:5498:7,JESS:903|JESS:1995,JESS:140,7|5|6,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.0,19.7,0.3,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:8,JESS:5498:8,JESS:903|JESS:1995,JESS:903|JESS:1995,7|5|6,4|5|4,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.0,19.67,0.33,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:5500:8,SC:Yb:1:485:1,JESS:903|JESS:1995,SC:1978NLb,7|5|6,,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.0,19.51,0.49,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:5500:8,SC:Yb:1:492:1,JESS:903|JESS:1995,SC:1954SGa|JESS:6950,7|5|6,3,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.1,19.80,0.3,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:9,JESS:5498:10,JESS:903,JESS:903,3,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.1,19.39,0.71,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:9,JESS:5498:7,JESS:903,JESS:140,3,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.1,19.7,0.4,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:5500:9,JESS:5498:8,JESS:903,JESS:903|JESS:1995,3,4|5|4,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.1,19.67,0.43,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:5500:9,SC:Yb:1:485:1,JESS:903,SC:1978NLb,3,,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,20.1,19.51,0.59,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:5500:9,SC:Yb:1:492:1,JESS:903,SC:1954SGa|JESS:6950,3,3,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.99,19.80,0.19,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:369:1,JESS:5498:10,SC:1978NLb,JESS:903,,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.99,19.39,0.6,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:369:1,JESS:5498:7,SC:1978NLb,JESS:140,,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.99,19.7,0.29,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:369:1,JESS:5498:8,SC:1978NLb,JESS:903|JESS:1995,,4|5|4,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.99,19.67,0.32,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:369:1,SC:Yb:1:485:1,SC:1978NLb,SC:1978NLb,,,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.99,19.51,0.48,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:369:1,SC:Yb:1:492:1,SC:1978NLb,SC:1954SGa|JESS:6950,,3,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.83,19.80,0.03,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:378:1,JESS:5498:10,SC:1954SGa,JESS:903,,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.83,19.39,0.44,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:378:1,JESS:5498:7,SC:1954SGa,JESS:140,,2,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.83,19.7,0.13,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:378:1,JESS:5498:8,SC:1954SGa,JESS:903|JESS:1995,,4|5|4,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.83,19.67,0.16,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:378:1,SC:Yb:1:485:1,SC:1954SGa,SC:1978NLb,,,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.83,19.51,0.32,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:378:1,SC:Yb:1:492:1,SC:1954SGa,SC:1954SGa|JESS:6950,,3,518
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,22.45,21.96,0.49,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:5500:14,JESS:5498:14,,,1,1,1832
+SC:120,EDTA,K1,K1,Lu3+,Yb3+,19.14,18.99,0.15,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:376:1,SC:Yb:1:490:1,SC:1959BDb,SC:1959BDb,,,3701
+SC:1246,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",累积 βₙ,B2,Lu3+,Yb3+,6.05,5.91,0.14,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:232:2,SC:Yb:1:307:2,SC:1979PPa,SC:1979PPa,,,15981
+SC:1246,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",K1,K1,Lu3+,Yb3+,3.58,3.50,0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:232:1,SC:Yb:1:307:1,SC:1979PPa,SC:1979PPa,,,15980
+SC:1246,"2,3-Dihydroxy-2,3-dimethylbutanoic acid",逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.30,1.20,0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:232:3,SC:Yb:1:307:3,SC:1979PPa,SC:1979PPa,,,15982
+SC:1361,Phenylacetic,K1,K1,Lu3+,Yb3+,1.82,1.80,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:291:1,SC:Yb:1:378:1,SC:1996HYa|SC:1990HYa|JESS:11516,SC:1996HYa|SC:1990HYa|JESS:11516,5,5,19340
+SC:1370,3-Hydroxybenzoic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.94,1.93,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:258:1,SC:Yb:1:336:1,SC:1988LLa,SC:1988LLa,,,20755
+SC:1370,3-Hydroxybenzoic acid,K1,K1,Lu3+,Yb3+,1.9,1.9,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36657:1,JESS:36656:1,JESS:3893,JESS:3893,6,6,31333
+SC:1371,4-Hydroxybenzoic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,2.10,2.28,-0.18,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:261:1,SC:Yb:1:338:1,SC:1988LLa,SC:1988LLa,,,19316
+SC:1371,4-Hydroxybenzoic acid,K1,K1,Lu3+,Yb3+,2.1,2.3,-0.2,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36670:1,JESS:36669:1,JESS:3893,JESS:3893,6,6,19315
+SC:1371,4-Hydroxybenzoic acid,K1,K1,Lu3+,Yb3+,2.1,1.69,0.41,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:36670:1,SC:Yb:1:337:1,JESS:3893,SC:1999YKa,6,,19315
+SC:1371,4-Hydroxybenzoic acid,K1,K1,Lu3+,Yb3+,1.61,2.3,-0.69,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:260:1,JESS:36669:1,SC:1999YKa,JESS:3893,,6,19315
+SC:1371,4-Hydroxybenzoic acid,K1,K1,Lu3+,Yb3+,1.61,1.69,-0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:260:1,SC:Yb:1:337:1,SC:1999YKa,SC:1999YKa,,,19315
+SC:1373,p-Anisic acid,K1,K1,Lu3+,Yb3+,2.0,2.0,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36517:1,JESS:36516:1,JESS:3914,JESS:3914,5,5,16022
+SC:1373,p-Anisic acid,K1,K1,Lu3+,Yb3+,2.0,2.01,-0.01,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:36517:1,SC:Yb:1:385:1,JESS:3914,SC:1988CLb,5,,16022
+SC:1373,p-Anisic acid,K1,K1,Lu3+,Yb3+,2.01,2.0,0.01,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:298:1,JESS:36516:1,SC:1988CLb,JESS:3914,,5,16022
+SC:1373,p-Anisic acid,K1,K1,Lu3+,Yb3+,2.01,2.01,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:298:1,SC:Yb:1:385:1,SC:1988CLb,SC:1988CLb,,,16022
+SC:1376,4-Aminobenzoic acid,K1,K1,Lu3+,Yb3+,1.96,1.96,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:269:1,SC:Yb:1:345:1,SC:1999YKa,SC:1999YKa,,,19323
+SC:1376,4-Aminobenzoic acid,K1,K1,Lu3+,Yb3+,2.17,2.15,0.02,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:270:1,SC:Yb:1:346:1,SC:1977EBa,SC:1977EBa,,,19324
+SC:138,"7-Oxa-bicyclo[2.2.1]-heptan-2,3-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,9.96,9.83,0.13,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:302:2,SC:Yb:1:390:2,SC:1996SZa,SC:1996SZa,,,16025
+SC:138,"7-Oxa-bicyclo[2.2.1]-heptan-2,3-dicarboxylic acid",K1,K1,Lu3+,Yb3+,5.90,5.88,0.02,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:302:1,SC:Yb:1:390:1,SC:1996SZa,SC:1996SZa,,,16024
+SC:14,Salicylic acid,累积 βₙ,B2,Lu3+,Yb3+,3.75,3.45,0.3,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38198:1,JESS:40184:1,JESS:2261,JESS:2261,5,5,407
+SC:14,Salicylic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.7,1.8,-0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:60823:1,JESS:60822:1,JESS:6794,JESS:6794,6,6,6627
+SC:14,Salicylic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.7,1.78,-0.08,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:60823:1,SC:Yb:1:335:1,JESS:6794,SC:1989HMa,6,,6627
+SC:14,Salicylic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.65,1.8,-0.15,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:255:1,JESS:60822:1,SC:1989HMa,JESS:6794,,6,6627
+SC:14,Salicylic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.65,1.78,-0.13,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:255:1,SC:Yb:1:335:1,SC:1989HMa,SC:1989HMa,,,6627
+SC:14,Salicylic acid,指定配体加成,K(MHL+HL),Lu3+,Yb3+,2.10,1.67,0.43,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:255:2,SC:Yb:1:335:2,SC:1989HMa,SC:1989HMa,,,19311
+SC:14,Salicylic acid,K1,K1,Lu3+,Yb3+,1.65,1.78,-0.13,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38197:1,JESS:40183:1,JESS:2261,JESS:2261,5,5,406
+SC:143,"1,4,7,10,13,16-Hexaazacyclooctadecane",K1,K1,Lu3+,Yb3+,11.8,11.2,0.6,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:453:1,SC:Yb:1:592:1,SC:1988SJb,SC:1988SJb,,,19417
+SC:15,Sulfate,累积 βₙ,B2,Lu3+,Yb3+,5.52,5.05,0.47,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:54049:1,JESS:54048:2,,JESS:8402,1,5,135
+SC:15,Sulfate,累积 βₙ,B2,Lu3+,Yb3+,5.52,5.2,0.32,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:54049:1,NIST:175881,,JESS:2556,1,4,135
+SC:15,Sulfate,累积 βₙ,B2,Lu3+,Yb3+,5.3,5.05,0.25,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:54049:2,JESS:54048:2,JESS:2556,JESS:8402,3,5,135
+SC:15,Sulfate,累积 βₙ,B2,Lu3+,Yb3+,5.3,5.2,0.1,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:54049:2,NIST:175881,JESS:2556,JESS:2556,3,4,135
+SC:15,Sulfate,累积 βₙ,B2,Lu3+,Yb3+,5.2,5.05,0.15,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST,JESS,NIST:175895,JESS:54048:2,,JESS:8402,,5,135
+SC:15,Sulfate,累积 βₙ,B2,Lu3+,Yb3+,5.2,5.2,0.0,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST,NIST+JESS,NIST:175895,NIST:175881,,JESS:2556,,4,135
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.498,3.58,-0.082,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:1,JESS:53290:1,,JESS:931,1,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.498,3.33,0.168,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:1,JESS:53290:3,,JESS:5398|JESS:8402,1,3|4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.498,3.51,-0.012,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:1,JESS:53290:5,,JESS:5398,1,4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.498,3.59,-0.092,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:1,JESS:53290:6,,JESS:5690,1,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.498,3.06,0.438,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:1,JESS:53290:8,,JESS:8781,1,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.498,3.50,-0.002,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:1,JESS:53290:9,,JESS:22958,1,5,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.498,3.55,-0.052,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST,JESS:53292:1,NIST:175875,,,1,,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.49,3.58,-0.09,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:2,JESS:53290:1,JESS:5398|JESS:8402,JESS:931,4|4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.49,3.33,0.16,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:2,JESS:53290:3,JESS:5398|JESS:8402,JESS:5398|JESS:8402,4|4,3|4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.49,3.51,-0.02,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:2,JESS:53290:5,JESS:5398|JESS:8402,JESS:5398,4|4,4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.49,3.59,-0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:2,JESS:53290:6,JESS:5398|JESS:8402,JESS:5690,4|4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.49,3.06,0.43,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:2,JESS:53290:8,JESS:5398|JESS:8402,JESS:8781,4|4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.49,3.50,-0.01,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:2,JESS:53290:9,JESS:5398|JESS:8402,JESS:22958,4|4,5,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.49,3.55,-0.06,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST,JESS:53292:2,NIST:175875,JESS:5398|JESS:8402,,4|4,,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.59,3.58,0.01,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:4,JESS:53290:1,JESS:5690,JESS:931,4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.59,3.33,0.26,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:4,JESS:53290:3,JESS:5690,JESS:5398|JESS:8402,4,3|4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.59,3.51,0.08,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:4,JESS:53290:5,JESS:5690,JESS:5398,4,4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.59,3.59,0.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:4,JESS:53290:6,JESS:5690,JESS:5690,4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.59,3.06,0.53,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:4,JESS:53290:8,JESS:5690,JESS:8781,4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.59,3.50,0.09,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:4,JESS:53290:9,JESS:5690,JESS:22958,4,5,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.59,3.55,0.04,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST,JESS:53292:4,NIST:175875,JESS:5690,,4,,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.01,3.58,-0.57,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:6,JESS:53290:1,JESS:8781,JESS:931,3,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.01,3.33,-0.32,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:6,JESS:53290:3,JESS:8781,JESS:5398|JESS:8402,3,3|4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.01,3.51,-0.5,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:6,JESS:53290:5,JESS:8781,JESS:5398,3,4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.01,3.59,-0.58,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:6,JESS:53290:6,JESS:8781,JESS:5690,3,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.01,3.06,-0.05,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:6,JESS:53290:8,JESS:8781,JESS:8781,3,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.01,3.50,-0.49,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:6,JESS:53290:9,JESS:8781,JESS:22958,3,5,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.01,3.55,-0.54,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST,JESS:53292:6,NIST:175875,JESS:8781,,3,,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.51,3.58,-0.07,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:8,JESS:53290:1,JESS:22958,JESS:931,5,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.51,3.33,0.18,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:8,JESS:53290:3,JESS:22958,JESS:5398|JESS:8402,5,3|4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.51,3.51,0.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:8,JESS:53290:5,JESS:22958,JESS:5398,5,4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.51,3.59,-0.08,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:8,JESS:53290:6,JESS:22958,JESS:5690,5,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.51,3.06,0.45,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:8,JESS:53290:8,JESS:22958,JESS:8781,5,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.51,3.50,0.01,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53292:8,JESS:53290:9,JESS:22958,JESS:22958,5,5,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.51,3.55,-0.04,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST,JESS:53292:8,NIST:175875,JESS:22958,,5,,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.52,3.58,-0.06,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:175888,JESS:53290:1,JESS:5398,JESS:931,4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.52,3.33,0.19,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:175888,JESS:53290:3,JESS:5398,JESS:5398|JESS:8402,4,3|4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.52,3.51,0.01,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:175888,JESS:53290:5,JESS:5398,JESS:5398,4,4,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.52,3.59,-0.07,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:175888,JESS:53290:6,JESS:5398,JESS:5690,4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.52,3.06,0.46,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:175888,JESS:53290:8,JESS:5398,JESS:8781,4,3,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.52,3.50,0.02,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:175888,JESS:53290:9,JESS:5398,JESS:22958,4,5,134
+SC:15,Sulfate,K1,K1,Lu3+,Yb3+,3.52,3.55,-0.03,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST+JESS,NIST,NIST:175888,NIST:175875,JESS:5398,,4,,134
+SC:15,Sulfate,逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.8,1.72,0.08,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53293:1,JESS:53291:1,JESS:5398|JESS:8402,JESS:5398|JESS:8402,5|4,5|4,22872
+SC:15,Sulfate,逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.8,1.6,0.2,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:53293:1,JESS:53291:2,JESS:5398|JESS:8402,JESS:5690,5|4,3,22872
+SC:1538,Quinoline,K1,K1,Lu3+,Yb3+,4.02,4.03,-0.01,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:321:1,SC:Yb:1:418:1,SC:1991KBb,SC:1991KBb,,,19370
+SC:1567,"1,4,10-Trioxa-7,13-diazacyclopentadecane-N,N'-diethanoic acid",K1,K1,Lu3+,Yb3+,10.3,10.8,-0.5,25,0.1,mol/L,mol/L,Me4NCl,Me4NCl,单位明确,JESS,JESS,JESS:39907:1,JESS:39906:1,JESS:1491,JESS:1491,5,5,21006
+SC:1568,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane-N,N'-diethanoic acid",K1,K1,Lu3+,Yb3+,10.84,10.90,-0.06,25,0.1,mol/L,mol/L,Me4NCl,Me4NCl,单位明确,JESS,JESS,JESS:15292:2,JESS:15293:1,JESS:6644,JESS:6644,3,3,21014
+SC:1589,Anthranilic,累积 βₙ,B2,Lu3+,Yb3+,4.53,4.40,0.13,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:266:2,SC:Yb:1:342:2,SC:1989HMa,SC:1989HMa,,,4719
+SC:1589,Anthranilic,K1,K1,Lu3+,Yb3+,2.22,2.24,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:266:1,SC:Yb:1:342:1,SC:1989HMa,SC:1989HMa,,,4718
+SC:1589,Anthranilic,K1,K1,Lu3+,Yb3+,2.22,4.88,-2.66,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:266:1,SC:Yb:1:343:1,SC:1989HMa,SC:1982KYc,,,4718
+SC:1589,Anthranilic,K1,K1,Lu3+,Yb3+,4.67,2.24,2.43,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:267:1,SC:Yb:1:342:1,SC:1982KYc,SC:1989HMa,,,4718
+SC:1589,Anthranilic,K1,K1,Lu3+,Yb3+,4.67,4.88,-0.21,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:267:1,SC:Yb:1:343:1,SC:1982KYc,SC:1982KYc,,,4718
+SC:1593,"2,2'-Oxybis(propyliminodiethanoic acid)",指定配体加成,K(M+HL),Lu3+,Yb3+,8.13,8.09,0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:500:2,SC:Yb:1:648:2,SC:1984TPa,SC:1984TPa,,,18589
+SC:1593,"2,2'-Oxybis(propyliminodiethanoic acid)",K1,K1,Lu3+,Yb3+,12.14,12.08,0.06,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:500:1,SC:Yb:1:648:1,SC:1984TPa,SC:1984TPa,,,18588
+SC:1594,2-(5-Bromo-2-pyridylazo)-5-(N-propyl-3-sulfopropylamino)phenol,指定配体加成,K(M+HL),Lu3+,Yb3+,2.79,2.79,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC,SC,SC:Lu:1:554:2,SC:Yb:1:707:2,SC:1988OHa,SC:1988OHa,,,19456
+SC:1594,2-(5-Bromo-2-pyridylazo)-5-(N-propyl-3-sulfopropylamino)phenol,K1,K1,Lu3+,Yb3+,8.77,8.77,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC,SC,SC:Lu:1:554:1,SC:Yb:1:707:1,SC:1988OHa,SC:1988OHa,,,19455
+SC:1595,2-Nitroso-5-(N-propyl-3-sulfopropylamino)phenol,K1,K1,Lu3+,Yb3+,6.03,6.13,-0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:429:1,SC:Yb:1:560:1,SC:1988YSa,SC:1988YSa,,,1996
+SC:1600,2-Phenyl-2-methoxyethanoic acid,累积 βₙ,B2,Lu3+,Yb3+,3.97,4.10,-0.13,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:331:2,SC:Yb:1:432:2,SC:1989HMa,SC:1989HMa,,,19373
+SC:1600,2-Phenyl-2-methoxyethanoic acid,K1,K1,Lu3+,Yb3+,2.31,2.23,0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:331:1,SC:Yb:1:432:1,SC:1989HMa,SC:1989HMa,,,19372
+SC:1601,Tropic acid,累积 βₙ,B2,Lu3+,Yb3+,4.0,4.0,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:68726:1,JESS:68724:1,JESS:6794,JESS:6794,5,5,19375
+SC:1601,Tropic acid,累积 βₙ,B2,Lu3+,Yb3+,4.0,3.98,0.02,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:68726:1,SC:Yb:1:433:2,JESS:6794,SC:1989HMa,5,,19375
+SC:1601,Tropic acid,累积 βₙ,B2,Lu3+,Yb3+,3.97,4.0,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:332:2,JESS:68724:1,SC:1989HMa,JESS:6794,,5,19375
+SC:1601,Tropic acid,累积 βₙ,B2,Lu3+,Yb3+,3.97,3.98,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:332:2,SC:Yb:1:433:2,SC:1989HMa,SC:1989HMa,,,19375
+SC:1601,Tropic acid,K1,K1,Lu3+,Yb3+,2.1,2.05,0.05,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+JESS,JESS:68725:1,SC:Yb:1:433:1,JESS:6794,SC:1989HMa|JESS:6794,5,5,19374
+SC:1601,Tropic acid,K1,K1,Lu3+,Yb3+,2.09,2.05,0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:332:1,SC:Yb:1:433:1,SC:1989HMa,SC:1989HMa|JESS:6794,,5,19374
+SC:1603,HBIDA,累积 βₙ,B2,Lu3+,Yb3+,27.76,26.67,1.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:407:2,SC:Yb:1:530:2,SC:1989YSa,SC:1989YSa,,,16071
+SC:1603,HBIDA,累积 βₙ,B2,Lu3+,Yb3+,25.88,25.83,0.05,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:408:2,SC:Yb:1:531:2,SC:1983MSc,SC:1983MSc,,,19412
+SC:1603,HBIDA,指定配体加成,K(M+HL),Lu3+,Yb3+,6.71,6.44,0.27,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:407:3,SC:Yb:1:530:3,SC:1989YSa,SC:1989YSa,,,8899
+SC:1603,HBIDA,K1,K1,Lu3+,Yb3+,14.87,14.54,0.33,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:407:1,SC:Yb:1:530:1,SC:1989YSa,SC:1989YSa,,,6887
+SC:1603,HBIDA,K1,K1,Lu3+,Yb3+,14.62,14.57,0.05,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:408:1,SC:Yb:1:531:1,SC:1983MSc,SC:1983MSc,,,19411
+SC:1619,Isophthalic aci,K1,K1,Lu3+,Yb3+,2.58,2.59,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:288:1,SC:Yb:1:375:1,SC:1982CBc,SC:1982CBc,,,16015
+SC:1621,Hemimellitic ac,指定配体加成,K(M+HL),Lu3+,Yb3+,2.93,2.88,0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+NIST,SC+NIST,SC:Lu:1:320:2,SC:Yb:1:417:2,SC:1994CRa,SC:1994CRa,,,16035
+SC:1621,Hemimellitic ac,K1,K1,Lu3+,Yb3+,4.80,4.80,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+NIST,SC+NIST,SC:Lu:1:320:1,SC:Yb:1:417:1,SC:1994CRa,SC:1994CRa,,,16034
+SC:164,Acetylacetone,累积 βₙ,B2,Lu3+,Yb3+,10.73,10.74,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:166:2,SC:Yb:1:226:2,SC:1995PAa,SC:1995PAa,,,19241
+SC:164,Acetylacetone,累积 βₙ,B3,Lu3+,Yb3+,15.9,14.9,1.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:39514:1,JESS:18161:2,,,1,1,22401
+SC:164,Acetylacetone,K1,K1,Lu3+,Yb3+,6.04,6.05,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:166:1,SC:Yb:1:226:1,SC:1995PAa,SC:1995PAa,,,13317
+SC:164,Acetylacetone,逐级 K₂ 及以上,K3,Lu3+,Yb3+,3.59,3.57,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:166:3,SC:Yb:1:226:3,SC:1995PAa,SC:1995PAa,,,19242
+SC:164,Acetylacetone,逐级 K₂ 及以上,K3,Lu3+,Yb3+,3.7,3.7,0.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:11423:1,JESS:11450:1,,,1,1,27195
+SC:1643,Croconic acid,累积 βₙ,B2,Lu3+,Yb3+,4.45,4.57,-0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:158:2,SC:Yb:1:219:2,SC:1978COa,SC:1978COa,,,15926
+SC:1643,Croconic acid,K1,K1,Lu3+,Yb3+,2.91,2.93,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:158:1,SC:Yb:1:219:1,SC:1978COa,SC:1978COa,,,6330
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,16.60,16.57,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:412:1,SC:Yb:1:536:1,SC:1980KBc,SC:1980KBc,,,1942
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,15.98,15.87,0.11,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:411:1,SC:Yb:1:535:1,SC:1981NSc,SC:1981NSc,,,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,15.98,20.40,-4.42,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:411:1,SC:Yb:1:537:1,SC:1981NSc,SC:1978NLb|JESS:1978,,6,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,15.98,20.25,-4.27,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:411:1,SC:Yb:1:538:1,SC:1981NSc,SC:1964ICb|JESS:3272,,6,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,20.64,15.87,4.77,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:413:1,SC:Yb:1:535:1,SC:1978NLb|JESS:1978,SC:1981NSc,6,,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,20.64,20.40,0.24,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:413:1,SC:Yb:1:537:1,SC:1978NLb|JESS:1978,SC:1978NLb|JESS:1978,6,6,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,20.64,20.25,0.39,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:413:1,SC:Yb:1:538:1,SC:1978NLb|JESS:1978,SC:1964ICb|JESS:3272,6,6,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,20.56,15.87,4.69,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:414:1,SC:Yb:1:535:1,SC:1964ICb|JESS:3272,SC:1981NSc,6,,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,20.56,20.40,0.16,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:414:1,SC:Yb:1:537:1,SC:1964ICb|JESS:3272,SC:1978NLb|JESS:1978,6,6,1943
+SC:1655,PDTA,K1,K1,Lu3+,Yb3+,20.56,20.25,0.31,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:414:1,SC:Yb:1:538:1,SC:1964ICb|JESS:3272,SC:1964ICb|JESS:3272,6,6,1943
+SC:1742,BDTA,K1,K1,Lu3+,Yb3+,21.3,21.3,0.0,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14503:1,JESS:14514:1,JESS:2005,JESS:2005,5,5,3184
+SC:1742,BDTA,K1,K1,Lu3+,Yb3+,21.3,21.29,0.01,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:14503:1,SC:Yb:1:573:1,JESS:2005,SC:1966NSb,5,,3184
+SC:1742,BDTA,K1,K1,Lu3+,Yb3+,21.33,21.3,0.03,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:441:1,JESS:14514:1,SC:1966NSb,JESS:2005,,5,3184
+SC:1742,BDTA,K1,K1,Lu3+,Yb3+,21.33,21.29,0.04,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:441:1,SC:Yb:1:573:1,SC:1966NSb,SC:1966NSb,,,3184
+SC:176,Phosphate,累积 βₙ,B2,Lu3+,Yb3+,21.9,21.79,0.11,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:72311:1,JESS:72309:1,JESS:8712,JESS:8712,1|4,4,34347
+SC:176,Phosphate,指定配体加成,K(M+H2L),Lu3+,Yb3+,2.38,2.32,0.06,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:7556:1,JESS:7614:1,JESS:8781,JESS:8781,3,3,3411
+SC:176,Phosphate,指定配体加成,K(M+HL),Lu3+,Yb3+,5.75,5.73,0.02,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:72204:1,JESS:72203:1,JESS:8781,JESS:8781,3,3,879
+SC:176,Phosphate,K1,K1,Lu3+,Yb3+,12.99,12.94,0.05,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:72310:1,JESS:72308:1,JESS:8712,JESS:8712,1|4,4,652
+SC:1800,Kojic acid,K1,K1,Lu3+,Yb3+,6.334,6.364,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:200:1,SC:Yb:1:261:1,SC:1987PEa,SC:1987PEa,,,2817
+SC:1814,2-Nitroso-1-hydroxynaphthalene-8-sulfonic acid,K1,K1,Lu3+,Yb3+,5.06,5.06,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:351:1,SC:Yb:1:455:1,SC:1978PPb,SC:1978PPb,,,4449
+SC:1880,N-(6-Methyl-2-pyridylmethyl)iminodiethanoic acid,累积 βₙ,B2,Lu3+,Yb3+,12.99,12.98,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:409:2,SC:Yb:1:534:2,SC:1964THa,SC:1964THa,,,16074
+SC:1880,N-(6-Methyl-2-pyridylmethyl)iminodiethanoic acid,K1,K1,Lu3+,Yb3+,7.60,7.65,-0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:409:1,SC:Yb:1:534:1,SC:1964THa|JESS:999,SC:1964THa|JESS:999,6,6,16073
+SC:1880,N-(6-Methyl-2-pyridylmethyl)iminodiethanoic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,5.39,5.33,0.06,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14307:1,JESS:14321:1,JESS:999,JESS:999,6,6,28143
+SC:190,MIDA,累积 βₙ,B2,Lu3+,Yb3+,13.43,13.64,-0.21,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:178:2,SC:Yb:1:236:2,SC:1980MGc,SC:1980MGc,,,1221
+SC:190,MIDA,累积 βₙ,B3,Lu3+,Yb3+,15.41,15.91,-0.5,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:178:3,SC:Yb:1:236:3,SC:1980MGc,SC:1980MGc,,,15937
+SC:190,MIDA,K1,K1,Lu3+,Yb3+,7.34,7.42,-0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:178:1,SC:Yb:1:236:1,SC:1980MGc,SC:1980MGc,,,1220
+SC:1901,"1,2-Diaminobenzene-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,16.26,16.06,0.2,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+NIST,SC+NIST,SC:Lu:1:472:1,SC:Yb:1:619:1,SC:1992YNa,SC:1992YNa,,,584
+SC:191,NTA,多核累积,B(M2L3),Lu3+,Yb3+,38.81,38.56,0.25,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:220:1,SC:Yb:1:286:1,SC:1957NOa,SC:1957NOa,,,15971
+SC:191,NTA,累积 βₙ,B2,Lu3+,Yb3+,21.90,21.69,0.21,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:62700:3,SC:Yb:1:285:2,JESS:11516,SC:1962MFb|JESS:11516,5,5,15970
+SC:191,NTA,累积 βₙ,B2,Lu3+,Yb3+,21.91,21.69,0.22,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:219:2,SC:Yb:1:285:2,SC:1962MFb,SC:1962MFb|JESS:11516,,5,15970
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.24,12.14,0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:9179:9,JESS:9177:10,JESS:8698,JESS:8698,5,5,368
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.24,12.17,0.07,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:9179:9,SC:Yb:1:277:1,JESS:8698,SC:1997LBb,5,,368
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.25,12.14,0.11,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:211:1,JESS:9177:10,SC:1997LBb,JESS:8698,,5,368
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.25,12.17,0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:211:1,SC:Yb:1:277:1,SC:1997LBb,SC:1997LBb,,,368
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.45,12.38,0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:212:1,SC:Yb:1:278:1,SC:1980NSf,SC:1980NSf,,,370
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.45,12.40,0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:212:1,SC:Yb:1:285:1,SC:1980NSf,SC:1962MFb|JESS:1118,,5,370
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.49,12.38,0.11,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:219:1,SC:Yb:1:278:1,SC:1962MFb|JESS:1118,SC:1980NSf,5,,370
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.49,12.40,0.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:219:1,SC:Yb:1:285:1,SC:1962MFb|JESS:1118,SC:1962MFb|JESS:1118,5,5,370
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.40,12.20,0.2,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:2,JESS:9177:3,JESS:1118,JESS:1118,6,6|5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.40,12.37,0.03,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:2,JESS:9177:4,JESS:1118,JESS:1118,6,5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.40,12.08,0.32,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:9179:2,SC:Yb:1:287:1,JESS:1118,SC:1956SGa|JESS:1118,6,5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.47,12.20,0.27,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:3,JESS:9177:3,JESS:1118,JESS:1118,5,6|5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.47,12.37,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:3,JESS:9177:4,JESS:1118,JESS:1118,5,5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.47,12.08,0.39,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:9179:3,SC:Yb:1:287:1,JESS:1118,SC:1956SGa|JESS:1118,5,5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.32,12.20,0.12,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:4,JESS:9177:3,JESS:1118,JESS:1118,5,6|5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.32,12.37,-0.05,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:4,JESS:9177:4,JESS:1118,JESS:1118,5,5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.32,12.08,0.24,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:9179:4,SC:Yb:1:287:1,JESS:1118,SC:1956SGa|JESS:1118,5,5,371
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.54,12.45,0.09,35,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:17,JESS:9177:18,JESS:1118,JESS:1118,6,5,2881
+SC:191,NTA,K1,K1,Lu3+,Yb3+,10.94,10.82,0.12,25,1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:9179:12,JESS:9177:13,JESS:8698,JESS:8698,5,5,4153
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.55,12.45,0.1,30,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:16,JESS:9177:17,JESS:1118,JESS:1118,5,5,13916
+SC:191,NTA,K1,K1,Lu3+,Yb3+,14.10,14.00,0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:9179:6,JESS:9177:7,JESS:8698,JESS:8698,4,4,21839
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.48,12.39,0.09,15,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:1,JESS:9177:1,JESS:1118,JESS:1118,5,5,23736
+SC:191,NTA,K1,K1,Lu3+,Yb3+,12.58,12.48,0.1,40,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9179:18,JESS:9177:19,JESS:1118,JESS:1118,5,5,23746
+SC:191,NTA,K1,K1,Lu3+,Yb3+,11.18,11.13,0.05,25,0.7,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:9179:11,JESS:9177:12,JESS:8698,JESS:8698,5,5,23756
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.42,9.29,0.13,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:5,JESS:9178:6,JESS:1118,JESS:1118,5,5,13919
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,8.60,8.53,0.07,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:213:1,SC:Yb:1:279:1,SC:1978GHb|JESS:11516,SC:1978GHb|JESS:11516,5,5,15969
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.49,9.36,0.13,15,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:1,JESS:9178:1,JESS:1118,JESS:1118,5,5,26503
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.4,9.28,0.12,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:2,JESS:9178:3,JESS:1118,JESS:1118,4,6,26504
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.4,9.33,0.07,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:2,JESS:9178:4,JESS:1118,JESS:1118,4,5,26504
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.33,9.28,0.05,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:3,JESS:9178:3,JESS:1118,JESS:1118,5,6,26504
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.33,9.33,0.0,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:3,JESS:9178:4,JESS:1118,JESS:1118,5,5,26504
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.44,9.28,0.16,30,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:6,JESS:9178:7,JESS:1118,JESS:1118,5,5,26505
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.39,9.25,0.14,35,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:7,JESS:9178:8,JESS:1118,JESS:1118,5,5,26506
+SC:191,NTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,9.41,9.23,0.18,40,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:9180:8,JESS:9178:9,JESS:1118,JESS:1118,5,5,26507
+SC:1919,"1-Phenyl-ethylenediamine-N,N,N',N'-tetraethanoic acid (DL)",K1,K1,Lu3+,Yb3+,19.83,19.68,0.15,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:534:1,SC:Yb:1:685:1,SC:1969NDb,SC:1969NDb,,,2189
+SC:192,HIMDA,累积 βₙ,B2,Lu3+,Yb3+,17.52,17.12,0.4,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:229:2,SC:Yb:1:298:2,SC:1963TLa,SC:1963TLa,,,14069
+SC:192,HIMDA,累积 βₙ,B2,Lu3+,Yb3+,17.05,16.90,0.15,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC,SC,SC:Lu:1:227:2,SC:Yb:1:296:2,SC:1966JMc,SC:1966JMc,,,15977
+SC:192,HIMDA,累积 βₙ,B2,Lu3+,Yb3+,16.38,16.37,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC+JESS,SC:Lu:1:228:2,SC:Yb:1:297:1,SC:1965DTa,SC:1965DTa|JESS:999,,6,15979
+SC:192,HIMDA,K1,K1,Lu3+,Yb3+,9.50,9.38,0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:229:1,SC:Yb:1:298:1,SC:1963TLa|JESS:999,SC:1963TLa|JESS:999,6,6,4393
+SC:192,HIMDA,K1,K1,Lu3+,Yb3+,8.6,8.5,0.1,20,1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12754:2,JESS:12732:2,JESS:999,JESS:999,4,4,15974
+SC:192,HIMDA,K1,K1,Lu3+,Yb3+,8.62,8.5,0.12,20,1.0,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:226:1,JESS:12732:2,SC:1974CMd,JESS:999,,4,15974
+SC:192,HIMDA,K1,K1,Lu3+,Yb3+,9.1,9.1,0.0,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:227:1,SC:Yb:1:296:1,SC:1966JMc|JESS:999,SC:1966JMc|JESS:999,4,4,15976
+SC:192,HIMDA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,7.95,7.8,0.15,20,0.1,mol/L,mol/L,NaNO3,NaNO3,单位明确,JESS,JESS,JESS:12755:1,JESS:12733:1,JESS:999,JESS:999,6,4,4009
+SC:192,HIMDA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,7.83,7.71,0.12,20,1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12755:2,JESS:12733:2,JESS:999,JESS:999,6,6,27599
+SC:192,HIMDA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,8.02,7.74,0.28,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12755:4,JESS:12733:3,JESS:999,JESS:999,4,4,27600
+SC:198,Pyrophosphate,多核累积,B(M2L),Lu3+,Yb3+,22.23,21.88,0.35,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST+JESS,NIST+JESS,NIST:174698,NIST:174696,JESS:931,JESS:931,4,4,22526
+SC:198,Pyrophosphate,累积 βₙ,B2,Lu3+,Yb3+,23.51,19.4,4.11,25,0.0,mol/L_or_source_unspecified,source_unspecified,none,,单位待核,SC,NIST+JESS,SC:Lu:1:55:1,NIST:174695,SC:1967SSo,JESS:931,,4,14473
+SC:198,Pyrophosphate,累积 βₙ,B2,Lu3+,Yb3+,23.51,21.88,1.63,25,0.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,none,none,单位待核,SC,SC,SC:Lu:1:55:1,SC:Yb:1:73:1,SC:1967SSo,SC:1967SSo,,,14473
+SC:198,Pyrophosphate,指定配体加成,K(M+H2L),Lu3+,Yb3+,4.36,4.24,0.12,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:54:1,SC:Yb:1:72:1,SC:1989APd,SC:1989APd,,,15846
+SC:1995,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",累积 βₙ,B2,Lu3+,Yb3+,14.5,14.6,-0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:399:2,SC:Yb:1:519:2,SC:1986LLc,SC:1986LLc,,,6882
+SC:1995,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,1.99,1.90,0.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:399:3,SC:Yb:1:519:3,SC:1986LLc,SC:1986LLc,,,19405
+SC:1995,"1-Hydroxy-4,7-disulfo-2-naphthoic acid",K1,K1,Lu3+,Yb3+,8.80,8.91,-0.11,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:399:1,SC:Yb:1:519:1,SC:1986LLc,SC:1986LLc,,,6881
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,13.4,13.5,-0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:61300:1,JESS:61298:1,JESS:6990,JESS:6990,6,6,33834
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,累积 βₙ,B2,Lu3+,Yb3+,15.7,15.7,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:28799:1,JESS:28820:1,JESS:6990,JESS:6990,6,6,530
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,累积 βₙ,B2,Lu3+,Yb3+,15.7,15.68,0.02,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:28799:1,SC:Yb:1:518:2,JESS:6990,SC:1979LAb,6,,530
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,累积 βₙ,B2,Lu3+,Yb3+,15.68,15.7,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:398:2,JESS:28820:1,SC:1979LAb,JESS:6990,,6,530
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,累积 βₙ,B2,Lu3+,Yb3+,15.68,15.68,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:398:2,SC:Yb:1:518:2,SC:1979LAb,SC:1979LAb,,,530
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.82,1.83,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:398:3,SC:Yb:1:518:3,SC:1979LAb|JESS:2261,SC:1979LAb|JESS:2261,6,6,19404
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,K1,K1,Lu3+,Yb3+,8.8,8.83,-0.03,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+JESS,JESS:28798:1,SC:Yb:1:518:1,JESS:6990,SC:1979LAb|JESS:6990,6,6,529
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,K1,K1,Lu3+,Yb3+,8.81,8.83,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:398:1,SC:Yb:1:518:1,SC:1979LAb,SC:1979LAb|JESS:6990,,6,529
+SC:1996,1-Hydroxy-4-sulfo-2-naphthoic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,6.873,6.851,0.022,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:61299:1,JESS:61297:1,JESS:5987,JESS:5987,6,6,30465
+SC:2,Phenylalanine,K1,K1,Lu3+,Yb3+,3.99,3.98,0.01,25,0.15,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:337:1,SC:Yb:1:438:1,SC:1992ZNa,SC:1992ZNa,,,16047
+SC:200,CDTA,K1,K1,Lu3+,Yb3+,21.51,21.12,0.39,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:481:1,SC:Yb:1:628:1,SC:1954SGa,SC:1954SGa,,,2118
+SC:200,CDTA,K1,K1,Lu3+,Yb3+,21.52,21.28,0.24,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:478:1,SC:Yb:1:626:1,SC:1987CMe|SC:1984MFa,SC:1984MFa,,,3372
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,5.5,5.415,0.085,25,1,mol/L,mol/L,NaCl,NaCl,单位明确,JESS,JESS,JESS:57825:6,JESS:57787:6,JESS:5611,JESS:5385,6,6,120
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,5.5,5.72,-0.22,25,1,mol/L,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,JESS,SC,JESS:57825:6,SC:Yb:1:36:2,JESS:5611,SC:1980BKa,6,,120
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,5.49,5.415,0.075,25,1.0,mol/L_or_source_unspecified,mol/L,NaCl,NaCl,单位待核,SC,JESS,SC:Lu:1:26:2,JESS:57787:6,SC:1979BHa,JESS:5385,,6,120
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,5.49,5.72,-0.23,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:26:2,SC:Yb:1:36:2,SC:1979BHa,SC:1980BKa,,,120
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,7.78,6.89,0.89,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57825:1,JESS:57787:1,JESS:7141,JESS:8917,3,4,859
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,7.78,6.95,0.83,25,0,mol/L,mol/L_or_source_unspecified,Inf. Dilution,none,单位待核,JESS,SC,JESS:57825:1,SC:Yb:1:30:2,JESS:7141,SC:1989MJa,3,,859
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,6.95,6.89,0.06,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57825:2,JESS:57787:1,JESS:8917,JESS:8917,4,4,859
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,6.95,6.95,0.0,25,0,mol/L,mol/L_or_source_unspecified,Inf. Dilution,none,单位待核,JESS,SC,JESS:57825:2,SC:Yb:1:30:2,JESS:8917,SC:1989MJa,4,,859
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,6.65,6.89,-0.24,25,0.0,mol/L_or_source_unspecified,mol/L,none,Inf. Dilution,单位待核,SC,JESS,SC:Lu:1:21:2,JESS:57787:1,SC:1989MJa,JESS:8917,,4,859
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,6.65,6.95,-0.3,25,0.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,none,none,单位待核,SC,SC,SC:Lu:1:21:2,SC:Yb:1:30:2,SC:1989MJa,SC:1989MJa,,,859
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,6.48,6.54,-0.06,25,0.02,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:20:2,SC:Yb:1:28:2,SC:1999SBc,SC:1999SBc,,,15842
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,5.61,5.54,0.07,25,0.68,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+JESS,JESS:57825:5,SC:Yb:1:29:2,JESS:8917,SC:1993LBb|JESS:8917,5,6,20510
+SC:201,Fluoride,累积 βₙ,B2,Lu3+,Yb3+,6.48,6.54,-0.06,25,0.025,mol/L,mol/L,HNO3,HNO3,单位明确,JESS,JESS,JESS:57825:3,JESS:57787:2,JESS:8221,JESS:8221,6,6,32837
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.6,3.6,0.0,25,1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:2687:17,JESS:2686:19,JESS:437,JESS:437,5,6|4,4
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.6,3.58,0.02,25,1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+JESS,JESS:2687:17,SC:Yb:1:39:1,JESS:437,SC:1967WCa|JESS:931,5,5,4
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.61,3.6,0.01,25,1.0,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:28:1,JESS:2686:19,SC:1967WCa,JESS:437,,6|4,4
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.61,3.58,0.03,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:28:1,SC:Yb:1:39:1,SC:1967WCa,SC:1967WCa|JESS:931,,5,4
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.08,3.227,-0.147,25,1.0,mol/L_or_source_unspecified,mol/L,NaCl,NaCl,单位待核,SC+JESS,JESS,SC:Lu:1:26:1,JESS:2686:18,SC:1979BHa|JESS:5611,JESS:5385,6,5,119
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.08,3.02,0.06,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC+JESS,SC,SC:Lu:1:26:1,SC:Yb:1:36:1,SC:1979BHa|JESS:5611,SC:1980BKa,6,,119
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.66,4.63,0.03,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:2,JESS:2686:2,JESS:7141,JESS:7141,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.66,4.02,0.64,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:2,JESS:2686:3,JESS:7141,JESS:8781,4,3,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.66,4.19,0.47,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:2,JESS:2686:4,JESS:7141,JESS:8917,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.66,4.59,0.07,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:2687:2,NIST:176813,JESS:7141,JESS:2556,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.66,3.31,1.35,25,0,mol/L,mol/L_or_source_unspecified,Inf. Dilution,none,单位待核,JESS,SC,JESS:2687:2,SC:Yb:1:30:1,JESS:7141,SC:1989MJa,4,,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.05,4.63,-0.58,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:3,JESS:2686:2,JESS:8781,JESS:7141,3,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.05,4.02,0.03,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:3,JESS:2686:3,JESS:8781,JESS:8781,3,3,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.05,4.19,-0.14,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:3,JESS:2686:4,JESS:8781,JESS:8917,3,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.05,4.59,-0.54,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:2687:3,NIST:176813,JESS:8781,JESS:2556,3,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.05,3.31,0.74,25,0,mol/L,mol/L_or_source_unspecified,Inf. Dilution,none,单位待核,JESS,SC,JESS:2687:3,SC:Yb:1:30:1,JESS:8781,SC:1989MJa,3,,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.18,4.63,-0.45,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:4,JESS:2686:2,JESS:8917,JESS:7141,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.18,4.02,0.16,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:4,JESS:2686:3,JESS:8917,JESS:8781,4,3,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.18,4.19,-0.01,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:2687:4,JESS:2686:4,JESS:8917,JESS:8917,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.18,4.59,-0.41,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:2687:4,NIST:176813,JESS:8917,JESS:2556,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.18,3.31,0.87,25,0,mol/L,mol/L_or_source_unspecified,Inf. Dilution,none,单位待核,JESS,SC,JESS:2687:4,SC:Yb:1:30:1,JESS:8917,SC:1989MJa,4,,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.62,4.63,-0.01,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:176820,JESS:2686:2,JESS:2556,JESS:7141,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.62,4.02,0.6,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:176820,JESS:2686:3,JESS:2556,JESS:8781,4,3,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.62,4.19,0.43,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST+JESS,JESS,NIST:176820,JESS:2686:4,JESS:2556,JESS:8917,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.62,4.59,0.03,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST+JESS,NIST+JESS,NIST:176820,NIST:176813,JESS:2556,JESS:2556,4,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.62,3.31,1.31,25,0.0,source_unspecified,mol/L_or_source_unspecified,,none,单位待核,NIST+JESS,SC,NIST:176820,SC:Yb:1:30:1,JESS:2556,SC:1989MJa,4,,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.33,4.63,-1.3,25,0.0,mol/L_or_source_unspecified,mol/L,none,Inf. Dilution,单位待核,SC,JESS,SC:Lu:1:21:1,JESS:2686:2,SC:1989MJa,JESS:7141,,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.33,4.02,-0.69,25,0.0,mol/L_or_source_unspecified,mol/L,none,Inf. Dilution,单位待核,SC,JESS,SC:Lu:1:21:1,JESS:2686:3,SC:1989MJa,JESS:8781,,3,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.33,4.19,-0.86,25,0.0,mol/L_or_source_unspecified,mol/L,none,Inf. Dilution,单位待核,SC,JESS,SC:Lu:1:21:1,JESS:2686:4,SC:1989MJa,JESS:8917,,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.33,4.59,-1.26,25,0.0,mol/L_or_source_unspecified,source_unspecified,none,,单位待核,SC,NIST+JESS,SC:Lu:1:21:1,NIST:176813,SC:1989MJa,JESS:2556,,4,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.33,3.31,0.02,25,0.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,none,none,单位待核,SC,SC,SC:Lu:1:21:1,SC:Yb:1:30:1,SC:1989MJa,SC:1989MJa,,,645
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.314,3.456,-0.142,25,0.7,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:2687:15,JESS:2686:16,JESS:15996,JESS:15996,6,6,860
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.47,3.57,-0.1,25,0.5,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC+JESS,JESS,SC:Lu:1:27:1,JESS:2686:11,SC:1968IZa|JESS:931,JESS:437,5,4,862
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.47,3.61,-0.14,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:27:1,SC:Yb:1:38:1,SC:1968IZa|JESS:931,SC:1968IZa|JESS:931,5,5,862
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.597,3.737,-0.14,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:2687:7,JESS:2686:7,JESS:15996,JESS:15996,6,6,9526
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,4.25,4.39,-0.14,25,0.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:19:1,SC:Yb:1:27:1,SC:2000LBa,SC:2000LBa,,,15840
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.69,3.79,-0.1,25,0.02,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:20:1,SC:Yb:1:28:1,SC:1999SBc,SC:1999SBc,,,15841
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.29,3.294,-0.004,25,0.68,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:2687:14,JESS:2686:15,JESS:8917,JESS:8917,5,6,20509
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.29,3.29,0.0,25,0.68,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:2687:14,SC:Yb:1:29:1,JESS:8917,SC:1993LBb,5,,20509
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.33,3.31,0.02,25,0.5,mol/L,mol/L,NH4NO3,NH4NO3,单位明确,JESS,JESS,JESS:2687:10,JESS:2686:10,JESS:5387,JESS:5387,4,4,20632
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.33,3.28,0.05,25,0.5,mol/L,mol/L_or_source_unspecified,NH4NO3,NH4NO3,单位待核,JESS,SC,JESS:2687:10,SC:Yb:1:32:1,JESS:5387,SC:1989MJc,4,,20632
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.98,4.11,-0.13,25,0.015,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:2687:5,JESS:2686:5,JESS:15996,JESS:15996,5,5,24207
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.380,3.531,-0.151,25,0.4,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:2687:9,JESS:2686:9,JESS:15996,JESS:15996,6,6,24208
+SC:201,Fluoride,K1,K1,Lu3+,Yb3+,3.69,3.79,-0.1,25,0.025,mol/L,mol/L,HNO3,HNO3,单位明确,JESS,JESS,JESS:2687:6,JESS:2686:6,JESS:8221,JESS:8221,6,6,24210
+SC:21,Aspartic acid,累积 βₙ,B2,Lu3+,Yb3+,10.90,10.93,-0.03,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:133:2,SC:Yb:1:185:2,SC:1984YLa|JESS:2261,SC:1984YLa|JESS:2261,2,5,268
+SC:21,Aspartic acid,累积 βₙ,B2,Lu3+,Yb3+,11.6,11.5,0.1,25,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:11051:2,JESS:11149:1,JESS:999,JESS:999,3,3,17994
+SC:21,Aspartic acid,累积 βₙ,B2,Lu3+,Yb3+,11.6,11.45,0.15,25,0.1,mol/L,mol/L_or_source_unspecified,KCl,KCl,单位待核,JESS,SC,JESS:11051:2,SC:Yb:1:187:2,JESS:999,SC:1968DRb,3,,17994
+SC:21,Aspartic acid,累积 βₙ,B2,Lu3+,Yb3+,11.58,11.5,0.08,25,0.1,mol/L_or_source_unspecified,mol/L,KCl,KCl,单位待核,SC,JESS,SC:Lu:1:134:2,JESS:11149:1,SC:1968DRb,JESS:999,,3,17994
+SC:21,Aspartic acid,累积 βₙ,B2,Lu3+,Yb3+,11.58,11.45,0.13,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:134:2,SC:Yb:1:187:2,SC:1968DRb,SC:1968DRb,,,17994
+SC:21,Aspartic acid,K1,K1,Lu3+,Yb3+,6.07,5.93,0.14,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:133:1,SC:Yb:1:185:1,SC:1984YLa|JESS:2261,SC:1984YLa|JESS:2261,5,4,267
+SC:21,Aspartic acid,K1,K1,Lu3+,Yb3+,6.07,7.00,-0.93,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:133:1,SC:Yb:1:186:1,SC:1984YLa|JESS:2261,SC:1973STb,5,,267
+SC:21,Aspartic acid,K1,K1,Lu3+,Yb3+,6.3,6.2,0.1,25,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:11050:1,JESS:11148:1,JESS:999,JESS:999,4,4,1127
+SC:21,Aspartic acid,K1,K1,Lu3+,Yb3+,6.3,6.18,0.12,25,0.1,mol/L,mol/L_or_source_unspecified,KCl,KCl,单位待核,JESS,SC,JESS:11050:1,SC:Yb:1:187:1,JESS:999,SC:1968DRb,4,,1127
+SC:21,Aspartic acid,K1,K1,Lu3+,Yb3+,6.25,6.2,0.05,25,0.1,mol/L_or_source_unspecified,mol/L,KCl,KCl,单位待核,SC,JESS,SC:Lu:1:134:1,JESS:11148:1,SC:1968DRb,JESS:999,,4,1127
+SC:21,Aspartic acid,K1,K1,Lu3+,Yb3+,6.25,6.18,0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:134:1,SC:Yb:1:187:1,SC:1968DRb,SC:1968DRb,,,1127
+SC:21,Aspartic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,5.33,5.27,0.06,25,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:75835:1,JESS:75846:1,JESS:11516,JESS:11516,3,3,26439
+SC:21,Aspartic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,4.83,5.00,-0.17,30,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:75835:2,JESS:75846:2,JESS:11516,JESS:11516,5,4,26441
+SC:2112,EEDTA,K1,K1,Lu3+,Yb3+,17.75,17.85,-0.1,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:445:1,SC:Yb:1:577:1,SC:1962MMc|JESS:999,SC:1962MMc|JESS:999,6,6,2033
+SC:2124,Bicine,累积 βₙ,B2,Lu3+,Yb3+,13.50,13.70,-0.2,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC,SC,SC:Lu:1:238:2,SC:Yb:1:315:2,SC:1966JMc,SC:1966JMc,,,4011
+SC:2124,Bicine,累积 βₙ,B2,Lu3+,Yb3+,9.76,9.82,-0.06,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:236:2,SC:Yb:1:313:2,SC:1982RFa,SC:1982RFa,,,5142
+SC:2124,Bicine,K1,K1,Lu3+,Yb3+,7.5,7.7,-0.2,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC,SC,SC:Lu:1:238:1,SC:Yb:1:315:1,SC:1966JMc,SC:1966JMc,,,4010
+SC:2124,Bicine,K1,K1,Lu3+,Yb3+,5.46,5.42,0.04,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:236:1,SC:Yb:1:313:1,SC:1982RFa,SC:1982RFa,,,5141
+SC:2124,Bicine,K1,K1,Lu3+,Yb3+,5.46,5.5,-0.04,20,0.03,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:12656:1,JESS:12668:1,JESS:906,JESS:906,6,5,27581
+SC:2208,HBED,K1,K1,Lu3+,Yb3+,20.70,20.50,0.2,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:573:1,SC:Yb:1:739:1,SC:1985SNb,SC:1985SNb,,,19468
+SC:2224,"Cyclohexane-1,4-dicarboxylic acid",K1,K1,Lu3+,Yb3+,4.35,4.34,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:308:1,SC:Yb:1:397:1,SC:1986CDb,SC:1986CDb,,,16026
+SC:2234,Methylsuccinic acid,累积 βₙ,B2,Lu3+,Yb3+,5.13,5.15,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:173:2,SC:Yb:1:233:2,SC:1970RFa,SC:1970RFa,,,15932
+SC:2234,Methylsuccinic acid,K1,K1,Lu3+,Yb3+,3.07,3.07,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:173:1,SC:Yb:1:233:1,SC:1970RFa|JESS:906,SC:1970RFa|JESS:906,6,6,15931
+SC:2234,Methylsuccinic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.1,2.1,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:27954:1,JESS:27968:1,JESS:906,JESS:906,6,6,30380
+SC:2326,"2,3-Dihydroxy-2-methylpropanoic acid",累积 βₙ,B2,Lu3+,Yb3+,5.90,5.85,0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:149:2,SC:Yb:1:209:2,SC:1975PFb,SC:1975PFb,,,15915
+SC:2326,"2,3-Dihydroxy-2-methylpropanoic acid",K1,K1,Lu3+,Yb3+,3.30,3.27,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:149:1,SC:Yb:1:209:1,SC:1975PFb,SC:1975PFb,,,15914
+SC:2326,"2,3-Dihydroxy-2-methylpropanoic acid",逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.85,1.82,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:149:3,SC:Yb:1:209:3,SC:1975PFb,SC:1975PFb,,,15916
+SC:2327,"2,3-Dihydroxy-2-methylbutanoic acid",累积 βₙ,B2,Lu3+,Yb3+,5.83,5.76,0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:183:2,SC:Yb:1:245:2,SC:1975PFb,SC:1975PFb,,,15945
+SC:2327,"2,3-Dihydroxy-2-methylbutanoic acid",K1,K1,Lu3+,Yb3+,3.25,3.21,0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:183:1,SC:Yb:1:245:1,SC:1975PFb|JESS:6516,SC:1975PFb|JESS:6516,5,5,15944
+SC:2327,"2,3-Dihydroxy-2-methylbutanoic acid",逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.58,2.55,0.03,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:67727:1,JESS:67724:1,JESS:6516,JESS:6516,5,5,33997
+SC:2327,"2,3-Dihydroxy-2-methylbutanoic acid",逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.78,1.72,0.06,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:183:3,SC:Yb:1:245:3,SC:1975PFb|JESS:6516,SC:1975PFb|JESS:6516,5,5,15946
+SC:2337,o-Anisic acid,累积 βₙ,B2,Lu3+,Yb3+,4.1,3.9,0.2,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:68700:1,JESS:68699:1,JESS:6794,JESS:6794,5,5,32002
+SC:2337,o-Anisic acid,K1,K1,Lu3+,Yb3+,2.1,1.8,0.3,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36489:2,JESS:36488:1,JESS:6794,JESS:3914,5,5,16019
+SC:2337,o-Anisic acid,K1,K1,Lu3+,Yb3+,2.1,2.1,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36489:2,JESS:36488:2,JESS:6794,JESS:6794,5,5,16019
+SC:2337,o-Anisic acid,K1,K1,Lu3+,Yb3+,2.1,1.85,0.25,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:36489:2,SC:Yb:1:381:1,JESS:6794,SC:1988CLb,5,,16019
+SC:2337,o-Anisic acid,K1,K1,Lu3+,Yb3+,1.88,1.8,0.08,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC+JESS,JESS,SC:Lu:1:294:1,JESS:36488:1,SC:1988CLb|JESS:3914,JESS:3914,5,5,16019
+SC:2337,o-Anisic acid,K1,K1,Lu3+,Yb3+,1.88,2.1,-0.22,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC+JESS,JESS,SC:Lu:1:294:1,JESS:36488:2,SC:1988CLb|JESS:3914,JESS:6794,5,5,16019
+SC:2337,o-Anisic acid,K1,K1,Lu3+,Yb3+,1.88,1.85,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:294:1,SC:Yb:1:381:1,SC:1988CLb|JESS:3914,SC:1988CLb,5,,16019
+SC:2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",累积 βₙ,B2,Lu3+,Yb3+,5.74,5.69,0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:150:2,SC:Yb:1:210:2,SC:1976PKb,SC:1976PKb,,,15918
+SC:2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",累积 βₙ,B2,Lu3+,Yb3+,5.19,5.07,0.12,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:151:2,SC:Yb:1:211:2,SC:1964SPa|JESS:931,SC:1964SPa|JESS:931,5,5,15921
+SC:2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",累积 βₙ,B3,Lu3+,Yb3+,6.90,6.50,0.4,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:151:3,SC:Yb:1:211:3,SC:1964SPa|JESS:931,SC:1964SPa|JESS:931,5,5,15922
+SC:2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",K1,K1,Lu3+,Yb3+,3.16,3.13,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:150:1,SC:Yb:1:210:1,SC:1976PKb,SC:1976PKb,,,15917
+SC:2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",K1,K1,Lu3+,Yb3+,2.94,2.90,0.04,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:151:1,SC:Yb:1:211:1,SC:1964SPa|JESS:931,SC:1964SPa|JESS:931,5,5,15920
+SC:2365,"2,3-Dihydroxy-2-hydroxymethylpropanoic acid",逐级 K₂ 及以上,K3,Lu3+,Yb3+,2.08,2.04,0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:150:3,SC:Yb:1:210:3,SC:1976PKb,SC:1976PKb,,,15919
+SC:238,DTPA,K1,K1,Lu3+,Yb3+,22.4,22.6,-0.2,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14861:2,JESS:14856:2,JESS:1946,JESS:3239,6,6,93
+SC:238,DTPA,K1,K1,Lu3+,Yb3+,22.4,22.62,-0.22,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:14861:2,SC:Yb:1:639:1,JESS:1946,SC:1962MTc,6,,93
+SC:238,DTPA,K1,K1,Lu3+,Yb3+,22.44,22.6,-0.16,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:490:1,JESS:14856:2,SC:1962MTc,JESS:3239,,6,93
+SC:238,DTPA,K1,K1,Lu3+,Yb3+,22.44,22.62,-0.18,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:490:1,SC:Yb:1:639:1,SC:1962MTc,SC:1962MTc,,,93
+SC:238,DTPA,K1,K1,Lu3+,Yb3+,20.8,21.1,-0.3,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:14861:3,JESS:14856:4,JESS:2650,JESS:2650,3,5,4484
+SC:238,DTPA,K1,K1,Lu3+,Yb3+,20.77,21.1,-0.33,25,0.5,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:487:1,JESS:14856:4,SC:1977GGb,JESS:2650,,5,4484
+SC:2394,"1,2-Phenylenedioxodiethanoic acid",K1,K1,Lu3+,Yb3+,4.04,4.02,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:359:1,SC:Yb:1:471:1,SC:1977HCb,SC:1977HCb,,,3690
+SC:24,Oxalic acid,累积 βₙ,B2,Lu3+,Yb3+,11.44,11.69,-0.25,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6433:2,JESS:72329:1,,,1,1,2496
+SC:24,Oxalic acid,累积 βₙ,B2,Lu3+,Yb3+,11.44,11.89,-0.45,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6433:2,JESS:72329:2,,JESS:7919,1,5,2496
+SC:24,Oxalic acid,累积 βₙ,B2,Lu3+,Yb3+,11.44,11.375,0.065,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6433:2,JESS:72329:3,,JESS:8697,1,4,2496
+SC:24,Oxalic acid,累积 βₙ,B2,Lu3+,Yb3+,11.437,11.69,-0.253,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6433:3,JESS:72329:1,JESS:8697,,4,1,2496
+SC:24,Oxalic acid,累积 βₙ,B2,Lu3+,Yb3+,11.437,11.89,-0.453,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6433:3,JESS:72329:2,JESS:8697,JESS:7919,4,5,2496
+SC:24,Oxalic acid,累积 βₙ,B2,Lu3+,Yb3+,11.437,11.375,0.062,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6433:3,JESS:72329:3,JESS:8697,JESS:8697,4,4,2496
+SC:24,Oxalic acid,累积 βₙ,B2,Lu3+,Yb3+,10.58,10.57,0.01,25,0.05,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NH4NO3,NH4NO3,单位待核,SC,SC,SC:Lu:1:67:2,SC:Yb:1:95:2,SC:2001SBf,SC:2001SBf,,,15853
+SC:24,Oxalic acid,累积 βₙ,B3,Lu3+,Yb3+,14.54,13.8,0.74,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6434:2,JESS:72330:1,,,1,1,2497
+SC:24,Oxalic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,2.28,2.41,-0.13,25,0.05,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NH4NO3,NH4NO3,单位待核,SC,SC,SC:Lu:1:67:3,SC:Yb:1:95:3,SC:2001SBf,SC:2001SBf,,,15854
+SC:24,Oxalic acid,K1,K1,Lu3+,Yb3+,6.865,7.43,-0.565,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6432:2,JESS:6448:1,JESS:8697,,1|4,1,2495
+SC:24,Oxalic acid,K1,K1,Lu3+,Yb3+,6.865,6.852,0.013,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6432:2,JESS:6448:2,JESS:8697,JESS:8697,1|4,4,2495
+SC:24,Oxalic acid,K1,K1,Lu3+,Yb3+,6.865,7.8,-0.935,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:6432:2,JESS:6448:3,JESS:8697,JESS:8807,1|4,4,2495
+SC:24,Oxalic acid,K1,K1,Lu3+,Yb3+,6.04,6.03,0.01,25,0.05,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NH4NO3,NH4NO3,单位待核,SC,SC,SC:Lu:1:67:1,SC:Yb:1:95:1,SC:2001SBf,SC:2001SBf,,,15852
+SC:242,"1,2-Bis(carboxymethoxy)ethane",K1,K1,Lu3+,Yb3+,4.84,4.83,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:224:1,SC:Yb:1:294:1,SC:1984AFa,SC:1984AFa,,,20560
+SC:2425,Tetraethylenepentamineheptaethanoic acid,负氢计量累积,B(MH-1L),Lu3+,Yb3+,5.11,5.23,-0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:589:3,SC:Yb:1:757:3,SC:1968MIc,SC:1968MIc,,,19485
+SC:2425,Tetraethylenepentamineheptaethanoic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,13.26,13.80,-0.54,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:589:2,SC:Yb:1:757:2,SC:1968MIc,SC:1968MIc,,,19484
+SC:2425,Tetraethylenepentamineheptaethanoic acid,K1,K1,Lu3+,Yb3+,19.14,19.75,-0.61,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:589:1,SC:Yb:1:757:1,SC:1968MIc,SC:1968MIc,,,9385
+SC:2425,Tetraethylenepentamineheptaethanoic acid,K1,K1,Lu3+,Yb3+,19.15,19.82,-0.67,30,0.01,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Et4NBr,Et4NBr,单位待核,SC,SC,SC:Lu:1:588:1,SC:Yb:1:755:1,SC:1981GMh,SC:1981GMh,,,19482
+SC:243,Diglycolic acid,累积 βₙ,B2,Lu3+,Yb3+,10.75,10.54,0.21,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:126:2,SC:Yb:1:178:2,SC:1972GOa|JESS:999,SC:1972GOa,4,,15896
+SC:243,Diglycolic acid,累积 βₙ,B2,Lu3+,Yb3+,10.75,10.36,0.39,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:126:2,SC:Yb:1:180:2,SC:1972GOa|JESS:999,SC:1963GTa|JESS:23149,4,5,15896
+SC:243,Diglycolic acid,累积 βₙ,B2,Lu3+,Yb3+,10.55,10.54,0.01,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:128:2,SC:Yb:1:178:2,SC:1963GTa|JESS:23149,SC:1972GOa,4,,15896
+SC:243,Diglycolic acid,累积 βₙ,B2,Lu3+,Yb3+,10.55,10.36,0.19,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:128:2,SC:Yb:1:180:2,SC:1963GTa|JESS:23149,SC:1963GTa|JESS:23149,4,5,15896
+SC:243,Diglycolic acid,累积 βₙ,B2,Lu3+,Yb3+,10.8,10.7,0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:10534:3,JESS:10555:4,JESS:6422,JESS:6422,1,1,26934
+SC:243,Diglycolic acid,累积 βₙ,B3,Lu3+,Yb3+,13.42,13.40,0.02,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:126:3,SC:Yb:1:178:3,SC:1972GOa|JESS:999,SC:1972GOa,3,,15897
+SC:243,Diglycolic acid,累积 βₙ,B3,Lu3+,Yb3+,13.42,13.17,0.25,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:126:3,SC:Yb:1:180:3,SC:1972GOa|JESS:999,SC:1963GTa|JESS:23149,3,5,15897
+SC:243,Diglycolic acid,累积 βₙ,B3,Lu3+,Yb3+,13.16,13.40,-0.24,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:128:3,SC:Yb:1:178:3,SC:1963GTa|JESS:23149,SC:1972GOa,3,,15897
+SC:243,Diglycolic acid,累积 βₙ,B3,Lu3+,Yb3+,13.16,13.17,-0.01,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:128:3,SC:Yb:1:180:3,SC:1963GTa|JESS:23149,SC:1963GTa|JESS:23149,3,5,15897
+SC:243,Diglycolic acid,累积 βₙ,B3,Lu3+,Yb3+,13.5,13.6,-0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:10535:3,JESS:10556:4,JESS:6422,JESS:6422,1,1,26938
+SC:243,Diglycolic acid,K1,K1,Lu3+,Yb3+,5.79,5.70,0.09,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:126:1,SC:Yb:1:178:1,SC:1972GOa|JESS:999,SC:1972GOa,6,,15895
+SC:243,Diglycolic acid,K1,K1,Lu3+,Yb3+,5.79,5.55,0.24,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:126:1,SC:Yb:1:180:1,SC:1972GOa|JESS:999,SC:1963GTa|JESS:23149,6,4,15895
+SC:243,Diglycolic acid,K1,K1,Lu3+,Yb3+,5.64,5.70,-0.06,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:128:1,SC:Yb:1:178:1,SC:1963GTa|JESS:23149,SC:1972GOa,6,,15895
+SC:243,Diglycolic acid,K1,K1,Lu3+,Yb3+,5.64,5.55,0.09,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:128:1,SC:Yb:1:180:1,SC:1963GTa|JESS:23149,SC:1963GTa|JESS:23149,6,4,15895
+SC:243,Diglycolic acid,K1,K1,Lu3+,Yb3+,5.8,5.8,0.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:10533:3,JESS:10554:4,JESS:6422,JESS:6422,1,1,22251
+SC:2491,Ferricyanide,K1,K1,Lu3+,Yb3+,3.69,3.66,0.03,25,0.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,none,none,单位待核,SC,SC,SC:Lu:1:9:1,SC:Yb:1:17:1,SC:1972SCd,SC:1972SCd,,,854
+SC:2562,"2-Hydroxy-1,3-diaminopropane-N,N'-di(1,4-butanedioic) acid",K1,K1,Lu3+,Yb3+,12.15,12.39,-0.24,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:418:1,SC:Yb:1:543:1,SC:1976GKd,SC:1976GKd,,,1957
+SC:2573,"1,3-Diaminopropane-N,N'-di(1,4-butanedioic acid)",K1,K1,Lu3+,Yb3+,11.17,11.19,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:415:1,SC:Yb:1:539:1,SC:1976GKd,SC:1976GKd,,,16076
+SC:2578,Quinic acid,K1,K1,Lu3+,Yb3+,3.22,3.09,0.13,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:278:1,SC:Yb:1:362:1,SC:1977SSc,SC:1977SSc,,,16009
+SC:2587,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",K1,K1,Lu3+,Yb3+,14.25,14.26,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:431:1,SC:Yb:1:562:1,SC:1985SGa,SC:1985SGa,,,16081
+SC:2587,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",K1,K1,Lu3+,Yb3+,14.25,15.84,-1.59,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:431:1,SC:Yb:1:563:1,SC:1985SGa,SC:1980SGb,,,16081
+SC:2587,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",K1,K1,Lu3+,Yb3+,15.71,14.26,1.45,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:432:1,SC:Yb:1:562:1,SC:1980SGb,SC:1985SGa,,,16081
+SC:2587,"trans-1,2-Diaminocyclohexane-N,N'-di(propanedioic acid)",K1,K1,Lu3+,Yb3+,15.71,15.84,-0.13,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:432:1,SC:Yb:1:563:1,SC:1980SGb,SC:1980SGb,,,16081
+SC:2608,Amino-di(butanedioic acid),含氢配合物累积,B(MHL),Lu3+,Yb3+,16.37,15.82,0.55,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:303:3,SC:Yb:1:392:3,SC:1979BEb,SC:1979BEb,,,5836
+SC:2608,Amino-di(butanedioic acid),累积 βₙ,B2,Lu3+,Yb3+,18.97,18.52,0.45,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:303:2,SC:Yb:1:392:2,SC:1979BEb,SC:1979BEb,,,5835
+SC:2608,Amino-di(butanedioic acid),K1,K1,Lu3+,Yb3+,12.25,11.49,0.76,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:303:1,SC:Yb:1:392:1,SC:1979BEb,SC:1979BEb,,,5834
+SC:2609,Thorin I,质子耦合,K(M+H2L=MH2L),Lu3+,Yb3+,6.17,6.10,0.07,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:528:1,SC:Yb:1:678:1,SC:1976NDa,SC:1976NDa,,,16098
+SC:2659,"3,5-Disulfosalicylic acid",累积 βₙ,B2,Lu3+,Yb3+,14.85,14.89,-0.04,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:265:2,SC:Yb:1:341:2,SC:1976LAc,SC:1976LAc,,,436
+SC:2659,"3,5-Disulfosalicylic acid",K1,K1,Lu3+,Yb3+,8.86,8.90,-0.04,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:265:1,SC:Yb:1:341:1,SC:1976LAc,SC:1976LAc,,,435
+SC:2668,"1-Nitroso-2-naphthol, alpha-Nitroso-beta-naphthol",K1,K1,Lu3+,Yb3+,4.48,4.46,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:348:1,SC:Yb:1:449:1,SC:1976PEa,SC:1976PEa,,,15276
+SC:2676,1-Nitroso-2-hydroxynaphalene-7-sulfonic acid,K1,K1,Lu3+,Yb3+,4.33,4.39,-0.06,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:349:1,SC:Yb:1:452:1,SC:1979LSb,SC:1979LSb,,,15278
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.93,13.81,0.12,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:1,JESS:65751:1,JESS:7346,JESS:7141,4,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.93,13.86,0.07,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:1,JESS:65751:2,JESS:7346,JESS:7346,4,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.93,14.22,-0.29,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:1,JESS:65751:3,JESS:7346,JESS:8712,4,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.93,13.08,0.85,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:1,JESS:65751:4,JESS:7346,JESS:8781,4,3,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,14.29,13.81,0.48,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:2,JESS:65751:1,JESS:8712,JESS:7141,4,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,14.29,13.86,0.43,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:2,JESS:65751:2,JESS:8712,JESS:7346,4,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,14.29,14.22,0.07,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:2,JESS:65751:3,JESS:8712,JESS:8712,4,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,14.29,13.08,1.21,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:2,JESS:65751:4,JESS:8712,JESS:8781,4,3,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.20,13.81,-0.61,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:3,JESS:65751:1,JESS:8781,JESS:7141,3,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.20,13.86,-0.66,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:3,JESS:65751:2,JESS:8781,JESS:7346,3,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.20,14.22,-1.02,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:3,JESS:65751:3,JESS:8781,JESS:8712,3,4,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,13.20,13.08,0.12,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57710:3,JESS:65751:4,JESS:8781,JESS:8781,3,3,9492
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,10.85,10.9,-0.05,25,0.7,mol/L_or_source_unspecified,source_unspecified,NaClO4,NaClO4,单位待核,SC,NIST,SC:Lu:1:5:2,NIST:172774,SC:1998LBb,,,,12007
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,10.85,10.78,0.07,25,0.7,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:5:2,SC:Yb:1:11:2,SC:1998LBb,SC:1998LBb,,,12007
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,10.85,10.95,-0.1,25,0.7,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:5:2,SC:Yb:1:12:2,SC:1998LBb,SC:1993LBa|JESS:4286,,5,12007
+SC:268,Carbonate,累积 βₙ,B2,Lu3+,Yb3+,10.85,10.78,0.07,25,0.7,mol/kg,mol/kg,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:57710:4,JESS:65751:7,JESS:7346,JESS:7346,5,5,33425
+SC:268,Carbonate,指定配体加成,K(M+HL),Lu3+,Yb3+,1.90,2.33,-0.43,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:20153:1,JESS:65752:1,JESS:8781,JESS:7141,3,4,631
+SC:268,Carbonate,指定配体加成,K(M+HL),Lu3+,Yb3+,1.90,1.84,0.06,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:20153:1,JESS:65752:2,JESS:8781,JESS:8781,3,3,631
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,8.00,8.31,-0.31,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:1,JESS:65750:2,JESS:7346,JESS:7141,4,4,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,8.00,8.06,-0.06,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:1,JESS:65750:3,JESS:7346,JESS:7346,4,4,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,8.00,7.67,0.33,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:1,JESS:65750:5,JESS:7346,JESS:8781,4,3,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,8.43,8.31,0.12,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:2,JESS:65750:2,JESS:8712,JESS:7141,4,4,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,8.43,8.06,0.37,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:2,JESS:65750:3,JESS:8712,JESS:7346,4,4,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,8.43,7.67,0.76,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:2,JESS:65750:5,JESS:8712,JESS:8781,4,3,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,7.70,8.31,-0.61,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:3,JESS:65750:2,JESS:8781,JESS:7141,3,4,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,7.70,8.06,-0.36,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:3,JESS:65750:3,JESS:8781,JESS:7346,3,4,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,7.70,7.67,0.03,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:57711:3,JESS:65750:5,JESS:8781,JESS:8781,3,3,632
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,6.02,6.14,-0.12,25,0.7,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:5:1,JESS:65750:7,SC:1998LBb,JESS:4286,,5,12006
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,6.02,6.15,-0.13,25,0.7,mol/L_or_source_unspecified,source_unspecified,NaClO4,NaClO4,单位待核,SC,NIST,SC:Lu:1:5:1,NIST:172773,SC:1998LBb,,,,12006
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,6.02,6.08,-0.06,25,0.7,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:5:1,SC:Yb:1:11:1,SC:1998LBb,SC:1998LBb,,,12006
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,6.02,6.19,-0.17,25,0.7,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:5:1,SC:Yb:1:12:1,SC:1998LBb,SC:1993LBa,,,12006
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,6.02,6.08,-0.06,25,0.7,mol/kg,mol/kg (notes),NaClO4,NaClO4,单位明确,JESS,SC+JESS,JESS:57711:4,SC:Yb:1:10:1,JESS:7346,SC:2004LBb|JESS:7346,5,5,15839
+SC:268,Carbonate,K1,K1,Lu3+,Yb3+,6.03,6.08,-0.05,25,0.7,mol/kg (notes),mol/kg (notes),NaClO4,NaClO4,单位明确,SC,SC+JESS,SC:Lu:1:4:1,SC:Yb:1:10:1,SC:2004LBb,SC:2004LBb|JESS:7346,,5,15839
+SC:2686,Methyl kojic,K1,K1,Lu3+,Yb3+,6.76,6.78,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:272:1,SC:Yb:1:350:1,SC:1986PLb,SC:1986PLb,,,11080
+SC:2687,"3-Hydroxy-2,6-bis(hydroxymethyl)-4H-pyran-4-one",K1,K1,Lu3+,Yb3+,6.41,6.44,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:273:1,SC:Yb:1:351:1,SC:1986PLb,SC:1986PLb,,,11081
+SC:2711,"2,4-Dihydroxy-1-nitrobenzene",K1,K1,Lu3+,Yb3+,6.45,6.46,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:196:1,SC:Yb:1:254:1,SC:1989PEa,SC:1989PEa,,,19261
+SC:2804,m-Anisic acid,K1,K1,Lu3+,Yb3+,2.0,2.0,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:36503:1,JESS:36502:1,JESS:3914,JESS:3914,5,5,16020
+SC:2804,m-Anisic acid,K1,K1,Lu3+,Yb3+,2.0,2.01,-0.01,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:36503:1,SC:Yb:1:384:1,JESS:3914,SC:1988CLb,5,,16020
+SC:2804,m-Anisic acid,K1,K1,Lu3+,Yb3+,2.03,2.0,0.03,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:297:1,JESS:36502:1,SC:1988CLb,JESS:3914,,5,16020
+SC:2804,m-Anisic acid,K1,K1,Lu3+,Yb3+,2.03,2.01,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:297:1,SC:Yb:1:384:1,SC:1988CLb,SC:1988CLb,,,16020
+SC:2827,Bis-tris,K1,K1,Lu3+,Yb3+,2.34,6.83,-4.49,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:312:1,SC:Yb:1:406:1,SC:2002NWa,SC:2002NWa,,,16027
+SC:2843,"trans-1,4-CDTA",K1,K1,Lu3+,Yb3+,9.90,9.83,0.07,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:482:1,SC:Yb:1:630:1,SC:1987CMe|SC:1984MFb,SC:1987CMe|SC:1984MFb,,,15765
+SC:2847,"cis-1,3-CDTA",K1,K1,Lu3+,Yb3+,8.42,8.42,0.0,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:476:1,SC:Yb:1:623:1,SC:1987CMe,SC:1987CMe,,,19427
+SC:2848,"cis-1,4-CDTA",K1,K1,Lu3+,Yb3+,9.77,9.69,0.08,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:477:1,SC:Yb:1:624:1,SC:1987CMe,SC:1987CMe,,,19428
+SC:285,Ascorbic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.7,1.8,-0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:26430:1,JESS:26429:1,JESS:1481,JESS:1481,5,5,30211
+SC:2854,"2,2-Dibutylpropanedioic acid",累积 βₙ,B2,Lu3+,Yb3+,7.76,7.6,0.16,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC+JESS,JESS,SC:Lu:1:419:2,JESS:35204:1,SC:1968PFa|JESS:4388,JESS:4388,6,6,15433
+SC:2854,"2,2-Dibutylpropanedioic acid",累积 βₙ,B2,Lu3+,Yb3+,7.76,7.61,0.15,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:419:2,SC:Yb:1:546:2,SC:1968PFa|JESS:4388,SC:1968PFa,6,,15433
+SC:2854,"2,2-Dibutylpropanedioic acid",K1,K1,Lu3+,Yb3+,4.784,4.801,-0.017,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:35193:1,JESS:35203:1,JESS:4388,JESS:4388,6,6,15432
+SC:2854,"2,2-Dibutylpropanedioic acid",K1,K1,Lu3+,Yb3+,4.784,4.80,-0.016,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:35193:1,SC:Yb:1:546:1,JESS:4388,SC:1968PFa,6,,15432
+SC:2854,"2,2-Dibutylpropanedioic acid",K1,K1,Lu3+,Yb3+,4.78,4.801,-0.021,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:419:1,JESS:35203:1,SC:1968PFa,JESS:4388,,6,15432
+SC:2854,"2,2-Dibutylpropanedioic acid",K1,K1,Lu3+,Yb3+,4.78,4.80,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:419:1,SC:Yb:1:546:1,SC:1968PFa,SC:1968PFa,,,15432
+SC:288,Nitrate,K1,K1,Lu3+,Yb3+,0.56,0.25,0.31,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:65811:1,JESS:58374:3,JESS:8781,JESS:8781,1|3,3,3326
+SC:288,Nitrate,K1,K1,Lu3+,Yb3+,1.38,0.25,1.13,25,0.0,mol/L_or_source_unspecified,mol/L,none,Inf. Dilution,单位待核,SC,JESS,SC:Lu:1:33:1,JESS:58374:3,SC:1992MSb,JESS:8781,,3,3326
+SC:289,Fumaric acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,6.0,5.9,0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38043:1,JESS:38042:1,JESS:3848,JESS:3848,6,6,19206
+SC:289,Fumaric acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,6.0,5.91,0.09,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:38043:1,SC:Yb:1:165:2,JESS:3848,SC:1986LCa,6,,19206
+SC:289,Fumaric acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,5.98,5.9,0.08,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:116:2,JESS:38042:1,SC:1986LCa,JESS:3848,,6,19206
+SC:289,Fumaric acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,5.98,5.91,0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:116:2,SC:Yb:1:165:2,SC:1986LCa,SC:1986LCa,,,19206
+SC:289,Fumaric acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.90,1.83,0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:116:3,SC:Yb:1:165:3,SC:1986LCa,SC:1986LCa,,,19207
+SC:289,Fumaric acid,K1,K1,Lu3+,Yb3+,2.47,2.80,-0.33,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC+JESS,JESS,SC:Lu:1:116:1,JESS:10450:1,SC:1986LCa|JESS:3848,JESS:999,6,4,11878
+SC:289,Fumaric acid,K1,K1,Lu3+,Yb3+,2.47,2.37,0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:116:1,SC:Yb:1:165:1,SC:1986LCa|JESS:3848,SC:1986LCa|JESS:3848,6,6,11878
+SC:289,Fumaric acid,K1,K1,Lu3+,Yb3+,2.81,2.80,0.01,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC+JESS,JESS,SC:Lu:1:117:1,JESS:10450:1,SC:1973CDc|JESS:999,JESS:999,4,4,11878
+SC:289,Fumaric acid,K1,K1,Lu3+,Yb3+,2.81,2.37,0.44,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:117:1,SC:Yb:1:165:1,SC:1973CDc|JESS:999,SC:1986LCa|JESS:3848,4,6,11878
+SC:29,Methoxyacetic,累积 βₙ,B2,Lu3+,Yb3+,3.37,3.36,0.01,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:102:2,SC:Yb:1:148:2,SC:1964PKa,SC:1964PKa,,,15876
+SC:29,Methoxyacetic,K1,K1,Lu3+,Yb3+,2.09,2.08,0.01,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:102:1,SC:Yb:1:148:1,SC:1964PKa|JESS:931,SC:1964PKa|JESS:931,5,5,15875
+SC:29,Methoxyacetic,逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.28,1.28,0.0,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:40669:1,JESS:40683:1,JESS:931,JESS:931,5,5,31835
+SC:2924,"2,3-Diaminopropanoic-N,N'-di-1,3-propanedioic acid",K1,K1,Lu3+,Yb3+,12.76,12.29,0.47,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:341:1,SC:Yb:1:441:1,SC:1983KBd,SC:1983KBd,,,1643
+SC:2926,"2-Aminobutanoic-N-propane-1,3-dioic acid",K1,K1,Lu3+,Yb3+,9.44,9.43,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:276:1,SC:Yb:1:354:1,SC:1982KKc,SC:1982KKc,,,1482
+SC:2936,EDTP,含氢配合物累积,B(MHL),Lu3+,Yb3+,14.01,14.01,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:499:4,SC:Yb:1:647:4,SC:1995HAa,SC:1995HAa,,,9147
+SC:2936,EDTP,指定配体加成,K(M+H2L),Lu3+,Yb3+,3.54,3.56,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:499:2,SC:Yb:1:647:2,SC:1995HAa,SC:1995HAa,,,19433
+SC:2936,EDTP,指定配体加成,K(M+H3L),Lu3+,Yb3+,2.62,2.67,-0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:499:3,SC:Yb:1:647:3,SC:1995HAa,SC:1995HAa,,,19434
+SC:2936,EDTP,指定配体加成,K(M+HL),Lu3+,Yb3+,4.58,4.58,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:499:1,SC:Yb:1:647:1,SC:1995HAa,SC:1995HAa,,,19432
+SC:2944,BEDTA,K1,K1,Lu3+,Yb3+,13.93,13.85,0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:517:1,SC:Yb:1:664:1,SC:1978MPb,SC:1978MPb,,,16097
+SC:3,Tryptophan,K1,K1,Lu3+,Yb3+,5.,5.11,-0.11,25,0.1,mol/L,mol/L_or_source_unspecified,KCl,KCl,单位待核,JESS,SC,JESS:14266:2,SC:Yb:1:526:1,JESS:999,SC:1976BFc,3,,19406
+SC:3,Tryptophan,K1,K1,Lu3+,Yb3+,5.1,5.11,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:403:1,SC:Yb:1:526:1,SC:1976BFc,SC:1976BFc,,,19406
+SC:3,Tryptophan,K1,K1,Lu3+,Yb3+,5.2,5.11,0.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC,SC:Lu:1:404:1,SC:Yb:1:526:1,SC:1972BFe|JESS:906,SC:1976BFc,4,,19406
+SC:3022,"2,3,4-Trihydroxypentanedioic acid, Trihydroxyglutaric acid",K1,K1,Lu3+,Yb3+,4.04,3.85,0.19,24,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:175:1,SC:Yb:1:234:1,SC:1966DDa,SC:1966DDa,,,19245
+SC:3129,Tropolone,累积 βₙ,B2,Lu3+,Yb3+,14.33,14.35,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:250:2,SC:Yb:1:332:2,SC:1969CMb,SC:1969CMb,,,15994
+SC:3129,Tropolone,K1,K1,Lu3+,Yb3+,7.7,7.8,-0.1,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12943:1,JESS:12973:1,JESS:999,JESS:999,4,4,15993
+SC:3129,Tropolone,K1,K1,Lu3+,Yb3+,7.7,7.85,-0.15,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:12943:1,SC:Yb:1:332:1,JESS:999,SC:1969CMb,4,,15993
+SC:3129,Tropolone,K1,K1,Lu3+,Yb3+,7.69,7.8,-0.11,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:250:1,JESS:12973:1,SC:1969CMb,JESS:999,,4,15993
+SC:3129,Tropolone,K1,K1,Lu3+,Yb3+,7.69,7.85,-0.16,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:250:1,SC:Yb:1:332:1,SC:1969CMb,SC:1969CMb,,,15993
+SC:3129,Tropolone,逐级 K₂ 及以上,K2,Lu3+,Yb3+,6.6,6.5,0.1,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12944:1,JESS:12974:1,JESS:999,JESS:999,4,6,27694
+SC:3129,Tropolone,逐级 K₂ 及以上,K3,Lu3+,Yb3+,5.4,5.5,-0.1,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12945:1,JESS:12975:1,JESS:999,JESS:999,4,4,15995
+SC:3129,Tropolone,逐级 K₂ 及以上,K3,Lu3+,Yb3+,5.4,5.48,-0.08,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:12945:1,SC:Yb:1:332:3,JESS:999,SC:1969CMb,4,,15995
+SC:3129,Tropolone,逐级 K₂ 及以上,K3,Lu3+,Yb3+,5.44,5.5,-0.06,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:250:3,JESS:12975:1,SC:1969CMb,JESS:999,,4,15995
+SC:3129,Tropolone,逐级 K₂ 及以上,K3,Lu3+,Yb3+,5.44,5.48,-0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:250:3,SC:Yb:1:332:3,SC:1969CMb,SC:1969CMb,,,15995
+SC:3129,Tropolone,逐级 K₂ 及以上,K4,Lu3+,Yb3+,4.0,3.90,0.1,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:12946:1,SC:Yb:1:332:4,JESS:999,SC:1969CMb|JESS:999,4,4,15996
+SC:3129,Tropolone,逐级 K₂ 及以上,K4,Lu3+,Yb3+,3.96,3.90,0.06,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:250:4,SC:Yb:1:332:4,SC:1969CMb,SC:1969CMb|JESS:999,,4,15996
+SC:3163,"Piperidine-2,6-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,12.55,12.47,0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:275:2,SC:Yb:1:353:2,SC:1963THb,SC:1963THb,,,16005
+SC:3163,"Piperidine-2,6-dicarboxylic acid",K1,K1,Lu3+,Yb3+,6.71,6.64,0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:275:1,SC:Yb:1:353:1,SC:1963THb,SC:1963THb,,,16004
+SC:33,Glycolic acid,累积 βₙ,B2,Lu3+,Yb3+,5.48,5.37,0.11,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:75:2,SC:Yb:1:112:2,SC:1964PKb|JESS:11516,SC:1964PKb|JESS:999,5,3,15858
+SC:33,Glycolic acid,累积 βₙ,B3,Lu3+,Yb3+,7.28,7.11,0.17,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:75:3,SC:Yb:1:112:3,SC:1964PKb,SC:1964PKb|JESS:999,,2,15859
+SC:33,Glycolic acid,质子耦合,K(M+2HL=ML2+2H),Lu3+,Yb3+,-1.33,-1.59,0.26,32,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:74:3,SC:Yb:1:109:3,SC:1980PPf,SC:1980PPf,,,19169
+SC:33,Glycolic acid,质子耦合,K(M+HL=ML+H),Lu3+,Yb3+,-0.17,-0.32,0.15,32,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:74:1,SC:Yb:1:109:1,SC:1980PPf,SC:1980PPf,,,19168
+SC:33,Glycolic acid,K1,K1,Lu3+,Yb3+,3.146,3.130,0.016,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:75:1,SC:Yb:1:112:1,SC:1964PKb|JESS:11516,SC:1964PKb|JESS:999,5,3,15857
+SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",含氢配合物累积,B(MHL),Lu3+,Yb3+,16.8,16.9,-0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38267:1,JESS:38264:1,JESS:3915,JESS:3915,1,2,31556
+SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",含氢配合物累积,B(MHL),Lu3+,Yb3+,16.3,16.3,0.0,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38267:2,JESS:38264:2,JESS:3915,JESS:3915,1,2,31557
+SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,6.8,6.7,0.1,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38268:1,JESS:38265:1,JESS:3915,JESS:3915,3,2,31558
+SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,6.3,6.3,0.0,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38268:2,JESS:38265:2,JESS:3915,JESS:3915,3,2,31559
+SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",K1,K1,Lu3+,Yb3+,13.13,13.08,0.05,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:38266:2,JESS:38263:3,JESS:3915,JESS:3915,5,2,557
+SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",K1,K1,Lu3+,Yb3+,14.48,14.52,-0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:437:1,SC:Yb:1:569:1,SC:1988RNa|JESS:3915,SC:1988RNa|JESS:3915,5,2,16083
+SC:3388,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-dipropanoic acid",K1,K1,Lu3+,Yb3+,16.50,16.30,0.2,30,0.01,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Et4NBr,Et4NBr,单位待核,SC,SC,SC:Lu:1:438:1,SC:Yb:1:570:1,SC:1981GMh,SC:1981GMh,,,19414
+SC:3389,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-propanoic acid",K1,K1,Lu3+,Yb3+,19.41,19.21,0.2,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:436:1,SC:Yb:1:568:1,SC:1976NKa,SC:1976NKa,,,2014
+SC:3394,TEDTA,K1,K1,Lu3+,Yb3+,14.10,14.32,-0.22,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:444:1,SC:Yb:1:576:1,SC:1985TPa,SC:1985TPa,,,19415
+SC:349,EGTA,K1,K1,Lu3+,Yb3+,17.81,17.78,0.03,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:502:1,SC:Yb:1:650:1,SC:1962MMc|JESS:999,SC:1962MMc|JESS:999,6,6,2147
+SC:349,EGTA,K1,K1,Lu3+,Yb3+,18.1,18.0,0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:14933:2,JESS:14939:2,,,1,1,24864
+SC:349,EGTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.71,1.28,0.43,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:501:1,SC:Yb:1:649:1,SC:1985KBb,SC:1985KBb,,,19435
+SC:35,Propionic acid,累积 βₙ,B2,Lu3+,Yb3+,3.53,3.38,0.15,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:93:2,SC:Yb:1:137:2,SC:1964PKa|JESS:11516,SC:1964PKa|JESS:11516,5,5,15865
+SC:35,Propionic acid,累积 βₙ,B2,Lu3+,Yb3+,4.591,4.437,0.154,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:76293:2,JESS:76303:2,,,1,1,20165
+SC:35,Propionic acid,K1,K1,Lu3+,Yb3+,2.628,2.56,0.068,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:7271:2,JESS:7286:2,,,1,1,1019
+SC:35,Propionic acid,K1,K1,Lu3+,Yb3+,2.00,1.93,0.07,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:93:1,SC:Yb:1:137:1,SC:1964PKa|JESS:999,SC:1964PKa|JESS:999,6,6,15864
+SC:35,Propionic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.53,1.45,0.08,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:7272:1,JESS:7287:1,JESS:999,JESS:999,6,6,25932
+SC:36,Acetic acid,累积 βₙ,B2,Lu3+,Yb3+,3.69,3.67,0.02,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:71:2,SC:Yb:1:104:2,SC:1962KPa|JESS:514,SC:1962KPa|JESS:514,5,5,12181
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.657,2.563,0.094,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:19840:2,JESS:6735:4,,,1,1,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.657,2.32,0.337,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:19840:2,JESS:6735:6,,JESS:8849,1,6,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.657,2.51,0.147,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:19840:2,JESS:6735:7,,JESS:11516,1,5,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.657,2.56,0.097,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:19840:2,NIST:144618,,JESS:381,1,4,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.51,2.563,-0.053,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:19840:3,JESS:6735:4,JESS:1541,,4,1,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.51,2.32,0.19,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:19840:3,JESS:6735:6,JESS:1541,JESS:8849,4,6,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.51,2.51,0.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:19840:3,JESS:6735:7,JESS:1541,JESS:11516,4,5,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.51,2.56,-0.05,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:19840:3,NIST:144618,JESS:1541,JESS:381,4,4,714
+SC:36,Acetic acid,K1,K1,Lu3+,Yb3+,2.05,2.03,0.02,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:71:1,SC:Yb:1:104:1,SC:1962KPa|JESS:999,SC:1962KPa|JESS:999,5,4,3947
+SC:36,Acetic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.64,1.64,0.0,20,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:19841:1,JESS:6739:1,JESS:999,JESS:999,6,5,25609
+SC:3612,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",累积 βₙ,B2,Lu3+,Yb3+,6.30,6.26,0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:180:2,SC:Yb:1:241:2,SC:1969PCa|JESS:7703,SC:1969PCa|JESS:7703,5,5,19250
+SC:3612,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",累积 βₙ,B3,Lu3+,Yb3+,8.35,8.29,0.06,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:70807:1,JESS:70825:1,JESS:7703,JESS:7703,5,5,34321
+SC:3612,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",K1,K1,Lu3+,Yb3+,3.45,3.43,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:180:1,SC:Yb:1:241:1,SC:1969PCa|JESS:7703,SC:1969PCa|JESS:7703,5,5,19249
+SC:3612,"2-Hydroxy-2-methylbutanoic acid, Methylethylglycolic acid",逐级 K₂ 及以上,K3,Lu3+,Yb3+,2.05,2.03,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:180:3,SC:Yb:1:241:3,SC:1969PCa,SC:1969PCa,,,19251
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,累积 βₙ,B2,Lu3+,Yb3+,5.94,5.85,0.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:222:2,SC:Yb:1:292:2,SC:1966PRb,SC:1966PRb,,,8092
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,K1,K1,Lu3+,Yb3+,3.22,3.18,0.04,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:27411:1,JESS:27407:1,JESS:2150,JESS:2150,6,6,8091
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,K1,K1,Lu3+,Yb3+,3.22,3.175,0.045,25,0.1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:27411:1,SC:Yb:1:292:1,JESS:2150,SC:1966PRb,6,,8091
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,K1,K1,Lu3+,Yb3+,3.221,3.18,0.041,25,0.1,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:222:1,JESS:27407:1,SC:1966PRb,JESS:2150,,6,8091
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,K1,K1,Lu3+,Yb3+,3.221,3.175,0.046,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:222:1,SC:Yb:1:292:1,SC:1966PRb,SC:1966PRb,,,8091
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.72,2.68,0.04,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:27412:1,JESS:27408:1,JESS:2150,JESS:2150,6,6,30309
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,逐级 K₂ 及以上,K3,Lu3+,Yb3+,2.15,2.05,0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:222:3,SC:Yb:1:292:3,SC:1966PRb|JESS:2150,SC:1966PRb|JESS:2150,6,6,15972
+SC:3649,1-Hydroxycyclopentanecarboxylic acid,逐级 K₂ 及以上,K4,Lu3+,Yb3+,1.54,1.32,0.22,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:222:4,SC:Yb:1:292:4,SC:1966PRb|JESS:2150,SC:1966PRb|JESS:2150,6,6,15973
+SC:3855,3-Carboxy-4-methyltropolone,累积 βₙ,B2,Lu3+,Yb3+,15.70,15.60,0.1,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:329:2,SC:Yb:1:427:2,SC:1966GDa,SC:1966GDa,,,16038
+SC:3855,3-Carboxy-4-methyltropolone,K1,K1,Lu3+,Yb3+,8.64,8.60,0.04,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:329:1,SC:Yb:1:427:1,SC:1966GDa,SC:1966GDa,,,16037
+SC:3855,3-Carboxy-4-methyltropolone,逐级 K₂ 及以上,K3,Lu3+,Yb3+,4.60,4.42,0.18,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:329:3,SC:Yb:1:427:3,SC:1966GDa,SC:1966GDa,,,16039
+SC:3881,"2,6-Dicarboxypiperidyl-N-ethanoic acid",累积 βₙ,B2,Lu3+,Yb3+,20.66,20.64,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:342:2,SC:Yb:1:442:2,SC:1968TKe,SC:1968TKe,,,16048
+SC:3881,"2,6-Dicarboxypiperidyl-N-ethanoic acid",K1,K1,Lu3+,Yb3+,11.74,11.73,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:342:1,SC:Yb:1:442:1,SC:1968TKe,SC:1968TKe,,,1649
+SC:3889,7-Bromo-8-hydroxyquinoline-5-sulfonic acid,累积 βₙ,B2,Lu3+,Yb3+,10.32,10.57,-0.25,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:318:2,SC:Yb:1:413:2,SC:1973MAa,SC:1973MAa,,,16031
+SC:3889,7-Bromo-8-hydroxyquinoline-5-sulfonic acid,K1,K1,Lu3+,Yb3+,5.82,5.93,-0.11,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:318:1,SC:Yb:1:413:1,SC:1973MAa,SC:1973MAa,,,16030
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,7.5,7.6,-0.1,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:12428:2,JESS:12443:2,JESS:2650,JESS:2650,5,5,2755
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,7.47,7.6,-0.13,25,0.5,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:188:2,JESS:12443:2,SC:1977GGb,JESS:2650,,5,2755
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,8.27,8.1,0.17,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:189:2,JESS:12443:1,SC:1968PIa,JESS:999,,4,10635
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,8.27,8.23,0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:189:2,SC:Yb:1:249:2,SC:1968PIa,SC:1968PIa,,,10635
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,8.27,8.12,0.15,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:189:2,SC:Yb:1:251:2,SC:1968PIa,SC:1964THb,,,10635
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,8.20,8.1,0.1,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC+JESS,JESS,SC:Lu:1:191:2,JESS:12443:1,SC:1964THb|JESS:999,JESS:999,4,4,10635
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,8.20,8.23,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:191:2,SC:Yb:1:249:2,SC:1964THb|JESS:999,SC:1968PIa,4,,10635
+SC:391,Picolinic acid,累积 βₙ,B2,Lu3+,Yb3+,8.20,8.12,0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:191:2,SC:Yb:1:251:2,SC:1964THb|JESS:999,SC:1964THb,4,,10635
+SC:391,Picolinic acid,累积 βₙ,B3,Lu3+,Yb3+,10.00,10.4,-0.4,25,0.5,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC+JESS,JESS,SC:Lu:1:188:3,JESS:12444:2,SC:1977GGb|JESS:2650,JESS:2650,5,5,2756
+SC:391,Picolinic acid,累积 βₙ,B3,Lu3+,Yb3+,11.,11.,0.0,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12429:1,JESS:12444:1,JESS:999,JESS:999,3,3,15948
+SC:391,Picolinic acid,累积 βₙ,B3,Lu3+,Yb3+,11.,11.3,-0.3,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:12429:1,SC:Yb:1:251:3,JESS:999,SC:1964THb,3,,15948
+SC:391,Picolinic acid,累积 βₙ,B3,Lu3+,Yb3+,11.4,11.,0.4,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:191:3,JESS:12444:1,SC:1964THb,JESS:999,,3,15948
+SC:391,Picolinic acid,累积 βₙ,B3,Lu3+,Yb3+,11.4,11.3,0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:191:3,SC:Yb:1:251:3,SC:1964THb,SC:1964THb,,,15948
+SC:391,Picolinic acid,K1,K1,Lu3+,Yb3+,4.09,4.1,-0.01,25,0.5,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC+JESS,JESS,SC:Lu:1:188:1,JESS:12392:2,SC:1977GGb|JESS:2650,JESS:2650,5,5,2754
+SC:391,Picolinic acid,K1,K1,Lu3+,Yb3+,4.41,4.398,0.012,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC+JESS,JESS,SC:Lu:1:189:1,JESS:12392:1,SC:1968PIa|JESS:3233,JESS:3233,6,6,7949
+SC:391,Picolinic acid,K1,K1,Lu3+,Yb3+,4.41,4.40,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:189:1,SC:Yb:1:249:1,SC:1968PIa|JESS:3233,SC:1968PIa,6,,7949
+SC:391,Picolinic acid,K1,K1,Lu3+,Yb3+,4.41,4.43,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:189:1,SC:Yb:1:251:1,SC:1968PIa|JESS:3233,SC:1964THb,6,,7949
+SC:391,Picolinic acid,K1,K1,Lu3+,Yb3+,4.45,4.398,0.052,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:191:1,JESS:12392:1,SC:1964THb,JESS:3233,,6,7949
+SC:391,Picolinic acid,K1,K1,Lu3+,Yb3+,4.45,4.40,0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:191:1,SC:Yb:1:249:1,SC:1964THb,SC:1968PIa,,,7949
+SC:391,Picolinic acid,K1,K1,Lu3+,Yb3+,4.45,4.43,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:191:1,SC:Yb:1:251:1,SC:1964THb,SC:1964THb,,,7949
+SC:391,Picolinic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,3.86,3.83,0.03,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:12367:1,JESS:12393:1,JESS:3233,JESS:3233,6,6,27515
+SC:391,Picolinic acid,逐级 K₂ 及以上,K3,Lu3+,Yb3+,2.98,2.95,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:189:3,SC:Yb:1:249:3,SC:1968PIa|JESS:3233,SC:1968PIa|JESS:3233,6,6,18872
+SC:391,Picolinic acid,逐级 K₂ 及以上,K4,Lu3+,Yb3+,2.23,2.11,0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:189:4,SC:Yb:1:249:4,SC:1968PIa|JESS:3233,SC:1968PIa|JESS:3233,5,5,19258
+SC:392,HEDTA,指定配体加成,K(ML+H2L),Lu3+,Yb3+,1.32,0.86,0.46,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:384:3,SC:Yb:1:500:3,SC:1977GMa,SC:1977GMa,,,19400
+SC:392,HEDTA,指定配体加成,K(ML+H2L),Lu3+,Yb3+,2.03,1.61,0.42,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:386:3,SC:Yb:1:502:3,SC:1973NMa,SC:1973NMa,,,20715
+SC:392,HEDTA,指定配体加成,K(ML+H3L),Lu3+,Yb3+,1.94,1.86,0.08,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:386:4,SC:Yb:1:502:4,SC:1973NMa,SC:1973NMa,,,20716
+SC:392,HEDTA,指定配体加成,K(ML+HL),Lu3+,Yb3+,1.82,1.90,-0.08,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:384:2,SC:Yb:1:500:2,SC:1977GMa,SC:1977GMa,,,19399
+SC:392,HEDTA,指定配体加成,K(ML+HL),Lu3+,Yb3+,2.03,2.04,-0.01,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:386:2,SC:Yb:1:502:2,SC:1973NMa,SC:1973NMa,,,20714
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.88,15.88,0.0,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14155:4,JESS:14162:4,JESS:2121,JESS:2121,6,6,1897
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.88,15.64,0.24,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:14155:4,SC:Yb:1:507:1,JESS:2121,SC:1956SPa|JESS:8184,6,5,1897
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.79,15.88,-0.09,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC+JESS,JESS,SC:Lu:1:390:1,JESS:14162:4,SC:1956SPa|JESS:8184,JESS:2121,5,6,1897
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.79,15.64,0.15,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:390:1,SC:Yb:1:507:1,SC:1956SPa|JESS:8184,SC:1956SPa|JESS:8184,5,5,1897
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.92,15.95,-0.03,35,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14155:9,JESS:14162:9,JESS:2121,JESS:2121,6,6,3133
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.89,15.93,-0.04,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14155:2,JESS:14162:2,JESS:2121,JESS:2121,6,6,3135
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.87,15.91,-0.04,15,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:389:1,SC:Yb:1:506:1,SC:1961MFb|JESS:2121,SC:1961MFb|JESS:2121,6,6,3715
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.3,15.2,0.1,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:14155:7,JESS:14162:7,JESS:2650,JESS:2650,5,5,16064
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.32,15.2,0.12,25,0.5,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:383:1,JESS:14162:7,SC:1977GGb,JESS:2650,,5,16064
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.85,15.86,-0.01,30,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14155:8,JESS:14162:8,JESS:2121,JESS:2121,6,6,24500
+SC:392,HEDTA,K1,K1,Lu3+,Yb3+,15.80,15.92,-0.12,40,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14155:10,JESS:14162:10,JESS:2121,JESS:2121,6,6,24501
+SC:392,HEDTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,3.56,3.75,-0.19,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:384:1,SC:Yb:1:500:1,SC:1977GMa,SC:1977GMa,,,19398
+SC:392,HEDTA,逐级 K₂ 及以上,K2,Lu3+,Yb3+,3.11,3.11,0.0,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:386:1,SC:Yb:1:502:1,SC:1973NMa|JESS:906,SC:1973NMa|JESS:906,4,5,20713
+SC:393,Malic acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,7.37,7.23,0.14,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:123:1,SC:Yb:1:174:1,SC:1980SDa,SC:1980SDa,,,15888
+SC:393,Malic acid,累积 βₙ,B2,Lu3+,Yb3+,8.23,8.28,-0.05,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:124:2,SC:Yb:1:175:2,SC:1980SDb,SC:1980SDb,,,15890
+SC:393,Malic acid,累积 βₙ,B2,Lu3+,Yb3+,8.67,8.58,0.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:125:2,SC:Yb:1:176:2,SC:1970RFa,SC:1970RFa,,,15894
+SC:393,Malic acid,K1,K1,Lu3+,Yb3+,5.08,5.05,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:125:1,SC:Yb:1:176:1,SC:1970RFa,SC:1970RFa,,,3512
+SC:393,Malic acid,K1,K1,Lu3+,Yb3+,4.98,4.73,0.25,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:124:1,SC:Yb:1:175:1,SC:1980SDb,SC:1980SDb,,,15889
+SC:398,Itaconic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.65,1.61,0.04,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:163:2,SC:Yb:1:223:2,SC:1989MFa,SC:1989MFa,,,19239
+SC:398,Itaconic acid,K1,K1,Lu3+,Yb3+,2.80,2.62,0.18,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:163:1,SC:Yb:1:223:1,SC:1989MFa|JESS:11516,SC:1989MFa|JESS:11516,5,5,19238
+SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",累积 βₙ,B2,Lu3+,Yb3+,13.30,13.24,0.06,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:263:2,SC:Yb:1:339:2,SC:1972CBb,SC:1972CBb,,,19319
+SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",累积 βₙ,B2,Lu3+,Yb3+,15.46,15.16,0.3,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:264:2,SC:Yb:1:340:2,SC:1968KTb,SC:1968KTb,,,20573
+SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",指定配体加成,K(M+HL),Lu3+,Yb3+,2.47,2.30,0.17,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:264:3,SC:Yb:1:340:3,SC:1968KTb,SC:1968KTb,,,20574
+SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",质子耦合,K(M+HL=ML+H),Lu3+,Yb3+,-3.97,-3.98,0.01,20,1.0,source_unspecified,source_unspecified,NaClO4,NaClO4,单位待核,NIST,NIST,NIST:160868,NIST:160866,,,,,22307
+SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",质子耦合,K(ML+HL=ML2+H),Lu3+,Yb3+,-5.33,-5.38,0.05,20,1.0,source_unspecified,source_unspecified,NaClO4,NaClO4,单位待核,NIST,NIST,NIST:160869,NIST:160867,,,,,22308
+SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",K1,K1,Lu3+,Yb3+,8.43,8.35,0.08,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:264:1,SC:Yb:1:340:1,SC:1968KTb,SC:1968KTb,,,4021
+SC:399,"5-Sulfosalicylic acid, 2-Hydroxy-5-sulfobenzoic",K1,K1,Lu3+,Yb3+,7.33,7.32,0.01,20,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:263:1,SC:Yb:1:339:1,SC:1972CBb,SC:1972CBb,,,19318
+SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,18.1,18.1,0.0,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:14533:1,JESS:14542:1,JESS:2002,JESS:2002,6,6,2024
+SC:3992,"meso-2,3-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,18.10,18.08,0.02,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:442:1,SC:Yb:1:574:1,SC:1971ISa|JESS:1932,SC:1971ISa|JESS:1932,6,6,18541
+SC:400,"3,5-Dinitrosalicylic acid",K1,K1,Lu3+,Yb3+,5.51,5.60,-0.09,24,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,LiCl,LiCl,单位待核,SC,SC,SC:Lu:1:242:1,SC:Yb:1:323:1,SC:1972PSd,SC:1972PSd,,,15992
+SC:403,ATP,累积 βₙ,B2,Lu3+,Yb3+,10.47,10.56,-0.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:381:2,SC:Yb:1:495:2,SC:1988SSd|JESS:1437,SC:1988SSd|JESS:1437,4,4,19394
+SC:403,ATP,指定配体加成,K(M+H2L),Lu3+,Yb3+,3.06,3.20,-0.14,25,0.1,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:59967:1,JESS:59962:1,JESS:1437,JESS:1437,4,4,33641
+SC:403,ATP,指定配体加成,K(M+HL),Lu3+,Yb3+,3.88,3.96,-0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:381:3,SC:Yb:1:495:3,SC:1988SSd|JESS:1437,SC:1988SSd|JESS:1437,4,4,1848
+SC:403,ATP,K1,K1,Lu3+,Yb3+,6.34,6.44,-0.1,25,0.1,mol/L,mol/L_or_source_unspecified,KCl,KCl,单位待核,JESS,SC+JESS,JESS:59911:2,SC:Yb:1:495:1,JESS:1437,SC:1988SSd|JESS:1437,4,4,1847
+SC:403,ATP,K1,K1,Lu3+,Yb3+,6.33,6.44,-0.11,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC+JESS,SC:Lu:1:381:1,SC:Yb:1:495:1,SC:1988SSd,SC:1988SSd|JESS:1437,,4,1847
+SC:419,Nicotinic acid,K1,K1,Lu3+,Yb3+,2.19,2.18,0.01,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:192:1,SC:Yb:1:252:1,SC:1973FDa|JESS:999,SC:1973FDa|JESS:999,6,6,15949
+SC:4233,Dihydroxypropanedioic acid,K1,K1,Lu3+,Yb3+,3.65,3.96,-0.31,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:89:1,SC:Yb:1:133:1,SC:1973LPb,SC:1973LPb,,,19189
+SC:428,MeThymol Blue,指定配体加成,K(M+H2L),Lu3+,Yb3+,7.94,7.74,0.2,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:616:2,SC:Yb:1:784:2,SC:1980NAb,SC:1980NAb,,,16117
+SC:428,MeThymol Blue,指定配体加成,K(M+H2L),Lu3+,Yb3+,8.1,7.9,0.2,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:39797:1,JESS:39793:1,,,1,1,31742
+SC:428,MeThymol Blue,指定配体加成,K(M+H3L),Lu3+,Yb3+,4.80,4.73,0.07,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:616:1,SC:Yb:1:784:1,SC:1980NAb,SC:1980NAb,,,16116
+SC:428,MeThymol Blue,指定配体加成,K(M+H3L),Lu3+,Yb3+,4.9,4.8,0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:39796:1,JESS:39792:1,,,1,1,31741
+SC:429,EHPG,K1,K1,Lu3+,Yb3+,21.68,21.65,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:560:1,SC:Yb:1:714:1,SC:1985HWb,SC:1985HWb,,,15769
+SC:4297,"2,2-Bis(hydroxymethyl)propanoic acid",累积 βₙ,B2,Lu3+,Yb3+,3.97,3.91,0.06,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:182:2,SC:Yb:1:244:2,SC:1970RDa,SC:1970RDa,,,15943
+SC:4297,"2,2-Bis(hydroxymethyl)propanoic acid",K1,K1,Lu3+,Yb3+,2.34,2.30,0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:182:1,SC:Yb:1:244:1,SC:1970RDa|JESS:999,SC:1970RDa|JESS:999,6,6,15942
+SC:4297,"2,2-Bis(hydroxymethyl)propanoic acid",逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.63,1.61,0.02,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:22743:1,JESS:22761:1,JESS:999,JESS:999,6,6,29708
+SC:43,Valine,K1,K1,Lu3+,Yb3+,4.30,4.30,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:185:1,SC:Yb:1:247:1,SC:1974BFa|JESS:11516,SC:1974BFa|JESS:11516,3,3,10501
+SC:431,HDPTA,K1,K1,Lu3+,Yb3+,15.87,15.72,0.15,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:417:1,SC:Yb:1:542:1,SC:1986PLc|JESS:1492,SC:1986PLc|JESS:1492,6,6,1950
+SC:439,Squaric acid,累积 βₙ,B2,Lu3+,Yb3+,4.03,4.15,-0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:110:2,SC:Yb:1:157:2,SC:1976OCa,SC:1976OCa,,,15880
+SC:439,Squaric acid,累积 βₙ,B2,Lu3+,Yb3+,4.03,4.14,-0.11,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:110:2,SC:Yb:1:158:2,SC:1976OCa,SC:1976OCb,,,15880
+SC:439,Squaric acid,累积 βₙ,B2,Lu3+,Yb3+,4.04,4.15,-0.11,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:111:2,SC:Yb:1:157:2,SC:1976OCb,SC:1976OCa,,,15880
+SC:439,Squaric acid,累积 βₙ,B2,Lu3+,Yb3+,4.04,4.14,-0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:111:2,SC:Yb:1:158:2,SC:1976OCb,SC:1976OCb,,,15880
+SC:439,Squaric acid,K1,K1,Lu3+,Yb3+,2.68,2.73,-0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:110:1,SC:Yb:1:157:1,SC:1976OCa,SC:1976OCa,,,15879
+SC:439,Squaric acid,K1,K1,Lu3+,Yb3+,2.68,2.735,-0.055,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:110:1,SC:Yb:1:158:1,SC:1976OCa,SC:1976OCb,,,15879
+SC:439,Squaric acid,K1,K1,Lu3+,Yb3+,2.676,2.73,-0.054,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:111:1,SC:Yb:1:157:1,SC:1976OCb,SC:1976OCa,,,15879
+SC:439,Squaric acid,K1,K1,Lu3+,Yb3+,2.676,2.735,-0.059,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:111:1,SC:Yb:1:158:1,SC:1976OCb,SC:1976OCb,,,15879
+SC:453,Murexide,指定配体加成,K(M+H2L),Lu3+,Yb3+,3.45,3.41,0.04,12,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:280:1,SC:Yb:1:371:1,SC:1965GEa,SC:1965GEa,,,4026
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",累积 βₙ,B2,Lu3+,Yb3+,18.91,18.68,0.23,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:306:2,SC:Yb:1:394:2,SC:1975DPa,SC:1975DPa,,,19361
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,12.45,12.46,-0.01,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:306:1,SC:Yb:1:394:1,SC:1975DPa,SC:1975DPa,,,1568
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.48,10.96,0.52,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:13575:2,JESS:13595:1,JESS:906,JESS:906,4,5,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.48,11.4,0.08,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:13575:2,JESS:13595:2,JESS:906,JESS:999,4,4,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.48,11.42,0.06,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:13575:2,SC:Yb:1:395:1,JESS:906,SC:1972GBd,4,,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.4,10.96,0.44,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:13575:3,JESS:13595:1,JESS:999,JESS:906,4,5,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.4,11.4,0.0,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:13575:3,JESS:13595:2,JESS:999,JESS:999,4,4,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.4,11.42,-0.02,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:13575:3,SC:Yb:1:395:1,JESS:999,SC:1972GBd,4,,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.39,10.96,0.43,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:307:1,JESS:13595:1,SC:1972GBd,JESS:906,,5,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.39,11.4,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:307:1,JESS:13595:2,SC:1972GBd,JESS:999,,4,1570
+SC:4537,"1,2-Diaminoethane-N,N'-dimalonic acid",K1,K1,Lu3+,Yb3+,11.39,11.42,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:307:1,SC:Yb:1:395:1,SC:1972GBd,SC:1972GBd,,,1570
+SC:462,Benzoic Acid,累积 βₙ,B2,Lu3+,Yb3+,3.77,3.72,0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:251:2,SC:Yb:1:333:2,SC:1982CBc,SC:1982CBc,,,19310
+SC:462,Benzoic Acid,K1,K1,Lu3+,Yb3+,1.92,1.94,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:251:1,SC:Yb:1:333:1,SC:1982CBc|JESS:11516,SC:1982CBc|JESS:11516,5,5,19309
+SC:462,Benzoic Acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,1.85,1.78,0.07,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:76402:1,JESS:76414:1,JESS:11516,JESS:11516,5,5,34670
+SC:474,2-Hydroxypentanoic acid,K1,K1,Lu3+,Yb3+,2.76,2.76,0.0,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:181:1,SC:Yb:1:243:1,SC:1968GCa|JESS:931,SC:1968GCa|JESS:931,5,5,15941
+SC:4753,"N,N'-Diethylethylenedinitrilo-N,N'-diethanoic acid",K1,K1,Lu3+,Yb3+,7.1,7.1,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:391:1,SC:Yb:1:510:1,SC:1973PSb,SC:1973PSb,,,16066
+SC:4766,1-Nitroso-2-hydroxynaphthalene-6-sulfonic acid,K1,K1,Lu3+,Yb3+,4.58,4.53,0.05,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:350:1,SC:Yb:1:453:1,SC:1973PMb,SC:1973PMb,,,15284
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.403,7.442,-0.039,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:13142:1,JESS:13156:1,JESS:4388,JESS:4388,6,6,16008
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.403,7.43,-0.027,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:13142:1,SC:Yb:1:361:2,JESS:4388,SC:1968PFa,6,,16008
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.40,7.442,-0.042,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:277:2,JESS:13156:1,SC:1968PFa,JESS:4388,,6,16008
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.40,7.43,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:277:2,SC:Yb:1:361:2,SC:1968PFa,SC:1968PFa,,,16008
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),K1,K1,Lu3+,Yb3+,4.688,4.756,-0.068,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:13141:1,JESS:13155:1,JESS:4388,JESS:4388,6,6,16007
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),K1,K1,Lu3+,Yb3+,4.688,4.76,-0.072,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:13141:1,SC:Yb:1:361:1,JESS:4388,SC:1968PFa,6,,16007
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),K1,K1,Lu3+,Yb3+,4.69,4.756,-0.066,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:277:1,JESS:13155:1,SC:1968PFa,JESS:4388,,6,16007
+SC:482,Diethylpropanedioic acid (Diethylmalonic acid),K1,K1,Lu3+,Yb3+,4.69,4.76,-0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:277:1,SC:Yb:1:361:1,SC:1968PFa,SC:1968PFa,,,16007
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.535,7.563,-0.028,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:35164:1,JESS:35178:1,JESS:4388,JESS:4388,6,6,15256
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.535,7.56,-0.025,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:35164:1,SC:Yb:1:446:2,JESS:4388,SC:1968PFa,6,,15256
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.53,7.563,-0.033,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:344:2,JESS:35178:1,SC:1968PFa,JESS:4388,,6,15256
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),累积 βₙ,B2,Lu3+,Yb3+,7.53,7.56,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:344:2,SC:Yb:1:446:2,SC:1968PFa,SC:1968PFa,,,15256
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),K1,K1,Lu3+,Yb3+,4.784,4.814,-0.03,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:35163:1,JESS:35177:1,JESS:4388,JESS:4388,6,6,15255
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),K1,K1,Lu3+,Yb3+,4.784,4.81,-0.026,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:35163:1,SC:Yb:1:446:1,JESS:4388,SC:1968PFa,6,,15255
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),K1,K1,Lu3+,Yb3+,4.78,4.814,-0.034,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:344:1,JESS:35177:1,SC:1968PFa,JESS:4388,,6,15255
+SC:485,Dipropylpropanedioic acid (Di-n-propylmalonic acid),K1,K1,Lu3+,Yb3+,4.78,4.81,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:344:1,SC:Yb:1:446:1,SC:1968PFa,SC:1968PFa,,,15255
+SC:489,4-Nitrobenzoic acid,K1,K1,Lu3+,Yb3+,1.67,1.68,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:246:1,SC:Yb:1:327:1,SC:1999YKa,SC:1999YKa,,,19305
+SC:49,Serine,K1,K1,Lu3+,Yb3+,3.92,3.92,0.0,25,0.1,mol/L,mol/L,NaNO3,NaNO3,单位明确,JESS,JESS,JESS:5738:1,JESS:5752:2,JESS:905,JESS:905,5,4,12471
+SC:490,3-Nitrobenzoic acid,K1,K1,Lu3+,Yb3+,1.64,1.65,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:245:1,SC:Yb:1:326:1,SC:1986CLc,SC:1986CLc,,,19304
+SC:4935,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,21.0,20.9,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:30694:1,JESS:30693:1,JESS:1995,JESS:1995,6,6,2009
+SC:4935,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,21.0,20.87,0.13,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:30694:1,SC:Yb:1:564:1,JESS:1995,SC:1968NLa,6,,2009
+SC:4935,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.97,20.9,0.07,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:433:1,JESS:30693:1,SC:1968NLa,JESS:1995,,6,2009
+SC:4935,"1,2-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.97,20.87,0.1,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:433:1,SC:Yb:1:564:1,SC:1968NLa,SC:1968NLa,,,2009
+SC:50,Chloride,K1,K1,Lu3+,Yb3+,0.23,0.16,0.07,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:54167:2,JESS:52985:2,JESS:7141,JESS:8781,4,3,637
+SC:50,Chloride,K1,K1,Lu3+,Yb3+,-0.03,0.16,-0.19,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:54167:3,JESS:52985:2,JESS:8781,JESS:8781,3,3,637
+SC:50,Chloride,K1,K1,Lu3+,Yb3+,0.54,0.16,0.38,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:54167:4,JESS:52985:2,JESS:12547,JESS:8781,2,3,637
+SC:50,Chloride,K1,K1,Lu3+,Yb3+,-0.48,-0.56,0.08,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:16:1,SC:Yb:1:24:1,SC:1962SOa,SC:1962SOa,,,3917
+SC:50,Chloride,K1,K1,Lu3+,Yb3+,-0.14,-0.14,0.0,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:10:1,SC:Yb:1:18:1,SC:1997HTb,SC:1997HTb,,,19144
+SC:50,Chloride,K1,K1,Lu3+,Yb3+,-0.48,-0.56,0.08,25,0.5,mol/L,mol/L,HClO4,HClO4,单位明确,JESS,JESS,JESS:54167:5,JESS:52985:3,JESS:931,JESS:931,5,5,24160
+SC:5003,"3-Methyl-1,2-diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.79,20.65,0.14,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:464:1,SC:Yb:1:608:1,SC:1968NLb,SC:1968NLb,,,2092
+SC:5004,"1,2-Diaminopentane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.99,20.80,0.19,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:462:1,SC:Yb:1:606:1,SC:1974NLa,SC:1974NLa,,,2090
+SC:5075,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-butyric acid",K1,K1,Lu3+,Yb3+,18.90,18.70,0.2,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:493:1,SC:Yb:1:641:1,SC:1969NDc,SC:1969NDc,,,2133
+SC:5076,"4-Methyl-1,2-diaminopentane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.92,20.74,0.18,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:497:1,SC:Yb:1:645:1,SC:1968NLb,SC:1968NLb,,,2139
+SC:5085,"Diethylenetriamine-N,N,N',N"",N""-pentaethanoic acid N-methylamide",K1,K1,Lu3+,Yb3+,19.1,19.5,-0.4,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:523:1,SC:Yb:1:669:1,SC:2000SBb,SC:2000SBb,,,19439
+SC:5138,"1,2-Diaminooctane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.7,20.6,0.1,20,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:30752:1,JESS:30751:1,JESS:1981,JESS:1981,6,6,2201
+SC:5138,"1,2-Diaminooctane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.7,20.58,0.12,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:30752:1,SC:Yb:1:693:1,JESS:1981,SC:1979MBd,6,,2201
+SC:5138,"1,2-Diaminooctane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.75,20.6,0.15,20,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:542:1,JESS:30751:1,SC:1979MBd,JESS:1981,,6,2201
+SC:5138,"1,2-Diaminooctane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.75,20.58,0.17,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:542:1,SC:Yb:1:693:1,SC:1979MBd,SC:1979MBd,,,2201
+SC:5167,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-(3-methyl)butanoic acid",K1,K1,Lu3+,Yb3+,15.77,15.38,0.39,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:540:1,SC:Yb:1:691:1,SC:1969NDc,SC:1969NDc,,,2199
+SC:5168,"1,2-Diaminoethane-N,N'-diethanoic-N,N'-di-2-pentanoic acid",K1,K1,Lu3+,Yb3+,18.92,18.75,0.17,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:541:1,SC:Yb:1:692:1,SC:1969NDc,SC:1969NDc,,,2200
+SC:519,Pyromellitic Ac,指定配体加成,K(M+HL),Lu3+,Yb3+,3.64,3.65,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+NIST,SC+NIST,SC:Lu:1:347:2,SC:Yb:1:448:2,SC:1994CRa,SC:1994CRa,,,16052
+SC:519,Pyromellitic Ac,K1,K1,Lu3+,Yb3+,4.60,4.59,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+NIST,SC+NIST,SC:Lu:1:347:1,SC:Yb:1:448:1,SC:1994CRa,SC:1994CRa,,,16051
+SC:534,Catechol,K1,K1,Lu3+,Yb3+,11.3,11.7,-0.4,25,0.1,mol/L,mol/L,NaCl,NaCl,单位明确,JESS,JESS,JESS:11794:1,JESS:11798:1,JESS:999,JESS:999,4,4,19267
+SC:534,Catechol,K1,K1,Lu3+,Yb3+,11.3,11.67,-0.37,25,0.1,mol/L,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,JESS,SC,JESS:11794:1,SC:Yb:1:259:1,JESS:999,SC:1969PKe,4,,19267
+SC:534,Catechol,K1,K1,Lu3+,Yb3+,11.31,11.7,-0.39,25,0.1,mol/L_or_source_unspecified,mol/L,NaCl,NaCl,单位待核,SC,JESS,SC:Lu:1:199:1,JESS:11798:1,SC:1969PKe,JESS:999,,4,19267
+SC:534,Catechol,K1,K1,Lu3+,Yb3+,11.31,11.67,-0.36,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:199:1,SC:Yb:1:259:1,SC:1969PKe,SC:1969PKe,,,19267
+SC:5528,(Bis(3-(bis(carboxymethyl)amino)propyl)methylammonio)ethanoate,指定配体加成,K(M+HL),Lu3+,Yb3+,6.43,6.41,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:555:2,SC:Yb:1:709:2,SC:1984TPa,SC:1984TPa,,,19458
+SC:5528,(Bis(3-(bis(carboxymethyl)amino)propyl)methylammonio)ethanoate,K1,K1,Lu3+,Yb3+,9.83,9.85,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:555:1,SC:Yb:1:709:1,SC:1984TPa,SC:1984TPa,,,19457
+SC:5589,NOTA,K1,K1,Lu3+,Yb3+,16.0,15.4,0.6,23,0.1,mol/L,mol/L,NaCl,NaCl,单位明确,JESS,JESS,JESS:42931:1,JESS:42932:1,JESS:1377,JESS:1377,3,3,29403
+SC:5600,BEATA,K1,K1,Lu3+,Yb3+,14.74,14.88,-0.14,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:561:1,SC:Yb:1:717:1,SC:1985TPa,SC:1985TPa,,,19459
+SC:5601,DEATA,K1,K1,Lu3+,Yb3+,17.68,17.70,-0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:503:1,SC:Yb:1:651:1,SC:1985TPa,SC:1985TPa,,,16093
+SC:5602,DETAP,指定配体加成,K(M+HL),Lu3+,Yb3+,9.40,9.38,0.02,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:465:2,SC:Yb:1:609:2,SC:1985PLa|JESS:6529,SC:1985PLa|JESS:6529,5,5,16088
+SC:5602,DETAP,K1,K1,Lu3+,Yb3+,15.14,15.17,-0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:465:1,SC:Yb:1:609:1,SC:1985PLa|JESS:6529,SC:1985PLa|JESS:6529,5,5,16087
+SC:5687,"endo-cis-Bicyclo-[2,2,1]-5-hepten-2,3-dicarboxylic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,1.20,1.30,-0.1,24,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:334:2,SC:Yb:1:435:2,SC:1986ZBa,SC:1986ZBa,,,19377
+SC:5687,"endo-cis-Bicyclo-[2,2,1]-5-hepten-2,3-dicarboxylic acid",K1,K1,Lu3+,Yb3+,4.28,4.35,-0.07,24,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:334:1,SC:Yb:1:435:1,SC:1986ZBa,SC:1986ZBa,,,19376
+SC:57,Hydroxide,累积 βₙ,B2,Lu3+,Yb3+,12.33,15.5,-3.17,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:79243:1,JESS:57928:1,,,1,2,3404
+SC:57,Hydroxide,K1,K1,Lu3+,Yb3+,6.513,6.22,0.293,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:60417:1,JESS:57927:2,,JESS:8781,1,3,8
+SC:57,Hydroxide,K1,K1,Lu3+,Yb3+,6.513,6.6,-0.087,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:60417:1,NIST:170499,,JESS:2556,1,4,8
+SC:57,Hydroxide,K1,K1,Lu3+,Yb3+,6.24,6.22,0.02,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:60417:2,JESS:57927:2,JESS:8781,JESS:8781,3,3,8
+SC:57,Hydroxide,K1,K1,Lu3+,Yb3+,6.24,6.6,-0.36,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST+JESS,JESS:60417:2,NIST:170499,JESS:8781,JESS:2556,3,4,8
+SC:5706,"Ethene-1,1-diphosphonic acid",指定配体加成,K(M+H2L),Lu3+,Yb3+,4.93,4.98,-0.05,25,0.15,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:80:1,SC:Yb:1:119:1,SC:1989AMa,SC:1989AMa,,,15863
+SC:5710,4-Fluorobenzoic acid,K1,K1,Lu3+,Yb3+,1.89,1.88,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:248:1,SC:Yb:1:329:1,SC:1986CLc,SC:1986CLc,,,19307
+SC:5711,3-Fluorobenzoic acid,K1,K1,Lu3+,Yb3+,1.80,1.79,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:247:1,SC:Yb:1:328:1,SC:1986CLc,SC:1986CLc,,,19306
+SC:5717,MEDTA,K1,K1,Lu3+,Yb3+,14.18,14.01,0.17,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:343:1,SC:Yb:1:445:1,SC:1986RCa|JESS:1497,SC:1986RCa|JESS:1497,4,4,16049
+SC:5717,MEDTA,K1,K1,Lu3+,Yb3+,14.54,14.46,0.08,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:18521:2,JESS:18520:2,JESS:1497,JESS:1497,6,6,28898
+SC:573,Isobutyric acid,累积 βₙ,B2,Lu3+,Yb3+,2.32,3.10,-0.78,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:145:2,SC:Yb:1:200:2,SC:1964SPa|JESS:999,SC:1964SPa|JESS:999,6,6,15902
+SC:573,Isobutyric acid,K1,K1,Lu3+,Yb3+,1.81,1.78,0.03,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:145:1,SC:Yb:1:200:1,SC:1964SPa|JESS:999,SC:1964SPa|JESS:999,6,5,15901
+SC:573,Isobutyric acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,0.51,1.32,-0.81,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:10721:1,JESS:10696:2,JESS:11516,JESS:11516,5,5,26979
+SC:596,Thioglycolic,指定配体加成,K(M+HL),Lu3+,Yb3+,2.01,1.98,0.03,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:72:1,SC:Yb:1:106:1,SC:1964PKa|JESS:999,SC:1964PKa|JESS:999,6,6,15855
+SC:596,Thioglycolic,指定配体加成,K(MHL+HL),Lu3+,Yb3+,1.30,1.32,-0.02,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:72:2,SC:Yb:1:106:2,SC:1964PKa,SC:1964PKa,,,15856
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,13.,13.,0.0,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:7722:1,JESS:7720:1,JESS:1067,JESS:1067,3,3,19437
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,13.,13.16,-0.16,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:7722:1,SC:Yb:1:667:2,JESS:1067,SC:1989SPa,3,,19437
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,13.09,13.,0.09,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:521:2,JESS:7720:1,SC:1989SPa,JESS:1067,,3,19437
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,13.09,13.16,-0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:521:2,SC:Yb:1:667:2,SC:1989SPa,SC:1989SPa,,,19437
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",K1,K1,Lu3+,Yb3+,19.,20.,-1.0,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:7721:1,JESS:7719:1,JESS:1067,JESS:1067,3,3,19436
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",K1,K1,Lu3+,Yb3+,19.,19.51,-0.51,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:7721:1,SC:Yb:1:667:1,JESS:1067,SC:1989SPa,3,,19436
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",K1,K1,Lu3+,Yb3+,19.34,20.,-0.66,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:521:1,JESS:7719:1,SC:1989SPa,JESS:1067,,3,19436
+SC:6100,"Diethylenetriamine-N,N,N',N""-tetraethanoic acid-N""-propanoic acid",K1,K1,Lu3+,Yb3+,19.34,19.51,-0.17,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:521:1,SC:Yb:1:667:1,SC:1989SPa,SC:1989SPa,,,19436
+SC:6266,"3-Hydroxy-3,4-dimethyl-pentanoic acid",累积 βₙ,B2,Lu3+,Yb3+,4.86,4.92,-0.06,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:279:2,SC:Yb:1:368:2,SC:1976SPa,SC:1976SPa,,,16012
+SC:6266,"3-Hydroxy-3,4-dimethyl-pentanoic acid",K1,K1,Lu3+,Yb3+,3.03,3.02,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:279:1,SC:Yb:1:368:1,SC:1976SPa,SC:1976SPa,,,16011
+SC:636,PAR,指定配体加成,K(M+HL),Lu3+,Yb3+,3.81,3.81,0.0,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:402:1,SC:Yb:1:522:1,SC:1971EKa,SC:1971EKa,,,4036
+SC:636,PAR,指定配体加成,K(M+HL),Lu3+,Yb3+,4.39,4.39,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:401:2,SC:Yb:1:521:2,SC:1984OHa|JESS:1516,SC:1984OHa|JESS:1516,3,3,5427
+SC:636,PAR,K1,K1,Lu3+,Yb3+,10.70,10.70,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:401:1,SC:Yb:1:521:1,SC:1984OHa|JESS:1516,SC:1984OHa|JESS:1516,5,2,5426
+SC:6621,"1,4,7-Tris(carboxymethyl)-1,4,7,10,13-pentaazacyclopentadecan-9,14-dione",K1,K1,Lu3+,Yb3+,11.1,10.6,0.5,25,0.08,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:538:1,SC:Yb:1:689:1,SC:1994FCa,SC:1994FCa,,,19447
+SC:6623,"1,4,7-Tris(carboxymethyl)-13,16-dioxa-1,4,7,10,19-pentaazacycloheneicosa-9,20-dione",K1,K1,Lu3+,Yb3+,17.0,17.0,0.0,25,0.08,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:576:1,SC:Yb:1:742:1,SC:1994FCa,SC:1994FCa,,,19470
+SC:6908,"2-Methyl-1,2-diaminopropane-N,N,N'N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,18.18,18.04,0.14,20,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:30727:1,SC:Yb:1:580:1,JESS:1978,SC:1978NLa|JESS:1978,6,6,2039
+SC:6915,"4,10,13-Tris(carboxymethyl)-1,4,7,10,13-pentaazacyclopentadeca-8,15-dione",K1,K1,Lu3+,Yb3+,14.3,14.4,-0.1,25,0.08,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:539:1,SC:Yb:1:690:1,SC:1994FCa,SC:1994FCa,,,19448
+SC:694,TTHA,K1,K1,Lu3+,Yb3+,23.91,23.60,0.31,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:565:1,SC:Yb:1:720:1,SC:1987HCa,SC:1987HCa,,,2246
+SC:694,TTHA,K1,K1,Lu3+,Yb3+,19.40,19.46,-0.06,30,0.01,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Et4NBr,Et4NBr,单位待核,SC,SC,SC:Lu:1:566:1,SC:Yb:1:721:1,SC:1981GMh,SC:1981GMh,,,19460
+SC:694,TTHA,K1,K1,Lu3+,Yb3+,25.,23.,2.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:79739:1,JESS:76207:1,,,1,1,24865
+SC:6946,a-Cyclodextrin,K1,K1,Lu3+,Yb3+,2.3,2.44,-0.14,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaCl,NaCl,单位待核,SC,SC,SC:Lu:1:614:1,SC:Yb:1:783:1,SC:1999FBa,SC:1999FBa,,,19505
+SC:6992,Methylacrylic,K1,K1,Lu3+,Yb3+,2.32,2.33,-0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:119:1,SC:Yb:1:168:1,SC:1995PAa,SC:1995PAa,,,19208
+SC:707,TAR,指定配体加成,K(M+HL),Lu3+,Yb3+,4.77,4.77,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC,SC+JESS,SC:Lu:1:327:2,SC:Yb:1:425:2,SC:1985OHb,SC:1985OHb|JESS:1166,,5,5282
+SC:707,TAR,K1,K1,Lu3+,Yb3+,8.78,8.78,0.0,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaNO3,NaNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:327:1,SC:Yb:1:425:1,SC:1985OHb|JESS:1166,SC:1985OHb|JESS:1166,5,5,5281
+SC:71,"Cyclopentane-1,1-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,6.86,6.88,-0.02,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC+JESS,JESS:13065:1,SC:Yb:1:352:2,JESS:5658,SC:1971PJb|JESS:5658,6,6,20957
+SC:71,"Cyclopentane-1,1-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,6.65,6.88,-0.23,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC+JESS,SC:Lu:1:274:2,SC:Yb:1:352:2,SC:1971PJb,SC:1971PJb|JESS:5658,,6,20957
+SC:71,"Cyclopentane-1,1-dicarboxylic acid",K1,K1,Lu3+,Yb3+,4.22,4.26,-0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:274:1,SC:Yb:1:352:1,SC:1971PJb|JESS:5658,SC:1971PJb|JESS:5658,6,6,20956
+SC:7164,"2,4-Diaminopentane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,14.01,13.83,0.18,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:463:1,SC:Yb:1:607:1,SC:1981NSc,SC:1981NSc,,,2091
+SC:7165,"1,2-Diaminohexane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,20.81,20.61,0.2,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:494:1,SC:Yb:1:642:1,SC:1974NLa,SC:1974NLa,,,5527
+SC:7232,"Bicyclo[2.2.1]hept-5-en-2-endo,3-cis-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,6.65,6.60,0.05,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:333:2,SC:Yb:1:434:2,SC:1996SZa,SC:1996SZa,,,16042
+SC:7232,"Bicyclo[2.2.1]hept-5-en-2-endo,3-cis-dicarboxylic acid",K1,K1,Lu3+,Yb3+,4.16,4.16,0.0,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:333:1,SC:Yb:1:434:1,SC:1996SZa,SC:1996SZa,,,16041
+SC:7233,"1-Methyl-7-oxa-bicyclo[2.2.1]hept-5-en-2-exo,3-cis-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,7.72,8.31,-0.59,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:336:2,SC:Yb:1:437:2,SC:1996SZa,SC:1996SZa,,,16046
+SC:7233,"1-Methyl-7-oxa-bicyclo[2.2.1]hept-5-en-2-exo,3-cis-dicarboxylic acid",K1,K1,Lu3+,Yb3+,4.88,5.19,-0.31,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:336:1,SC:Yb:1:437:1,SC:1996SZa,SC:1996SZa,,,16045
+SC:7240,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane-7,16-diyldimethylenediphosphonic acid",指定配体加成,K(M+H2L),Lu3+,Yb3+,6.83,6.48,0.35,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:511:3,SC:Yb:1:659:3,SC:1996BJa,SC:1996BJa,,,3777
+SC:7240,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane-7,16-diyldimethylenediphosphonic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,10.80,10.27,0.53,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:511:2,SC:Yb:1:659:2,SC:1996BJa,SC:1996BJa,,,3776
+SC:7240,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane-7,16-diyldimethylenediphosphonic acid",K1,K1,Lu3+,Yb3+,14.91,14.08,0.83,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:511:1,SC:Yb:1:659:1,SC:1996BJa,SC:1996BJa,,,3775
+SC:7241,"1,4,10,13-Tetraoxa-7,16-diazacyclooctadecane-7,16-diyldimethylenediphosphonic acid bis(Et-ester)",K1,K1,Lu3+,Yb3+,6.64,6.55,0.09,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:571:1,SC:Yb:1:733:1,SC:1996BJa,SC:1996BJa,,,3846
+SC:7242,"1,4,10-Trioxa-7,13-diazacyclopentadecane-7,13-diyldimethylenediphosphonic acid",指定配体加成,K(M+H2L),Lu3+,Yb3+,6.55,6.32,0.23,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:451:3,SC:Yb:1:591:3,SC:1996BJa,SC:1996BJa,,,3742
+SC:7242,"1,4,10-Trioxa-7,13-diazacyclopentadecane-7,13-diyldimethylenediphosphonic acid",指定配体加成,K(M+HL),Lu3+,Yb3+,10.65,10.38,0.27,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:451:2,SC:Yb:1:591:2,SC:1996BJa,SC:1996BJa,,,3741
+SC:7242,"1,4,10-Trioxa-7,13-diazacyclopentadecane-7,13-diyldimethylenediphosphonic acid",K1,K1,Lu3+,Yb3+,14.16,13.70,0.46,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:451:1,SC:Yb:1:591:1,SC:1996BJa,SC:1996BJa,,,3740
+SC:7685,"Diethylenetriamine-N,N,N',N"",N""-pentaethanoic acid N'-methylamide",K1,K1,Lu3+,Yb3+,20.2,20.4,-0.2,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:522:1,SC:Yb:1:668:1,SC:2000SBb,SC:2000SBb,,,19438
+SC:7899,3-Amino-5-sulfosalicylic acid,K1,K1,Lu3+,Yb3+,9.11,9.08,0.03,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:271:1,SC:Yb:1:348:1,SC:1991BPb,SC:1991BPb,,,19326
+SC:79,Malonic acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,6.38,6.21,0.17,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:83:3,SC:Yb:1:128:4,SC:1987MOa|JESS:1724,SC:1971DGa|JESS:999,4,6,19184
+SC:79,Malonic acid,含氢配合物累积,B(MHL),Lu3+,Yb3+,6.25,6.21,0.04,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:85:4,SC:Yb:1:128:4,SC:1971DGa|JESS:999,SC:1971DGa|JESS:999,6,6,19184
+SC:79,Malonic acid,含氢配合物累积,B(MHL2),Lu3+,Yb3+,9.51,9.76,-0.25,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:85:5,SC:Yb:1:128:5,SC:1971DGa|JESS:999,SC:1971DGa|JESS:999,6,6,19186
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,7.134,7.276,-0.142,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:7083:1,JESS:7107:2,JESS:4388,JESS:4388,5,6,3951
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,7.134,7.27,-0.136,25,0.1,mol/L,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,JESS,SC,JESS:7083:1,SC:Yb:1:130:2,JESS:4388,SC:1968PFa,5,,3951
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,7.13,7.276,-0.146,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC,JESS,SC:Lu:1:87:2,JESS:7107:2,SC:1968PFa,JESS:4388,,6,3951
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,7.13,7.27,-0.14,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:87:2,SC:Yb:1:130:2,SC:1968PFa,SC:1968PFa,,,3951
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,6.44,6.43,0.01,25,1.0,source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,NIST+JESS,SC+NIST+JESS,NIST:152255,SC:Yb:1:128:2,JESS:1724,SC:1971DGa|JESS:999,6,6,3953
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,6.407,6.43,-0.023,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+NIST+JESS,SC:Lu:1:83:2,SC:Yb:1:128:2,SC:1987MOa,SC:1971DGa|JESS:999,,6,3953
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,6.42,6.43,-0.01,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+NIST+JESS,SC:Lu:1:85:2,SC:Yb:1:128:2,SC:1971DGa|JESS:999,SC:1971DGa|JESS:999,6,6,3953
+SC:79,Malonic acid,累积 βₙ,B2,Lu3+,Yb3+,8.00,8.07,-0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:84:2,SC:Yb:1:127:2,SC:1972DCc,SC:1972DCc,,,4511
+SC:79,Malonic acid,累积 βₙ,B3,Lu3+,Yb3+,7.88,7.78,0.1,25,1.0,mol/L_or_source_unspecified,source_unspecified,NaClO4,NaClO4,单位待核,SC+NIST+JESS,NIST,SC:Lu:1:85:3,NIST:152241,SC:1971DGa|JESS:999,,6,,3954
+SC:79,Malonic acid,累积 βₙ,B3,Lu3+,Yb3+,7.88,7.79,0.09,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+NIST+JESS,SC+JESS,SC:Lu:1:85:3,SC:Yb:1:128:3,SC:1971DGa|JESS:999,SC:1971DGa|JESS:999,6,4,3954
+SC:79,Malonic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,1.26,1.14,0.12,25,1.0,source_unspecified,source_unspecified,NaClO4,NaClO4,单位待核,NIST,NIST,NIST:152261,NIST:152244,,,,,186
+SC:79,Malonic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,2.18,2.1,0.08,25,0.15,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:19929:1,SC:Yb:1:129:1,JESS:5698,SC:1968KKc,3,,19187
+SC:79,Malonic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,2.2,2.1,0.1,25,0.15,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:86:1,SC:Yb:1:129:1,SC:1968KKc,SC:1968KKc,,,19187
+SC:79,Malonic acid,指定配体加成,K(MHL+HL),Lu3+,Yb3+,1.1,1.2,-0.1,25,0.15,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:86:2,SC:Yb:1:129:2,SC:1968KKc,SC:1968KKc,,,19188
+SC:79,Malonic acid,K1,K1,Lu3+,Yb3+,4.45,4.531,-0.081,25,0.1,mol/L_or_source_unspecified,mol/L,KNO3,KNO3,单位待核,SC+JESS,JESS,SC:Lu:1:87:1,JESS:7105:2,SC:1968PFa|JESS:4388,JESS:4388,4,6,1009
+SC:79,Malonic acid,K1,K1,Lu3+,Yb3+,4.45,4.53,-0.08,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC,SC:Lu:1:87:1,SC:Yb:1:130:1,SC:1968PFa|JESS:4388,SC:1968PFa,4,,1009
+SC:79,Malonic acid,K1,K1,Lu3+,Yb3+,4.84,4.91,-0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:84:1,SC:Yb:1:127:1,SC:1972DCc|JESS:999,SC:1972DCc|JESS:999,3,6,1011
+SC:79,Malonic acid,K1,K1,Lu3+,Yb3+,3.91,3.87,0.04,25,1,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+NIST+JESS,JESS:7082:5,SC:Yb:1:128:1,JESS:1724,SC:1971DGa|JESS:999,4,4,3952
+SC:79,Malonic acid,K1,K1,Lu3+,Yb3+,3.89,3.87,0.02,25,1.0,source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,NIST,SC+NIST+JESS,NIST:152251,SC:Yb:1:128:1,,SC:1971DGa|JESS:999,,4,3952
+SC:79,Malonic acid,K1,K1,Lu3+,Yb3+,3.917,3.87,0.047,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+NIST+JESS,SC:Lu:1:83:1,SC:Yb:1:128:1,SC:1987MOa,SC:1971DGa|JESS:999,,4,3952
+SC:79,Malonic acid,K1,K1,Lu3+,Yb3+,3.88,3.87,0.01,25,1.0,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+NIST+JESS,SC:Lu:1:85:1,SC:Yb:1:128:1,SC:1971DGa|JESS:999,SC:1971DGa|JESS:999,3,4,3952
+SC:79,Malonic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.68,2.74,-0.06,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:21858:1,JESS:7106:2,JESS:4388,JESS:4388,5,5,25823
+SC:79,Malonic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,3.16,3.16,0.0,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:21858:2,JESS:7106:3,JESS:999,JESS:999,6,6,25824
+SC:79,Malonic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.49,2.56,-0.07,25,1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:21858:3,JESS:7106:4,JESS:1724,JESS:10134,5,5,25828
+SC:79,Malonic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.54,2.56,-0.02,25,1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:21858:4,JESS:7106:4,JESS:10134,JESS:10134,5,5,25828
+SC:80,Mandelic Acid,累积 βₙ,B2,Lu3+,Yb3+,5.83,5.76,0.07,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:295:2,SC:Yb:1:382:2,SC:1989HMa,SC:1989HMa,,,19342
+SC:80,Mandelic Acid,K1,K1,Lu3+,Yb3+,3.25,3.29,-0.04,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:295:1,SC:Yb:1:382:1,SC:1989HMa,SC:1989HMa,,,19341
+SC:81,2-Hydroxy-2-methylpropanoic acid,累积 βₙ,B2,Lu3+,Yb3+,5.85,6.00,-0.15,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:148:2,SC:Yb:1:204:2,SC:1964SPa|JESS:999,SC:1964DVa,6,,277
+SC:81,2-Hydroxy-2-methylpropanoic acid,累积 βₙ,B2,Lu3+,Yb3+,5.85,5.76,0.09,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:148:2,SC:Yb:1:207:2,SC:1964SPa|JESS:999,SC:1964SPa|JESS:999,6,5,277
+SC:81,2-Hydroxy-2-methylpropanoic acid,累积 βₙ,B2,Lu3+,Yb3+,6.05,5.87,0.18,25,0.2,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:146:2,JESS:10914:3,SC:1964DVa,JESS:7703,,5,15904
+SC:81,2-Hydroxy-2-methylpropanoic acid,累积 βₙ,B2,Lu3+,Yb3+,6.05,5.83,0.22,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:146:2,SC:Yb:1:203:2,SC:1964DVa,SC:1964DVa,,,15904
+SC:81,2-Hydroxy-2-methylpropanoic acid,累积 βₙ,B2,Lu3+,Yb3+,6.47,6.42,0.05,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:147:2,SC:Yb:1:206:2,SC:1964PKb|JESS:999,SC:1964PKb|JESS:999,6,5,15908
+SC:81,2-Hydroxy-2-methylpropanoic acid,累积 βₙ,B3,Lu3+,Yb3+,8.82,8.69,0.13,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:147:3,SC:Yb:1:206:3,SC:1964PKb|JESS:999,SC:1964PKb|JESS:999,6,5,15909
+SC:81,2-Hydroxy-2-methylpropanoic acid,累积 βₙ,B3,Lu3+,Yb3+,8.21,8.02,0.19,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:148:3,SC:Yb:1:207:3,SC:1964SPa|JESS:999,SC:1964SPa|JESS:999,6,5,15910
+SC:81,2-Hydroxy-2-methylpropanoic acid,K1,K1,Lu3+,Yb3+,3.21,3.29,-0.08,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC,SC:Lu:1:148:1,SC:Yb:1:204:1,SC:1964SPa|JESS:999,SC:1964DVa,6,,276
+SC:81,2-Hydroxy-2-methylpropanoic acid,K1,K1,Lu3+,Yb3+,3.21,3.18,0.03,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:148:1,SC:Yb:1:207:1,SC:1964SPa|JESS:999,SC:1964SPa|JESS:999,6,5,276
+SC:81,2-Hydroxy-2-methylpropanoic acid,K1,K1,Lu3+,Yb3+,3.2,3.13,0.07,25,0.2,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+JESS,JESS:10856:2,SC:Yb:1:203:1,JESS:999,SC:1964DVa|JESS:999,4,4,15903
+SC:81,2-Hydroxy-2-methylpropanoic acid,K1,K1,Lu3+,Yb3+,3.18,3.13,0.05,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:146:1,SC:Yb:1:203:1,SC:1964DVa,SC:1964DVa|JESS:999,,4,15903
+SC:81,2-Hydroxy-2-methylpropanoic acid,K1,K1,Lu3+,Yb3+,3.665,3.643,0.022,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC+JESS,SC+JESS,SC:Lu:1:147:1,SC:Yb:1:206:1,SC:1964PKb|JESS:999,SC:1964PKb|JESS:999,6,5,15907
+SC:81,2-Hydroxy-2-methylpropanoic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.9,2.7,0.2,25,0.2,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:20033:1,JESS:10911:2,JESS:999,JESS:999,4,4,26997
+SC:81,2-Hydroxy-2-methylpropanoic acid,逐级 K₂ 及以上,K3,Lu3+,Yb3+,2.0,2.1,-0.1,25,0.2,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC+JESS,JESS:20034:1,SC:Yb:1:203:3,JESS:999,SC:1964DVa|JESS:999,4,3,15905
+SC:81,2-Hydroxy-2-methylpropanoic acid,逐级 K₂ 及以上,K3,Lu3+,Yb3+,2.03,2.1,-0.07,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC+JESS,SC:Lu:1:146:3,SC:Yb:1:203:3,SC:1964DVa,SC:1964DVa|JESS:999,,3,15905
+SC:81,2-Hydroxy-2-methylpropanoic acid,逐级 K₂ 及以上,K4,Lu3+,Yb3+,1.9,1.8,0.1,25,0.2,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:20035:1,JESS:10913:1,JESS:999,JESS:999,4,3,15906
+SC:81,2-Hydroxy-2-methylpropanoic acid,逐级 K₂ 及以上,K4,Lu3+,Yb3+,1.9,1.78,0.12,25,0.2,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:20035:1,SC:Yb:1:203:4,JESS:999,SC:1964DVa,4,,15906
+SC:81,2-Hydroxy-2-methylpropanoic acid,逐级 K₂ 及以上,K4,Lu3+,Yb3+,1.92,1.8,0.12,25,0.2,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:146:4,JESS:10913:1,SC:1964DVa,JESS:999,,3,15906
+SC:81,2-Hydroxy-2-methylpropanoic acid,逐级 K₂ 及以上,K4,Lu3+,Yb3+,1.92,1.78,0.14,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:146:4,SC:Yb:1:203:4,SC:1964DVa,SC:1964DVa,,,15906
+SC:8113,"1,2-Bis(2-aminophenoxy)ethane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,11.92,11.80,0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:585:1,SC:Yb:1:752:1,SC:1990HLa,SC:1990HLa,,,19478
+SC:816,Me-Malonic Acid,累积 βₙ,B2,Lu3+,Yb3+,7.00,7.12,-0.12,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:122:2,SC:Yb:1:170:2,SC:1975PLa,SC:1975PLa,,,20536
+SC:816,Me-Malonic Acid,K1,K1,Lu3+,Yb3+,4.39,4.33,0.06,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:122:1,SC:Yb:1:170:1,SC:1975PLa|JESS:6662,SC:1975PLa|JESS:6662,5,5,20535
+SC:816,Me-Malonic Acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,2.61,2.79,-0.18,25,0.2,mol/L,mol/L,KCl,KCl,单位明确,JESS,JESS,JESS:68979:1,JESS:68977:1,JESS:6662,JESS:6662,5,5,34162
+SC:82,L-Lactic acid,累积 βₙ,B2,Lu3+,Yb3+,5.56,5.45,0.11,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:100:2,SC:Yb:1:144:2,SC:1964DVa,SC:1964DVa,,,15867
+SC:82,L-Lactic acid,累积 βₙ,B2,Lu3+,Yb3+,5.88,5.82,0.06,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:101:2,SC:Yb:1:145:2,SC:1964PKb,SC:1964PKb,,,15870
+SC:82,L-Lactic acid,累积 βₙ,B3,Lu3+,Yb3+,7.78,7.58,0.2,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:101:3,SC:Yb:1:145:3,SC:1964PKb,SC:1964PKb,,,15871
+SC:82,L-Lactic acid,质子耦合,K(M+2HL=ML2+2H),Lu3+,Yb3+,-0.60,-0.62,0.02,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:97:3,SC:Yb:1:143:3,SC:1983MPc,SC:1983MPc,,,19197
+SC:82,L-Lactic acid,质子耦合,K(M+HL=ML+H),Lu3+,Yb3+,0.48,0.46,0.02,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:97:1,SC:Yb:1:143:1,SC:1983MPc,SC:1983MPc,,,19196
+SC:82,L-Lactic acid,K1,K1,Lu3+,Yb3+,3.273,3.230,0.043,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:101:1,SC:Yb:1:145:1,SC:1964PKb,SC:1964PKb,,,3957
+SC:82,L-Lactic acid,K1,K1,Lu3+,Yb3+,3.05,3.03,0.02,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:100:1,SC:Yb:1:144:1,SC:1964DVa,SC:1964DVa,,,15866
+SC:82,L-Lactic acid,逐级 K₂ 及以上,K3,Lu3+,Yb3+,1.41,1.34,0.07,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:100:3,SC:Yb:1:144:3,SC:1964DVa,SC:1964DVa,,,15868
+SC:82,L-Lactic acid,逐级 K₂ 及以上,K4,Lu3+,Yb3+,0.86,0.69,0.17,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:100:4,SC:Yb:1:144:4,SC:1964DVa,SC:1964DVa,,,15869
+SC:836,"Cryptand 2,1,1",K1,K1,Lu3+,Yb3+,6.5,6.5,0.0,25,0.25,mol/L,mol/L,Me4NCl,Me4NCl,单位明确,JESS,JESS,JESS:26682:1,JESS:25168:1,JESS:1514,JESS:1514,6,6,20856
+SC:836,"Cryptand 2,1,1",K1,K1,Lu3+,Yb3+,6.5,6.51,-0.01,25,0.25,mol/L,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,JESS,SC,JESS:26682:1,SC:Yb:1:657:1,JESS:1514,SC:1981BBe,6,,20856
+SC:836,"Cryptand 2,1,1",K1,K1,Lu3+,Yb3+,6.6,6.5,0.1,25,0.25,mol/L,mol/L,Me4NCl,Me4NCl,单位明确,JESS,JESS,JESS:26682:2,JESS:25168:1,JESS:1514,JESS:1514,6,6,20856
+SC:836,"Cryptand 2,1,1",K1,K1,Lu3+,Yb3+,6.6,6.51,0.09,25,0.25,mol/L,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,JESS,SC,JESS:26682:2,SC:Yb:1:657:1,JESS:1514,SC:1981BBe,6,,20856
+SC:836,"Cryptand 2,1,1",K1,K1,Lu3+,Yb3+,6.55,6.5,0.05,25,0.25,mol/L_or_source_unspecified,mol/L,Me4NCl,Me4NCl,单位待核,SC,JESS,SC:Lu:1:507:1,JESS:25168:1,SC:1981BBe,JESS:1514,,6,20856
+SC:836,"Cryptand 2,1,1",K1,K1,Lu3+,Yb3+,6.55,6.51,0.04,25,0.25,mol/L_or_source_unspecified,mol/L_or_source_unspecified,Me4NCl,Me4NCl,单位待核,SC,SC,SC:Lu:1:507:1,SC:Yb:1:657:1,SC:1981BBe,SC:1981BBe,,,20856
+SC:8406,"1-Methyl-(exo,exo)-7-oxabicyclo[2.2.1]hept-5-ene-2,3-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,7.72,8.31,-0.59,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:335:2,SC:Yb:1:436:2,SC:1996SZa,SC:1996SZa,,,16044
+SC:8406,"1-Methyl-(exo,exo)-7-oxabicyclo[2.2.1]hept-5-ene-2,3-dicarboxylic acid",K1,K1,Lu3+,Yb3+,4.88,5.19,-0.31,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:335:1,SC:Yb:1:436:1,SC:1996SZa,SC:1996SZa,,,16043
+SC:8407,"Bicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylic acid",累积 βₙ,B2,Lu3+,Yb3+,7.62,7.99,-0.37,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:330:2,SC:Yb:1:428:2,SC:1996SZa,SC:1996SZa,,,19371
+SC:8407,"Bicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylic acid",K1,K1,Lu3+,Yb3+,4.29,4.29,0.0,30,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:330:1,SC:Yb:1:428:1,SC:1996SZa,SC:1996SZa,,,16040
+SC:85,Glycine,K1,K1,Lu3+,Yb3+,4.643,4.643,0.0,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:18544:1,JESS:18543:1,,,1,1,4826
+SC:86,Alanine,K1,K1,Lu3+,Yb3+,5.424,5.524,-0.1,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:29189:1,JESS:29196:1,,,1,1,728
+SC:86,Alanine,K1,K1,Lu3+,Yb3+,4.8,4.9,-0.1,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:103:1,SC:Yb:1:149:1,SC:1967EMb|JESS:2392,SC:1967EMb|JESS:2392,3,3,3958
+SC:876,Resorcylic acid,指定配体加成,K(M+H2L),Lu3+,Yb3+,1.81,1.77,0.04,25,0.1,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:60901:1,JESS:60900:1,JESS:5987,JESS:5987,6,6,6636
+SC:877,DHNSA,含氢配合物累积,B(MHL2),Lu3+,Yb3+,26.05,25.85,0.2,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:356:4,SC:Yb:1:463:4,SC:1976LAd,SC:1976LAd,,,16057
+SC:877,DHNSA,累积 βₙ,B2,Lu3+,Yb3+,19.28,19.08,0.2,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:356:2,SC:Yb:1:463:2,SC:1976LAd,SC:1976LAd,,,3095
+SC:877,DHNSA,累积 βₙ,B3,Lu3+,Yb3+,24.1,23.6,0.5,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:356:3,SC:Yb:1:463:3,SC:1976LAd,SC:1976LAd,,,3097
+SC:877,DHNSA,K1,K1,Lu3+,Yb3+,10.44,10.43,0.01,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:356:1,SC:Yb:1:463:1,SC:1976LAd,SC:1976LAd,,,3094
+SC:904,Gluconic acid,累积 βₙ,B2,Lu3+,Yb3+,4.8,4.68,0.12,25,0.2,mol/L,mol/L_or_source_unspecified,KCl,KCl,单位待核,JESS,SC+JESS,JESS:12282:1,SC:Yb:1:309:2,JESS:999,SC:1962KOa|JESS:999,4,6,15983
+SC:904,Gluconic acid,累积 βₙ,B2,Lu3+,Yb3+,4.78,4.68,0.1,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC+JESS,SC:Lu:1:234:2,SC:Yb:1:309:2,SC:1963KOc,SC:1962KOa|JESS:999,,6,15983
+SC:904,Gluconic acid,K1,K1,Lu3+,Yb3+,2.72,2.72,0.0,25,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC+JESS,SC+JESS,SC:Lu:1:234:1,SC:Yb:1:309:1,SC:1963KOc|JESS:999,SC:1962KOa|JESS:999,6,6,8148
+SC:92,L-Tartaric acid,K1,K1,Lu3+,Yb3+,5.35,5.29,0.06,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:10633:4,JESS:10645:3,JESS:906,JESS:906,5,5,19220
+SC:92,L-Tartaric acid,K1,K1,Lu3+,Yb3+,5.30,5.29,0.01,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:10633:5,JESS:10645:3,JESS:3088,JESS:906,5,5,19220
+SC:92,L-Tartaric acid,K1,K1,Lu3+,Yb3+,3.76,3.48,0.28,24,0.2,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:131:1,SC:Yb:1:183:1,SC:1966DDa,SC:1966DDa,,,19223
+SC:920,HMDTA,指定配体加成,K(M+HL),Lu3+,Yb3+,7.46,7.30,0.16,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KCl,KCl,单位待核,SC,SC,SC:Lu:1:496:1,SC:Yb:1:644:1,SC:1974KPd,SC:1974KPd,,,4043
+SC:921,(Pentamethylenedinitrilo)tetraethanoic acid,指定配体加成,K(M+HL),Lu3+,Yb3+,7.33,7.32,0.01,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:461:2,SC:Yb:1:605:2,SC:1982PPd,SC:1982PPd,,,16086
+SC:921,(Pentamethylenedinitrilo)tetraethanoic acid,K1,K1,Lu3+,Yb3+,11.36,11.33,0.03,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:461:1,SC:Yb:1:605:1,SC:1982PPd,SC:1982PPd,,,16085
+SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,11.4,11.3,0.1,25,0.5,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:37863:1,JESS:37860:1,JESS:3938,JESS:3938,6,6,558
+SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,11.4,11.35,0.05,25,0.5,mol/L,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,JESS,SC,JESS:37863:1,SC:Yb:1:571:1,JESS:3938,SC:1985CBa,6,,558
+SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,11.44,11.3,0.14,25,0.5,mol/L_or_source_unspecified,mol/L,NaClO4,NaClO4,单位待核,SC,JESS,SC:Lu:1:439:1,JESS:37860:1,SC:1985CBa,JESS:3938,,6,558
+SC:922,"1,4-Diaminobutane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,11.44,11.35,0.09,25,0.5,mol/L_or_source_unspecified,mol/L_or_source_unspecified,NaClO4,NaClO4,单位待核,SC,SC,SC:Lu:1:439:1,SC:Yb:1:571:1,SC:1985CBa,SC:1985CBa,,,558
+SC:923,"1,3-Diaminopropane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,15.54,15.42,0.12,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:416:1,SC:Yb:1:540:1,SC:1971AWa,SC:1971AWa,,,1946
+SC:923,"1,3-Diaminopropane-N,N,N',N'-tetraethanoic acid",K1,K1,Lu3+,Yb3+,15.54,15.88,-0.34,20,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:416:1,SC:Yb:1:541:1,SC:1971AWa,SC:1964LAa,,,1946
+SC:95,Citric acid,含氢配合物累积,B(MHL2),Lu3+,Yb3+,20.26,20.21,0.05,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:77940:1,JESS:78544:1,,,1,1,23473
+SC:95,Citric acid,K1,K1,Lu3+,Yb3+,9.558,9.589,-0.031,25,0,mol/L,mol/L,Inf. Dilution,Inf. Dilution,单位明确,JESS,JESS,JESS:12177:2,JESS:12192:1,,,1,1,748
+SC:95,Citric acid,K1,K1,Lu3+,Yb3+,9.558,9.65,-0.092,25,0,mol/L,source_unspecified,Inf. Dilution,,单位待核,JESS,NIST,JESS:12177:2,NIST:157586,,,1,,748
+SC:95,Citric acid,K1,K1,Lu3+,Yb3+,9.67,9.589,0.081,25,0.0,source_unspecified,mol/L,,Inf. Dilution,单位待核,NIST,JESS,NIST:157588,JESS:12192:1,,,,1,748
+SC:95,Citric acid,K1,K1,Lu3+,Yb3+,9.67,9.65,0.02,25,0.0,source_unspecified,source_unspecified,,,单位待核,NIST,NIST,NIST:157588,NIST:157586,,,,,748
+SC:95,Citric acid,K1,K1,Lu3+,Yb3+,8.12,8.1,0.02,25,0.05,mol/L,mol/L,NaCl,NaCl,单位明确,JESS,JESS,JESS:12177:3,JESS:12192:2,JESS:906,JESS:906,4,4,24761
+SC:95,Citric acid,K1,K1,Lu3+,Yb3+,8.12,8.1,0.02,25,0.05,mol/L,mol/L,NaClO4,NaClO4,单位明确,JESS,JESS,JESS:12177:4,JESS:12192:3,JESS:906,JESS:906,4,4,24762
+SC:967,2-Pyridylmethyliminodiethanoic acid,累积 βₙ,B2,Lu3+,Yb3+,17.47,17.33,0.14,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC,SC,SC:Lu:1:360:2,SC:Yb:1:475:2,SC:1964THa,SC:1964THa,,,8773
+SC:967,2-Pyridylmethyliminodiethanoic acid,K1,K1,Lu3+,Yb3+,9.72,9.60,0.12,25,0.1,mol/L_or_source_unspecified,mol/L_or_source_unspecified,KNO3,KNO3,单位待核,SC+JESS,SC+JESS,SC:Lu:1:360:1,SC:Yb:1:475:1,SC:1964THa|JESS:999,SC:1964THa|JESS:999,5,4,4463
+SC:967,2-Pyridylmethyliminodiethanoic acid,逐级 K₂ 及以上,K2,Lu3+,Yb3+,7.75,7.73,0.02,25,0.1,mol/L,mol/L,KNO3,KNO3,单位明确,JESS,JESS,JESS:30812:1,JESS:30828:1,JESS:999,JESS:999,5,4,30691
